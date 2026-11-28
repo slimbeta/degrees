@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T07:53:14+00:00",
+ "updated": "2026-11-28T16:54:38+00:00",
  "briefing": {
-  "headline": "COP31, fossil fuels and clean energy",
-  "period": "Nov 21–27",
-  "made": "2026-11-27T15:08:13+00:00",
+  "headline": "COP31, fossil fuels and flooding",
+  "period": "Nov 22–28",
+  "made": "2026-11-28T16:54:38+00:00",
   "bullets": [
    {
     "text": "Going into COP31, co-president Australia had talked up its plan to use the summit as an opportunity to make it easier for vulnerable countries to access climate finance.",
@@ -18,32 +18,224 @@
     "theme": "fossil fuels"
    },
    {
+    "text": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by the middle of the century, according to new research.",
+    "source": "Carbon Brief",
+    "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
+    "theme": "flooding"
+   },
+   {
     "text": "At COP31, Indigenous representatives warned that growing demand for lithium and uranium is threatening their lands, water, and rights.",
     "source": "Yale Climate Connections",
     "url": "https://yaleclimateconnections.org/2026/11/indigenous-communities-push-back-against-mining-for-clean-energy/",
     "theme": "clean energy"
    },
    {
-    "text": "I t’s sometimes said that we are sleepwalking into climate catastrophe.",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/commentisfree/2026/nov/24/deadly-floods-fires-cop31-collapsed-climate-crisis",
-    "theme": "flooding"
-   },
-   {
-    "text": "The rare confluence of king tides and an extreme El Niño, supercharged by global warming, is likely to inundate areas up to 3 feet above sea level.",
-    "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/24112026/san-francisco-bay-area-coastal-flooding/",
+    "text": "El Niño and the polar vortex are caught in a tug-of-war.",
+    "source": "The Atlantic",
+    "url": "https://www.theatlantic.com/science/2026/11/christmas-weather-el-nino-polar-vortex/689554/?utm_source=feed",
     "theme": "El Niño"
    },
    {
-    "text": "Inspired by rising sea levels and Hurricane Sandy’s epic flooding in 2012, the $1.4 billion system of walls, berms and movable floodgates is designed to hold back 18.5-foot storm surges.",
-    "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/26112026/manhattan-east-river-park-flood-resiliency/",
-    "theme": "storms"
+    "text": "T he small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+    "theme": "Washington"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+   "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-11-28T16:00:44+00:00",
+   "seen": "2026-11-28T16:54:38+00:00",
+   "cats": [
+    "Guatemala",
+    "US foreign policy",
+    "US immigration",
+    "Climate crisis",
+    "US news",
+    "Americas",
+    "Environment",
+    "World news"
+   ],
+   "description": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options",
+   "image": "https://i.guim.co.uk/img/media/b89ec80234738b8d7d92f09174624f3e678927ab/1561_521_6229_4983/master/6229.jpg?width=140&quality=85&auto=format&fit=max&s=cdc42eb6d96ac3ca7855ceacd788690d",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "T he small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all. The maize is just a few inches tall, and some plots are completely bare.",
+    "Lidia Molina is nursing her two-and-a-half-year-old daughter, Karla, sitting on a dusty step next to skinny dogs and chickens. “We haven’t planted our maize yet; it’s too dry,” Molina, 30, said. “We’re hoping it will rain soon, or else we’ll have to make do with whatever my husband sends us.” She is thin and her daughter weighs only 19lb (8.5kg), more typical for a nine-month-old.",
+    "The Maya Ch’orti’ have survived centuries of forced displacement and ethnic cleansing by colonial settlers and feudal landowners, maintaining their traditional subsistence way of life despite losing land, water sources, ancestral knowledge and language.",
+    "But climate breakdown has pushed them to the brink. Guatemala is one of the top 20 countries most vulnerable to climate change, with two-thirds of the population expected to face water shortages by 2050, according to the United Nations Environmental Program (Unep). Indigenous peoples, who account for nearly half Guatemala’s population of 19 million, are often found in the most remote regions without basic infrastructure such as tap water or irrigation systems. It is these areas that are facing the most severe climate impacts.",
+    "In the past 15 years, as erratic rainfall causes subsistence crops to fail, thousands of Guatemalans, many of them Indigenous, are believed to have taken out loans or pawned small plots of ancestral land to fund migration to the United States in hope of finding work to save their families from starvation.",
+    "Donald Trump, in his second stint in the White House, has ramped up deportations of migrants, many of whom who had been living and paying taxes in the US for years, severing an economic lifeline for their families back home. Now, as rainfall grows even more unpredictable and dries up regional agricultural labor opportunities, rural communities in Guatemala are running out of options.",
+    "Caparrosa, where Molina lives, is located in the ancestral homeland of the Maya Ch’orti’ people, and is one of thousands of tiny rural communities in what is known as the Dry Corridor, a 1,000-mile stretch that covers almost a third of Central America, from southern Mexico to Panama. It’s a spectacular, mountainous and relatively dry area.",
+    "For millennia, the dry corridor’s six-month rainy season began in early May, with a relatively dry spell midway through, known as the canicula. Millions of Indigenous and non-Indigenous subsistence farmers timed their plantings – maize, beans and other basic foods – to this seasonal rainfall. Few communities had water capture or irrigation systems.",
+    "By the 2000s, the changing climate began to have devastating effects, when heavy rain and flooding caused catastrophic damage in the area. These crisis conditions helped persuade the government to pass its 2013 climate change framework law, making Guatemala the second country in the Americas – after Mexico – to pass explicit climate legislation."
+   ],
+   "lede": "T he small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/11/28/climate-lawfares-next-chapter/",
+   "title": "Climate Lawfare’s Next Chapter",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-11-28T14:06:00+00:00",
+   "seen": "2026-11-28T16:54:38+00:00",
+   "cats": [
+    "Climate Lawsuits",
+    "Climate Politics",
+    "2026 Midterm elections",
+    "Climate Lawfare",
+    "Lawfare"
+   ],
+   "note": "Skeptic blog",
+   "description": "For anyone who has watched climate lawfare raise costs without changing global emissions, the next two years look like more of the same, only with subpoena power and a larger stage.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/valero-three-rivers-refinery-texas-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "“Heartland jobs in refining, petrochemicals, equipment manufacturing, and power generation depend on capital that can be deployed without constant political and legal defense. When that capital is instead spent answering subpoenas, the country gets fewer barrels, fewer cubic feet, fewer megawatts, and higher prices.”",
+    "With the recent election results, lawfare moves from the courtrooms and state attorneys general into the hearing rooms of Capitol Hill with full subpoena power and expanded staff. For years, the legal system has been used as a tool against political opponents, conservative groups, and above all energy producers.",
+    "Other state and local actions, climate-superfund statutes, and challenges to Trump-era energy executive orders have filled dockets. Just Security alone tracks hundreds of lawsuits against administration policies. Under the prior Republican Congress, congressional oversight was limited. That changes in January.",
+    "What voters are likely to receive is broader than Trump-family scrutiny, though that will be front and center. Garcia has outlined four priority areas for Oversight: the Trump family’s business dealings (Jared Kushner’s Saudi sovereign wealth investment, crypto ventures, family real estate and contract ties), ICE and DHS enforcement practices, corporate corruption and profiteering, and the Epstein files.",
+    "Parallel work is expected from Judiciary, Banking, Finance, and other committees. Targets already include corporate donors to the White House ballroom project, companies that did business with the administration or family members, and major technology, retail, and entertainment firms. Democratic staffers and lobbyists have described the agenda as reaching private-sector actors who contributed to or dealt with the Trump orbit.",
+    "The explicit framing in some quarters treats ordinary enterprise activity—campaign contributions, contracts, investment decisions—as presumptive evidence of corruption when the wrong party is in the White House.",
+    "The energy industry sits squarely in the crosshairs of this next phase of lawfare. Fossil-fuel producers, natural-gas developers, pipeline operators, coal companies with modern controls, and even nuclear developers have already spent years defending against climate-nuisance and “deception” suits that seek to hold them liable for global emissions through state tort theories.",
+    "Those cases continue. A Democratic Congress with subpoena power can now layer formal investigations, document demands, public hearings, and staff reports onto the existing litigation.",
+    "Expect probes into political spending and trade-association activity, permitting decisions made under the prior administration, relationships with Trump-era officials, project financing, and “corporate profiteering” framed around consumer prices. Companies that received favorable treatment on LNG exports, pipeline approvals, or federal land leasing will be asked to explain themselves under oath.",
+    "The same firms already defending Multnomah’s multi-billion-dollar claim or the Boulder case will face parallel congressional demands for internal documents on climate research, lobbying, and capital allocation. The practical result is familiar: higher legal and compliance costs, diverted management attention, delayed final-investment decisions, and a further chilling effect on capital formation."
+   ],
+   "lede": "For anyone who has watched climate lawfare raise costs without changing global emissions, the next two years look like more of the same, only with subpoena power and a larger stage."
+  },
+  {
+   "url": "https://www.theatlantic.com/science/2026/11/christmas-weather-el-nino-polar-vortex/689554/?utm_source=feed",
+   "title": "This Winter’s Forecast Could Get Very Weird",
+   "source": "The Atlantic",
+   "desk": "opinion",
+   "published": "2026-11-28T14:00:00+00:00",
+   "seen": "2026-11-28T16:54:38+00:00",
+   "description": "El Niño and the polar vortex are caught in a tug-of-war.",
+   "image": "https://cdn.theatlantic.com/thumbor/uegga5DvqvlHehoUnLZObCEsMyw=/media/img/mt/2026/11/warm_christmas/original.jpg",
+   "ftries": 1,
+   "lede": "El Niño and the polar vortex are caught in a tug-of-war."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/11/28/cop31-collapses-in-chaos/",
+   "title": "COP31 Collapses In Chaos",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-11-28T10:05:00+00:00",
+   "seen": "2026-11-28T16:54:38+00:00",
+   "cats": [
+    "Climate Politics",
+    "COP conferences",
+    "Antalya",
+    "COP31",
+    "Paul Homewood"
+   ],
+   "note": "Skeptic blog",
+   "description": "The West can bluster as much as it wants, but it has not got the money to buy compliance.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/global-co2-emissions-cop-chart-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "As COP31 winds down, are we witnessing the death knell for these annual climate jamborees?",
+    "From start to finish, it has been two weeks of apathy and indifference. The private jets have still flown in and the stage-managed stunts and protests are still there. But deep down, the spark and energy has gone.",
+    "We have barely heard a peep from the BBC team of Justin Rowlatt, Mark Poynting and Esme Stallard. A stark contrast from the continuous live feeds we have been used to, with breathless videos from starry-eyed reporters, full of self-importance, excited to think they are doing their bit to save the planet.",
+    "It is little better at the Guardian, where Fiona Harvey and chums have been in a state of mourning for the last two weeks.",
+    "Little wonder either, because the world has moved on. Andy Burnham was the only G7 leader to turn up in Antalya, where he gave his bumbling speech to a near empty hall. He promised a new era of British leadership on climate, but nobody was listening. Mayor Khan and a row of government officials applauded like demented seals, but they were the only ones.",
+    "Outside of climate obsessed western countries, the rest of the world has long decided that they have real issues to address, not imaginary climate bogeymen. It should have been clear years ago, but it is certainly so now – developing countries will not give up fossil fuels, in fact they will need increasing amounts of them, if their economies are to grow and standards of living to improve.",
+    "COP31, and quite likely the whole COP process hit the buffers on Sunday, after two days of overtime. It ended in acrimony, with unreconcilable differences between different groups of countries.",
+    "Ostensibly, agreement broke down because of a few words that were, or were not, in the Draft Agreement on offer. There were objections that there was no mention of “fossil fuels” or particularly the “transition away from fossil fuels” agreed in Dubai three years ago.",
+    "But the underlying reason was that the world is hopelessly and irreconcilably split about climate action, splitting into the following groupings:",
+    "1) Europe, which wants the rest of the world to join its lemming like obsession with climate."
+   ],
+   "lede": "The West can bluster as much as it wants, but it has not got the money to buy compliance.",
+   "cop": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/28112026/kauai-honeycreepers-mosquito-risk/",
+   "title": "Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-11-28T10:00:00+00:00",
+   "seen": "2026-11-28T16:54:38+00:00",
+   "cats": [
+    "Justice & Health",
+    "Science",
+    "Birds",
+    "Climate Change",
+    "conservation",
+    "Endangered Species",
+    "Hawaiʻi",
+    "Honeycreepers"
+   ],
+   "description": "Conservationists are racing to find Kaua’i’s last honeycreepers. Could moving the birds to Hawaiian islands with higher elevation forests save these species?",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/jMatt_KFBRP-28-1024x682.jpg",
+   "paragraphs": [
+    "Deep in the Alaka‘i plateau, 4,000 feet high in the mountains of the remote Hawaiian island of Kaua‘i, the forest is quiet.",
+    "For conservationists at the Kaua‘i Forest Bird Recovery Project, this silence is both a somber reminder of species already lost, as well as an eerie omen of what’s to come. Last year, Kaua‘i lost its last wild ‘ akikiki, a tiny gray forest bird found nowhere else on Earth. After having evolved over millions of years deep in the forests of Kaua‘i, now only a few dozen ʻakikiki exist in captive breeding centers on O‘ahu and Hawai‘i Island.",
+    "That same fate befell the small greenish-yellow ‘ akekeke, whose wild population wildlife biologists estimate is down to a handful. Populations of the once-abundant olive-green Kaua‘i ‘ amakihi have plummeted, from around 9,000 birds in 2023, when the last survey was conducted, to under 500 by conservationists’ estimates this year. Even the ‘ anianiau, the lemon yellow, “mouse-like” honeycreeper last thought by wildlife biologists to have more than 3,000 individuals in the wild in 2023, is down to only a few hundred.",
+    "In June, researchers announced a stark estimate to a group of Kaua‘i’s local lawmakers: Every one of Kaua‘i’s endemic honeycreeper species could be lost as soon as Christmas.",
+    "“Numbers we’d previously estimated in the hundreds, we’re not seeing at all,” said Lisa “Cali” Crampton of the Kaua‘i Forest Bird Recovery Project.",
+    "The sudden drop in native bird populations comes after an unprecedented mosquito swarm took hold in Kaua‘i’s higher-elevation forests, taking both scientists and conservationists by surprise, Crampton said. These southern house mosquitoes are responsible for spreading avian malaria, a disease that can prove fatal to honeycreepers after only one or two bites.",
+    "Narrowing down an exact number of honeycreepers left in the wild has been no easy task for Crampton and her team, who travel deep into the Alaka‘i swamp—a dense, wet forest located over 4,000 feet above sea level. The crew must traverse thick, remote woods and wetland bogs for days at a time to even glimpse the tiny birds.",
+    "Considering how fast her team has witnessed the mosquitoes spreading, Crampton fears the researchers’ population estimates from their last official survey in 2023 are wildly out of date. Even amid the wrath of catastrophic hurricanes—most recently Hurricane Lowell, which struck Kaua‘i on September 7th—conservationists struggle to imagine a greater threat to the birds than the mosquito swarms.",
+    "“I was hugely worried about a giant hurricane just like Lowell coming and having a direct hit on the island and wiping out a bunch of our birds,” said Justin Hite, mosquito project coordinator for the Hawai‘i Division of Forestry and Wildlife. “However, in some ways I’m less worried now. Because the mosquito storm that hit us last winter, that was already way more devastating than a hurricane really could ever be.”",
+    "In fall 2025, field workers noticed that mosquitoes were deeper in the forest than ever before."
+   ],
+   "lede": "Conservationists are racing to find Kaua’i’s last honeycreepers. Could moving the birds to Hawaiian islands with higher elevation forests save these species?"
+  },
+  {
+   "url": "https://insideclimatenews.org/news/28112026/kelp-forest-climate-hero/",
+   "title": "The Climate Hero Hiding Beneath the Ocean’s Surface",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-11-28T09:55:00+00:00",
+   "seen": "2026-11-28T16:54:38+00:00",
+   "cats": [
+    "Science",
+    "kelp",
+    "Living on Earth",
+    "Ocean",
+    "Oceans",
+    "Q&A"
+   ],
+   "description": "Kelp may not have the charisma of coral, but it’s integral to food supplies, species protections and slowing climate change.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-1253442903-1024x682.jpg",
+   "paragraphs": [
+    "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by host Steve Curwood with author David Helvarg.",
+    "Kelp forests are one of the most productive ecosystems on Earth, and the nearly 1 million square miles of them along the colder coastlines of the world are increasingly under threat from climate change.",
+    "Kelp’s vulnerability to changing ocean temperatures was barely mentioned at the 2026 “blue COP” in Turkey, and it’s only recently that these giant algae have even been given a place of importance in ocean conservation next to mangroves and coral reefs.",
+    "But kelp fronds pull a lot of carbon out of the sea and give back a fifth of the Earth’s oxygen. That’s as much as all of our rainforests combined.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "In other words, kelp forests are the “Amazon of the ocean,” as David Helvarg argues in his latest book, “ Forest of the Sea: The Remarkable Life and Imperiled Future of Kelp .” And like the Amazon, as the planet warms, kelp forests suffer—not from flames, but from marine heat waves and pollution.",
+    "STEVE CURWOOD: Reading your book, one of the takeaways is: Look, there’s so much going wrong with the ecosystem based on what we’ve done to the climate, and people feel a little helpless. But one possible inflection point is to deal with kelp because we still have a lot of it, comparatively speaking, and it will make a huge difference for dealing with a climate emergency. To what extent is that statement true?"
+   ],
+   "lede": "Kelp may not have the charisma of coral, but it’s integral to food supplies, species protections and slowing climate change."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rVmU3eXdMVW53aHJtZEh1U284M3IyTGpDdzI5VllOVUE5Rm85LU5lQUV0UjlZRU5qNHNvcUg4Y3FzdXRYUVhwb205cUFtakx6TE43WjRmZXVWQU5vSFJab0ZYU1lWT1Bzblk0?oc=5",
+   "title": "Baby, baby not?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-28T09:12:40+00:00",
+   "seen": "2026-11-28T16:54:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://wattsupwiththat.com/2026/11/27/book-review-sunset-on-net-zero-a-heretics-guide-to-the-futile-co2-target/",
    "title": "Book Review: Sunset on Net Zero – A Heretic’s Guide to the Futile CO2 Target",
@@ -168,6 +360,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnYzbHdEeno0ZzVfb1plRmZlMTU1MTRseE40amlfTU5VYjdPbjk1S0FYRlZXTjdmVEQwT1hMMUNQRDlJVF82eGVJZkFTVHpVOUxlUXZuQUNwNVJWWGtjb1gyQ1dLREVWMjhZYjY2ckVzRkIzOG1LamgybTM5bXI0RWYzc0ppUDAzbFRORFVHR0lJTXZkZ00xOWJ4YTFWQXJDTlNHbHg5RzJGX1JUR0hhNmJvVjc?oc=5",
+   "title": "‘An advocate for Russia’: Kushner’s Putin comments spark outrage in Europe",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-27T20:10:00+00:00",
+   "seen": "2026-11-28T16:54:38+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NSjJGV0J4dF9SQTFZR3hfSG5ZdmlRd3BQZHBna0pVV0hqSFdfZlVEWDZobDhvTk9HZGtUbmFUdEpCdjRWWURQcWpja1FxUjY3QkVGVlRyRGFoUFE?oc=5",
    "title": "Satellite imagery shows how fast Lagos and Alexandria are sinking",
    "source": "BBC",
@@ -261,6 +465,17 @@
    "cop": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUZZMzZ4Q0JyWmRXZGpYMFotUjQ0bG0wYjg3OFpoUXJVaE1Jc1puYVVPWG1waE82Ulc4WW1RTU02WXV5cS1VQXNZTks1dkJMVlQxaHFROXJpMzh4aDV4ZEFiMzZrem54Ni1pQndtM2ZtVS1IRUo3aUVBR19ucWFQQjh0Z2hHUWw3TG4ybEZCOUpoaXdoNjJfYjlCMWUyaHA0QjlrMTVGcG9RUTBTWGhkaU5R?oc=5",
+   "title": "UK Steel Sector Says UK-EU Agreement Gives Rivals Unfair Edge",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-27T16:43:13+00:00",
+   "seen": "2026-11-28T16:54:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.theguardian.com/stage/2026/nov/27/play-12-year-old-ecojustice-influencer-wins-shakespeares-globe-prize",
    "title": "Play about 12-year-old ecojustice influencer wins Shakespeare’s Globe prize",
    "source": "The Guardian",
@@ -314,7 +529,7 @@
    "byline": "Lisa Friedman",
    "description": "Fatih Birol, head of the International Energy Agency, said that market forces, data centers and energy security are driving the clean transition anyway.",
    "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27biz-electric-future-kjtf/27biz-electric-future-kjtf-mediumSquareAt3X.jpg",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Fatih Birol, head of the International Energy Agency, said that market forces, data centers and energy security are driving the clean transition anyway.",
    "cop": true
   },
@@ -581,6 +796,17 @@
    "lede": "When a fire tore through a Valero refinery in Port Arthur, Texas, in March, the plane sat idle."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYXRLSVREMnM2Q3ZVRzNVQ3h6T3QxakRHQjJ0Q1U3eTNGMUdnWWxBczJQWWdpWGZ0Qnd3TkxaSzlkVENvdUN0Z1h6MVB1aUhxNHoycXU0SWxMLUVSY095Ynd3Zks5RDVqUG1HMU1MSTdZWUxONk5iTEVmZ3p1ZFlfbUNlMXlfWHVlMThLSkwwUGlpN3ZUR0E?oc=5",
+   "title": "Why museums are lending out precious artefacts",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-27T09:39:57+00:00",
+   "seen": "2026-11-28T16:54:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVHI5VFU0dHRuU1NKaU9aMUh4ZHFVMW02M1R6QTdzVHlhYnBzNExPWXBQM1ltUEI4VTd0eXhiU2Y4cEJ1dHVULS1DSlQyU1lIaktlaVpHdEYxQnFZMWxNcmZmMjA5QWFvc3dmWXVKY2NhYlJCRW5udUdqNVVTXzVpZXFVYzRVQkY2WjlmcEpoOUdaYzRWSFp0TVZ5OEJDd1Y5OG1sMzVJUS15TU02em5kbDhTQk92MWdf?oc=5",
    "title": "China Surprises Investors With Statement of Support for Markets",
    "source": "Bloomberg Green",
@@ -651,6 +877,18 @@
    "desk": "reporting",
    "published": "2026-11-27T05:22:00+00:00",
    "seen": "2026-11-27T15:08:13+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUktc3UtdU50dW5TaFVJQXhDVWNvbU02V2hjNDYzTEdUZTRacFgtMnVKNmlzRVp5bEJLeTdaUkc4TE5jZnlFU2h5UTZ5dk5IMGRBdzBfTy1EazBOZTJ4YkhWWUxiTDYxQk9ic09oSTgwakZiY2JNSkF2NXhLRmNsd3kxVHd6XzFMbm5QRmZYckFSRFUtOTdnT01QXzY0WXRBVkY3NEpidnF6NHdUVUEySnlLVThkUQ?oc=5",
+   "title": "EU dithering on packaging law threatens to hammer Christmas sales, businesses warn",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-27T05:00:00+00:00",
+   "seen": "2026-11-28T16:54:38+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -977,6 +1215,18 @@
    "desk": "reporting",
    "published": "2026-11-26T16:11:00+00:00",
    "seen": "2026-11-26T22:22:51+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON29oUkVqN290emlnTkxQOW9QQ2tqOU1sRElCU3NjUk1zdV9QdzdNaFJMamhJaG5PYk1GeW5HTWZ0bjZUUnFBVUJQOXNPb2RVTTdFUTktanRJak9SYUEtT3Y3am5sQXNIQlF3eWRmR0ZKZ2xxUzBOc2VSLXplR1lLNjRoSzBEVjRsZEozQXZSWHpiNjJmRTJGbzZ6SVVPdw?oc=5",
+   "title": "The EU backs down from calling out China as a cyber threat",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-26T15:10:00+00:00",
+   "seen": "2026-11-28T16:54:38+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -5617,6 +5867,18 @@
    "cop": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaXBHVnhyRFktYm42cVByNFhhYkEwcW9kcXE0LXVaTXZlTDl5eEZ2Nl9zYVptSkJ6OVpWR1MxT2FTc0xBdFZOZlBMTmF1bVotamxybEtuYUJjeWYtM21sbDZrdzl2Zm5aUjlPZnJob3ZDTnlnOFFvdnBZQU03aVM5UGpQUnBfTEFnWXI0cEtmMzJwRi1hdlRnTUFFc0VQeGlCOEJTSA?oc=5",
+   "title": "14 missing after Russian strike as Zelenskyy presses US over Patriot missiles",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-22T09:49:00+00:00",
+   "seen": "2026-11-28T16:54:38+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVlZ4dzdCVnBlV0g5cDVCV19scWJkTG9RQWtiMng5NFlVb2VqSng0SmhxRGxLaUJ5aEgyTXRVMlpGVV9abXMwX19naG9EMlhjdEhaemxUTHM2bVhTdWc5Q09NMTR5Wk4yVmtlY2NFSHVncDdMWkhtU05keGJ6NXlGSTVKaFNlOVpsVl80QWE0T3ZQY0t5ZDB4YlNVUWdJZXJaZnJPZmFhb3I?oc=5",
    "title": "Turkey's final draft at UN climate talks doesn't mention the fossil fuels that cause global warming",
    "source": "Associated Press",
@@ -8751,149 +9013,6 @@
    "desk": "opinion",
    "published": "2026-11-19T14:01:02+00:00",
    "seen": "2026-11-22T02:16:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN2FHZk1sWlVGR3V5dU1KQW5fRkY0MFJMdGhvTjUtSUd4TU9FV1BzLTBKRzdaQjBiQXZzUDdOaG14cVpIQ2I3RC1IOEJmUHp5RC1ubi1oSW5sSEdTQVVMbFVhWlNXRDNjWTRNS2huNjJiMVhpdHh6YkIteVRQMS1iM2FZQ1VfOFlXb3JvMGg1ZTczVjI5YWc?oc=5",
-   "title": "How Ukraine brought out the EU’s stubborn streak",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-22T02:16:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeDJ3WllQREF3R3VjZkl1a01jY1F5THhKa000bGw2MTY0ekJKVGZSNEx3b0NYYUJpWVotd3BNa0pPUEtoT3pCVFc3a3B0OGxMQVhMYWtUTGtSU3puZDdDanZsczNpbGpCZElGRm1DT0tMUTVBTTI5VGtGU3BzcDFLcEhRNTlZVWk2YXNBekhKelZYdjd5?oc=5",
-   "title": "What is causing America’s recent outages",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-22T02:16:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTHdRQWRXZFZ4VC1jQjdZc2hmTkFtOVItNmJZNVM4c2UyeC1uUWJKTXRyWkE2UU5PQ2piNEJyTGU0dkpsenFFUkhwdTdZNFliTFpLSWphY1NORHJocUxPc1BucWpONXVDZGtwLUNTTGV2Zm8zeDI1bTJoSmJZMmd5a3d3bkw0Zkg5dmtCZEp5bXUxZw?oc=5",
-   "title": "The Royal Navy’s big bet on uncrewed vessels",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-21T22:11:58+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWGk2bGdWeWlkWGJPOE94MVlDbWR1U2ZXZjZxUzVFUUlrbjdBdlVJb2NHa3lwcGlFT0hoeGx3d3BsRDhTNXR1aFd5SWJTN3p1YmhMOXdfMTJQVGNCeWgtbkxyN3FrMTgwdkZuWDU4R0xYMjZCYjh2eVFWTzJKTENfQ2hmS3hsb3ZhQ0NuQkRQbTlJUEdfR19tWFVxMzdBUGxV?oc=5",
-   "title": "The most important economics mind you’ve never heard of",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-21T22:11:58+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZEw5cjBWTkxSNmRZUHR0RVhadVI1ZE9uWGhzeTZTMDZfd0JzTVZ1bWNyX3JDNkhqQkowdE5qR2xpSENNWnpWUW5SSXVNZXgyUG8xUERZX1BFdXVnZnUzYU9GeHJJQXFJdzQ2VHRGb19CR0RjTkZvVzBmaVVaVGdaWWJDcFIzb25UUzlWUFp2N3FuZE1WWnRaOUZrOHZpdHowRnVKeXh3?oc=5",
-   "title": "The whole world wants Colombians to have their babies",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-21T22:11:58+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYmd5d1RPZWd2NUtuUGxzcXlZdkhldnRSbGdIUkk3cV81NWlLZkROME5fYTBXRG5uY3c0ZkJWclRINEVuRmM1czQ1cGIteWFjSVc5T3BTdkYxc0pSN1FiUDhuaDJxYnA5TVVfZmhQVXFQVkY5MXBIQndBMXF0ZEU1TzdTdnE5SW9XLVg3QkVyWFp4eGM2d0hJcERyZzQ?oc=5",
-   "title": "Vladimir Uglev saw his life’s work denied by Russia",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-21T16:49:04+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2dheERXbV9wWXl6MG1DWjZmcEZmN3lQX3FiZ3BneWF4bW1GNVNFOE45bllLYmU1SkRsckpJNEo1NjY5LTJhV1hGRGZmQkVzdE1CSW81Rldlc2R3aHhMNUFkcDhLOVhPb3FlNjFVRENJeHRZTGRKSEIzU0tSQ2dDWWNzTHI0LXJQLW5JVTFETzZpeVVqMEFXRVpJckxFUzRKYmdBbVJXZTF2QWlIdTVrTThB?oc=5",
-   "title": "America’s most respected jurist was never on the Supreme Court",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-21T16:49:04+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcnRNVU1JcE9seVVmbnNfOWlDWjRLek9qa2JQMnZmajVUMW03dTlsenVRdFVBNk9taGtTLWhHbUw3UjRadnRGZ1FxV05Gc2kxbTlRLXFOUi16RlpXVTF5RFNjY2ZZaDVNV21HdnFCTTBVNjF5LVBULWN5UGViakVqRWpsRTQ3cnpDakFpVGZPcVZVeDFKM3NITlNkZjBSZw?oc=5",
-   "title": "The world’s oldest travel retailer has hit turbulence",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-21T16:49:04+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEVOM2NyRzhja0s5ekl1ZnpOWEhVMklSNlF1djFJUUUtSkEwVVQ3emlFQy16NFNkWGpjUWhHWk5od3FETm4xTVQ5TWlwbEVaVTQ1YUFIMzU0UXFyNjZQYUF1dlFYVGJRSGRtWmtuMXJQSDZnVnBlMXh2QlZrREFweEhZUVc4X2tYeE50UWtwcw?oc=5",
-   "title": "Why French politicians write so many books",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-21T16:49:04+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObndlTDBzTkVLMm1mVXhGLXo5bDFUVDRrUHR0Y2EyZTNvcV9ESFpRMWlhNzU4YmR6TnUxMmdCU3VPd1plczVVVF9Lb3NVdEpTa1N1MU9hbTBiZnA2S3owSTBoUURReXRkZDQzb2RJS3RHQWw5V2s5dVFLUmN1cllxWjVONm1vVWFDZlIxenRxekFxcU5BN1oyRw?oc=5",
-   "title": "Andrej Babis tries to curtail public broadcasting",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-21T08:18:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMXZTY192cERHV0JGcnNZaWt2MXI3LTZReDNvRC02ZTB3cWpvZm9vUUpIMWNUdG02UDlxNGhDblpQRFpxSjl1Mnp3NXg1d0Q4UUk5YWowYlp0TzllU1NGZnlqSDB6X0N4dXlPWGRiYkxBSUtwc0JZREFiaDZfTUJUaE5sT1VPQlJfeGN6Ml9FYUVQMEhGeUNnTGVB?oc=5",
-   "title": "The oddball who founded UPS—and changed the world",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-21T08:18:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZFduaTZkTFF6LWp3TV91YnVzR0tDWjM1TTV3NExKcHlXcjAwemgtUEZ1WXRPSW1jUy1XbU8yLWpkXzhhTU1va3l3dy13VWN6bnBsQzBYN29qV3FCd25NS21oaGFTamk0OG1RdWp3Tm56SG40czcxeE5KOTdIR2F5S25IWl9Ua09yZ0xfeHFMQ3BZMk9hN0I4?oc=5",
-   "title": "A layered fight over a marginal commodity",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-21T08:18:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaUh5dG44SXVwaUhGcHI0OFFfcVo5bFY5d1VBeGFURWNCSDZFQ1hRZk8xWjFQZF9LSjNVVE51bXdTeS0wZFNvUm5FdUdZN2FIME8xQzZJWHRWQmpmNU56VWNmc1puS0J0TGJyZy1STVRuUGNzUGljWDZiU1pvMk1jZDFJYVdQUUwxUmU5S21uR3Y0SGJmUkp5M1dHdjg1enE1VGVPTUVUWkdzSDNCcFVWaXpXNA?oc=5",
-   "title": "Jensen Huang’s fall is bad news for Silicon Valley’s accelerationists",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-21T08:18:38+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true

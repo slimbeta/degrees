@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:54:38+00:00",
+ "updated": "2026-11-28T22:48:09+00:00",
  "briefing": {
   "headline": "COP31, fossil fuels and flooding",
   "period": "Nov 22–28",
@@ -45,6 +45,70 @@
  },
  "articles": [
   {
+   "url": "https://wattsupwiththat.com/2026/11/28/pseudoscience-weaponised-the-use-of-climate-attribution-studies-to-distort-debate-and-cancel-development/",
+   "title": "Pseudoscience weaponised: The use of climate attribution studies to distort debate and cancel development",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-11-28T22:15:00+00:00",
+   "seen": "2026-11-28T22:48:09+00:00",
+   "cats": [
+    "Climate Attribution",
+    "coral reefs",
+    "Australia",
+    "Australian Conservation Foundation",
+    "climate attribution",
+    "Climate Lawfare",
+    "Great Barrier Reef",
+    "Institute of Public Affairs"
+   ],
+   "note": "Skeptic blog",
+   "description": "This paper presents evidence that ‘climate attribution’ is a pseudoscientific endeavour buried under technical-sounding jargon. As a field, it has been developed for the specific purpose of being used in litigation against coal, oil, and gas developments – a genealogy acknowledged publicly by its promoters.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/ipa-pseudoscience-weaponised-cover-feature.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "The Institute of Public Affairs in Melbourne has published a new working paper that takes a hard look at climate attribution studies and how they are being used to stall energy projects in Australia. Pseudoscience weaponised: The use of climate attribution studies to distort debate and cancel development (IPA Working Paper 03/26, November 2026) is by Dr Kevin You, IPA Senior Fellow, Dr Peter Ridd, IPA Adjunct Fellow and former Head of Physics at James Cook University, and Scott Hargreaves, the IPA’s Executive Director.",
+    "The case at the centre of the paper is Woodside Energy’s Browse to North West Shelf gas project off Western Australia. The Australian Conservation Foundation, represented by Environmental Justice Australia, asked the federal environment minister to reconsider an earlier decision on the project, and in June the minister accepted the application. Their key evidence was an attribution report by Professor Sarah Perkins-Kirkpatrick linking the project’s emissions to coral loss on the Great Barrier Reef, more than 3,000 kilometres away.",
+    "That report put the warming from Browse, including burning the fuel it produces, at between 0.0005℃ and 0.001℃, with a best estimate of 0.00072℃. From that it estimated a most likely extra loss of 29.35 million coral colonies in each future mass bleaching event. The IPA puts those numbers in context:",
+    "For context, the number of corals in the Great Barrier Reef measures in the tens of billions. The aforementioned range is estimated to be equivalent to a loss of coral cover in the Great Barrier Reef of between 0.0034 per cent and 0.025 per cent.",
+    "This paper presents evidence that ‘climate attribution’ is a pseudoscientific endeavour buried under technical-sounding jargon. As a field, it has been developed for the specific purpose of being used in litigation against coal, oil, and gas developments – a genealogy acknowledged publicly by its promoters.",
+    "They back that up with the field’s own words, including Professor Friederike Otto’s remark that event attribution “was actually originally suggested with the courts in mind”, and with a run of examples where the headlines got ahead of the science. A forecast attribution for Hurricane Florence in 2018 claimed rainfall in the heaviest parts of the storm would be increased by over 50 per cent; a later review by the same authors, using observed data, found about five per cent. World Weather Attribution’s 2022 Pakistan flood study conceded it could not quantify the human role. And on the January 2025 Los Angeles fires:",
+    "It was confirmed: there was no statistically significant relationship between the LA wildfires and anthropogenic climate change from greenhouse gas emissions according to WWA’s own attribution study. Nonetheless, WWA made the claim that there is one anyway.",
+    "The appendix is a detailed critique of the Perkins-Kirkpatrick report, which rests on a 2018 Nature paper by Hughes et al on the 2016 bleaching event. It sets that paper against the Australian Institute of Marine Science’s long-term monitoring data:"
+   ],
+   "lede": "This paper presents evidence that ‘climate attribution’ is a pseudoscientific endeavour buried under technical-sounding jargon."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/11/28/claim-we-should-start-prepping-now-because-it-is-a-coin-toss-ai-is-going-to-kill-us-in-2027/",
+   "title": "Claim: We Should Start Prepping Now because it is a Coin Toss AI is going to Kill Us in 2027",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-11-28T18:10:00+00:00",
+   "seen": "2026-11-28T22:48:09+00:00",
+   "cats": [
+    "Alarmism",
+    "Artificial Intelligence",
+    "Opinion",
+    "Nikola Jurkovic"
+   ],
+   "note": "Skeptic blog",
+   "description": "I wonder if anyone has started selling AI apocalypse kits?",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/AI-Doomsday.webp?fit=1600%2C800&quality=75&ssl=1",
+   "paragraphs": [
+    "California [US], November 27 (ANI): Artificial intelligence (AI) safety researcher Nikola Jurkovic has warned that humanity could face a 50-50 chance of being destroyed or disempowered by AI before the end of 2030, cautioning that the technology could reach intelligence levels far beyond humans as early as 2027 without strict global regulation.",
+    "In an article on X titled ‘A Warning About AI to My Loved Ones’, Jurkovic said the rapid advancement of artificial intelligence could pose serious threats to human survival, critical infrastructure and livelihoods, and called for a coordinated global effort to slow down frontier AI development.",
+    "“Absent a substantial deliberate slowdown of frontier AI development, I think that the probability that humanity is destroyed or disempowered before the end of 2030 is similar to that of a coin toss,” Jurkovic wrote. He also warned of potentially severe disruptions as early as next year, estimating a 5 to 20 per cent chance that people may not be able to celebrate the holidays at the end of 2027 because of an out-of-control AI system or widespread disruption to their way of life.",
+    "“We are losing control of AI,” he wrote, adding that while the damage caused by increasingly severe AI-related incidents this year had been “mostly financial”, the following year could see “massive harm caused by AI, including potentially many deaths.”",
+    "This is not my first attempt to write this letter. I have been privately worried about AI for years. I feel like I have a duty to warn you, because you deserve to learn about these things before they affect you rather than after. This is the first Thanksgiving where I am not sure that we will live to the next.",
+    "We are losing control of AI. This year, AIs have caused increasingly severe incidents and hacked multiple companies. While the damage they did was mostly financial, I think that next year, there could be massive harm caused by AI, including potentially many deaths. This could happen through a number of different scenarios: an AI could spiral out of control and gain access to critical infrastructure, a bad actor could misuse AI to create biological weapons, or important decisionmakers could fall asleep at the wheel and give up their power to AI systems.",
+    "I expect that, without strict global regulation, artificial intelligence will start improving itself and reach an intelligence level vastly higher than that of the smartest humans, possibly as early as 2027. Such a superhuman artificial intelligence might then pursue goals that are at odds with human survival, and cause the death of every human on Earth, including you and me. Absent a substantial deliberate slowdown of frontier AI development, I think that the probability that humanity is destroyed or disempowered before the end of 2030 is similar to that of a coin toss.",
+    "Nearer term, I think there is a chance of around 5-20% that we will not be able to celebrate our holidays at the end of 2027, either because an out-of-control AI has taken over the world, or because our way of life has been disrupted by AI."
+   ],
+   "lede": "I wonder if anyone has started selling AI apocalypse kits?"
+  },
+  {
    "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
    "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
    "source": "The Guardian",
@@ -77,6 +141,18 @@
     "By the 2000s, the changing climate began to have devastating effects, when heavy rain and flooding caused catastrophic damage in the area. These crisis conditions helped persuade the government to pass its 2013 climate change framework law, making Guatemala the second country in the Americas – after Mexico – to pass explicit climate legislation."
    ],
    "lede": "T he small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdnZzVWxDTmZORHB3Mm1Yck5aNXJ1dHVTU0hqMlJabjRHbWdHZ2dUcWwyUm9tYURDV2tfY2llWUtOTEJUWGhCTnBrMzNpWDNTWm05dHMzYmQwZ19yYUlJYUtzTFZPNDUxdVgzaHVoUWxQVUlKeHV2cTNYZmlxSHdDVjV4SXlFdWFid3NTd3FJYlFWRFU0SkdIc0kxc2hxV0VZSmxkM1daOVJXY0cwZU5GUHV4WDMtRHM?oc=5",
+   "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-28T15:49:00+00:00",
+   "seen": "2026-11-28T22:48:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://wattsupwiththat.com/2026/11/28/climate-lawfares-next-chapter/",
@@ -120,8 +196,20 @@
    "seen": "2026-11-28T16:54:38+00:00",
    "description": "El Niño and the polar vortex are caught in a tug-of-war.",
    "image": "https://cdn.theatlantic.com/thumbor/uegga5DvqvlHehoUnLZObCEsMyw=/media/img/mt/2026/11/warm_christmas/original.jpg",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "El Niño and the polar vortex are caught in a tug-of-war."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEhzZ04wS3JoYXFOekU3c2s0b0JlU25uYzhrWExZTTBibk5fbEI5LWxsR2szOEM2STNBM3NNd1dDWXBUQkpta0VfSV9sajFLbDlGOXZ6aWFDMjY2a2lSMnBERmFpdGpkZ2V5WFJ3R0EzaUhISEJvRVdYMU5pS3ZOUzhIWTg1RFJKV0llWFkyaENyTXBuZU9VSVF0SXRjZE1KaWhBWmpzUjFHbE5qUW5QVU9GOGZGdw?oc=5",
+   "title": "Greek junior minister resigns amid public contracts controversy",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-28T13:08:00+00:00",
+   "seen": "2026-11-28T22:48:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://wattsupwiththat.com/2026/11/28/cop31-collapses-in-chaos/",
@@ -463,6 +551,17 @@
    ],
    "lede": "In fact, climate was barely mentioned. Major donors to Democrats also told them to play down climate.",
    "cop": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcko5VkNyOEJhcFd6OWgzR3NNZ0dDQVZ1OHRWSTF2ZGxGc0YzQnk0am5acndBQUtLN1R4Z3owVlY1UUlXVzh6d0hNcndOUTlBOVQ5bXQ1MUNLUE5ObUFNU1ZkQUVRUTlvd0ZzZVdrM3hVVnI5Q3YtbEVpRjVfa192cFU0YzY2dnpuQXRuVjgwdC1aam9uSGsxaTE3al8?oc=5",
+   "title": "How much cardio exercise is too much?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-27T17:34:31+00:00",
+   "seen": "2026-11-28T22:48:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUZZMzZ4Q0JyWmRXZGpYMFotUjQ0bG0wYjg3OFpoUXJVaE1Jc1puYVVPWG1waE82Ulc4WW1RTU02WXV5cS1VQXNZTks1dkJMVlQxaHFROXJpMzh4aDV4ZEFiMzZrem54Ni1pQndtM2ZtVS1IRUo3aUVBR19ucWFQQjh0Z2hHUWw3TG4ybEZCOUpoaXdoNjJfYjlCMWUyaHA0QjlrMTVGcG9RUTBTWGhkaU5R?oc=5",
@@ -825,6 +924,17 @@
    "published": "2026-11-27T08:59:00+00:00",
    "seen": "2026-11-27T23:28:56+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdkdCSjZMWHRZX1k0Qnc2elZ3NU5tZVIwWG9SbEtnaUdpNTZNRmdMN05WU1pHazEyTFB3Mm53Z3NDcHlxRDVPWlJPdTBPcnJnaTQ3YTc2QVZCMllCRU5qZjEtOVhvckhzdVhkOTEybFA5YUxfZlc0RDVabEVtblVKNjhpbUdmR3hKNUo3Y2MyRGdmTDlBd1JZ?oc=5",
+   "title": "Russia makes stagflation a success",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-27T08:45:57+00:00",
+   "seen": "2026-11-28T22:48:09+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2134,6 +2244,18 @@
    "lede": "For the first time, the world has experienced six consecutive days of temperatures 2C warmer than preindustrial levels, the Guardian has learned."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNVh6cG04T3IxbkQ3akIwemZ1OUZydjRZOTlpYjFHUE1HVHVVMHppSnlnaG9Ha1ZKY3BDbVVFejU3dGRyNnVJRFJNWnRXN21GOUlsOVR5Uk9KMzNZNWc3Ykt1QjY1NS1kR1l6TVNGVEY1RGF2MWt6dk9rSldNc3lQYlZSbktLVFc5MVlCVkxia2lZYXVtMnc?oc=5",
+   "title": "Metsola reelection talks in trouble after EU conservatives vote with far right again",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-25T14:48:00+00:00",
+   "seen": "2026-11-28T22:48:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/25112026/a-disappointing-un-climate-summit-concludes-with-little-action-on-food-systems/",
    "title": "A Disappointing UN Climate Summit Concludes With Little Action on Food Systems",
    "source": "Inside Climate News",
@@ -2300,6 +2422,30 @@
    "desk": "reporting",
    "published": "2026-11-25T12:14:00+00:00",
    "seen": "2026-11-26T22:22:51+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWUg2eHBHdjRPLVUxdWQ0NHZWTUhuaEE4aTNNay1YSnNxcUF6RC1seDE1OWZaZEU3dWNhUTlpOGVCbFROU2p6Szg3OVlER1ZoU2d1MjMxRVBZUmt6WkhqaFFCamlacDA4M01QQjFRaktoRGVEeXBCUDdPWF9MaFhGR21BeFFFNkhhNG5neGxCX004ZzlzS0JKOTJmUzc?oc=5",
+   "title": "He’s coming home: Catalan leader Puigdemont plans return to Spain",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-25T12:13:00+00:00",
+   "seen": "2026-11-28T22:48:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDh0c0pGSTBKakJVTmlNUjVCTEFwNXNNRzM1Z0JrV3Q0WWk4bHNLSUVwNDBQeWpEM2VjR1c2VHg0TjNtd2RQSlUxYTQtNnY5SUtjaWtOR2pRVDE2X0dHakZHRHlMek9WckxRSTJaTzRsV1hCMEdpeGc3MkNfOVBiVjUxWUhWQ28zRHRTX05CZTM0XzNwbWFJYW5zaS1IODV2ajJ3SEk3X2gyTlhOZzFCcHNjLV8?oc=5",
+   "title": "Europe must fast-track defense buildup to prepare for fewer US troops, Norway says",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-25T12:09:00+00:00",
+   "seen": "2026-11-28T22:48:09+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -3370,6 +3516,17 @@
     "UKHSA said heat early in the summer could be particularly dangerous because people and public services may not yet be prepared. It said heat-health measures should be in place from the start of summer, rather than focused only on the hottest weeks."
    ],
    "lede": "More than 5,200 deaths in England in 2026 were linked to summer heat, the highest provisional annual total since records began a decade ago, according to the UK Health Security Agency."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdG5CdzNEYmVkOFhQY2ZaUlpodkVXQ0hZOGxGTjYtcjZqbzFzQURBOHhSNnJYVmlQaFltencxM3lJUUYtUktCcXpqeVhjNDdqV3BLUkVJLThsZk5zVnBjNlMtQnEweGJoNnc1UUx1THJ1aklKY2swemhVY3JUUlM1cGZLcDZabnZLLXJLald1SUhPWVYzdU95VTc3QXNidmxYcXVN?oc=5",
+   "title": "The Oil Market Is Talking About a Surplus Again",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-24T12:38:42+00:00",
+   "seen": "2026-11-28T22:48:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbEZHYk1aU3pnWkgwNEVlRm82VllxeEFhR3dhQUQwQUJlRm5ScnhvdXNQM21ROHNWb3FjZ0hiM2E3dnEyQmxhb1hLX1hUWTllVU5tTWRuUC1ZMXpOY2ZaaExXSjZQS0dfMnpUaU8wdk43UzFjcm5pVW1DZmlKNHZ0eWN3MkU4Ump1Q2E5YkFJUTRqVGVoTFZVclRXbFN2a2R3Y0hwVUNzSnNhZGE5MTF0Qg?oc=5",
@@ -4539,6 +4696,17 @@
    "lede": "Despite high wholesale electricity prices currently, it is significant that we are still paying subsidies to renewables – £87 million so far for Q4."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOVVFT0VYMEEwRzB2WTZKZlZtdV9NOVJCMV84Wmp2Qy12X2xOSE44cTRPUUxsNTVGUlFzU1paZ1NDeFRSVFdKaU9XbGN2VU5CU2NCSWdwd0Znbm1laE8zM2M1WDk2LXVKcWprUWx0TWhTakhGZHZvSXhITXhnaWVPV3A2bk8xZFJjYjhwbWVETE4xb2hOa1RNRVRkLVF5cXA4eVdNNlJVNnlnS2lSa1l2cDRUVVF5ekRtQU52LXJHUENtNkNKd2hlYXN3?oc=5",
+   "title": "Nations Fail to Secure Climate Deal as Global Fault Lines Widen",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-23T14:00:10+00:00",
+   "seen": "2026-11-28T22:48:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.theguardian.com/environment/2026/nov/23/plant-based-lunches-could-cut-australia-emissions-by-15m-tonnes-new-research-shows",
    "title": "Plant-based lunches could cut Australia’s emissions by 15m tonnes, new research shows",
    "source": "The Guardian",
@@ -4710,6 +4878,17 @@
    "desk": "opinion",
    "published": "2026-11-23T11:18:45+00:00",
    "seen": "2026-11-23T20:15:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcU12LXk5N2xMOE1ySTR6eXpMOFFJRkN6R2FjOHdCd0EwWVdYc2NjTW5nbVJKdWVQZDFDQ20yaWxDMTlMMUhlNWlvYWQ0WkQxTmprWHRpNHJzVElNOFM5dGRzQ3V0LWVvQ3czSENfR09SOTNwTXF0d2lFUF9Bc2c0YXlrZ19EYkIxdy1ScmlNM1hURFNWMUxzU040TWR6YVpnNDhORlZFRE1CQW1RZEpGYg?oc=5",
+   "title": "Korea Replaces Foreign Minister and Spy Chief After US Ties Sour",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-23T11:11:02+00:00",
+   "seen": "2026-11-28T22:48:09+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -8857,161 +9036,6 @@
    "source": "The Economist",
    "desk": "opinion",
    "published": "2026-11-19T15:31:10+00:00",
-   "seen": "2026-11-22T02:16:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hOHA0QjZJUXRaSjRnUXI3WHhWTnZWM19UVkNhSEMxZnU3YXVMVmR6WEdRbThPNGRMWGZ4TjVfYVlpbVEtZnRzVmxveXIxeTBuTmVLMm9JTUo4UQ?oc=5",
-   "title": "Newshour | Myanmar guilty of Rohingya genocide",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-11-19T15:30:12+00:00",
-   "seen": "2026-11-22T02:16:22+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnNmMHZITEU3THdLMmZxbTI5UGtOeXdNb1BPNG9kckV1cENjajg5THowdFRDbENYSWJYS2JhZzJOVVJnRVdBX2RSOWluYmtURUxnWmlEbDV1SEJ1R0NhYVJRX084NHNzNVlKNGZwcUdtdU5IbE5ERGJuMVZHSWh3THhnT3lRdXJ5SGNSZjF4ZFlqNkNtOHRyd1hUa2FkZHRUY2ZZMVpMSVBJVkdqT3JiWXVFMHJnU3YtcVVjNzZXQTRiSk95T2c?oc=5",
-   "title": "COP31 draft drops fossil fuel language as talks near deadline",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-19T15:11:48+00:00",
-   "seen": "2026-11-19T19:29:47+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYkVNQldmN1BqNkljY3hYdUFJWHpRcklPS1E4RDYzNE9oMVdyZWdmOGZwQXJRTHpTczhFTlVnV21rSUZTOE0ySFpqeHNaQlpSTHdFejlWTTItOHp2QjJVWFlmRldYUlZUdG1VN0c5QnhHSFJ6RDhXWWFzWVRONEVGNkU4dXNXNWtuSmZkUW5oZUtDLVgtQXVMeVBrYWF2ZDJDcFk0MUo2ckxVTEhkZTZ4LV8tdGFxV2pDOF9DdXF0cUI4bDN6ZlBUR1FxeVJfeDRPbnc?oc=5",
-   "title": "These Officials Are the Key to Striking a New Global Climate Deal",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T15:00:23+00:00",
-   "seen": "2026-11-21T22:11:58+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
-   "title": "NASA’s Voyager 1 Makes History Reaching One Light-Day From Earth",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-11-19T14:31:15+00:00",
-   "seen": "2026-11-19T19:29:47+00:00",
-   "cats": [
-    "Heliophysics",
-    "Heliophysics Division",
-    "Jet Propulsion Laboratory",
-    "Science Mission Directorate",
-    "The Solar System",
-    "The Sun",
-    "Voyager 1"
-   ],
-   "description": "NASA’s Voyager 1 probe, humanity’s farthest-flying spacecraft, has reached one light-day from Earth, after more than 49 years of constant travel. A light-day",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/voyager-1-light-day-horizontal.png",
-   "paragraphs": [
-    "NASA’s Voyager 1 probe, humanity’s farthest-flying spacecraft, has reached one light-day from Earth, after more than 49 years of constant travel. A light-day is the distance light travels in 24 hours, equaling about 16.1 billion miles (25.9 billion kilometers). The spacecraft achieved the milestone at 2:16 a.m. PST (5:16 a.m. EST) Nov. 18.",
-    "Voyager team members at NASA’s Jet Propulsion Laboratory in Southern California, managed by Caltech, heard from the probe 24 hours later, the time it took for the spacecraft’s radio signal traveling at the speed of light to reach Earth, early Thursday.",
-    "“Traveling a light-day is a singular feat for a spacecraft, but Voyager is so much more than a distant traveler. The Voyager mission would be remarkable just for what it contributed to planetary science with the Grand Tour of the outer planets,” said Joe Westlake, director, Heliophysics Division at NASA Headquarters in Washington. “But it went on to become central to NASA’s fleet of heliophysics missions offering insights into the star that we all revolve around, the Sun.”",
-    "Scientists use light to measure the vast distances of space. Light travels at about 186,000 miles (299,000 kilometers) a second in a vacuum. A ray of sunlight passing Earth takes about 1.3 seconds to reach the Moon, about four hours to reach Neptune, and another 20 hours to reach Voyager 1. For comparison, a light-year is 5.88 trillion miles (9.46 trillion kilometers).",
-    "Even though the team has not received science and engineering data from Voyager 1 since Nov. 14, the spacecraft is sending what is called a carrier signal, which typically conveys that data to Earth. Mission engineers used the carrier signal and trajectory calculations to confirm the light-day milestone. They continue to analyze the issue impacting the science and engineering data.",
-    "Humanity’s only probes in interstellar space, Voyager 1 and its twin, Voyager 2, launched in 1977 to take advantage of a rare planetary alignment. Managed by JPL, they were only the third and fourth spacecraft to visit Jupiter and Saturn, and the first to return high-resolution imagery, transforming our understanding of these worlds and their moons. Voyager 2 went on to study the ethereal ice giants, Neptune and Uranus. Both spacecraft continue to measure changes in the Sun’s magnetic field across vast distances.",
-    "“Voyager 1 crossing the light-day threshold is yet another historic feat on an extraordinary voyage of discovery,” said Dave Gallagher, JPL director. “Above all, this milestone stands as a testament to the exceptional teams who built, programmed, and fly these spacecraft today, and who have overcome countless challenges to keep them connected to Earth across the vastness of space. As NASA pushes toward new frontiers in human and robotic exploration, Voyager and the people behind its success continue to inspire us to reach farther and dream bigger.”",
-    "In addition to their suite of scientific instruments, the Voyager probes carry a Golden Record, a gold-plated copper phonograph compiling images and sounds from Earth, as a message to any advanced civilization that might one day find it."
-   ],
-   "lede": "NASA’s Voyager 1 probe, humanity’s farthest-flying spacecraft, has reached one light-day from Earth, after more than 49 years of constant travel."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1hKWDVVNWY4d2RveUtQbXVMN2JhbjhMdkxzb3FjcHJSUkVJSkp1RkNKSktNUmFzOWxYOVVnMzlOWUkxRkc3akdrUE5NM1I5N1RhNDBSdkFlY1hHTHpxb0g0bEkyMWZ3TlRHRnRMNWJpSHdlWVc5ai10SnJNdnpzOThyTW9mUXA1N0JoMUZFWDJTY3FJRkNUWGNzMno1MFRkMGZXRmVLeDlreHI5UnFQQm40V0xqUQ?oc=5",
-   "title": "Canada to Buy CO2 Removal Credits to Offset Government Emissions",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T14:30:00+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWERDWndUelVXY001Nkl1V1I1aVN1TUltN0t2VXZ3LTFqcHVDR2c2R3dYdzF5QUF1OGZ0aEZzdzBiYmkyTHc0bXNrQkNweFdpRzlWZEtZVHAxLTV3aU42NDNENG1xWGpsRDBYY1pCTEVNZFZoTjlUc2Y2emFEQnpQMnRUVlNvbUVhOFlrSW5nZFYycjRMV294VzVIWkpvbmswczBuV24xT28xSklmUDlpVjI0QThZUQ?oc=5",
-   "title": "EU Climate Chief Says US-China-Russia Energy Deal Is Unfortunate",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T14:20:54+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNODdwZ0ZSZEdEN3VKc1luclBUSTdVZDBmVll2Ui1pUmNHU21UMjZ2b2VWbzNQbWo3MHpmT05acHRZZFlXaXpXa05tX0xpR1lLY0NyWHI1Y0ZpQTItTW9RSXRUVUZsV28zQmprUlljOUZ0ZXZ3d09NWEZPajBlTGR4bkZFcTRCWFN3cXFPTWJSdzQ5NlRERTYydkNOd1lfdjhSY214Ynd4T0RjaHFmaDVfdWFJWWlOOF9BUWNTYnNqQQ?oc=5",
-   "title": "Cartoon: The meeting of Donald Trump, Xi Jinping and Vladimir Putin",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:03:33+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRkVsZ1Rod0VzTlVhdnFxTnF4bUxrcXI2M2RwbU1FYmZHNldocm9qUnFMbFUzRXdkbDVjX3I4SXJwYlMxUC1tNk9hYWFESHBYLUxuMjRCQ19BYmw3WEZMbXNYeXNtRG1ldmJvUEhVR3NyZU5BZjJxMFplM2czSnE2OEtuSHlyNWhTNjNwcnNhRjhYSWVCMGlBMThfeVdocWt2RG1BQjRwNFpuRGlzYThYbU80aUU?oc=5",
-   "title": "Donald Trump’s love of “conquest” is more self-defeating than ever",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-23T07:42:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY2hyb0FIRllIQ2VKNk52QWpVVU10aHd0MzRLN21IMXdISTlNTXUxOERIRm83c0Q4M0F4aTFaX2xRaU9aaVNYU1JSMjVEM09JZ1hPdEZxOWt5WWlNWHc0bEVDNEtqTFVYd19UdTYwczlzYlRqeG1zaUJKSUt5MTlSTF9aLTFpM0pNRnFlN0tyckVaQQ?oc=5",
-   "title": "Reform UK can’t stop talking about the burqa",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-22T23:37:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWVfSWhRZXQ5Y09oZE5fVWpkNUkzNWFpbnptckNWaUpSTFo1NXViNFFFY0x6dF80QkdSYjJtQl9rUEJQaUxYbkVJSVNNZmpfUFFwLWxFekJUcWhSNWluMVp4MkJPdDl0c3JtRks3dW9ESDhhaUhkbU4zZXJUNXdGMzNWaTlicWtVeWNmUXNJbkZMMldNR2w1dw?oc=5",
-   "title": "Welcome to Plymouth, Britain’s naval-drone factory",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-22T09:55:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0hjdWVoUXVOS1JqV1QwSUlqSXk3U19JWS1YTHlVMzhsQW1uRlF3NEo3MjlkMEpDWG1VdVc4VGlTUy1BV0E5VGctZ1JKdWgwV1ZfaVlVdG1Rc3Jxa0tWR1JPVlZZaTRMalo4UnA2M01JQ1YwR3dxRWZOeDVsdDNFVFE1djdLbDZUaU1mRk1KZ2JOd0lwbS04MDNOeGktcUxPeTl4Yg?oc=5",
-   "title": "Britain’s corporate register gets tough on financial crime",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
-   "seen": "2026-11-22T09:55:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWXBmV0cxMFFzX2dSRjhwMGM1S2VLd3g5M014dzUxN2RlRGd2LVZ1MS1hTy1ZaXE4TEJ3bUFSNl9zTFBjSDlNX3dwbkpGRnJFTXNfSndoWWZaZ2dsT19scFRtejlkT1czVUc2djdDX0YzQmNTd0hrenVwVWh6NGFUazJUYVlfNjJKT1NSd0l3b0w2ZGRsbUVSbTlYWlBmMmpCUGp4c1JKU3hPU2xDdDlJ?oc=5",
-   "title": "Latin America would like to be the next data-centre frontier",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T14:01:02+00:00",
    "seen": "2026-11-22T02:16:22+00:00",
    "via_google": true,
    "ftries": 1,

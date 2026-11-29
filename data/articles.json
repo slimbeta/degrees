@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:48:09+00:00",
+ "updated": "2026-11-29T03:45:26+00:00",
  "briefing": {
   "headline": "COP31, fossil fuels and flooding",
   "period": "Nov 22–28",
@@ -45,6 +45,60 @@
  },
  "articles": [
   {
+   "url": "https://wattsupwiththat.com/2026/11/28/energy-reality-with-a-blue-hill-and-a-red-white-house/",
+   "title": "Energy reality with a blue Hill and a red White House",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-11-29T02:07:00+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "cats": [
+    "Climate Politics",
+    "Energy",
+    "2026 Midterm elections",
+    "Data Centers"
+   ],
+   "note": "Skeptic blog",
+   "description": "The demand for energy of all kinds will keep growing. AI is not going away. EVs are not going away.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/us-capitol-building-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Every defensive back learns it early: watch the hips, not the head. The head can go anywhere; the body tells you where the play is going. Much of the noise we see in media coverage is a head fake. Here is my read on where the energy play is going for the next two years.",
+    "The 2026 midterms were a historic shift in the makeup of the Hill, but the White House changes and reactions signal more of the same for the energy business over the next two years. Axios called it an energy election, with gasoline, diesel and power bills driving the vote. Those were clearly major issues, but they do not signal near-term changes in energy, land use or regulatory policy. Before the polls closed, President Donald Trump said he would become “Mr. Veto.” Three days later, he named Stephen Miller chief of staff. This means businesses have a very fine line to walk for the next two years.",
+    "The demand for energy of all kinds will keep growing. AI is not going away. EVs are not going away. Neither is the need to compete with China. Every industrial revolution has lived through the turmoil of transition, and we are deep in the midst of the AI-driven revolution. The progress is unrelenting and the backlash is very real, but history teaches us that technological progress never truly reverts. We adjust to it over time.",
+    "The U.S. added 53 gigawatts (GW) of capacity in 2025, the most since 2002. Solar led with 27.2 GW, and batteries set a record at 15 GW. The generation mix moved more slowly. In 2025, gas supplied about 41% of utility-scale power, nuclear 18%, coal 17% and renewables 24%. As we look forward, energy markets plan for a record 86 GW for 2026, and solar and storage will make up 79% of the new energy production.",
+    "To help ramp up gas turbine production, SpaceX is building a foundry to cast the blades and vanes that have constrained output. Its CEO, Elon Musk, says the foundry could bring turbines online up to 18 months sooner. No matter how these policy and legal battles play out, more energy is required and will be developed.",
+    "Congress writes the laws and the checks. The executive branch carries them out, and it will still drive policy, programs and funding through 2028. Yes, there will be court battles, but they come after the fact.",
+    "The veto math comes first. An override takes two-thirds of both chambers, 290 House votes and 67 Senate votes, and the new majorities fall well short. Any bill that restores clean energy credits or rewrites the One Big Beautiful Bill Act needs the president’s signature.",
+    "The critical agencies, including Department of Energy (DOE), Environmental Protection Agency (EPA), Bureau of Land Management (BLM), Department of Defense (DOD), Nuclear Regulatory Commission (NRC), and Federal Energy Regulatory Commission (FERC), still take their direction from the executive branch. Expect data center permitting to accelerate under recent executive orders. The Air Force offered 3,101 acres on five bases for data centers. The Army picked Carlyle and CyrusOne to build on Army land in Texas and Utah, and developers must supply their own power and water. In Trump v. Slaughter, the Supreme Court let the president remove independent agency commissioners at will. Energy lawyers expect that to reach FERC and the NRC."
+   ],
+   "lede": "The demand for energy of all kinds will keep growing."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50bmFRcDJ1djEzdjZEUVdvQzBocl9xRWM1cDZqNE1EZ2xEM2s4NDkyZF9PTjlfMjZtY09GckNBdTJGSUtta0h4MXFoVWl5WFJWc1Q3akpOZEpFb3M?oc=5",
+   "title": "Edwin Sifuna: Can Kenya’s rising political star turn popularity into a presidential bid?",
+   "source": "BBC",
+   "desk": "reporting",
+   "published": "2026-11-29T00:58:01+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpsWG5idjFMRmpndnFtbENyZFZHOFAwUGxtVU9RTG9nbjZJNXhnY2t5X1hVZV8wRDJ0cnlqMXJCZmxhM2NvMlVCRDQwc2JwWUxkZTl4TjJvYmNsd204NEQ5RmtpUDhZemZsSzVUcjdKRVd2Y3kxQ1g2LXF1V0N1emU3aGxNQnZWcHE4MXkxeEUxc1FqNXJJbg?oc=5",
+   "title": "Spain heads to polls with far right in sight of power",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-11-29T00:05:00+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/11/28/pseudoscience-weaponised-the-use-of-climate-attribution-studies-to-distort-debate-and-cancel-development/",
    "title": "Pseudoscience weaponised: The use of climate attribution studies to distort debate and cancel development",
    "source": "Watts Up With That",
@@ -79,6 +133,41 @@
    "lede": "This paper presents evidence that ‘climate attribution’ is a pseudoscientific endeavour buried under technical-sounding jargon."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlJsN0JMTmhycjFPOEZvaGo0aXpxem9sZ1RzU0ZoUXJvdlZXSTIxTDFjNzdVdkljOFNmRHZNempORWRXcTExM3NYeVItQk9zcEJnSVRjWlpORGZ5c2drUm5NbWViaDNzeGlmYjluOXdlTU1taTdQVFZHVUVjWUloaHdyZ0ZfNzBaUk5GNTN4YWFsbklISndIcTI1OUlzaDFoN25sUWFB?oc=5",
+   "title": "Los Angeles Area Rattled by 5.0 Magnitude Earthquake",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-28T20:49:15+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQamZScEpwbGk0RzNhX0hlUzVESGw5WEZBSDNidlBSX2VBelBkcmVFX3pYVUJUTnhZdXZFa1U1eHNOZHhtMG85bE5TaktYM1ozYk9IZHp5aHFpUlc1RFVUT2JlX21pcWxYejk4RWdVRVMtUHAtTUtYQ2x3SUNtbFI2ZHB1Y3RDOFByU2dpSUZsNnU2V3hLSzVma1BtUW14TVduclVNbjhoM1lEV3U4X0dXM0pZMmhDWXYx?oc=5",
+   "title": "After Iowa lead azide blast, nervous residents still want answers",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-11-28T19:59:50+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNejdOck1ZMFl3QU1DTGc2OGEtTlVZNGpZckNZV2o0TDJfdmh0eXdhODd1T2ZrTmNfTTh0ZkRlS21rdkRfZ0RqZkV0M0ZSV3dZTkctTE5yWS1PUk15cnEwQzA3cUtCdnVTTTVLSFdUQ2t5a2tCUWc2TGxFZTdtblp3OTYxT210bXc3UlZFMlI5Mm1jRVA3Q1RMUlBiY3Z3Wll5UEZEY1cxLVlIcTNlMjZYVm5keEZjaUQ5bHZ5Q1duN0kzbFp4OHc?oc=5",
+   "title": "Pochettino says Man United rebuild tougher than expected after Brentford rout",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-11-28T19:05:58+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/11/28/claim-we-should-start-prepping-now-because-it-is-a-coin-toss-ai-is-going-to-kill-us-in-2027/",
    "title": "Claim: We Should Start Prepping Now because it is a Coin Toss AI is going to Kill Us in 2027",
    "source": "Watts Up With That",
@@ -107,6 +196,42 @@
     "Nearer term, I think there is a chance of around 5-20% that we will not be able to celebrate our holidays at the end of 2027, either because an out-of-control AI has taken over the world, or because our way of life has been disrupted by AI."
    ],
    "lede": "I wonder if anyone has started selling AI apocalypse kits?"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV3ZiQm8xekVWdEFVbjE4dG13dDR0QjZRcUJYbDNLY2llLVlmcWZpUjJadnJ1VE9ZZHhXcDhmLTVON1kwbDdCZ2s5eUhlSy1pVWREMWFoay1xR3ZzVTl2aElOZHJzdmY5UFBhTnRZZFFZV0JrbDN3MmFFNGdLZlNra1ZwMmVIakFfUVQySEg2ZnRkaGVrQzFWdGd6dE54MUxtS2c?oc=5",
+   "title": "Albania’s Independence Day rocked by violent protests over corruption",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-28T17:23:00+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
+   "title": "UK pensions department says cyberattack hit services, payments unaffected",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-11-28T17:22:34+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
+   "title": "Student-led protest against government turns violent in Albania",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-11-28T16:48:01+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
@@ -196,7 +321,7 @@
    "seen": "2026-11-28T16:54:38+00:00",
    "description": "El Niño and the polar vortex are caught in a tug-of-war.",
    "image": "https://cdn.theatlantic.com/thumbor/uegga5DvqvlHehoUnLZObCEsMyw=/media/img/mt/2026/11/warm_christmas/original.jpg",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "El Niño and the polar vortex are caught in a tug-of-war."
   },
   {
@@ -207,6 +332,28 @@
    "published": "2026-11-28T13:08:00+00:00",
    "seen": "2026-11-28T22:48:09+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcENXVk1ZRjEtQ0ZKZF85UkwyZDVmR3dDUmJwcnhLUjhyWGJTRmdGZFJVZ0x6UTVzWUgzV0Rwb3h0bTB2Zm04T2NXWFBBd01nbkRUWDBXcWFzbWtoZGcydllNMFVFWThFWmRCSElKa0FXSXlleU1oVVNNWVg5dVBLVkJDTXcxUmpXQ3dLaTdINnlJekVHX0xZ?oc=5",
+   "title": "World in Brief: America’s trade deficit widens; a potential Pentagon hack",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-28T13:02:01+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdUU3OGoxMEtJVE1SZmtLWDZ2WG9sSmYybzRDWlJsamFWeWZUMWNqN1NCc0hkWmhGaENiNjVnOXh0S1NybDFhM1hvUHVtRzdOaGYwdFpKM3VDQ1hFcEZUNWVCYnRZLVpEUFFtemFXNF9ublQ4ZFFENDNMOTEzRjFVWXFQbFlHYkh2ald2TkpiQnZKSm5IaW9IUFJPUENkTFpOejExVU9ZSjZiSXltU1pGUQ?oc=5",
+   "title": "The Administrator and the Showman: Two Faces of Spain’s Right",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-28T11:00:00+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -570,6 +717,18 @@
    "desk": "reporting",
    "published": "2026-11-27T16:43:13+00:00",
    "seen": "2026-11-28T16:54:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3BjV3dvM2xLTm5rTGRLa0wxaUtWVXRSaE4zaUhYMTVObTAzTVgxM3lGb2pjUTNGWW40NnZvMEdjZkM3MmVtOUJaNVZSNmFFS3RfekRScVZmRThBX285cDFmVUNWZUFIREwxRGVvZmgzTi1idERMZzdmTnBtWW5jSjQ1T2F0RERMbGpHN0NFS3ljZU5sMXVvbC1sXzA1MDB5ZEtycA?oc=5",
+   "title": "UK steel industry calls for changes to 'unequal' EU emissions deal",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-11-27T16:27:44+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1426,6 +1585,39 @@
    "desk": "reporting",
    "published": "2026-11-26T13:54:21+00:00",
    "seen": "2026-11-27T15:08:13+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSm9KQ0JTZUZ3V2hXdmFjMEg1YlljRTVHZmFHZW1TbmtTUklfQktiU1gySFFRdHo1N0hRandwNllyaHMtcW1nbThZanluODl4TV9saVlRcVdwVVlvYW1mSnc5TjVrc1p6NDNySXZPcW0zaUdORXdsajJUVVc1UFpIaHg4QW9GcmlNZk9zQzFnbUxDN2JnTWc?oc=5",
+   "title": "China releases the first-ever AI-generated movie",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-26T13:45:02+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNFVfbEJpa0x5cDRkck1QYlQ1dGNSeTk5c1RjNnRtR2xKTUVYQ1d6MVRtQm0yZWpYdngwTFE3R08zcGJqcWJsNXlobkd3RUlBbEJVaGVRZEZGTWxoMllxMWt2TXY1S3VLTmgweFRzTGR6eXNEN0pqX3UySnc3c1dFQzF4akpDaDNfLXE4TzBlNzZQeElldk9mbzFaYm5jY1BVSVQ0YUtZWQ?oc=5",
+   "title": "Young people are having less sex. Blame helicopter parenting",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-26T13:45:02+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRG1YY1p3VWdGYm5SbWlkTEJsVkVURGx4Qi11bzJ3aVhGc09Zc2J5aUpMcE5McTljMEVoOTNlMHh5R2o1ai0wVHdyVjB1Sm9hVnNJcVNnYXJ4V3FleldLRVRyVEpCbGthTGpSZXp6MEZaanZVYUZMcjVEcTNMMWFxTWVQTkcyUG9vcTNadEpIRjAyZUZ3ZmZPXzRwQjlmTE5KTUxBVzJtQUZyd00?oc=5",
+   "title": "Is a court about to rule against Britain on the Falklands?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-26T13:45:02+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2782,6 +2974,17 @@
    "lede": "Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNek5NRm9USUJkdXdqRDJyTlpGSzZtd0gzTC10ZjFFb0xVWjJLb0pFdFRkSV9YaHdJUzZhM3RVWmllSlRRYzNjOVVudFQyT1BMdFRWMi00QUNvR3pKQ1ZjUmw4LXF6anlvNW1uenFNeVBteFE1ZWo5Y2NaM3hTR3FReGtPMzl3dWJ4YTE1anBwZTRSY05tanlydnBmbFN3RG55cUVyUTFIOTRiaWVlaGxDVDRqdF9uUQ?oc=5",
+   "title": "China Maintains Monthly Solar Momentum Despite Weak 2026 Outlook",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-25T04:44:00+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2xoU1dSSzBEeGVMMi1fVTdHRUticVJQR2Rod2F4aTNfYldpVkQ0XzA1SkNja0d2V1VENGlDM3h2Wnl1UnJzU3JKczMxY0xtNVdYR3VETDV3Z1FyQWpLMnhlVnExa0t0SWpTWkNXZnMyX19nV0hUUjNEWlEyc2hPY3NmXzZuMzVfenM5RWtNeUZSYjBsS2JUZWpaSV9GSFAtWTN1Z0dDaHhqUGkyQ01YdQ?oc=5",
    "title": "Xi Probes Shanghai Boss, Widening Biggest Shakeup in Decades",
    "source": "Bloomberg Green",
@@ -3669,6 +3872,17 @@
    "lede": "Higher temperatures linked to El Nino will very likely save lives overall."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWtJVTJieklkSHF1STAwMGZKa0ZHZGhnZGpZMzJuemlmWnJ1ZGVKemFTVTJGUzZIS0Q4T2pWdDhLdlU4ZzdjZEUwbDVndXdKeVRnMm1MT2ZKU1ZiQzJzc1hhWGJfelhaR1lSM2Y2bzlkU0xIb1YwRDFzNTUwZG56RWVmRFRuVENuYTBOWFowYnh2VTJvWlFqMFY5NjFpZk9DZUp0MXFBWUo5M281WExEdUdheGRNSWFkMmllT1B1blJEU3hDaUE?oc=5",
+   "title": "China Warns Huang’s Comeback as Nvidia CEO Doesn’t End Risk of Further US Chip Controls",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-24T10:03:40+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdVBqTzNycFRfcDN6N0tYVWw3YktURWU1Q1BuRXpPVHd3LXpiWXhjUHNrSnJPS1MzYkJmM0FaYWFQU2RPV3JVV0cxZnQxMkpoOElWeTZzRVI4dzBXMVVFQVFjRTZvci03UmNSYmFaWE8ycnVVNS04N1FhOWl3Rldmc0YwOE1nbGRGZHMxcmxBY0NiNGp1ZVY4cUpmSXlIeHhZV00xcktSMA?oc=5",
    "title": "AI Data Centers Are Devouring the Power American Factories Need",
    "source": "Bloomberg Green",
@@ -4073,6 +4287,17 @@
     "Southern Natural Gas Company is jointly owned by Kinder Morgan and Southern Company and operated by Kinder Morgan. The company operates about 7,000 miles of pipelines distributing fossil gas throughout the Southeast, including to major gas-fired power plants operated by Southern Company and its subsidiaries, Alabama Power, Georgia Power and Mississippi Power."
    ],
    "lede": "Environmental groups had already challenged plans for new pipelines to be built through rural, historically Black communities in western Alabama."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMzZzcXlmTXRnVF84M25jSGxnZ0RHZk0zZmJuWkRjZi05M0Z4R2hPTlpNc18wNW1hRVY3X1hJN0c1bGR4VU1sMlBSRDQzdUtqR0k5ZDZuWERyM0ZTYTlXRWQ2T2FFcG1pb1dZX2VGdUR5ZHNFQ04ydU1CTjJKWTBqbjhlclNLMlVKMjZFdURHYXZUS1NDQkxld2JhSjlyOVN6ZXAtSmtfcFdVRl9DRE5ubm5PNWlWRUJDNU5NV2x5NA?oc=5",
+   "title": "Jensen Huang’s Return as CEO of Nvidia Spurs Stock Market Jubilation",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-23T22:35:07+00:00",
+   "seen": "2026-11-29T03:45:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHo4SGJ6UDFucE5QYUpONnNIbUM3M1Yxa0xFelh5Vmx2QTMydTJqcUJKYzNkQmV1NDFEa1hNUGl1UGZ0WGlaeWstVWM0aFZRalQ4azc1Wk93WWR3M0FNa3RsaGV4NVBKS2NrZ2p0MnhnSUVVc1p4SVlrejZUbjFQdXFYQ2dqVFdNejJSZTNnaVZteDBuaXZIODFwdlc4ck9uYk9CamlYZTM1WXc?oc=5",
@@ -8787,259 +9012,6 @@
    ],
    "lede": "350.org(opens in a new tab) expressed outrage at the latest COP31 cover decision(opens in a new tab), which eliminated all mention of the transition away from fossil fuels, despite calls from countries across…",
    "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWmNhRGRTRGVGakVJc3BWdnQ1ZWRXQnZZRmR5TThNMm52a21IaWNtVXpZbEJTYmdld1ZSdnVLYTZsQlFZSnhhR3hSSmpOckExUnhnZldXS3FvZFZDeHZiSHV2eW1LUDYtRUc2UDVBQ1c3bDRPOUhsSGJoUF8yQzAxWEhIS3dXRXM1MG5lZzdvaW9HQnNQR0V6OFE5T1h3VVowc0hBRkYtaWxRUTh0NEhIbWthc0FEQlBWUWdj?oc=5",
-   "title": "At least 12 dead in organized crime attacks in Honduras, police spokesman says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-19T18:06:03+00:00",
-   "seen": "2026-11-22T02:16:22+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/nov/19/cop31-risks-becoming-ghost-summit-after-all-mentions-of-fossil-fuels-removed-from-draft-text",
-   "title": "Cop31 told it risks being ‘ghost’ summit as all mentions of ‘fossil fuels’ removed from draft text",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-11-19T17:58:21+00:00",
-   "seen": "2026-11-19T19:29:47+00:00",
-   "cats": [
-    "Cop31",
-    "Environment",
-    "Climate crisis",
-    "Fossil fuels",
-    "Energy",
-    "World news"
-   ],
-   "description": "Draft agreement also fails to show how developing countries will receive financial help to deal with climate crisis",
-   "image": "https://i.guim.co.uk/img/media/0dcf2f4e26be89799494e7fe6683b3cdce430515/1005_0_6600_5280/master/6600.jpg?width=140&quality=85&auto=format&fit=max&s=dd752f6da9465c083514133dcda63540",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Every mention of “fossil fuels” has been expunged from the draft outcome of global climate talks, which were approaching their final hours on Thursday night, threatening to turn the UN summit into what campaigners called a “ghost Cop”.",
-    "The second draft of the key text, released on Thursday afternoon and setting out the main commitments from the Cop31 climate summit in Turkey, removed a pledge to phase out fossil fuels and weakened goals on electrification, while other parallel texts failed to flesh out how developing countries would receive the financial help they needed to deal with the climate crisis.",
-    "Panama made the unusual move of writing to the Turkish and Australian presidents of the talks announcing that unless all its demands were met, it would block any outcome.",
-    "Cop negotiations require consensus, meaning that Panama’s stance, especially if supported by others, has the potential to upend the talks in their final hours.",
-    "The “cover decision” text is likely to be the main outcome of Cop31, containing pledges intended to meet the goals of the Paris agreement in limiting temperature rises and staving off the worst ravages of global heating.",
-    "But in slimming down by half an unwieldy 18-page first draft issued on Monday, the joint presidencies of Australia and Turkey cut many of the commitments – including a phaseout of fossil fuels, and stronger support for developing countries to adapt to extreme weather – that vulnerable countries were relying on.",
-    "Countries agreed to transition away from fossil fuels at Cop28 in 2023, but negotiations since have failed to flesh out the ambition.",
-    "“Frontline communities will look on with despair,” said Mohamed Adow, director of the Power Shift Africa thinktank. “If this version of the text remains, it will be a ghost Cop. The summit will have nothing to show for what happened here.”",
-    "His verdict – that the talks had been “muzzled” by the refusal of some fossil fuel producing countries to allow a commitment to “transition away from fossil fuels” to stand – was echoed by campaigners around the world."
-   ],
-   "lede": "Every mention of “fossil fuels” has been expunged from the draft outcome of global climate talks, which were approaching their final hours on Thursday night, threatening to turn the UN summit into what campaigners…",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWtWWkpTOEdVeFlnMnJDRW9Xd1ZvbHFHVGl1MDBRZHpiT3BjemZLXy14WnYyVGhWcWxyNVNfeUR6Z3BSRF9lUjBVRi01T1h3SW00SU5qUEEzV2duSmZTYmo3MGpQQVBoXzZfd0FCQlgxeEluTTdoQjdpYnNNRHI1UV9jcENYQnVHR251eUlFZWZsYkdqbFlqWFFESGxwOEljYjJfd3RYd245RVRTa3F4Xzl3?oc=5",
-   "title": "Climate Talks Ditch Call to Quit Fossil Fuels as Deal Nears",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T17:54:31+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTdPVjNhWXhQa2lQM1JSWnZUTGtFd0xQY3BqNUlDQzhxOTNiS3I5THhaODg5SC1oTDN6LWJnUXM0WGxNLTQtTUQxOEV3Vm1FbEVQSTV2TEppTDF0Tnc5a0p6YVd4NU1INVp2Q0FxZmk4RWVVeXE3SUw3a0RzNzIxZlFTNVdwM0JHVWc0enUtcDJqTndZR1hkM0lmTGw5Qm1SQ2JHTGRqaHgxUk1vdDVIQ2NB?oc=5",
-   "title": "Los Angeles Flood Threat Builds as El Niño Storm Sweeps South",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T17:53:18+00:00",
-   "seen": "2026-11-19T19:29:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVBRbVlJeWNzSU9zRE1jUlFNT3lpMy1CSTJraEpmVjNmZHBUNjhIZlA1eTUyLXpXTVVQOWsyQlRZWGNnamVyaHFLRWQwZU5CWkdCWm8xQVhGdDlaMXlyNDlzTnlMOU5jaVhSb0oxNkxXdkpnYkFLclpOLUJ0THBQeFpqTnJPSGRCb0lDYjZzWHhzcVFQVGJ6cVJtSDJkcExfdGpjRFo2NHJKeWQ5UnNrWG1Dek1ZZw?oc=5",
-   "title": "Amazon Ups Pressure on NYC Delivery Bill With Threat to Move Out",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T17:37:09+00:00",
-   "seen": "2026-11-26T02:52:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0NwTV80R0hwek1sSmtBeV9SQTdoRXVsNzd3YklyQWh6bW1JaFBESnJaeUtwQ190RFhoTTdwazRuR2ZPY1pQTklNZm5fN1dIMmNucUlvWXF6bEdZS1Bfel9IQjNkSE5UZk0yZ0hqNW95YTNLUjhPSHVRdnZRR3JZc0Rlb1NDTjlEbnM2bHVZZ1lPQWY0TjRj?oc=5",
-   "title": "World in Brief: Trump, Xi and Putin meet in China; Anthropic’s huge IPO",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T17:29:19+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOC04cHg0RVduNXJKTTJLb2FkUnlEbmFkcTliWFotVzlOdlh3Ymh2b3RzaXRVNWdlOEc2a29sR3JpeFhoZ0hUbUNNZGhRWDEzTWx5UmJzQ0I3LWpUTGdnWUFwbnBUZUdpQ09GWFBValRTN2VXajV6cWoyXzU2MjdTc3psSENqQjZiYlAxeFVpamNQVEdZLS1CVzN5NUcwc2NsVGhKMVVOclllR0I5Ny1ibEpn?oc=5",
-   "title": "The US Housing Market’s Widening Wealth Gap Comes Down to Luck and Timing",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T17:18:30+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS0QxUDY4Ykx6Um1udDNTX1h5dFRIQ2VncGVYaGsyaUFmSmVrenN3bXp5cFF4eDVPUzZjNXhBdUdGM3p1VWJyTmM5SkphZlFnYmdza3RRcERsYXFpa2dUQ0RzMXlyd3dvOUtURFN5SVhZLTZFX1hENmNyZXEwWnNJbm5yeXFtZHROS3RwbWJ3WUFGQ0lDc0gyRi13?oc=5",
-   "title": "There is no going back ‘to the way it was before’ the Iran war’s energy shock, IEA says",
-   "source": "Associated Press",
-   "desk": "reporting",
-   "published": "2026-11-19T17:02:00+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1lwajZfU0l6M3IzN1VuYkF1X1lNMjB5RUlpbzQ1VllvWmI0emtmdHFENDM5NXVqY1hkcjlkNnZJUnlPS09jYkNydU8tX2FOTDlZV3pvQ0ItdENYaGF6c29OdWFBZ3AwaXRIY196b1QtZUNmMEdPeTJsdGFuUmItQ2EtX1hnSlRUbEhaWjEtX0VwSzJlVUVKSVBSTkN5eUpLazdTeWhQeDlOYzhCZ2daUXRDbzE3VERtbVdLMWV3MzBnX3RlWi1JbUk3NDJMdw?oc=5",
-   "title": "Fiji Says Rich Nations Rally to Oppose Climate Finance Deal",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T16:40:14+00:00",
-   "seen": "2026-11-22T09:55:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVHlfQkZyMGRXeTNJY1N3azV6THBOREQzblNTUWR2eG9ZdE43QzV2aUVWd1J0VlMyd2NMN3dHRUFQNll5RDFuVHZwZXRxcFNfeUVHT293a0dwUG1tcDhXX1pGeDRVSGtYb092RWVoc3hVVGxwc2xpRy1lbjRqall0UWVaeElfMGVXc0xQcVlfVEgzUy03cEc0Zm5ROU92dkQ0WnV1THBNQW8zOGt5bWR2czdCVHo4Nm8?oc=5",
-   "title": "After Putin talks, Trump tells Europe it could save lives and cash if Ukraine war ends",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-19T16:38:00+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HWVJncVQwSi1KZVVuUUVmLUZ2bzhON2toRnI1Y0w2ZWdhUE8tVVljYlY0UlZZUWJVYUNNcno1RUNMc29wLTB4UGZaWEh3TS04?oc=5",
-   "title": "Global News Podcast | UN court says Myanmar committed genocide against Rohingyas",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-11-19T16:24:14+00:00",
-   "seen": "2026-11-25T09:52:39+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenRES2E5MmQwb1FyNFJkdHpReUdWSWNFYkwyLVowYUxjZENLbzZnaTFURHNZSXRyLTVFUTBGSExLRFZEWHh2SllRMzdMZDFDeXozLWlYNmJkTzdNRkQ2bUZuSEpWUVR4d0R5cFhpWEp3YklUT0xRMjFGa3k5UXpTRXpJVk81VVNpUHM2OEoxQmhJTEw4c2huN1pFQQ?oc=5",
-   "title": "UN bets on controversial carbon clean-up tech at climate summit",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-19T16:20:00+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://berkeleyearth.org/october-2026-temperature-update/",
-   "title": "October 2026 Temperature Update",
-   "source": "Berkeley Earth",
-   "desk": "science",
-   "published": "2026-11-19T16:00:00+00:00",
-   "seen": "2026-11-19T19:29:47+00:00",
-   "cats": [
-    "Featured On Home",
-    "Temperature Updates",
-    "2026",
-    "climate change",
-    "El Nino",
-    "global warming",
-    "land",
-    "Ocean"
-   ],
-   "description": "October 2026 was the warmest October on record. El Niño is at record strength. 2026 is almost certain to become a record warmest year.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://berkeley-earth-wp-offload.storage.googleapis.com/wp-content/uploads/2026/11/12223838/Month_anomaly_map.png",
-   "paragraphs": [
-    "The following is a summary of global temperature conditions in Berkeley Earth’s analysis of October 2026.",
-    "According to Berkeley Earth’s high-resolution temperature dataset, October 2026 was the warmest October since records began in 1850, with a monthly global average of 1.80 ± 0.12 °C (3.25 ± 0.22 °F) above the 1850–1900 (pre-industrial) average. It finished about 0.12 °C above October 2023, the previous record holder, and the rank is unambiguous once the uncertainties are taken into account. Measured as an anomaly, October 2026 was also nominally the warmest month of any kind among the 2122 months since 1850.",
-    "October was a slight increase from September and continued the climb that began in mid-year. Global temperatures have moved well above the long-term trend line as the strengthening El Niño adds its warming influence to the global average.",
-    "The 12-month moving average has turned sharply upward. After falling back toward the long-term trend through 2025 and early 2026, it has risen above the trend line again and is approaching the peak reached in 2024. This short-term variability is an inherent part of the climate system and is expected even alongside persistent long-term global warming.",
-    "In October 2026, warmer-than-average temperatures covered nearly the entire globe. Warmth was especially pronounced across the central and eastern equatorial Pacific, where the El Niño warm tongue dominates the map, and over the Arabian Peninsula, Iran and the Persian Gulf, northern Russia and the Barents Sea, Scandinavia, northern Canada, eastern China and Japan, and the Antarctic Peninsula.",
-    "The most notable cool anomaly covered Argentina and Paraguay, which were unusually cool for October against their own history.",
-    "Roughly 14.4% of Earth’s surface experienced its locally warmest October on record (about 10.4% of land and 16.4% of ocean surfaces). Record warmth covered a large part of the tropical Pacific, the tropical and subtropical North Atlantic, the Arabian Peninsula and Persian Gulf, the Arabian Sea and much of the tropical Indian Ocean, mainland Southeast Asia and the South China Sea, equatorial Africa, northern South America, much of the South Atlantic.",
-    "The eastern tropical Pacific warmth is due to the current El Niño event. Broad warmth continuing to extend across much of the tropics is also a common feature during Super El Niño events.",
-    "Near-record cold for October was confined to a small part of East Antarctica, South America, and a few scattered patches of ocean.",
-    "We further estimate that 45 countries set monthly records for October average temperature: Antigua and Barbuda, Bahrain, Barbados, Benin, Brunei, Burundi, Cambodia, Cameroon, the Central African Republic, Chile, Costa Rica, the Democratic Republic of the Congo, Ecuador, Equatorial Guinea, the Federated States of Micronesia, Gabon, Ghana, Indonesia, Iran, Ivory Coast, Kenya, Kuwait, Laos, Liberia, Malaysia, the Maldives, Myanmar, New Zealand, Nicaragua, Nigeria, Oman, Palau, the Philippines, Qatar, Rwanda, Saint Vincent and the Grenadines, São Tomé and Príncipe, Saudi Arabia, Singapore, Thailand, Togo, Uganda, the United Arab Emirates, the United States of America, and Vietnam."
-   ],
-   "lede": "October 2026 was the warmest October on record. El Niño is at record strength."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUFGUE54V3lDd0xIV2x0c3V6TUY4cXNmcUVqbjJabDNZTjhaaXhQTmdPNHFCUzhsdHB4Z24wdUg5ZVg3Nk45MmljOXdXOFhlUTZfWWtpZlJRQUNRY2FYX1k4eHBYdEcyU2JLeksyNWMxOFUwSkh3cDdYN2xkYjNuUnUwci10dGFUeHc2aVVTSG5uQzRQN1Z6NldiQlZhQWtfTXJXMTAxeTY2OXhOV0ZNUnRiRHdYel9r?oc=5",
-   "title": "What to Know About Anthropic’s Record-Setting IPO",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T15:56:52+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlc2MHpUb3VmbGltejJydzV6TVc3bVFyZTdEYVlkZmVKTVlwOVhyMHVyQnp5b21RTHIybHJ6WHl3c3pTNFhHTlRmOUpMVVdaaXZhZVlFeWtKbTZTbjdNdndrVWIwcVljRDVJM3dIdDFmaWM4YUZobldOZkJ2c3AzV19GT1NoaDdFcFhfUGZobEpKX2ZmQy1KUUhYQmF6U09XcnpDSWNtVUJzMzhEN1ZZOHJFZDcyWGllRFJpZVNmYw?oc=5",
-   "title": "EU countries, Parliament agree to delay EU methane regulation by two years",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-19T15:56:34+00:00",
-   "seen": "2026-11-19T19:29:47+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVlJY3luVlA5LXdjbVFickdfTG5sX2tWNHRsamFNWTNoZ3hPUjREUzZXM2RwNklOaU55anVJYmVSN3M3WEljQWdTQkVpYjVJM0RRd2FLRUl6eXRoN1JZZVJOVlhwa1drMUszb1NiYnE5d2s1THZsVWhySWdoNXZCbjJFdk1RNVdmQkl6aFRVbDJPSlZrcWdyNlk0YkU2UEJyWGl0cmJhMWdKR0RBeGU5cTZkVkYxUlU?oc=5",
-   "title": "COP31 Climate Talks Drop Push to Spur Retreat From Fossil Fuels",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T15:53:05+00:00",
-   "seen": "2026-11-22T02:16:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTl9fZzE4ckZQZzhfWDg3VDFsbzA1MVROb1FjMlRBSlUzOGhwQVk3OWVIZ3RfRHZKVWN6OF9BMFU4MksyVDdrVFFqV2ZHY0tQVXpsR2VFUlZodXJKMlVGVnNHMTdqMW11cUtoZGdMRmpKazdlWGtLNDhSOE16dlZmLUFUUV9QVnRXOGtWNFE2MmF5THM?oc=5",
-   "title": "Britain shouldn’t rush to a second Brexit referendum, say pro-EU Lib Dems",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-19T15:51:00+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85ZU90SktQWWF2MGluUkxXOUp6VTVwN1VkaTV2M3BCaFMtaWN5QklfYVhqMzA1cHBHLTU2VGtCMWVaQnkzU1cxU1dqWGJfam51MmpleWlZaW55WlNKeGpVaEFfdVhBYkV2Qk5rbl8xZDE5Y0RxNnZWQU5yZGltQQ?oc=5",
-   "title": "The best video games of 2026",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T15:31:10+00:00",
-   "seen": "2026-11-22T02:16:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [

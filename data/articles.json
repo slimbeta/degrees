@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:26:07+00:00",
+ "updated": "2026-11-29T21:46:38+00:00",
  "briefing": {
   "headline": "COP31, fossil fuels and flooding",
   "period": "Nov 23–29",
@@ -44,6 +44,167 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/",
+   "title": "Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station",
+   "source": "NASA",
+   "desk": "science",
+   "published": "2026-11-29T20:16:31+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "cats": [
+    "Commercial Resupply",
+    "International Space Station (ISS)",
+    "ISS Research",
+    "Northrop Grumman Commercial Resupply"
+   ],
+   "description": "Northrop Grumman's Cygnus XL spacecraft deployed its two solar arrays after launching at 10:47 a.m. EST on a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.nasa.gov/wp-content/uploads/2023/03/iss066e154853.jpg",
+   "paragraphs": [
+    "Northrop Grumman’s Cygnus XL spacecraft deployed its two solar arrays after launching at 10:47 a.m. EST on a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida. The mission is known as NASA’s Northrop Grumman Commercial Resupply Services-25 mission, or Northrop Grumman CRS-25.",
+    "Live coverage of the spacecraft’s arrival will begin at 1:10 a.m. Tuesday, Dec. 1, across a variety of platforms. Learn where to watch online:",
+    "NASA astronauts Jessica Watkins and Luke Delaney will capture Cygnus XL with the station’s Canadarm2 robotic arm at approximately 2:35 a.m. After capture, ground controllers will install the spacecraft on the Earth-facing port of the Unity module, where it will remain until May 2027. NASA will not provide live coverage of the installation.",
+    "Learn more about station activities by following the space station blog, @space_station on X, as well as the ISS Facebook and ISS Instagram accounts."
+   ],
+   "lede": "Northrop Grumman's Cygnus XL spacecraft deployed its two solar arrays after launching at 10:47 a.m. EST on a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/11/29/houston-we-have-a-zoning-solution-spacex-plans-data-centers-in-orbit/",
+   "title": "Houston, We Have a Zoning Solution: SpaceX Plans Data Centers in Orbit",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-11-29T18:10:00+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "cats": [
+    "Artificial Intelligence",
+    "Space",
+    "Data Centers",
+    "Elon Musk",
+    "SpaceX",
+    "Starlink"
+   ],
+   "note": "Skeptic blog",
+   "description": "If American activists and their alleged Chinese-linked backers can’t stop AI data centers on the ground, perhaps the answer is to build them off the planet.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/falcon-9-starlink-launch-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "With voters curbing ground-based data centers after a campaign tied to China-linked groups, Elon Musk is taking America’s AI buildout off the planet while handing the next generation a stake through SpaceX shares.",
+    "If American activists and their alleged Chinese-linked backers can’t stop AI data centers on the ground, perhaps the answer is to build them off the planet.",
+    "The Federal Communications Commission (FCC) has authorized Elon Musk’s SpaceX to deploy and operate 1 million satellites for orbital data centers.",
+    "The FCC authorization was granted despite objections from Amazon, Viasat, and the American Astronomical Society, which flagged concerns over orbital debris and congestion, radiofrequency interference, and environmental consequences. Amazon, which is building a competitor to SpaceX’s Starlink service, argued in its petition that the application lacked basic details and described it as a “lofty ambition rather than a real plan.” Despite that lack of detail, Amazon also said the proposal “risks real harm.”",
+    "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
+    "FCC Chair Brendan Carr said in a statement that the action “opens a bold new frontier for the computing infrastructure needed to power America’s leadership and growth.”",
+    "This license sets specific metrics for SpaceX to meet. Per the FCC’s order, SpaceX must have 50 percent of the Starlink constellation deployed by Nov. 25, 2038, and the full constellation by Nov. 25, 2040.",
+    "The initiative has drawn criticism from the scientific community, however, who have argued that the technology could disrupt views of the night sky and increase pollution. In a statement Wednesday, the American Astronomical Society said it was “dismayed” by the FCC’s decision, which it had opposed in earlier filings to the agency.",
+    "The “proposed constellation would significantly undermine (i) decades of federal investment in astronomical facilities and (ii) the ability of astronomers and the public to enjoy and study the night sky,” the organization said.",
+    "It noted that the satellites would be visible as “extremely bright objects for longer periods in the night sky” and would generate “radio emissions” and “waste heat” that would “threaten… sensitive instruments used in regular astronomy research.” It also warned of “atmospheric pollution” from the launches and reentries so many satellites."
+   ],
+   "lede": "If American activists and their alleged Chinese-linked backers can’t stop AI data centers on the ground, perhaps the answer is to build them off the planet."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcEVYa2phQlR5dy1NX0V0VFFBTXBtUTBwYVlvVnBtSk5Wb3d0Wmpmck40LXh1VV9iMkYxN2xoZGxLWC01MFVudi02Z1FGOEdvNUxkakFpMnRDV3NRbXl2T3JaVTREQU5vUFo1RHVQOWRTN2pTdjVPdzhxTnFvb01IY2hRMnNuZm1fdGhwU3N4akh1SktPdHMw?oc=5",
+   "title": "World in Brief: Netanyahu’s proposal to Eisenkot; Pakistan sends troops to Saudi Arabia",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-29T15:15:43+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb20xTWFxcFpYTWtRS19EOHN2SDhOVE5mRi1pQ2w0bFlSVFRFZm9oekw5UHJHdkRyWG9Udi1EVjBYMFpCT1p1WWgtcHBhbE42ZFZoX0MxMDVnbGFuSXJRZTVzWFFFZ19nS3pEMlFtV3U1eDdFMXlsXzBWRHR6T3VHeFhUNEFFX2RTa1Rj?oc=5",
+   "title": "Record turnout in pivotal Spanish election",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-29T14:27:00+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/11/29/a-humble-inquiry-concerning-the-climate-counsel-reaching-the-chair-of-peter/",
+   "title": "A humble inquiry concerning the climate counsel reaching the Chair of Peter",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-11-29T14:10:00+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "cats": [
+    "Alarmism",
+    "Climate Politics",
+    "catholic church",
+    "COP31",
+    "Joe Bastardi",
+    "Pope Leo XIV"
+   ],
+   "note": "Skeptic blog",
+   "description": "With four times the number of people on the planet, deaths from climate and weather are but one twenty-eighth of what they were a century ago.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/pope-leo-xiv-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Seeing is never believing: We interpret what we see in the light of what we believe. Faith is confidence in God before you see God emerging; therefore, the nature of faith is that it must be tried. Oswald Chambers",
+    "In the matter of climate, there is a definite trial of faith over the question: Does man’s input outweigh the divine design of a system that was not created by him? There is a bigger spiritual question here, and since the pope is wading into the city of man that the climate debate is, I felt this response is appropriate.",
+    "Given the increasing frequency of extreme weather events linked to the climate crisis, it is a cause for concern that #COP31 ended without the adoption by the international community of clear commitments to tackle the crisis seriously and responsibly. Let us never forget the human face of the climate crisis, which affects the lives of millions of people, impacts entire communities and jeopardizes the prospects of future generations.",
+    "With the deepest respect and humility, I write this hoping it makes its way to you, seeking only to understand and to speak with sincerity.",
+    "I have observed with gratitude the many ways in which the Holy See has accompanied humanity through its trials. Yet a question has arisen in my heart that I place before you in filial confidence: Who is briefing Your Holiness on the impacts of manmade climate on the world?",
+    "The Apostle Paul reminds us that those who know what they know do not yet know what they ought to know. It seems Your Holiness may have been presented only one side of these questions; otherwise, as the upright spiritual man I know you to be, you would surely be aware of the remarkable advancement of the human condition relative to the divine mandate to “be fruitful and multiply.” None of this progress would be possible under colder, harsher conditions.",
+    "For when I look upon the long arc of human history — the steady lengthening of life, the retreat of extreme poverty, the decline of famine and disease, the spread of literacy, and the extraordinary advances in the material well-being of the average person — I am led to conclude that life has never been better on planet Earth than it is today. More of the planet’s population lives closer to the equator than to the poles, and the reason for this is obvious.",
+    "Even regarding climate and weather, the costs relative to global prosperity have been decreasing. Any appearance of greater damage arises largely because so many more people, and so much more property of far greater value, now stand in the path of storms that have always occurred. With four times the number of people on the planet, deaths from climate and weather are but one twenty-eighth of what they were a century ago. This remarkable progress is not possible without the advancements made possible by fossil fuels — gifts from our Heavenly Father, given to be used that we might enhance our reach beyond our grasp.",
+    "Yet energy policies now advanced in Europe, and proposed more widely, seek to restrain a challenge that remains largely within the natural order. Such measures appear anti-human in their effects. The discouragement of air conditioning in summer and the conviction that winters cannot grow severely cold and therefore natural gas storage need not be filled, risk costing both treasure and lives. Should this winter resemble that of 2009–10, much of Europe could be brought to its knees by sky-high energy prices. There is no excuse for this. God has given us the means to adapt to such conditions. These trials are a call to spiritual and humble responses, not to the arrogance of believing that we can control a majestic and infinite system created by a mighty and merciful Heavenly Father."
+   ],
+   "lede": "With four times the number of people on the planet, deaths from climate and weather are but one twenty-eighth of what they were a century ago.",
+   "cop": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVGp1RHA4aktFQ1psS3QtOXkxOGR0N3g3RmhmZS1teW5rcnR2RldQSmM4X3dtZ1J1TlFsYnFVMTRNU1VoUnFGQVNLY1FoMUpOY1h1bTVvZ0V1Uk5YZzdSTHVnZ09HR1RJeUJBZkFwRjlZRnpsQlFsWnY5V2VldlFYVjdmUzl1d3BFcXlIT1RBS01FdlJFaWdlYkxybWE0X2oxY08xYkppTDB5V0RMa0V3emJuM0ZSSVU2?oc=5",
+   "title": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-29T14:00:00+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRWNpX1hPX0FjczB6SWhWMVZQYXBqVU9jamxrQklBclpFa19xY2lYa2hkQkFXaHFBcWFUWG54cUw3R1hRZUdnd1Q4SWpFRUlSSU10ZHo1Z1FxOExJXzFPbHRXVXp1djd1c0lLV1RraHFIQ1dmeld4V0tvVUs2bDFreFJYYjNIQWVULWZVSEwwZTh3R2x2X1dhd0MtTHc3bmtLTVpPQnZNdTdQRENO?oc=5",
+   "title": "Why El Niño spells famine for the Horn of Africa",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-29T12:53:51+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYkJyVWdsMkZrWUlUY3RGOFJDUThBYTVKZEgxY3Flb3pKbTRTYWdPQVdmYnJlb1pDWGQyR09tT1FhUHlsWVZzR2hIM1F1MUw3bXotdjZlVVJhblRzcGV4dGc4R2NmcmRPUlBYbm12WG9yRWw5TGRDaXhnY1h3ZG1UcnhsYkVHT0ZkTTVCalpqTkRlY3p1VWl4LXdqdVQ4WG01dXI2QVV2UlFUZw?oc=5",
+   "title": "Expect more frequent cyberattacks, warns minister after UK government hack",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-29T12:47:00+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcERnb0JmWmdLZVRIOGJ2Uk55ZnZCRVllZnhSSmpIY0hMaUFmX000aldzMU9CV0RqSmdiMUpKZ25VV2l1SGFQVzZaYXlpWDYtcEhBUHNielFTQkFyc3UyU243c0ZYbzZNNWpKWWtlNW1xLTUwYVBzRnhzLUtGMzQ1RHNSQmlLSTE3c0tFUVBDVkRsTFRDcmt1ay1R?oc=5",
+   "title": "Taiwan’s ruling party gains ground in local elections",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-29T12:31:23+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://insideclimatenews.org/news/29112026/olive-ridley-sea-turtles-nesting-north/",
    "title": "What’s Bringing Tropical Sea Turtle Nests North?",
@@ -810,6 +971,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBENnZRQ2JjaFRidXRBYVU2b19WSGJrU2t3Sy1UV2FvM1YxZTluNHZQbVJwb1EyR0dfVl9GMldyaXZsTHRScDdRV1JuMEkxWlI2Rlh2NmoxU2MxTWc?oc=5",
+   "title": "Paul Mackenzie: Kenyan doomsday cult leader convicted over further 123 deaths",
+   "source": "BBC",
+   "desk": "reporting",
+   "published": "2026-11-27T17:19:31+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUZZMzZ4Q0JyWmRXZGpYMFotUjQ0bG0wYjg3OFpoUXJVaE1Jc1puYVVPWG1waE82Ulc4WW1RTU02WXV5cS1VQXNZTks1dkJMVlQxaHFROXJpMzh4aDV4ZEFiMzZrem54Ni1pQndtM2ZtVS1IRUo3aUVBR19ucWFQQjh0Z2hHUWw3TG4ybEZCOUpoaXdoNjJfYjlCMWUyaHA0QjlrMTVGcG9RUTBTWGhkaU5R?oc=5",
    "title": "UK Steel Sector Says UK-EU Agreement Gives Rivals Unfair Edge",
    "source": "Bloomberg Green",
@@ -1017,6 +1190,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yVFpOdEpfS0czTEEtVUgwSDc1WXQzODlLNi1PQ2tmVXByd2xSNWJTd0xUUVJ6Vk9RUnNyU195SktVRlZlYWgwNnYzVjBQUWRUT0FKNTFQTFB4THM?oc=5",
+   "title": "Okoth Obado: Ex-Kenyan governor jailed for 25 years for killing pregnant girlfriend",
+   "source": "BBC",
+   "desk": "reporting",
+   "published": "2026-11-27T11:22:02+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0F4WHdrLTVCN3FhQndrY1dWOGgxeGtvQndQSHJ3eFo4S2pqZUt6UUxWU3NXbG5qQXVoa0dVb1prOTRmRng1aFJ2YV9JVWV5ZEZlWnZQdGp1TzlFcHV3SkpYVy12ZkJySGgtQVVQUl8tclppOXd0WlN5eFA3ajNnTmQ2SFBaaHR6ZDQyRS1DVlhoZnkwbVhScA?oc=5",
    "title": "Asia-Pacific trade bloc opens accession talks with UAE, Philippines and Indonesia",
    "source": "POLITICO.eu",
@@ -1035,6 +1220,18 @@
    "desk": "reporting",
    "published": "2026-11-27T11:00:08+00:00",
    "seen": "2026-11-27T23:28:56+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HQUFHU1p6SVB5NnBsR25kTV9wX2Z6YUJBdy1SR1NnNTg5ek5nSUtxVE5lVXRjZ00zMVZFYjJFeGRIaVAyeGJ1Mng2RHY5OW43ZHN5RmFuUVpIZ2M?oc=5",
+   "title": "Uganda to withdraw troops from DR Congo town amid diplomatic row",
+   "source": "BBC",
+   "desk": "reporting",
+   "published": "2026-11-27T10:39:31+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1684,6 +1881,28 @@
    "desk": "reporting",
    "published": "2026-11-26T13:54:21+00:00",
    "seen": "2026-11-27T15:08:13+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTRWZEZBeHF6TTYwQTIwY1JsdVROV25wRmx3Nkh3UG8wMTZ1NDZjRWJnVXdCT2Ywc1J1d1c4Y2taSFFFa2FSb2d6M1k0QUhPVkROMFdiMXlEVlhoZXIyWjVDNWNjdWQzU01jUVJ5WjBJRXZwY2h0a0hqRWJreDJDdURpa0tkV1BvNjBIY1JUOFBGZUo4MEF5ZWxhR1JoQUEweHVuMFJkRnpZTEd0bkljRDRn?oc=5",
+   "title": "The success of a giant mine in Guinea alarms America",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-26T13:45:02+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMVcyd1FUcEkteXFMQlNLQ0NxNEVTR3ZzcXIyLUZ1YUEtVmxpUWRHcGhvQV8yVWY1Uk1aNnJHQ0RhMTdKNlVnb2N2ZHZFc0xubko3eHFfNEM4akZ1aUZocTBPUzNXeFpoVElycmZjQVdZVkIzOFJfZzNTYnQzWXJwNHdvdmFlRHUwVkdOak5zcDBpT2JaZGFOWGlqRm9WVUtjME93M3czTHZndHVG?oc=5",
+   "title": "A British city cracks down on illicit displays of British flags",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-26T13:45:02+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3888,6 +4107,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORWpfVm9BcmJ5T2tkbUZTZ291S1BNdVcwUGxOV0xwTUdVZlBUSjB5R1dVamhDLUJ1b1U4UHlYYVZZb1JueHVPcGM3WWtBb1hEV3cxbkF5TkFvSEtxZUswT0xWV0pSdDJjQXlHU0NSUzhfQm0wdTZOc0hFaGdkVGRIVUlMempGVG53ZkptcUR1T1VrNEZvMC1GYzhRQkY?oc=5",
+   "title": "Tech Executives, Investors Confront The AI PR Problem",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-24T12:02:01+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://yaleclimateconnections.org/2026/11/indigenous-communities-push-back-against-mining-for-clean-energy/",
    "title": "Indigenous communities push back against mining for clean energy",
    "source": "Yale Climate Connections",
@@ -3977,6 +4207,17 @@
    "desk": "reporting",
    "published": "2026-11-24T10:59:08+00:00",
    "seen": "2026-11-29T13:26:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0xBUGR4Q1JXUFNMSXhkWjY5ZWVQV1d1OVVZZElBZml2UW5HbVBJMlRsWlg4RUlJT1pZbGItd3FFd0pKazlOdmQ1Y1h3cnRadWFuY3NhRENhNWZFNzlnRUxHdU5FcVRjV3FrRGdIQmFwWEF6YnJyaGJhSURuQTFrdTd0YnJyN1Y5RkFsNDdkTENFNi1zOVlxOWJMc2c2Uzl0al92M2c5eVJfVHFCQjJN?oc=5",
+   "title": "Watch Colleges Rejecting Fossil Fuel Divestment Enjoy a Rich Payoff",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-24T10:32:02+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -4662,6 +4903,17 @@
    "cop": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVAxM3pSRFROekNJc3ZMay03amFWSUt4LVNKblY0YXQzTjVtTzh2SmZuWUstTnZhaE1xdktHMk5XQ3BLcU1CNHVoMFJjUGF2UHFMTWJBTUxKdnBNaEdrQXBjSGh4cHoteC1fLVB0QjRyM2tmaVVpcXYwd3luSktVb2dKalpCdzZzeHBuV0R1SW9fUHRSQURRV0JQVzJXamRKT014NFYwVEc1bDNsS2c?oc=5",
+   "title": "Permian Gas Flaring Plunges as New Pipelines Enter Service",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-23T18:18:14+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTE8wMnRvazZzWElQUU9sa3l6WVFCVkdmUlAtRHJha0pld1FIby11OUE4RDQ3RHpUWXQ5aDZpWU1HQkdIYUt6RVgtbzNWR29aTjRZTFlVMGNvdWIxalRYdk01djY0ckdZNl9qZ2hCay0yZTNsZGdRVzg2eFlOMlBEY3lIYzRFTWFKZ3Z1Nnd3OHZsbl93Q1BkemRtZlRRcm8zS050R2hn?oc=5",
    "title": "Watch Huang’s Nvidia return is a bad precedent",
    "source": "Bloomberg Green",
@@ -5145,6 +5397,17 @@
    "cop": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3BsN2Q3OXptc19QVjlwa1FsTnUzb1d2UWw3anpFblFOcFpnTW1HQTB1dzIzZXdCSEp5TUlJQWVlV0N2R2VsbFJadldyY3RYbWdQemNkYm1FQmx5RXNCdlF6Y09LOFVXVGwwQW1BYkNTS19fb1JSX3R4c2ZCS0ZWZDZXcm1LUWd2Tk8tOFl6RWl3NG14Y2RwaDZUeGZwamRCYWNrZUR3?oc=5",
+   "title": "US Oil Refining’s Stellar Run Is Starting to Slow",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-23T13:26:01+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWFcxS2RWczREZzdBenZnTkU3MzUzRTFIejhxSnlSTEFiRTVuRUIzcnVubm8tRlpqUDd6UUE5MG1YdnI4cHF5U2Z2SHRnekQ2czFCZkpMcDJ4cU83cmxwNGp6dFUyek9pMjVwN09oVm56WGR0Uk4xSzJETkk4NVRITjBORC1pSkIxOGpDbU9mTC1yWmw2bnR1cmln?oc=5",
    "title": "Cover Story newsletter: Axis of malice",
    "source": "The Economist",
@@ -5360,6 +5623,17 @@
    "desk": "reporting",
    "published": "2026-11-23T11:00:08+00:00",
    "seen": "2026-11-24T04:50:33+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWl4M3loR2ZqSE1seVRPS0NXYV9idUk3R3VlLXRsd2thbmg3UHlPNmtZRVdaSHo3eTQySTR6ZHFqZXNaZlRiR3NMOXpJWWUwMGZlb1EzdFVmdHZfYmpMcGQxY003c1lmZUlGcE1aLUZsTXlyTFJDeFBnSWRaYVZnZEtGdTI0RDA5Yk9HQlVRUmdnblJaTlV4SGowY0Rma1BQQXFCZ2JieUp1QVg0eTdYMW1TVUNNVklCZUE?oc=5",
+   "title": "Revenge of Fossil Fuels Sparks Collapse of COP",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-23T10:59:07+00:00",
+   "seen": "2026-11-29T21:46:38+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -8612,409 +8886,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/19/cop-31-time-for-attendee-carbon-credits/",
-   "title": "COP 31: Time for Attendee Carbon Credits?",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-20T02:10:00+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "cats": [
-    "Carbon credits",
-    "Climate Politics",
-    "COP conferences",
-    "Antalya",
-    "Carbon Offsets",
-    "COP31",
-    "Robert Bradley Jr."
-   ],
-   "note": "Skeptic blog",
-   "description": "But if COP is just a CO2fest and a soothing exercise in confirmation bias, expect the CO2-positive confabs to continue.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/antalya-airport-terminal-apron-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "“COP will always have a footprint. Joost [Brinkman] is making sure someone pays to remove it.” – CarbonFix",
-    "Progressive Left environmentalists have long complained against ‘carbon credits” for cause. The program, first set up under the Kyoto Protocol of 1997 for wealthy, industrialized countries, was part of the Clean Development Mechanism and Joint Implementation programs.",
-    "But recent evaluations suggest that two thirds of these credits may not have accurately calculated avoided emissions or enhanced removals of CO2 from the atmosphere. The Paris Accord has upped the urgency of carbon offsets, but problems remain, such as:",
-    "Many countries and countless companies, including giants like Amazon and FedEx, have looked to carbon offsets as they work toward reaching net zero. And yet, these offsets haven’t significantly curbed global greenhouse gas emissions. In fact, global emissions are still increasing. As a climate solution, carbon offsets have failed—and according to a new scientific review looking at 25 years of carbon offset research, they’ve failed because they’re riddled with intractable, deep-seated problems that incremental changes won’t be able to solve.",
-    "On moral gounds, carbon credits have been criticized as the wealthy paying for their indulgenses.",
-    "“COP is an ironically pollutive event,” CarbonFix complains, “especially if you count all the fossil fuel lobbyists flying in. Tens of thousands of delegates are descending on Antalya right now, racking up 130,000 tons of CO₂.”",
-    "Ouch! But rather than question the COP confabs themselves, CarbonFix endorses a proposal by Joost Brinkman to offset the same.",
-    "With CO₂llective, he’s campaigning for every delegation to remove the carbon equivalent to their travel emissions. After driving 3,200km in an electric van over four days to get to Antalya, emitting just a third of the equivalent flight, Joost spent the last three days trying to convince more than 100 companies, governments and lobbyists in the Green Zone to pay to remove the carbon emitted by their organization’s travel.",
-    "The COP-goer can calculate his or her emissions and indulgence fee at this site. Flying multiplies the emission calculation fourfold. CO₂llective would buy carbon credits from Carboneers and Underground Forest wherein if every delegate paid, €20 million worth of carbon credits (at €150/tonne). Short of this, continues CarbonFix,",
-    "every delegate that does makes a difference: every tonne is taken out of the air, collective demand helps a scalable market grow, and a public commitment signals to companies and policymakers that permanent removal is the norm. That’s why we’re giving Joost a grant for his campaign."
-   ],
-   "lede": "But if COP is just a CO2fest and a soothing exercise in confirmation bias, expect the CO2-positive confabs to continue.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSWRSV1pnUGxldjhPVWRJMHVBSUphTXVUeHFNbFloQlAxUGYtd0tGLUtJamYxbHRnaWhaVTlzeXEzQzk1VkR6ZTFMVE9sR3NlcF9pbkxuVUlnRDRfT19YOXhTUUtxNmdzaUtHZ0J6ZnVkWnc3aUVvS2Y5TFhEdkFtbThBNlFQX3czWURHUXd0TjVydXIxNmNqeDlLLU9hdw?oc=5",
-   "title": "Warming has gotten so out of hand, nations call for sucking carbon out of air somehow",
-   "source": "Associated Press",
-   "desk": "reporting",
-   "published": "2026-11-20T02:00:00+00:00",
-   "seen": "2026-11-24T15:55:10+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14NGVDVGxITGhiVFBUT0QtNjhJanRZTEpDdDZOUFMtQi0yY1hZZFhKSFZGYzI1bVNsM1RyNE1nTk5GQlRJUDBaVEtwTi13YnVUakVhWnkxdnlPS0k?oc=5",
-   "title": "COP31: More climate money for Africa? Europe says use what's already pledged",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-11-20T00:54:50+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/19112026/bipartisan-permitting-bill-natural-gas-exports/",
-   "title": "How the Bipartisan Permitting Bill Could Drive Up Natural Gas Exports",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-11-20T00:09:32+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "cats": [
-    "Fossil Fuels",
-    "Politics",
-    "Bipartisan American Affordability and Jobs Act",
-    "bipartisanship",
-    "Liquefied Natural Gas",
-    "LNG",
-    "LNG exports",
-    "natural gas"
-   ],
-   "description": "The legislation is expected to accelerate pipeline buildout and lock in future LNG projects, climate advocates warn.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2255969996-1024x682.jpg",
-   "paragraphs": [
-    "U.S. exports of natural gas are surging, and legislation moving through Congress could boost them even higher.",
-    "A bill that would overhaul federal permitting for a range of projects across energy, technology and other sectors is expected to unleash a wave of pipeline construction, experts say. Much of that gas could end up overseas.",
-    "Exports of liquefied natural gas, or LNG, are already the fastest-growing source of demand for U.S. gas production, which hit a record high this summer. By 2040, those exports are expected to roughly double.",
-    "If the Bipartisan American Affordability and Jobs Act becomes law, that projected increase could grow by an additional 8 percent to 15 percent, according to modeling by the Rhodium Group.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "While some of the bill’s proponents say it would help reduce climate pollution by speeding construction of renewable energy and electricity transmission, many environmental groups are warning those gains would be outweighed by accelerating fossil fuel development.",
-    "Ben King, a director with Rhodium’s energy and climate practice, said the biggest winner among fossil fuels would be LNG. The group’s modeling projected a buildout of new gas pipelines, most of which would be oriented to exports, he said."
-   ],
-   "lede": "The legislation is expected to accelerate pipeline buildout and lock in future LNG projects, climate advocates warn."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnMxRXltSkhTN1oyU0VSUGRMXy1Uc0pvTDlkVzdJZ1NadjRWZXVfY1U2VjQtbVhwQnJZQmZqTE5RTlRaSnJLMDBYTEZSLWlLbTV1Q2NyTER4SUdvMVZsRmRJTDJhX0JEN2hOWW9DclBUVHlNMHFKV24yVnVCM1A4R1Ewdm5yTU9Dd2VTVnYwbkhNbmdnb0ZVaENHNXFXOVBEZlJkNml5aTl6NkxEVVhKcXJ0d0VQNWEyS1F1T19R?oc=5",
-   "title": "China’s Already-Weakened Job Market Starts to the Feel Impact of AI",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T00:09:25+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5KQ2pyT2J1cU56SjAzREpzVGU5aHRFSVZVSmdtU1VsQlRFVUlyMkNrTWZPSFhzbXd4b1ZYaWFNUndQYWRabDExS01UWVVzdEdkQU5IZmljSVFJWWFIX1RKb1h0cUR4bGpxR3djd09hUkk2ZWpQWHlwSkEyRWYxRVh4QVY1Z2VwUkpRYVdJT0V3ZzhtWWxr?oc=5",
-   "title": "Can Japan declare victory over deflation?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-20T00:00:00+00:00",
-   "seen": "2026-11-21T00:49:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/19112026/alabama-chemical-fire-resident-health/",
-   "title": "Public Officials in Alabama Say a Huge, Chemically-Fueled Blaze Won’t Harm Residents. CDC and EPA Advise Otherwise.",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-11-20T00:00:00+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "cats": [
-    "Justice & Health",
-    "air pollution",
-    "Alabama",
-    "Alabama Department of Environmental Management",
-    "cdc",
-    "Centers for Disease Control and Prevention",
-    "Environmental Protection Agency",
-    "fire"
-   ],
-   "description": "A massive fire of creosote-treated railroad ties broke out Thursday 60 miles northeast of Birmingham. Those living nearby are scared and want answers.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/DJI_20261119101831_0045_D-1024x683.jpg",
-   "paragraphs": [
-    "The 46-year-old has cerebral palsy and epilepsy and sometimes suffers from difficulty breathing. So when her two-year-old grandson’s preschool messaged to tell her the facility was closing due to smoke from a nearby fire, she fretted not only about the child, but also her brother.",
-    "The blaze, she would soon find out, was less than a mile from her home, at a wood processing facility owned by a company called Omaha Track. Just outside, thick, dark smoke rose above the towering pines of Attalla, a town of less than 6,000 people.",
-    "Phillips’ worry kicked into overdrive. No public officials had directly informed her family about the plume of smoke billowing through her community. She checked social media. Local officials were saying that an evacuation of residents within a mile had been ordered. Phillips was confused.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "“They ain’t told none of us nothing,” Phillips said. “And here we are sitting here and breathing it.”",
-    "Jim Slick, director of the Etowah County Emergency Management Agency, said the fire started in a yard where used railroad ties were being stored before being ground into chips of biomass.",
-    "Omaha Track and similar companies take wood products, often treated with chemicals, and process and sell them to be burned as industrial fuel. While the industry has billed its products as a renewable energy source because trees and other organic matter can be regrown, environmentalists have critiqued the carbon-intensive practice as “burning trees to save the planet.”"
-   ],
-   "lede": "A massive fire of creosote-treated railroad ties broke out Thursday 60 miles northeast of Birmingham. Those living nearby are scared and want answers."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQelFMaGhmeFU5ZnlHRzFSNUNObFR2UXhsaEhLWXctZlhnRUcxc3FTczJkVnVya0tkcmx1a1MyMTlhalcwTTNPY01TdTdOTmJXejJ0VXJlbGZMTWZIMXdSbXRLcTJlakxJVXhhYUo0ZTFyRjlfUG1TRl9kbnRISHE2UmdwZk5jM2hrUEc2UGV6MjlzaW5aanJBSFFsNVpxQQ?oc=5",
-   "title": "Anthropic soars, but it may soon be back, cap in hand",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T23:15:40+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUWFySU8yNUpPamJ1X2hHcEJJSk4zanRsYlEtT3VWYWN1c1lUaG1MNkZVMzVSa21ZbGZrM2xHVlI0akN4VFBmTDdLZnJJazdJaDl2SVpFVEJmNC15RFkyM0RHekZXYk1qLWppcU1kWkwyTzFPc0V1OXJjS0VJY2F2ampMTHFFWnlaWHU2RXE1dzZxbU05aHhJSUJEWEx0VFZEdzV1cElmWW9XcjI2Uk5UMXg2STRDYTVPdXh0bjRVUUFkcmVDQjZ5RjNDOWZrN0NtUi1wWHNjMldKVnVNLWc?oc=5",
-   "title": "Activist investor Parvus calls for Accor CEO Bazin to step down, FT reports",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-19T22:53:30+00:00",
-   "seen": "2026-11-21T00:49:24+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nSXBEQktxblFwbW9RZ3ZpWjgyTlcwRncyakFlM3o3b0F5TmloTko1T1BNQ0d4cGl0RmFPNi1ycjlSdFgtbTFLdkp6TGQ3SXJ0Q3J5U2FWUG5OZw?oc=5",
-   "title": "Newshour",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-11-19T22:50:19+00:00",
-   "seen": "2026-11-21T16:49:04+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd3k2NDVYclBNRERCTnNIaktpQmJWZXRtN1gzV0N1cnc4Vy04MzI0eGZVRGlBck1XQWFCcXFqRHY3SjcxY0trVmdUSjVkMXU3c2dxaF9hem14d3dCdFN6Qk9mMVpsTFhab2tMdGdyWV9DeS02eDBvdGVFeXBpWTRpbTZha3NGTVdQdXc?oc=5",
-   "title": "Watch Anthropic Shares Jump 17% After $107.3 Billion IPO Breaks Record",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T22:47:31+00:00",
-   "seen": "2026-11-26T02:52:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWm9DNVQ0d1BKS3RER2hpeGhpYmtwMDM5M19EQ0VxZ0VBMWJFSTMwOFlQN0VzMm9mV2pzOUU3MGNlS25PeEkxbDlxZHd2QVRfVVBlTkYycTNsMEtsQWdZcktpZkoyTDdyT0tyYXZvVjRZd3JORXM2WHcya3ZOVTN4YUI0Zm5KLXY0azdObThTWUJnRWFGMDJOQXFZM0hHZzgzbTFfWUdFTmc0SGVNeFhv?oc=5",
-   "title": "Republican Lawmakers Urge EPA to Reinstate Solar for All Program",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T22:25:20+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/19/the-rise-of-the-mighty-el-chalado/",
-   "title": "The rise of the mighty El Chalado",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-19T22:08:00+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "cats": [
-    "Bad science journalism",
-    "ENSO",
-    "Weather",
-    "El Niño",
-    "Joe Bastardi",
-    "Super El Nino"
-   ],
-   "note": "Skeptic blog",
-   "description": "The El Niño hype has gotten out of control. The latest media talking point is to call it a “Super Niño,” but no such category exists.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://wattsupwiththat.com/wp-content/uploads/2026/11/global-sst-anomaly-el-nino-nov-2026-1024x512-1.webp",
-   "paragraphs": [
-    "The El Niño hype has gotten out of control. The latest media talking point is to call it a “Super Niño,” but no such category exists. These events are simply classified as strong or very strong.",
-    "It’s the same pattern you see with political parties: Someone invents a talking point to get attention, and then every person who appears on air from that side repeats it. What I don’t understand is why so many people covering an event like this accept the framing they’re given, avoid the harder questions, and then compete to say the same thing more emphatically than the next person. If everyone is jumping on the identical bandwagon, what value does any individual reporter actually add? Why are they needed at all? A single message handed down from above would accomplish the same thing. Repeating the same line until it becomes the only acceptable take is what makes them interchangeable — and that is the essence of a state-controlled system.",
-    "It’s the same dynamic that appears in a Marxist takeover: The promise that participation will bring power over others only ever applies to a small number of people. I’m struck by how little attention is being paid to the obvious additional factors that will actually shape what this event does. The coverage treats the so-called Super Niño like an idol that must be hyped and praised, a giant shiny object that blinds people to the more extreme influences that are likely to make the winter impact across the U.S. very different from the simple narrative being pushed.",
-    "I have decided to outdo them in their hype. I have labeled this pattern, the El Chalado (The Freak), because there are other things going on that are event more unusual.",
-    "First of all, is this even the strongest on record? There are several different measures of El Niño, and all of them should be taken into account. With the help of AI and its objective approach to weighting those different measures, I put together a formula. Since my name is Bastardi, I’ve labeled it the “Bastardized El Niño” in an effort to gauge its actual legitimacy. Its my name and I’ll call what I want to, haha",
-    "The Multivariate ENSO Index (MEI) is a climate index that measures the intensity of El Niño–Southern Oscillation (ENSO) events by combining multiple oceanic and atmospheric variables.",
-    "It is computed separately for 12 overlapping bi-monthly “seasons” (December–January, January–February, …, November–December). This accounts for ENSO’s seasonal cycle and reduces the influence of higher-frequency weather noise.",
-    "So, it’s really trying to look at everything, not just a single sea surface temperature, which is what the Relative Oceanic Nino Index is doing.",
-    "The Relative Oceanic Niño Index (RONI) is a refined version of the traditional Oceanic Niño Index (ONI). It measures sea-surface temperature anomalies in the Niño 3.4 region relative to the rest of the tropical oceans, rather than just relative to a historical average.",
-    "As the tropical oceans have warmed overall, a fixed historical baseline can make recent Niño 3.4 anomalies look stronger (for El Niño) or weaker (for La Niña) than the actual contrast that drives atmospheric responses and teleconnections. RONI removes that shared tropical warming signal, making the index more stable, less sensitive to the choice of baseline period, and better aligned with the physical drivers of ENSO impacts."
-   ],
-   "lede": "The El Niño hype has gotten out of control. The latest media talking point is to call it a “Super Niño,” but no such category exists."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNanJDbHlDT3NIRDVuaWd1RmJHdUQwYzQzUkJ1OWNSOUFXdW54aWQwbkoyVlM1WkVSbWZSZ002clhjbDg5SGV0Y2otVUpxNXZYLXFnMnVyX3NNc1E2UlI0OG9SNXdlTEtJaDdONmVzZ0hUWXJ6MkloeVo3RVVqTFRmdw?oc=5",
-   "title": "Anthropic goes to Wall Street",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T22:04:38+00:00",
-   "seen": "2026-11-22T09:55:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZDFMT3hRVkJ4MHNJYUJrV1NtZzVVWWR0RWs0ZnlRLUtDLU1tbFBwT0RWTVpobjRCR29nb195TzVuNXRwc0NoTHNNaURQYnhvUlI5VFMxcDNnX1ROaXQ4S25qNHRtXzdSaV8tYVo1MGUyYWotU25scWJ0SjNoT3pKQmFFRXd5QzhGTXdCSi1wbHQ3VFJnQUNBb2Y0RjVLbDNfWW5NZ1VDR3RCSlA0M2hWWTlwWDljMlU5SHc0T1Foa3c?oc=5",
-   "title": "EU countries, lawmakers strike deal to revamp sustainable finance rules",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-19T21:58:53+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/19112026/bipartisan-permitting-bill-data-center-impact/",
-   "title": "Data Center Impact Hotly Contested in Federal Permitting Fight",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-11-19T21:43:19+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "cats": [
-    "Clean Energy",
-    "Fossil Fuels",
-    "Politics",
-    "ai",
-    "Artificial Intelligence",
-    "Bipartisan American Affordability and Jobs Act",
-    "bipartisanship",
-    "Data Centers"
-   ],
-   "description": "The bipartisan bill would force AI companies to pay their electric grid costs, but foes fear the measure will accelerate the boom and lock in Trump administration decisions on federal land.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2287764840-1024x682.jpg",
-   "paragraphs": [
-    "Data centers have become a key focus of the acrimonious debate over the bill Senate leaders hope to pass this week to overhaul the federal permitting process.",
-    "Progress on the measure ground to a halt Thursday in part over a fight to add a provision that would ban data centers on federal lands. President Donald Trump’s administration has expressed interest in using public lands for that purpose.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "But opponents of the sprawling 495-page legislation argue that its overall effect would be to speed data center development, even though few data centers require federal permits. That’s because all data centers need copious amounts of energy, and the bill would make it easier to build pipelines, mines, transmission lines and power plants. The largest driver of demand for this new energy infrastructure in the United States is the artificial intelligence build-out, and public anger over data centers helped propel Democrats to victory in the midterm elections.",
-    "“This bill doesn’t just roll out the red carpet for data center developers, it puts them on a greased-up slide into towns across America,” said Sen. Edward Markey (D-Mass.) on the Senate floor.",
-    "With new research out this week showing that U.S. data centers are churning out greenhouse gas emissions far beyond previous estimates, Markey and other BAAJA foes warn that the legislation would accelerate climate pollution, spur a surge in natural gas prices that could erase any electricity cost savings and lock in decisions the Trump administration is eager to make to site data centers on Western public lands.",
-    "Trump and Republicans solidly support BAAJA, with Sen. Alan Armstrong (R-Okla.), former chief executive of the gas pipeline giant Williams Cos., even citing its potential to spur data center development as a selling point."
-   ],
-   "lede": "The bipartisan bill would force AI companies to pay their electric grid costs, but foes fear the measure will accelerate the boom and lock in Trump administration decisions on federal land."
-  },
-  {
-   "url": "https://insideclimatenews.org/news/19112026/panama-cop31-fossil-fuel-negotiations/",
-   "title": "Tensions Flare Over Fossil Fuels at UN Climate Talks",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-11-19T21:26:32+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "cats": [
-    "Fossil Fuels",
-    "Justice & Health",
-    "Central America",
-    "COP",
-    "COP31",
-    "fossil fuel phaseout",
-    "Latin America",
-    "panama"
-   ],
-   "description": "As COP31 negotiations enter the final stretch, Panama says it would rather leave without an agreement than accept a bad deal.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2305193518.jpg",
-   "paragraphs": [
-    "ANTALYA, Turkey—The final days of the United Nations COP31 climate talks are shaping up as a test of whether countries can move beyond incremental progress toward the goal of curbing global warming.",
-    "Panama, which negotiates as a member of a Latin American coalition of developing countries, is threatening to block the adoption of any final agreement that does not establish a clear path to transition away from fossil fuels. The path, Panama argues, should include a cap on oil production as “a first verifiable step in the transition away from fossil fuels.”",
-    "In a letter to Simon Stiell, the executive secretary of the United Nations Framework Convention on Climate Change, Juan Carlos Navarro, Panama’s minister of the environment, wrote Thursday that the country will not join any consensus “that does not lead to an outcome satisfactory to our principles and values.”",
-    "Panama’s stance muddies the outlook for a final agreement. If a significant number of countries object to the text, the conference could end without a decision document, which would leave other important elements like electrification goals in limbo. It’s not clear if the entire Latin American coalition is unified on this point.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "And consensus is not the same as unanimity. At the Dubai conference in 2023, the presidency approved the final document over the objection of some countries, while others were not in the room during the final moments.",
-    "Panama’s letter came as the Conference of the Parties co-presidency released a new draft of the cover decision which did not mention fossil fuels. The letter lists eight elements the decision document needs to consider before Panama agrees to sign on, starting with science as a foundation."
-   ],
-   "lede": "As COP31 negotiations enter the final stretch, Panama says it would rather leave without an agreement than accept a bad deal.",
-   "cop": true
-  },
-  {
-   "url": "https://science.nasa.gov/blogs/planetary-expeditions/2026/11/19/nasa-arizona-field-investigations-advance-planetary-science/",
-   "title": "NASA Arizona Field Investigations Advance Planetary Science",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-11-19T21:18:36+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "cats": [
-    "Analog Field Testing",
-    "Earth's Moon",
-    "Mars",
-    "Planetary Analogs",
-    "Planetary Science",
-    "Planetary Science Division",
-    "Science Mission Directorate",
-    "The Solar System"
-   ],
-   "description": "To better understand processes shaping Earth, the Moon, Mars, and worlds beyond, NASA's Goddard Instrument Field Team headed to Flagstaff, Arizona.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://assets.science.nasa.gov/content/dam/science/psd/solar-system/planetary-expeditions/2026-09-gift-flagstaff/GIFT-flagstaff-2026-illumination-cinder-lake.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-   "paragraphs": [
-    "To better understand processes shaping Earth, the Moon, Mars, and worlds beyond, NASA scientists conducted several interlocking field investigations near Flagstaff, Arizona this September. The team gathered data and tested field techniques at worksites including a lava tunnel, an impact crater, fields of volcanic debris, and a simulated lunar landscape.",
-    "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video",
-    "Standing at the edge of Meteor Crater is as close as most visitors will get to peering into an impact crater on the Moon. It is one of the only spots on Earth where the site of a huge impact is well-preserved, not erased by rain, wind, volcanism, and plate tectonics. For the same reason, this 4,000-foot-wide crater has drawn the attention of scientists and astronaut trainers for generations. NASA’s Goddard Instrument Field Team, based at the agency’s Goddard Space Flight Center in Greenbelt, Maryland, is working to add a new chapter to the region’s science story.",
-    "Goddard Instrument Field Team researchers Cole Nypaver, Zach Morse, Naoma McCall, and Emileigh Shoemaker Thackston operate a ground-penetrating radar system near the edge of Meteor Crater, Arizona in September 2026. NASA/Caela Barry",
-    "This field campaign saw a small cluster of scientists laboriously moving ground-penetrating radar antennas, meter by meter, along a line extending from the crater’s edge far out across the debris field blasted up by the explosion 50,000 years ago. Another crew followed in their footsteps with a long chain of seismic detectors, slamming the ground with a sledgehammer at each point along the line and measuring the vibrations of the strikes.",
-    "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video",
-    "Each of these kinds of data fills in part of the picture of what’s hidden underground. And in this landscape, what’s underground was once on top! The violent impact that created this crater excavated material from deep beneath the surface, shot it into the air, and deposited it in a blanket extending outward from the crater rim. How far the blanket goes, and how the layers within it are arranged, are questions the team is working to answer. What they learn will influence how lunar scientists think about similar investigations on the Moon’s surface.",
-    "A short way along the crater rim, a third group revealed clues about rock composition, also with the help of specialized field instruments. Their fieldwork focused on how the immense forces of impact have changed the geochemistry of this landscape. By practicing at field sites like this one, they also aim to find out how we can detect samples of high scientific interest for future exploration of impact sites beyond Earth.",
-    "Goddard Instrument Field Team researchers Leyton McKinney (left) and Bethany Theiling (right) work with hyperspectral imagers as Brett McKinney (center left) uses a hand-held spectrometer and Connor Firth (center right) takes notes near the edge of Meteor Crater, Arizona in September 2026. NASA/Caela Barry"
-   ],
-   "lede": "To better understand processes shaping Earth, the Moon, Mars, and worlds beyond, NASA's Goddard Instrument Field Team headed to Flagstaff, Arizona."
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/11/kyle-could-form-off-florida-as-extensive-prolonged-coastal-flood-threat-grows/",
-   "title": "Kyle could form off Florida as extensive, prolonged coastal flood threat grows",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-11-19T21:09:34+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "cats": [
-    "Eye on the Storm",
-    "Feature Article",
-    "Weather Extremes",
-    "Florida",
-    "hurricane",
-    "Irene Sans",
-    "Jeff Masters",
-    "North Carolina"
-   ],
-   "description": "A developing storm could bring heavy rain, strong winds, and dangerous surf along the East Coast this weekend, with North Carolina’s vulnerable Outer Banks facing renewed flooding and erosion risks.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/11/20261119_parking-lot-or-lake.jpg",
-   "paragraphs": [
-    "If you thought the tropical season had wrapped up, don’t bet on it just yet! Hurricane season is still on, and a tropical or subtropical storm could develop as soon as Friday, November 20, just east of Florida. Hurricane hunter flights have been scheduled to investigate this system beginning at midday Friday. The next name on the Atlantic list is Kyle.",
-    "Torrential rainfall this week in Southeast Florida has already caused numerous headaches, school closures, changes to work schedules, and endless road detours. Many neighborhoods, including Plantation, a Broward County suburb, have received more than 16 inches of rain, with over a foot falling between Tuesday and early Wednesday. Rain continued across parts of the area Thursday morning. These heavy rains were tied to a frontal system that will remain across the Florida Peninsula as mid-level energy slowly moves north along it, bringing torrential rainfall along the Space Coast and the I-95 corridor into Southeast Georgia.",
-    "One major uncertainty is whether this system will intensify far enough offshore to organize into Tropical or Subtropical Storm Kyle.",
-    "Record-to-near-record warm ocean temperatures off Florida’s east coast have boosted extreme rains. Strong easterly surface winds have pushed very moist air from the Atlantic toward Florida’s east coast. According to Climate Central’s Ocean Shift Index, human-caused climate change made near-record warmth in waters within about 200 miles of Florida’s east coast two to seven times more likely.",
-    "As mid-level energy continues pushing north across the stalled front, a low-pressure system may develop near the surface over the unusually warm November waters just east of Florida. Assuming the system strengthens, it could become a subtropical or tropical storm while moving north-northeast, potentially hugging the Southeast U.S. coastline throughout the weekend.",
-    "One factor supporting potential development this weekend is the warm Gulf Stream. This powerful ocean current transports warm tropical water northward along the western Atlantic from near the Bahamas. Sea surface temperatures just east of Florida remain in the low 80s, while offshore waters along the southeastern United States range from the upper 70s to the low 80s. These temperatures are more than adequate to support tropical or subtropical development. Other environmental conditions may also become favorable for development as early as Friday, including relatively low wind shear.",
-    "Whether this system receives an official name, it is likely to produce strong easterly winds, periods of heavy rainfall, rough surf, and potentially dangerous coastal conditions over an extensive area of the Eastern Seaboard. The greatest impacts could initially be felt along the I-95 corridor from Northeast Florida through Georgia and the Carolinas. The NOAA/NWS Weather Prediction Center has placed east-central Florida in and around the Space Coast in a high-risk area for Friday and Friday night (level 4 of 4) for potentially excessive rain leading to flooding."
-   ],
-   "lede": "A developing storm could bring heavy rain, strong winds, and dangerous surf along the East Coast this weekend, with North Carolina’s vulnerable Outer Banks facing renewed flooding and erosion risks."
   }
  ],
  "dropped": [

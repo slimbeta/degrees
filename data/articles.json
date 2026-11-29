@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T03:45:26+00:00",
+ "updated": "2026-11-29T13:26:07+00:00",
  "briefing": {
   "headline": "COP31, fossil fuels and flooding",
-  "period": "Nov 22–28",
-  "made": "2026-11-28T16:54:38+00:00",
+  "period": "Nov 23–29",
+  "made": "2026-11-29T13:26:07+00:00",
   "bullets": [
    {
     "text": "Going into COP31, co-president Australia had talked up its plan to use the summit as an opportunity to make it easier for vulnerable countries to access climate finance.",
@@ -44,6 +44,71 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://insideclimatenews.org/news/29112026/olive-ridley-sea-turtles-nesting-north/",
+   "title": "What’s Bringing Tropical Sea Turtle Nests North?",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-11-29T10:00:00+00:00",
+   "seen": "2026-11-29T13:26:07+00:00",
+   "cats": [
+    "Science",
+    "California",
+    "Climate Change",
+    "Florida",
+    "global warming",
+    "marine life",
+    "Nature",
+    "Sea Turtles"
+   ],
+   "description": "This year, olive ridley sea turtles laid eggs on both U.S. coasts for the first time on record. The obvious explanation is a warming ocean, but the scientists who study them aren’t so sure.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2296083006-1024x683.jpg",
+   "paragraphs": [
+    "In May, on a dark stretch of beach on the Atlantic coast of Florida, Bo Huff came upon a sea turtle doing something seemingly normal. A moment later, he realized it was actually one of the odder things to happen on this shoreline in years.",
+    "Huff, a nighttime research technician with the Loggerhead Marinelife Center, had spent many nights walking this part of Jupiter Beach, one of the densest sea turtle nesting beaches in the world. He had been recording the nests of loggerhead sea turtles, the big, blunt-skulled turtles that haul themselves ashore in Florida by the tens of thousands to nest. The animal in front of him was doing exactly that. He took her, at first, for another loggerhead. Then he looked closer. Her shell was too round, her head too small, the whole proportion of her was just slightly off.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "He was right. She was an olive ridley, one of the smallest and most numerous of the world’s sea turtles. Its Atlantic populations usually nest thousands of miles to the south on the beaches of Brazil, Suriname and Gabon. At the time, no olive ridley had ever been documented nesting anywhere in Florida, much less the continental United States. Huff and his research advisor, Justin Perrault, named her Martini—Tini for short, fitting for an olive—and watched her bury a clutch of eggs where none of her kind had been observed doing so before.",
+    "There is a kind of disorientation in finding a creature so far from where it’s expected. It almost insists upon an explanation, one that in this case seems to narrate itself. The ocean is warming, and animals are migrating. A tropical turtle turns up on a temperate beach because the sea, year by year, is becoming a more tropical place. It is a tidy story, and a frightening one, and it has a great advantage of being, in its broad strokes, true.",
+    "On the morning of Sept. 16, lifeguards in Orange County, California, walked up to what they took for an injured animal thrashing in the sand and found, instead, an olive ridley digging a nest. It was the first sea turtle nest ever documented on the United States’ West Coast, of any species. Three days later, a second olive ridley was found nesting eight miles down the coast, near the Huntington Beach Pier. (Cali Turner Tomaszewicz, a NOAA biologist, later confirmed that, based on analyzing the barnacles on their shells and the shape of their bodies, they were in fact two different turtles.) And then, on the first of November, a third nest appeared, farther north still, on a state beach in Ventura—the northernmost sea turtle nest ever recorded in the country."
+   ],
+   "lede": "This year, olive ridley sea turtles laid eggs on both U.S. coasts for the first time on record. The obvious explanation is a warming ocean, but the scientists who study them aren’t so sure."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/11/28/farmers-in-upper-midwest-great-plains-battle-feds-over-prairie-potholes/",
+   "title": "Farmers in upper Midwest, Great Plains battle Feds over prairie potholes",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-11-29T06:06:00+00:00",
+   "seen": "2026-11-29T13:26:07+00:00",
+   "cats": [
+    "Agriculture",
+    "Regulation",
+    "Doug Burgum",
+    "North Dakota",
+    "United States Fish and Wildlife Service",
+    "wetlands"
+   ],
+   "note": "Skeptic blog",
+   "description": "It is a land grab in which farmers are being denied the economic use of their property by the same federal government to which they pay their federal taxes.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/prairie-pothole-landscape-south-dakota-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "As American households continue to struggle with high food prices. Millions of acres of farmland in the upper Midwest and Great Plains could be permanently taken out of production if a Biden-era policy revising decades-old conservation easements covering one of the region’s unique topographical features is allowed to stand.",
+    "In 2024, the Interior Department’s U.S. Fish and Wildlife Service (FWS) “reinterpreted” 60-year-old conservation easements it had entered into with thousands of farmers in the region to protect prairie potholes (shallow freshwater depressions in the land formed by ancient glaciers). Water collects in prairie potholes, either from rainfall or melting snow; some are wet only intermittently, while others are wet year-round. The FWS sees prairie potholes as wetlands, hence its interest in regulating them.",
+    "The easements from the 1960s, written by federal bureaucrats with little knowledge of the region’s traditional agricultural practices, were often subject to various interpretations. For example, it wasn’t always clear what land the federal government had easements on. Nevertheless, on balance, the arrangements held up reasonably well over the decades.",
+    "That all changed in 2024, when the Biden FWS rewrote the terms of the easements. “This rule treats any drainage of land covered by an easement as a crime, regardless of how little the potholes are affected by it,” the Pacific Legal Foundation (PLF) points out. One of the farmers caught up in the rule is PLF client Cody Peterson, a third-generation farmer in North Dakota’s LaMoure County who is suing the FWS in federal court.",
+    "“When parties enter into a legal agreement, they must honor its terms unless they mutually agree to change them,” said Jeff McCoy, an attorney with PLF, which is representing Peterson pro bono. “The Fish and Wildlife Service vastly expanded its control over our client’s private land, impeding his ability to make a living and violating the terms of their agreement. The agency must keep its word and honor its original agreement.”",
+    "The centerpiece of the FWS’s “reinterpretation” of its easements is the establishment of setback zones around the tens of thousands of prairie potholes that dot the region’s farmland. Under the rule, the agency claims the authority to regulate potholes as small as one-tenth of an acre, with setback zones preventing farming within a quarter mile of the potholes. As a result, farmers are effectively barred from growing crops on broad swaths of their own property. PLF client Cody Peterson, for example, stands to lose 40% of his usable land.",
+    "North Dakota alone has 1.5 million acres under FWS conservation easements. If other farms with federal easements in the state are affected as much as Peterson’s, that would mean the loss of 600,000 acres of productive farmland. And while the original easements explicitly allowed “normal farming practices,” such practices now are just as explicitly prohibited. For nearly 200 years, farmers have installed subsurface drainage tiles to remove excess water from the soil, allowing for higher crop yields by reducing salinity. Under the FWS’s new rule, utilization of drainage tiles within 190 feet of a pothole is banned."
+   ],
+   "lede": "It is a land grab in which farmers are being denied the economic use of their property by the same federal government to which they pay their federal taxes."
+  },
   {
    "url": "https://wattsupwiththat.com/2026/11/28/energy-reality-with-a-blue-hill-and-a-red-white-house/",
    "title": "Energy reality with a blue Hill and a red White House",
@@ -343,6 +408,40 @@
    "desk": "opinion",
    "published": "2026-11-28T13:02:01+00:00",
    "seen": "2026-11-29T03:45:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUzFxd3lZX1dWR2lXV29qS0VQbnpQWVJRaGFwdVJxa0FQaHpLbFpPU28yYjNyQURqN3o0TVcxS2E4eXpFZVMtQkpRTVdudFhxb2kxcDJnRzhlaGxIV0ZVSzhfUWZlZDk0cG1RcHM0blJNTW50RGRpTGd3akhDeGJ6ZHY1X1VhcFBfOGZtbmd2ZktqQ0wzTnlwcVhkTlRqTmRDWndablJKN3lmc2wzWkVxSTR1LTJadw?oc=5",
+   "title": "Plot Twist newsletter: What the year’s best books (and bestsellers) reveal",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-28T11:54:49+00:00",
+   "seen": "2026-11-29T13:26:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51UHNYbnNrbHl6UW9weHMzR1A3ZUZRVU8xNjRGa2pQc2VrNDhvOFVtdVdhUFZIU0JTZFRnMVV4OTl1eHZtYWJMRHA4YlpZeUVWV1JmZWM3aEFlcHhydVHSAWNBVV95cUxNRURqTWpXQ3ZrakVkN2NDSnFVb1Znb011Rlc4YzNlTGR6X2V3NGVxYkFabFd2bVBmci1qYlMzUk9rVzd6Qkw2OFk1OFZqanA5RW1Zc3NLV2ZmbTQybU9mWDRudlE?oc=5",
+   "title": "African sinking cities: Lagos and Alexandria dey sink faster than expected, study find",
+   "source": "BBC",
+   "desk": "reporting",
+   "published": "2026-11-28T11:54:04+00:00",
+   "seen": "2026-11-29T13:26:07+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbzVVcDREMXktRGJVcy1FQ1R3VVRxSVFZX2g5SkdrS0lYNjVRM2FQYmlFbm81c0FMXzRIMEtSNFZzcVRZZHlvT3hBcHBjQ21CM1hYUmJoeGVtYVZ4eFNJSW4temNsdUpzb3k0Q2VPYTdHV2NKZjF1RFV0SnMwNlgydlJrNC1KQndVRFFCN1BTaVI5LUN4RUhMZTZyd0R6a1pHQjBSS3FvTE9SVzJZSXpxa18wTWNNQQ?oc=5",
+   "title": "The West Faces an Impossible Choice With China’s Cheap Exports",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-28T11:45:01+00:00",
+   "seen": "2026-11-29T13:26:07+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1590,6 +1689,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSVZTcWRkVy1NeGpZMVpCUHdseUhBZXNENEladVVlcHhRV0F2cVhzR3FvTzVPc0d5MzJvZVh1M09UZk0zRm5WRFREejFibEN6M1Mwb2Y1WTFEQzA5MFh3al9zM2U0RnJDdHkwMjg4ZjdlbFZMVFJjb2p2Nk9jcjQzb0dpRDA5ZzJnVU0za0tLX2wxbTktR3c?oc=5",
+   "title": "The strange satisfaction of eating on a plane",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-26T13:45:02+00:00",
+   "seen": "2026-11-29T13:26:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSm9KQ0JTZUZ3V2hXdmFjMEg1YlljRTVHZmFHZW1TbmtTUklfQktiU1gySFFRdHo1N0hRandwNllyaHMtcW1nbThZanluODl4TV9saVlRcVdwVVlvYW1mSnc5TjVrc1p6NDNySXZPcW0zaUdORXdsajJUVVc1UFpIaHg4QW9GcmlNZk9zQzFnbUxDN2JnTWc?oc=5",
    "title": "China releases the first-ever AI-generated movie",
    "source": "The Economist",
@@ -1759,6 +1869,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXVGRjE5dERHSklyWnlwcGlXQzhHMHp4aUFrWlE2UFE2OTBrczh1WlE4b1pzRUdjVngyeTZEc3FYVXV3eVBsSF9VRW8yVG5rNm9QZlN6Zk44ZTFTMU1mV3hLaTR5WGszcGM4Q0YteTdWNWhuLTJSM1FSYUI2YVdlZGlJVmpJOWV3YVRteTZuZHhJUGZT?oc=5",
+   "title": "Robots will have a staggering economic impact",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-26T10:49:33+00:00",
+   "seen": "2026-11-29T13:26:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/11/26/ccc-campaign-for-heat-pumps-evs/",
    "title": "CCC Campaign for Heat Pumps & EVs",
    "source": "Watts Up With That",
@@ -1832,6 +1953,18 @@
    "desk": "reporting",
    "published": "2026-11-26T08:22:17+00:00",
    "seen": "2026-11-26T22:22:51+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MWnQ0ZWZEZkpTU09aQl9neWREQkFPTXhsVFJVRnM0MkVsTl80S05UWWNFQ042YTg3a1BkTTgxbjFQTks3M1NnX3B6U1VHeFBPQmFYNXlpUkxkWUk?oc=5",
+   "title": "Muhoozi Kainerugaba: Ugandan president's son angers DR Congo with social media posts",
+   "source": "BBC",
+   "desk": "reporting",
+   "published": "2026-11-26T07:24:39+00:00",
+   "seen": "2026-11-29T13:26:07+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3537,6 +3670,18 @@
    "cop": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNzYyN2hwN3ZwaksyaEJhZlczZ1BIYjNrcGZfM3M2aE1uaGk4SzhyQW5yTDIzMnNxVml3M0dJYWVERWFCTElrWmxqbktSTTN3VlU5a1F2OEhZZFBpZmphYWhRenZtaFRfX3AzQzBOZmF2VnRDYmRFR25TWlNRWWx4Y2l2cnFOWFo0Zmc2MDRWNWg1bTR4YjRwZmdTczBpUUt6NV90WXpCRmJZYmd3SkNNMHFxYm0?oc=5",
+   "title": "Dispute over bird nests threatens to derail centrist peace talks in EU Parliament",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-24T16:15:00+00:00",
+   "seen": "2026-11-29T13:26:07+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MVm5wWEQ5RThXZTlaMVp6dWE0eWIzZjBzUmFSY2tNZ1Bsa2tzbFo5aE5RcHhjMHZfOXJ2NmU3X0RoTm44TGs1dmNaMVNseVNwMFJqVG92SFlCS0RIV05xd243U0tjTGxTYlY0LUdwbXg1aUlrOFVJZ1BTRQ?oc=5",
    "title": "COP must change after Antalya failure, UK climate chief warns",
    "source": "POLITICO.eu",
@@ -3821,6 +3966,17 @@
    "published": "2026-11-24T11:03:00+00:00",
    "seen": "2026-11-24T15:55:10+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM085MXlaaEt0Mko3ak9UVmREdTNnRFlnSEJlajFPWmpWS0xfWGdhYzZPUzBrZFFCTW94Q1UtNzlCemFvNDdHXzg0eElTejhMaFVGV1QxbExMWkVPV09qem80ZHFxR2dCMl8xNE1pYmtvN1htUDRtVmluT0ExSTR0RVUwRm5iWmM0bDJuVW9QMnhENDQxb05RMURObkd1N0FZaVM5SkJxRERuNkZubGplTlJaSHhNZw?oc=5",
+   "title": "Jensen Huang’s Return Shows Big Tech Is Too Big to Govern Now",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-24T10:59:08+00:00",
+   "seen": "2026-11-29T13:26:07+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -4411,6 +4567,18 @@
     "The NEON mission is a collaboration between NASA and NOAA. The mission is led by NOAA, which provides funding, technical requirements, and postlaunch operations. NASA will manage the development of the NEON satellites and launch them for NOAA. NASA and NOAA will work with commercial partners to design and build the NEON spacecraft and instruments."
    ],
    "lede": "NASA, on behalf of the National Oceanic and Atmospheric Administration (NOAA), has awarded a contract to Northrop Grumman Systems Corporation for the Sounder for Microwave-Based Applications (SMBA) instruments on NOAA’s…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdkttMGd4TXNLeVFKRlZJbExWZmRNSTduWGpiUUF1MVY2Qno1QmFLUXhKek54Z2xlcU1ZWnVvcHhLcGthd3dzRDFjcS1pMFBBWUpPVFhxT0FKSl9qc2dDanpfM21qZkNNYjRZa19rdXlnU2NDUUJYM0d1YXpFQklRalcwbDlWODRCLXZjdXhRaHJOaC1wQ202Q1VmemtoZ0JQQ1lVQ0RB?oc=5",
+   "title": "Finland summons Russian ambassador over suspected helicopter incursion",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-23T21:02:00+00:00",
+   "seen": "2026-11-29T13:26:07+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://insideclimatenews.org/news/23112026/iowa-army-lead-explosives-detonation/",
@@ -5021,6 +5189,17 @@
    ],
    "lede": "The failure at Cop31 to reach a keystone agreement has exposed the need to reform how the UN’s climate summits make decisions, say international climate diplomacy experts and scientists.",
    "cop": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObWtLUG9GTEdmR1hsWDJwMHk4WFVvR0RNM2YxWFV2b1pEMFJSNU9yZ05od0hpaTVpczM0STRBLUQtS1NteHQzNVRJS2xPcHJjZURtTF9sSGhzSU5jRm1lTk9kcEIwTDNael9UOW5YUkdYaE1kM01GbVBMUzFWREdkSU00LXota3dCSDNfUHJqN0lyV21OSWw5WTgxNVc5VnFMVHVvUjROY2xoRERzTnBF?oc=5",
+   "title": "Democrats Set to Wield Major Power Across States in 2027",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-23T12:05:56+00:00",
+   "seen": "2026-11-29T13:26:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://yaleclimateconnections.org/2026/11/pasos-para-comunicarse-con-la-comunidad-sorda-de-puerto-rico/",
@@ -8836,182 +9015,6 @@
     "Whether this system receives an official name, it is likely to produce strong easterly winds, periods of heavy rainfall, rough surf, and potentially dangerous coastal conditions over an extensive area of the Eastern Seaboard. The greatest impacts could initially be felt along the I-95 corridor from Northeast Florida through Georgia and the Carolinas. The NOAA/NWS Weather Prediction Center has placed east-central Florida in and around the Space Coast in a high-risk area for Friday and Friday night (level 4 of 4) for potentially excessive rain leading to flooding."
    ],
    "lede": "A developing storm could bring heavy rain, strong winds, and dangerous surf along the East Coast this weekend, with North Carolina’s vulnerable Outer Banks facing renewed flooding and erosion risks."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMGpudV9YSEhCSmRDMENwQUU4OXlEUEtPd0RlcEFLR2xPZHhRUXV3S21oTDZtWFZXUEVKb0VfODJrRkU4WnlEVDJaWkt2VG1ZSW9nYmFuemRIRnRaM05mb0RTb2ZlMlZlUDlLaDF4VFQ3b1FaUE1iVVVkRXZ2R0dnUUtRVS1ERmlIYTh0MlVIZVlWTHdpWHpOd0NYYjNvWXh0bUtVMXE0UGVDa01fajE2UElCeWlHdDJrMF9saEF4bGppZ00?oc=5",
-   "title": "Businesses urge faster action on electrification as COP31 enters final hours",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-19T21:07:43+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVEZPWEZqTG5wRmFqUFpLTHA3X1AwUVVXOUpuLUp6QWN3Y0VqVEhDZ01NQ1pYRGItc3dPTXByVGNTZmMwWElvM3NNVlZ4MjU0WFFXZVBQMmczeml3X0VUTGFiRzZZUXFCRHhvNGdxX3BYeEs1SllIQU9NMFJOcDB5cjM1dXU3Vkhuem5oR3BueUpvNWRkSXlfQUl1VXNCU21JMnJscUFobw?oc=5",
-   "title": "Meta Reconsiders 2030 Net Zero Goal Amid AI Build-Out",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T20:33:19+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVGNGQi1NVUtxN0QzbzRWMU1GY0F5T2l3Yk1rS0YxREtRTEx3bkRBRFZVRDNobUNYbkF6NDNLX2Q4aXJqUmpyMzdiMW82eFhWczFMcWc0Q044RFFnaW1KakZNMzVHZ2doMGlRQThOX2t0bWhzZXBVVTR1S2h0OHpkWVVBdmdsV21XZlFUNlZ4WmtKaURfUExjR0tiUlFFT3NaUnVjVXJhNDhjXzVQa1NZ?oc=5",
-   "title": "Newsom Urges Trump, Congress to Tackle Young Men’s Struggles",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T20:13:10+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWjNJNzFVNjA5dmFIWm5qNW9NMnJ6MkFMeGRLVHNKMnFySW9mNGg4QndHdWtTLWtNUzFuVGUtdVR4VlpiVUMxQi1YNS1PeG43Tks1Z0U5TW5XRm5RRlVxemNGT1VHV3U0c2dVVWgzUVZiU3dWdDhVZVU3RkZKVl92TmtlSzRSbzI3Q0MyM2w0MlkteTVaMjMtbEhiajRNX1ZEc0QwTldrWlBRQTgtT29hb3ZrU25MMDE3Z0hORWY2ZEJHOV9V?oc=5",
-   "title": "Global Beef Boom Pushes Cattle Off Pastures and Onto Grain",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-19T20:00:00+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUm45YlpVU3AxQ0tuSlNTN3lMTWgwaTFVSWFQTDVoMXNTOU5IMkoyY1ZWa0MtblZxb2paV1puY2wtSkVFSjc5eklWWktpSmo0NlNtMllubWdLMk9LTFBvTnppVVhfT1VnMU42dlZVTUtnRlVCSmJrTEFwZml3cHdtdGtqRE1lS2xUQm9hZg?oc=5",
-   "title": "Costa eyes tax on Big Tech to boost EU budget after Trump’s poor midterms showing",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-19T19:35:00+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnLUllR3dVbXllWHJuWVZicHdwZXlSVnk1TEdwWkQyanhjVVF5TE0zNzNXNm5LM21qZHdkQ2VUZUNickR6dWpMZHRscVJXVFcxUl9JWVM2d3lJREdrMjl3YjhMSEp2YjVsejg1Q3h3M1RFdw?oc=5",
-   "title": "Ukraine has a French election problem",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-19T19:19:00+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQnZBUXpSc0Fpa2lCa0MwaTh6dVYxSmh6WngySVRleUtxTVFBaDMyaXpVRWpkcEg2UVpwS3RMYTBxQTVUNHZubEtSbGZLb0tNUHE3eGR0UHpmZWszakN6cGZuYkVGVkMwZ0l1d3czcGxwWlg5TlQtQW1RQzA5TjVWLXZQNVRmQVBlRkg1WDRJRzR1RUpOblVxS2VTUC1kMUZUYWZ4WGpjSQ?oc=5",
-   "title": "El Nino raises the stakes as COP31 wrestles over finance",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-19T18:41:52+00:00",
-   "seen": "2026-11-19T19:29:47+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/19112026/california-marathon-martinez-refinery-osha-violations/",
-   "title": "California Refinery That Locked Out Workers Fined for Safety Violations",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-11-19T18:36:28+00:00",
-   "seen": "2026-11-19T19:29:47+00:00",
-   "cats": [
-    "Fossil Fuels",
-    "Justice & Health",
-    "California",
-    "Marathon Petroleum",
-    "Occupational Safety and Health Administration",
-    "OSHA",
-    "refineries",
-    "refinery"
-   ],
-   "description": "Marathon didn’t properly train all the workers’ replacements, exposing them to potentially deadly hazards, the state said.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/platform-picket.jpg",
-   "paragraphs": [
-    "When refinery operators went on strike to demand safer conditions at a renewable fuels facility northeast of San Francisco in April, they worried that workers brought in to replace them hadn’t been adequately trained to run their potentially explosive processing units. The strikers’ concerns grew as they saw unusually frequent and intense flaring, giant flames shooting up from stacks that burn flammable gases to prevent explosions—a sign of problems inside the plant.",
-    "California inspectors confirmed workers’ concerns last month. The state’s Division of Occupational Safety and Health, known as Cal/OSHA, cited Marathon for several violations. Among the most serious was the failure “to train each employee before starting work in a newly assigned process” and “provide the training curriculum … and training certification for newly assigned employees,” documents reviewed by Inside Climate News reveal.",
-    "Marathon USW Local 5 members raised their safety concerns during months of contract negotiations with the company, which rejected workers’ proposals to address fatigue from relentless overtime shifts resulting from chronic understaffing. The strike turned into a lockout in June, when Marathon rebuffed the union’s unconditional return-to-work offer.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "Operators’ fears about safety emerged as soon as they left the plant to go on strike at midnight on April 27. They realized the people who were taking over their shift had not been trained on their units, said Nick Plurkowski, United Steelworkers Local 5 president. “We had safety concerns with the way the shift turnovers went,” he said.",
-    "Now the workers are even more concerned about inadequate operator training and oversight of the plant’s volatile operations, which they blamed for the catastrophic accident that nearly killed their co-worker Jerome Serrano three years ago on Nov. 19.",
-    "The federal agency that investigates the causes of industrial accidents agreed with the workers."
-   ],
-   "lede": "Marathon didn’t properly train all the workers’ replacements, exposing them to potentially deadly hazards, the state said."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzbm1mQnZERHc4amhFMndFNVhubWh4c2hmbkluNE5ObTFCWUNoSEhwMmZqd21TbWdZUjdiM29rQ2lEMHRTdzhJRkNzWEVQVklLVFNDd01qNVBmLTBhMkFfckNnUEtVb2JmQk0wVnpFVmhpOUxnaXVv?oc=5",
-   "title": "What to watch this week",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T18:35:33+00:00",
-   "seen": "2026-11-21T22:11:58+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQmdwRmVVelpCME1XUFJaY205YnloQ1NrdDhSVDBiZkhjTU9oQlp4WUg5YXFRNWp5RzhhVlN2bC1mUHFrVEhKalZJMGhjeHNla3ppQTc1Y2FwcWwweDJydXlRVzI0aUE4S3JyWXpJaEs2WjJOQWNKNTNMeEVZRWgwT3I0SUZsbjBtcGlDbS0zSy11SlI4MjE1VkVUMGd6Q0w1LVFqUTE1Nko2SlE?oc=5",
-   "title": "At COP31, Venezuela touts AI as path to cleaner oil production",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-19T18:13:50+00:00",
-   "seen": "2026-11-19T19:29:47+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTHNqVnRpaGlBX3ptcGJnbVpEWlZVRktjNTNlTGVpX3hMWjRMdkdlTFRzaXFNSHM5XzU3ZUxCN2tMMDN2d1BTMEtiRmlzOWtpclppTlB2alJrQklTU3AwcnFRMG5JSGxqZ3J5ZmlfQVFCSGN4NmljR1hrRndOZWhfSlh6TFJBRnA4MUE?oc=5",
-   "title": "Myanmar’s regime is convicted of genocide",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-19T18:13:17+00:00",
-   "seen": "2026-11-20T01:47:33+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/19/hilarious-350-org-expresses-outrage-as-cop31-fossil-fuel-transition-eliminated/",
-   "title": "HILARIOUS: 350.org expresses ‘outrage’ as COP31 fossil fuel transition eliminated",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-19T18:08:00+00:00",
-   "seen": "2026-11-19T19:29:47+00:00",
-   "cats": [
-    "Climate News"
-   ],
-   "note": "Skeptic blog",
-   "description": "ANTALYA, TÜRKIYE – 350.org(opens in a new tab) expressed outrage at the latest COP31 cover decision(opens in a new tab), which eliminated all mention of the transition away from fossil fuels, despite calls from countries across negotiating blocs to center a political outcome on moving forward roadmaps to move away from oil, coal, and gas – the root cause of the climate crisis.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/350fail.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "As near-final texts emerge, 350.org(opens in a new tab) warns that fossil fuel phase-out efforts are being completely sidelined by the COP31 presidencies, finance commitments are missing, and clean electrification risks being diluted by carbon capture and fossil fuel loopholes.",
-    "“ We are on the brink of an outrageous and utterly embarrassing lack of leadership by the COP31 presidencies. They have reduced one of the defining challenges of our time to an inconvenient paragraph they would rather delete, while leaving the door open for fossil fuels to masquerade as clean electrification. Last year, Brazil, a country deeply dependent on oil, had the political courage to start confronting the difficult question of how to move beyond fossil fuels. This year with Minister Bowen we got a spineless fossil fuel bro while the Türkiye presidency stands by. If the COP31 presidencies want to keep some level of credibility, they should announce to take forward the global and national roadmaps in a presidency initiative similar to what the COP30 presidency did.",
-    "Rich countries’ failure on finance is a historic disgrace. They expect developing countries to shoulder the costs of a global transition while refusing to provide the means to deliver it. This is not a failure of technical negotiations. It is a shameless abdication of political responsibility. If this is where COP31 lands, history will remember it as a summit where those entrusted with leadership chose the comfort of inaction over the courage to confront reality.”",
-    "“More than 600 million people in the continent of Africa are still living in the dark and are in desperate need for reliable, affordable renewable energy. But electrification that masquerades as green yet opens the door to more fossil fuel use is not what we came here for. Africa needs to electrify with renewables to keep people safe, lower bills, and create green jobs and industries.",
-    "Developing countries and frontline communities don’t need another process, they need the money. COP31 must set the baseline now and get it delivered. Anything less is a cruel injustice and an insult we will not accept.”",
-    "Fenton Lutunatabua, 350.org (opens in a new tab) Pacific and Caribbean Lead said: “ Australia calls itself part of the Pacific family, but the direction of the talks are already pointing to a betrayal of the Pacific. COP31 must keep 1.5°C and momentum on the transition away from fossil fuels alive. While overshooting 1.5°C is now inevitable, but we absolutely can’t accept it as the norm. Every year above 1.5°C puts more pressure on Pacific ecosystems, infrastructure and lives. Yet world leaders are ignoring our reality and showing an outrageous lack of political will on phasing out fossil fuels. We cannot rely on costly, unproven technologies such as carbon capture to get us out of this crisis. The science is clear: ending coal, oil and gas now is the only way to limit overshoot.”"
-   ],
-   "lede": "350.org(opens in a new tab) expressed outrage at the latest COP31 cover decision(opens in a new tab), which eliminated all mention of the transition away from fossil fuels, despite calls from countries across…",
-   "cop": true
   }
  ],
  "dropped": [

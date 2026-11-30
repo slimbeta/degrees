@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:46:38+00:00",
+ "updated": "2026-11-30T03:27:55+00:00",
  "briefing": {
   "headline": "COP31, fossil fuels and flooding",
   "period": "Nov 23–29",
@@ -44,6 +44,141 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://wattsupwiththat.com/2026/11/29/two-earthquakes-followed-by-robust-aftershocks-strike-los-angeles-area/",
+   "title": "Two Earthquakes Followed by “Robust Aftershocks” Strike Los Angeles Area",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-11-30T02:07:00+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "cats": [
+    "Earthquakes",
+    "Science",
+    "california",
+    "Los Angeles",
+    "USGS"
+   ],
+   "note": "Skeptic blog",
+   "description": "Although the quakes caused no significant damage or injuries, the shattered windows at LAX, the leaking water lines, and the spilled wine were a reminder that Southern California sits on several active faults.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/usgs-shakemap-manhattan-beach-m5-20261128-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "A magnitude 5.0 quake hit off Manhattan Beach on Saturday morning, followed by a preliminary magnitude 4.6 a couple of hours later, along with several aftershocks.",
+    "A magnitude 5 earthquake shook the Los Angeles area on Saturday, followed by several aftershocks and a preliminary magnitude 4.6 earthquake, but officials said there were no immediate reports of significant damage or injuries.",
+    "The second earthquake off the coast of Manhattan Beach occurred at 11:41 a.m. local time on Saturday, the U.S. Geological Survey (USGS) reported.",
+    "The Los Angeles Fire Department (LAFD) is carrying out an earthquake mode assessment by land, air and sea of 106 neighborhoods across the city.",
+    "The first earthquake was reported 6 km west of Manhattan Beach, California, around 9:30 a.m. local time Saturday, the USGS said.",
+    "My son and I were sitting in our living room in San Diego when we felt the first tremor. I knew right away it was a good sized shaker, but not close to us.",
+    "[Seismologist Lucy} Jones said more than 40 total aftershocks of differing size followed up the initial quake.",
+    "The aftershocks, which all appeared in the same or similar locations, followed standard patterns for earthquakes of this size, she said.",
+    "The National Tsunami Warning Center said there was no tsunami danger. As a precaution, the Manhattan Beach and Hermosa Beach piers were closed.",
+    "The fault hasn’t been officially identified. The quake was a thrust-type event offshore in Santa Monica Bay, and the Palos Verdes and Redondo Beach faults are the leading candidates."
+   ],
+   "lede": "Although the quakes caused no significant damage or injuries, the shattered windows at LAX, the leaking water lines, and the spilled wine were a reminder that Southern California sits on several active faults."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelRPVDVZa2Jjc09WZ2dtcHNCbzdmUS03cnJpN1c2c2MxV01vcjQtTmxWUl9fRUQySDlKUWxRWlQ1MEU4VnF1b2hNaEVERVF2VkVxR2lxQlFlOWFOamthS05BcmFBQUI1eHhleEJqaXZuak5CbVQxc0g1SmJVVFJHTWRfTzQ2enNyb2NHWm9hSmFVMDJ3bl92R2psUWV3c2c?oc=5",
+   "title": "Trump taunts Sánchez over Spanish election defeat",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-30T00:18:00+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUFY1SGZDcW1vZEZhSEdndVN4SUxqU3RpaklNbHNOTGJZSkhFdDQxdTZmQmR4WnpCcEVkRnhuX041Szlud2ZoMzBvMklzZXdXYmxjWnY4TGF4bEszRGlYRzNJU1djRkhLTmNYZW13c1FaM2tZX0puYUpWNzhLX1p4Zmw1NlFrbWkxTEhNTGRvSEdDTXczbGNyYWNDTmhIalRsUHhXMGhxZVA5QQ?oc=5",
+   "title": "Singapore Prosus Spinout Targets $100 Million Debut Fund",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-30T00:07:00+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY1VvZ1paWjNKb0g4ZE5Ib0FiamlxdDBsREg5ZkpNZVV4VmZHMXd2c1NIQmJ0bTMyQ0N5VXZmOGhwcU9LRXV5d2RJaF9reDdaaThjd2FhZElFYnlsQ0hmUDl3QnJvMXJBTXNCR2U2c004TzFhV0RhOFFEdWY0TDc3S3JFN25lcndvWFdITklwSGNSb0U?oc=5",
+   "title": "Spanish voters eject Pedro Sánchez from power",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-29T22:30:56+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/11/29/know-your-place-in-the-queue-the-conversations-guide-to-avoiding-ev-charger-rage/",
+   "title": "“Know Your Place in the Queue” – The Conversation’s Guide to Avoiding EV Charger Rage",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-11-29T22:00:00+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "cats": [
+    "Electric Vehicles",
+    "Opinion",
+    "Ridiculae",
+    "Charger Rage",
+    "MGUY",
+    "Road Rage"
+   ],
+   "note": "Skeptic blog",
+   "description": "Public EV chargers are a new source of disputes and potential violence, as people endure long queues during busy periods.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/EV-Charger-Rage-in-California.webp?fit=800%2C400&quality=75&ssl=1",
+   "paragraphs": [
+    "Published: November 23, 2026 12.48pm AEDT Milad Haghani Associate Professor and Principal Fellow in Urban Risk and Resilience, The University of Melbourne",
+    "Australia’s electric vehicle (EV) market is growing at a remarkable pace. In just the first six months of 2026, almost 158,000 EVs were sold. That makes up 26% of all new car sales during the period, up from 12.1% a year earlier.",
+    "A recent international comparison of 46 countries ranked Australia seventh highest for the number of EVs per public charging point (around 39 vehicles per charger).",
+    "This means more drivers are sharing a limited number of chargers, waiting for others to finish, and negotiating who gets to charge next. The pressure can become particularly notable during busy travel periods, sometimes leading to frustration and disputes described as “ charger rage ”.",
+    "Know your place in the queue. At petrol stations, cars usually line up behind pumps, making it obvious who’s next. However, EV charging stations can be different, with several bays and waiting vehicles scattered around the site. If all chargers are occupied, identify who is already waiting and establish your place in the queue. Don’t assume being closest to a newly available charger gives you priority. A quick conversation can prevent misunderstandings.",
+    "Think about how much charge you need. EV charging gets slower as the battery approaches full capacity. When others are waiting and you haven’t yet reached 100%, consider whether you have enough charge to reach your destination or next charging stop. …",
+    "No wonder hybrids are outpacing EVs, with the end of previous tax breaks. Who needs to put up with that kind of nonsense?",
+    "Gas prices are causing many drivers to consider hybrid and electric vehicle ownership because refueling costs have spiked. Hybrid sales have picked up year-over-year, but EV sales are slumping according to sales data from automotive news site Motor1.com.",
+    "Without the tax incentive, most EVs are more expensive than their gas and hybrid counterparts, which makes them unattractive options for budget-focused consumers. Additionally, many drivers find electric vehicle charging to be inconvenient compared to gas and hybrid vehicle refueling. …"
+   ],
+   "lede": "Public EV chargers are a new source of disputes and potential violence, as people endure long queues during busy periods."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVZSYmR5dW9tOUpYLXNMVHBhODUwcFFHTGJqSlJKNWFtUFUzZTZmMFBKOUlZWUZBRmJVTEJFU1M5OHNPS0I3R0VhcDExY2lvNllPOVJfSnVTWThreGpRVUJJdDBGSEx2eFZDSTRzTGUwRnJWMHRZMVhkLTVNck1sSWFMdnFGdGhRanV6eVNFSVpSMkRGRXVRTUV2bVhDVmtMa2xF?oc=5",
+   "title": "Antonelli wins in Qatar as debris dashes Russell's hopes",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-11-29T21:23:49+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX2ZnYXB0bElQd0x5WkJaWWJyMDFQc2ZULV9TRW5yVmltSTJOZC1aUXFwMldITkNfcEVSQjNJVXBHVEVwVHh5b2tENUo4c0JyTzQ0NTNibE9WSEVfcng3a04xTzdpQkh5bFZoczNVYXZERDFNWWVDbE1qa2RvNHZFQW1FR2FmYWZ4WlA4UE1xZjk0WmtLdlBxaHR5bTU?oc=5",
+   "title": "America is snatching many of Europe’s best founders",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-29T20:53:47+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZVNmaTBmS19ac1d1VUNuRWo3NHNGWjBuLThzR29FWnBjMzA5Qno5ZS1jX3phRFp4M0xILUplM2x5N0Q4aGNVSlZvLW5LSlZwQUVPdVpMYWN1SzFRNm92MmNSbE15TFk0cThMVm9adnZEN1I3UXplZlJqVk5FeWRzbl9PeWF5UkJRZDJvS1d3?oc=5",
+   "title": "Spain’s right sweeps Sánchez out of power",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-29T20:22:00+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/",
    "title": "Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station",
@@ -104,6 +239,17 @@
    "lede": "If American activists and their alleged Chinese-linked backers can’t stop AI data centers on the ground, perhaps the answer is to build them off the planet."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORmUzY19TYVZyQ2dsM0tJaEZpOHR3NWpEcXM2NEJUVERsRlpKelpGQXRKUEEzdmdHeG1FSHFNeXZ1YlJRd083Q01lYzVuQ21zRmRUaVhtcGFLemdwdGZPWnNDVGJORE8yWnJPVENQNk9Zc3otZ1N4ZDh4bGhvYjVZUnFqeERLQnMzVjlGX0dOZnJOV0t1WEh3ZHg3cWYzUHNsclZQSkFreVRUa3ZtZlZ5UWdfaUFxem9keXBqUzlVVW1NdUVnZXlFVmVsRmw1dw?oc=5",
+   "title": "How Dallas Built a Cutting Edge Network of Contemporary Architecture Park Pavilions",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-29T15:37:52+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcEVYa2phQlR5dy1NX0V0VFFBTXBtUTBwYVlvVnBtSk5Wb3d0Wmpmck40LXh1VV9iMkYxN2xoZGxLWC01MFVudi02Z1FGOEdvNUxkakFpMnRDV3NRbXl2T3JaVTREQU5vUFo1RHVQOWRTN2pTdjVPdzhxTnFvb01IY2hRMnNuZm1fdGhwU3N4akh1SktPdHMw?oc=5",
    "title": "World in Brief: Netanyahu’s proposal to Eisenkot; Pakistan sends troops to Saudi Arabia",
    "source": "The Economist",
@@ -122,6 +268,17 @@
    "published": "2026-11-29T14:27:00+00:00",
    "seen": "2026-11-29T21:46:38+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGk3aXJoRHI2TGlETl9UcGlTcExFT1JLcl9Fc1R4VTI1WldwTE9fTjBFX1hLZW44V2Q0alFZWUY2b2pJajF4QnY3SllibnNpS09ETjZPZGFkTmtJTWNoY1RGdUlDckFjREJxbV9CeVl3OHVzWURld0ZHclYyUG1GamhFNzVhalRieXVwQWt2MXY4dTBUQjc2N0FnLXNyYWRDNEFfNG5fWmpaTThacG1Rc3hrSzk?oc=5",
+   "title": "Ireland Floats Plan to Bridge EU Divide on Carbon Market Reform",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-29T14:11:48+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -206,6 +363,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vSWtnQ19PazY3c3RLaU1sSno1MHhuYmFtYW5BaUZIS2U0SjIzY3pNRzFTNnpxRTc4cDlKRzREY2hublRkV0ctVjRGeHc2U1pKdGpGQ0hQc1FtOGdiSllsNUZud3VKbWhFZ2QtRTRsMzdnYjlSeWc?oc=5",
+   "title": "The Romanisation of Hindi",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-29T10:48:44+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/29112026/olive-ridley-sea-turtles-nesting-north/",
    "title": "What’s Bringing Tropical Sea Turtle Nests North?",
    "source": "Inside Climate News",
@@ -240,6 +408,18 @@
    "lede": "This year, olive ridley sea turtles laid eggs on both U.S. coasts for the first time on record. The obvious explanation is a warming ocean, but the scientists who study them aren’t so sure."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+   "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-11-29T08:28:00+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/11/28/farmers-in-upper-midwest-great-plains-battle-feds-over-prairie-potholes/",
    "title": "Farmers in upper Midwest, Great Plains battle Feds over prairie potholes",
    "source": "Watts Up With That",
@@ -271,6 +451,18 @@
    "lede": "It is a land grab in which farmers are being denied the economic use of their property by the same federal government to which they pay their federal taxes."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5",
+   "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-11-29T03:31:00+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/11/28/energy-reality-with-a-blue-hill-and-a-red-white-house/",
    "title": "Energy reality with a blue Hill and a red White House",
    "source": "Watts Up With That",
@@ -299,6 +491,18 @@
     "The critical agencies, including Department of Energy (DOE), Environmental Protection Agency (EPA), Bureau of Land Management (BLM), Department of Defense (DOD), Nuclear Regulatory Commission (NRC), and Federal Energy Regulatory Commission (FERC), still take their direction from the executive branch. Expect data center permitting to accelerate under recent executive orders. The Air Force offered 3,101 acres on five bases for data centers. The Army picked Carlyle and CyrusOne to build on Army land in Texas and Utah, and developers must supply their own power and water. In Trump v. Slaughter, the Supreme Court let the president remove independent agency commissioners at will. Energy lawyers expect that to reach FERC and the NRC."
    ],
    "lede": "The demand for energy of all kinds will keep growing."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
+   "title": "China responds to Taiwan local elections with new call for 'reunification'",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-11-29T01:15:00+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50bmFRcDJ1djEzdjZEUVdvQzBocl9xRWM1cDZqNE1EZ2xEM2s4NDkyZF9PTjlfMjZtY09GckNBdTJGSUtta0h4MXFoVWl5WFJWc1Q3akpOZEpFb3M?oc=5",
@@ -569,6 +773,18 @@
    "desk": "opinion",
    "published": "2026-11-28T13:02:01+00:00",
    "seen": "2026-11-29T03:45:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOTh2aUpIME00UE9BMk9jdEh5WmNqWHl2RGxsTzdObGpxUzVOaERJMTVTbTFfNF9HOUVzM01DYzIzcmVra1lNcXFOMzEyRmptTUxGV1ZVSl9lRkliWHJxQzdvNVRKWlhaeGxSaGFOLV80QWpMSWVhUHk0QmtNNzNHWS1iS1RfdXlGRmFBekh1bjhQRnJWdGdXakRTN1JCODRCeHFmSlotSUpDZWQ5US03V0RRRTVLZkc4eWY2VlFfaFh1WFdaMXc?oc=5",
+   "title": "Thailand to issue ban on exports of chemicals used in Myanmar rare earth mining on Monday",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-11-28T13:01:43+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1881,6 +2097,17 @@
    "desk": "reporting",
    "published": "2026-11-26T13:54:21+00:00",
    "seen": "2026-11-27T15:08:13+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFdEdDF6UV93bG5BZ09Jd25CLUlLTmlITDF5V1l6allwWThRZG1WQ2ZWa2QzQ1I4OG1KSmVRRS1SMlpnMTdZdzB3emdWOFJ1S1lkY055TjFwelp2cWNFSzdWWXlVanptbnktS2xHM2NENlJzTEhwU216OG9DSy1PTzVWYVdfV2RQYkFFTEZENHVueVJiQnFod2F3?oc=5",
+   "title": "The best books of 2026, as chosen by The Economist",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-26T13:45:02+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3230,6 +3457,17 @@
    "published": "2026-11-25T09:45:00+00:00",
    "seen": "2026-11-25T19:57:33+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzJOZ0dnQnRaXzhfWS13eTdWZVRkdlZudE1VTGdybXc4SU9xWFMyU25oUTdtb2QzVGlqclNfMkM0R0tfekVSVmhTR1hBRnhpSFZ5aXlVUDlvMFhWQU1vSUVCOXZuQlgtT3F6cmpNQ2Z2RWtRS0hDVXlzVjBhN2wzdDd1cmFhTjh0RDMtc1lwMGc5M3M5dkdtMjFVaEhMc19MdVE?oc=5",
+   "title": "The rich world’s sexual recession is getting worse",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-25T09:09:11+00:00",
+   "seen": "2026-11-30T03:27:55+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -8557,335 +8795,6 @@
    ],
    "lede": "The last official day of COP was yanked out of its early torpor on Friday afternoon as a group of countries from both the Global North and the Global South threw down the gauntlet on the latest version of the cover…",
    "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVDRJWllWRGVqN2MzUHY0X1otRWJvM3hsZXVtRVhTcnZMOExMNWtTdjZlT3loTHNuZlpLQ1U5UGtOc2lqVlREaWFycU9iQzdSZnNkMmxGZzdsMWYtcGMtb3NYSm9YT1dEd2tKa0g5Mkl6QS0zX1BjRGxkYnFJRnQtUHdwVEwtbUZWbTh4MkdxdVdPREpQV1E?oc=5",
-   "title": "‘Staff deserve answers’ on Commission cyberattack, union says",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-20T10:04:00+00:00",
-   "seen": "2026-11-21T22:11:58+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZzd0RzR5djNoM2NaX2FJLWlSdGtxOWlJNWlRZFI4RXU4QnNkV0x1VTFNV21ESTA2M2pWa28zM2VFVlZuYm0zSm9yVWpQT1ZqekNYcUJhX3M1VWR3VUQtdmVlNTBYY0tFWE50RkFhTnNvNkFsOGhRZDZQQy0xTE9NbUQ1WVNudzlyRGxGMGdSSWtPOF9GMmJvTg?oc=5",
-   "title": "Brussels to link UK-EU summit package to tuition fee demands",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-20T10:01:00+00:00",
-   "seen": "2026-11-21T16:49:04+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/20112026/utility-commissions-democrat-election-victories/",
-   "title": "Blue Wave Trickled Down to Little-Known Utility Commissions",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-11-20T10:00:00+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "cats": [
-    "Politics",
-    "Arizona Public Service",
-    "democrats",
-    "Election",
-    "Election 2026",
-    "Electric Utilities",
-    "Energy",
-    "Georgia Public Service Commission"
-   ],
-   "description": "Once overlooked, utility regulator elections drew millions in outside spending and increased attention from consumer and environmental groups nationwide, leading to some Democratic victories in red states.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2302963032b-1024x683.jpg",
-   "paragraphs": [
-    "Data centers and increased energy costs brought attention to typically low-profile utility commission races in states across the country during this year’s midterms.",
-    "Nine states, all historically Republican, held elections for their utility regulators this year. Democrats won five of the 15 contested seats, flipping four Republican-held seats and retaining one, while Republicans won 10 seats, including one flipped from a Democrat in Louisiana.",
-    "Every state has a commission responsible for regulating its utilities, with authority over decisions that affect how electricity is generated, delivered and priced. Most are called Public Service Commissions (PSCs) or Public Utility Commissions (PUCs), and their structures vary. Some have three members, others five or seven. In most states commissioners are appointed officials, while in 10 states they are elected in partisan races.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "In this election cycle, the biggest shifts occurred in Georgia and Arizona, where Democrats made historic gains. In Georgia, they won control of the PSC for the first time in 30 years, while in Arizona, they ended Republicans’ 5-0 hold on their commission. Both states have seen a surge in data center development, bringing new scrutiny to electricity costs and how to meet growing energy demand.",
-    "In Georgia, Democrats Shelia Edwards won her first PSC election while Peter Hubbard was reelected to his first full term, an early endorsement of the job he did his rookie year as commissioner. Joined by Commissioner Alicia Johnson, who won a seat last year, Democrats now hold a 3-2 majority on a commission that was entirely Republican just two years ago.",
-    "In Arizona, Clara Pratte and Jonathon Hill won the first Democratic seats on the commission since 2020."
-   ],
-   "lede": "Once overlooked, utility regulator elections drew millions in outside spending and increased attention from consumer and environmental groups nationwide, leading to some Democratic victories in red states."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/20/climate-mania-has-made-the-world-bank-stupid/",
-   "title": "Climate Mania Has Made the World Bank Stupid",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-20T09:53:00+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "cats": [
-    "Alarmism",
-    "Climate Politics",
-    "Commentary",
-    "COP31",
-    "Singapore",
-    "Tuvalu",
-    "World Bank"
-   ],
-   "note": "Skeptic blog",
-   "description": "An institution founded to promote economic growth has joined the brigade fulminating against the weather gods. The world’s poor deserve better than that.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/world-bank-headquarters-washington-feature.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "The CCDR is the Bank’s “core diagnostic” for helping countries align their “climate ambitions” with their development priorities, and the Bank’s blog trails the new report as a journey from commitment to delivery. The phrasing smuggles in an equivalence that no finance minister in Lusaka or Abuja would recognise. Why would a poor country have climate ambitions at all, beyond ensuring that poverty does not stand between its citizens and the travails of bad weather? Is civilisation itself not born of the struggle against the depredations of nature? Is science, in the Baconian tradition, not power over a harsh nature, the taming of her furies for the comfort of man? The ambitions in question belong to the Net Zero ideologues of Brussels and Davos. The poor merely get to be the guinea pigs of climate modelling and Net Zero imperatives.",
-    "The report opens with the assertion, repeated across all five editions, that “climate and development are inseparable”. It then declares that climate change poses a substantial threat to economic development, with projected GDP losses of between 1% and 20% by 2050 “compared with a baseline without climate change”. This is an alternate universe. No country has ever been offered a baseline without weather. The counterfactual that matters to a development bank surely is the loss from the absence of growth, measured against a baseline of robust growth, whatever the climate does.",
-    "The Bank’s own text gives the game away. Its modelled losses are larger in poorer and hotter economies. Its headline adaptation case is Nigeria, where the projected GDP loss shrinks from 6.7% to about 1% once one assumes mechanisation, air conditioning, health interventions and flood-resilient investment. Heat stress, it notes, costs far less in high-income countries, where machines do the heavy lifting. Mauritius is declared at risk of water scarcity, yet 61% of the water its system captures is lost before it reaches a customer. That is a plumbing problem. Mechanisation, air conditioning and pipes that do not leak used to be called economic development. The Bank has rediscovered it and filed it under “climate adaptation”.",
-    "The rest is conjecture by model. In Armenia, climate change “could” raise poverty by 2.7 percentage points by 2030, relative to that imaginary alternate universe baseline. In Nigeria, under a “pessimistic dry/hot scenario”, it “could” push 5.1 million more people into poverty by 2035. The report concedes that the impact channels modelled differ from country to country, that results are not comparable and that its estimates are merely “indicative”. Running climate models through economic forecasts to divine a poverty rate a decade hence is not much of an advance on the augurs of classical Rome who inspected the entrails of sacrificed animals to learn what the gods had in store.",
-    "Where the report cites an actual event, it misrepresents. Zambia’s 2023-24 drought, which more than halved the maize crop, is offered as evidence of climate change destroying jobs. But the World Weather Attribution group, no nest of sceptics, found that El Niño, i.e., weather, was the key driver and that such droughts are, if anything, less likely in today’s climate than in a cooler pre-industrial one. That is of a piece with the IPCC’s own Sixth Assessment, whose Table 12.12, as Roger Pielke Jr. has patiently documented, shows that for most types of extreme weather a climate-change signal has not emerged from natural variability and is not expected to this century, even under the implausible RCP8.5 scenario."
-   ],
-   "lede": "An institution founded to promote economic growth has joined the brigade fulminating against the weather gods. The world’s poor deserve better than that.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWFTZE94UGxmc3JiWVR0MW93Ni14SVh4Vl9sMGsySE5LQllmZmlQZEt0OThGcWQ1RUZ2TjdpNmJ5RWVPYTlfTTE0OGJJQjFxaVFJNTVsSXpoSzlHQlQtc1RvR0R6akROanZkZHJVc0NTMXFhUUNqM3lqbDdNVVkwLVc0WGhZQQ?oc=5",
-   "title": "Emmanuel Macron hosts Kamala Harris at Elysée",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-20T09:46:00+00:00",
-   "seen": "2026-11-21T08:18:38+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/world/live/2026/nov/20/cop31-climate-crisis-talks-turkey-latest-news-updates",
-   "title": "Cop31 live: crunch time as deeply divided climate talks enter final day",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-11-20T09:41:59+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "cats": [
-    "Turkey",
-    "Environment",
-    "Cop31",
-    "Climate crisis"
-   ],
-   "description": "Disagreements between rich polluting countries and everyone else threaten to push UN summit beyond its official end",
-   "image": "https://i.guim.co.uk/img/media/bf2aefa654c56a510f3bb1bf2586a24294e1d22c/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=f585474d7857df9ba4a5efc98f5cfcdb",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Rich countries are undermining the process, trust and credibility of the UN climate summit process by failing to live up to their commitments under the Paris agreement, African ministers said on Friday.",
-    "“We didn’t come here to beg,” said Zanetor Agyeman-Rawlings, chair of the African Group of Negotiators, in a press conference on the last official day of the Cop31 talks in Antalya on Friday.",
-    "“We came here to claim what is rightfully ours for our people who are suffering the brunt of anthropogenic activities of developed countries that they are now being asked to pay for in ways that they never asked.”",
-    "Africans were being “excluded by the use of technicalities, with the use of inaccessible finance, and with the use of shifting goalposts and lack of commitment and delivery on promises”, Agyeman-Rawlings said.",
-    "The strong statement by African ministers came after civil society groups highlighted the EU as leading a bloc of rich countries obstructing progress on finance, the just transition and adaptation at the summit.",
-    "“The draft text on the climate finance work program, the just transition mechanism, and the global goal on adaptation have yet to appear in a form that makes sense to the people of Africa,” Agyeman-Rawlings said.",
-    "She continued: “Africa is not a continent merely seeking assistance. We are asking the developed countries to keep promises that they already made.”",
-    "In an apparent reference to the US, she said: “There are countries who from the onset decided not to be a part of this agreement. There, they were plain and honest.",
-    "“What we do not appreciate are those who choose to remain a part of the framework and yet continue to undermine the process and undermining trust and the credibility of what we do.",
-    "“We ask that we are here ready to make the work constructive with the presidency and to all parties and to reach an outcome that is credible, ambitious, yet fair.”"
-   ],
-   "lede": "Rich countries are undermining the process, trust and credibility of the UN climate summit process by failing to live up to their commitments under the Paris agreement, African ministers said on Friday.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYlpCZWxaX2ZhZDF4U09XUUFmeFhEOXEwRXZTVHYzLXRRZHZwRUJzelZGRzlsMEtKRFcwWWtvQk1uQ2NtUEFFSUV5WXpUSFN3OHMtWWlYVHBpTWxQYWY5emFrS3RRUG9TblB3aFE2NEFHRWtSS0FRQlNvdEc0TUFGM3FsYzVNaFNGMWtTTmNFdDJrd1l6bnhSU2p1TUFaaTltUnM4?oc=5",
-   "title": "A hustler’s odyssey through America’s wars in the Middle East",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-20T09:21:09+00:00",
-   "seen": "2026-11-22T17:50:54+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc3hrR3FsNmpQYlVac3VVeGphWWV1dVhucmkyT290U0FLRjZEcXpRYnhhR2NiRlEtekRadzFZWjh3dnprb20xOGExSGdndFpBRkV6RUhZVGJtMkdoamtGbjlteXlEaWU5QzZEQXdfSWxJMmM0eGd6bkN2Z3hTMFA3eTJnUWdpQi1BZUY4X3JadGs3VURzVHdWLUZHZ0U5dFNMdm1KRmc4ekMySEdqNDNJcVpEY25Ydw?oc=5",
-   "title": "Russia hits 3 Kyiv bridges in major attack, while Poland reports airspace violation",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-20T08:39:00+00:00",
-   "seen": "2026-11-21T08:18:38+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaUxTSU1iWWEyVFJGWTlMdmZ5ZHluQnpCeWpKeVVTRUNZQTVVeE1tMG1oVDQtOW5hZER2VS1HMG5BUTd1b3pDR1ZPc1JIcXdDY3NJR1VubHhtVmV4ZVg1SEdoa0NiUl9FYi1zWGlxQWhaQUFRd3VFMUhjd19sbUR2ZVd5YnVDcno5U003UzhQdXp4LV9BcEhiM2txTnpEeFdYTU4tNEZJMkQyUmhjVVBjR2p4ZXk?oc=5",
-   "title": "Here’s What to Watch as COP31 Talks Head Toward a Final Deal",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T08:00:00+00:00",
-   "seen": "2026-11-21T22:11:58+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV3p3ekUySC1lT1U3N1A5azB2VFVYbjVEcTIwcG1SdE9RXzU1QVBTb29YTDhreFJaUXkxaEtCbzlIazZaazVQNW15QnNocUU5SE5FSXBDc0lpTk9hQlhuM0o4TlMzVHhyemRRR2hWQUhIYUJXRkFBVzc0czQxOTl5RHloZkx5Y2VnX2xScGpwU0pnMGo5RHZCWHVGUUw2UHB3cXAtbTdfRDBrNGkzbG5LakF3MXBuNjdVZy13RWJJWHFUN3NaRGlFVzY3Q2k?oc=5",
-   "title": "Iraqi security forces deploy in Iran-backed militia stronghold",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-20T07:31:00+00:00",
-   "seen": "2026-11-22T09:55:09+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM0JQZlN6SGkwam1OZkRINnJITDdYX25FenEyTmlOYWFtRy0yRXE0Uk5LcWs3ZldQMGo1ZXlrbXd2elJjM19pOEg0cW1lVVZXdU5VS19vd3pOQWFkTXNoSmFvRTRqUFBBbVE2TWZKRC1qUTF0VUdmdUU1OFhZMXlZZTNmZXN5a1FQU0IwUUw1ZTVOSk9MeENkQ3UyVlpMUmRydFdEWHZCLVVuSjN6dENGSDNiOENWdDNONkVyQkR4ZmxpLUV5SmoyOVMtWQ?oc=5",
-   "title": "Magnitude 5.1 earthquake strikes near California's Monterey County, USGS says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-20T07:07:00+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/nov/19/whats-left-to-do-as-cop31-enters-its-frantic-final-days",
-   "title": "What’s left to do as Cop31 enters its frantic final days",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-11-20T07:00:24+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "cats": [
-    "Environment",
-    "Cop31",
-    "Climate crisis"
-   ],
-   "description": "The diplomatic battles shaping the future of climate action as Cop31 enters its final days",
-   "image": "https://i.guim.co.uk/img/media/c128b19e2dc5c3433a2b50c928a3031bc3845920/504_0_4240_3392/master/4240.jpg?width=140&quality=85&auto=format&fit=max&s=1f1720e45c0aca7504ec7a80a5d2a5dc",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "T he end is in sight. If all goes as planned, countries as diverse as wealthy petrostates erecting new oil rigs and low-lying islands threatened by rising seas will reach an agreement tomorrow in Antalya, bringing the 31st UN climate summit to a close (though, as usual, the talks are likely to overrun ).",
-    "But tensions – much like our global temperatures – are running high. A draft text that satisfies all the competing interests is a long way off, and negotiators are expected to argue into the night and then the weekend. On the table are the electrification of the global economy, the transition away from fossil fuels, and the response to the looming overshoot of the 1.5C (2.7F) temperature target. Deepening the divide are long-running disputes over who should pay what, and emerging fights over the fairness of the transition and assumptions in the underlying science.",
-    "I’ve been following the contentious climate talks from afar every day for our liveblog, as my tireless colleagues on the ground have raced from interview to interview. The three big issues frustrating diplomats help the rest of us make sense of how well humanity is doing at keeping the planet habitable.",
-    "Here’s what stands out, and what’s at stake in these final days. But first, the headlines.",
-    "This is climate breakdown: ‘The landslide hit the side of my car. I heard screaming, and realised it was me’",
-    "In just a few years, global heating is set to surpass that dangerous 1.5C (2.7F) threshold world leaders had promised to pursue for the end of the century. Temperatures could still be brought back down a touch after reaching net zero emissions, but the Paris climate target only stays in play if overshoot is limited – and brief.",
-    "In what struck me as the most powerful speech of the two-day leaders’ summit last week, Hilda Heine, president of the embattled Marshall Islands, told her counterparts that it was time to “wake up” to what crossing that threshold would really mean. “Our response to the threat of overshoot must be overwhelming, or the world we know is over.”",
-    "Many countries can reasonably claim to be on the frontlines of the climate crisis but small islands face the darkest future from crossing the 1.5C target, as even a brief period of extra heat pushes sea levels higher for the centuries that follow. A couple of weeks ago, a UN report argued that Earth’s icy regions face such dangerous melting that temperature rise should be brought back below 1C, decrying the “persistent myth” that peak heat of 2C or 3C could be manageable or preferable to rapid emissions cuts.",
-    "“Overshoot is not a new target,” said Mia Mottley, the prime minister of Barbados, as she called on fellow heads of state and government to cut emissions faster. “It is a debt, a debt of heat, borrowed against our children’s future. And it must be repaid.”",
-    "The obvious answer, which scientists (and fossil fuel companies) have known for decades, is to quickly stop burning coal, oil and gas. But while “fossil fuels” made it into the text of the draft deal published on Monday – words that first featured in the final outcome at the 26th iteration of these yearly climate talks – observers fear the Turkish and Australian co-hosts have not done the diplomatic groundwork for such wording to survive."
-   ],
-   "lede": "If all goes as planned, countries as diverse as wealthy petrostates erecting new oil rigs and low-lying islands threatened by rising seas will reach an agreement tomorrow in Antalya, bringing the 31st UN climate summit…",
-   "cop": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/19/abolish-carbon-taxes-to-save-the-economy/",
-   "title": "Abolish Carbon Taxes to Save the Economy",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-20T06:12:00+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "cats": [
-    "carbon tax",
-    "Energy",
-    "Net-Zero",
-    "Carbon tax",
-    "CBAM",
-    "David Turver"
-   ],
-   "note": "Skeptic blog",
-   "description": "Abolishing the main rates of the Climate Change Levy, Carbon Price Support and the UK ETS would cut energy users’ bills by £7.2 billion a year – equivalent to around £250 per household, including about £60 directly off domestic energy bills.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/port-talbot-steelworks-aerial-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "British households and businesses are paying some of the highest energy prices in the developed world. My new paper for the Prosperity Institute, ‘Not Zero: How Green Taxes Put British Energy Bills in the Red’, shows that a large part of the problem is self-inflicted. Carbon taxes and related levies – the Climate Change Levy (including Carbon Price Support), the UK Emissions Trading Scheme (ETS) and Fuel Duty – now extract around £28 billion a year from the real economy. These charges fall especially heavily on mineral extraction, manufacturing, transport and agriculture, the foundational sectors that support the rest of the economy. Carbon taxes act as a brake on all businesses that produce basic materials, manufacture goods or transport physical goods, effectively blocking any attempt at reindustrialisation.",
-    "The paper finds that industrial energy consumption has almost halved since 2003, largely through deindustrialisation rather than efficiency gains. Overall energy use has fallen by a fifth since 2005 while per-capita GDP growth has pretty much stagnated. Britain has reduced its energy consumption by more than other comparable countries and growth has been slower than all but Canada. Electricity-sector productivity, measured by output per hour worked, has more than halved. Carbon costs embedded in wholesale power prices have frequently added £20–40 per megawatt-hour. Household electricity bills been driven sharply higher by carbon taxes and subsidies. Consumer energy debt and arrears have soared to almost £5 billion.",
-    "Abolishing the main rates of the Climate Change Levy, Carbon Price Support and the UK ETS would cut energy users’ bills by £7.2 billion a year – equivalent to around £250 per household, including about £60 directly off domestic energy bills. The gross cost to the Exchequer would be £4.2 billion, so energy users would gain almost £2 for every £1 of receipts the Treasury gives up. The paper estimates a long-run GDP boost of £5.7 billion a year (up to £7.4 billion in the upper case) from higher investment and more hours worked. Cutting other Net Zero spending such as EV subsidies and non-nuclear parts of GB Energy and the extra tax revenue from faster growth would offset much of the fiscal impact.",
-    "This is the opposite of the direction implied by the Prime Minister’s EU Reset. Linking the UK Emissions Trading Scheme to the EU’s would force British carbon prices up by around 32% to converge with higher European levels, raising costs across the economy. Participation in the EU electricity market would require dynamic alignment with EU rules, acceptance of the European Court of Justice as arbiter of disputes, and contributions to EU funds. The paper notes that any modest savings on imported power would be outweighed by these costs and by the loss of control over energy policy. The UK would also be tied to an EU target of achieving 42.5% of total energy from renewables by 2030 that is unachievable on current trajectories.",
-    "A UK Carbon Border Adjustment Mechanism (CBAM), due to start in 2027, would not revive the industries that have already closed (e.g. ammonia and aluminium) and would raise costs for remaining downstream manufacturers while exempting many imported finished goods. Repealing the ETS, by contrast, would save energy users far more than the potential CBAM exposure over the rest of the decade."
-   ],
-   "lede": "Abolishing the main rates of the Climate Change Levy, Carbon Price Support and the UK ETS would cut energy users’ bills by £7.2 billion a year – equivalent to around £250 per household, including about £60 directly off…"
-  },
-  {
-   "url": "https://climatediplobrief.substack.com/p/climate-diplomacy-brief-cop31-day-0d5",
-   "title": "Climate Diplomacy Brief: COP31",
-   "source": "Climate Diplomacy Brief",
-   "desk": "politics",
-   "published": "2026-11-20T06:05:00+00:00",
-   "seen": "2026-11-21T08:18:38+00:00",
-   "byline": "Ed King",
-   "description": "Fossil fuel phasedown, CCS, electrification and finance remain key sticking points as clock ticks down on Antalya summit",
-   "image": "https://substackcdn.com/image/fetch/$s_!tPwN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0a83d4a-5345-4720-9abc-1989fefe27a6_799x533.jpeg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Accord We’re either hours from a deal that will define a “new era” (COP boss Kurum’s words), or we’re in for one hell of a diplomatic scrap. In fairness, Kurum didn’t specify what kind of era we might expect, bar the implication it will live long in the memory. It sounds like Türkiye has been taking comms tips from the White House. As it stands, we have around 90 countries signed up to an electrification deal plus loose commitments on the energy transition. Sequence The Presidency was consulting with parties on the proposed cover text (aka Antalya Accord) late into Thursday evening. Received wisdom suggests there’s time for one more attempt and the Presidency will want to be fairly sure it can fly before it lands. So COP31 will likely roll late into Friday and Saturday. Anger among some states - notably Panama and Nepal - at the lack of ambition on the table given worsening impacts is palpable. Late If you’re at the venue on Friday, take provisions. This may run through the night. Previous COP hosts have encouraged an end by removing water coolers, and shutting food and drink stalls. Add into the mix the intensely bright lights, retro dance music the hosts keep playing pre pressers and the increasingly pale and vacant stares from delegates and it’s a heady mix. Lucky the BBC have finally arrived to catch the winning moment.",
-    "Reflections #3 This is a maddeningly mental process. But blaming the COP ‘process’ is lazy. Yes, these meetings are probably too big and expectations are generally too high. But COP is led by nearly 200 governments. If it’s not working then we need to look at them and UN leadership. That’s hopefully it for the COP31 diplomacy brief. Lindsay and I have enjoyed chronicling the past two crazed weeks and we hope you’ve enjoyed reading our outputs. Thanks to all of the team who contributed. You know who you are. Feedback, tips, personal life advice to lindsay.smith@gsccnetwork.org and ed.king@gsccnetwork.org. Here’s the perfect representation of the repetitive nature of waiting for hours for another cover text that’s marginally better than, if not the same as, the last one. Thanks to terrible British reality TV for this. Ed & Lindsay"
-   ],
-   "lede": "Accord We’re either hours from a deal that will define a “new era” (COP boss Kurum’s words), or we’re in for one hell of a diplomatic scrap.",
-   "cop": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/nov/20/pacific-cop31-summit-climate-devastation",
-   "title": "Pacific islanders face a ‘sickening disconnect’ between Cop31 and the climate devastation at their doorstep",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-11-20T05:00:23+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "cats": [
-    "Cop31",
-    "Environment",
-    "Climate crisis",
-    "Pacific islands",
-    "World news",
-    "Fossil fuels",
-    "Energy"
-   ],
-   "description": "As the UN summit nears its close, the ‘frustratingly’ slow progress and lack of focus on fossil fuel transition have the Pacific turning elsewhere for help",
-   "image": "https://i.guim.co.uk/img/media/686cc69506ee1a9c41a8d864b3d30879de58dc3a/341_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=37eb6691d4275311ef9692651e9f1261",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "“I need to go to sleep every night wondering what that means, you know?” says Albon Ishoda, leaning against a wall in a corridor at the UN climate summit in Turkey. “For us, it’s about existence.”",
-    "Ishoda is a diplomat who works for the Marshall Islands – a group of low-lying atolls that are specks on a map in the ocean between Hawaii and Australia.",
-    "As the Cop31 summit nears its close, with a scheduled finish of Friday but which is likely to push into the weekend, Pacific islanders are becoming increasingly frustrated with the UN’s decades-old system of annual climate summits.",
-    "The region has its own cash fund – the Pacific Resilience Facility – to pay for damages from climate-driven extremes and to prepare for the future.",
-    "“Disappointing is probably not strong enough a word,” Ishoda says. “We have money for wars but not to save communities.”",
-    "Ishoda’s sleep has been interrupted by a related issue that is receiving more focus in the fortnight-long talks in the Mediterranean resort city of Antalya: “overshoot”. In other words, how far and for how long the planet will experience global heating greater than 1.5C, a goal set in the 2015 Paris agreement.",
-    "Scientists confirmed months ago the 1.5C goal would be breached and that a temperature rise of 1.8C is the best the planet can hope for in the near term.",
-    "Tackling this overshoot and pushing for countries to transition away from fossil fuels are top priorities for the Pacific. But they fear the process in Turkey might fail them again.",
-    "The need to deal with fossil fuels was absent from a draft agreement released on Thursday by the Australian and Turkish ministers leading the negotiations after being included in a first draft on Monday. Critics have noted both countries have substantial fossil fuel interests."
-   ],
-   "lede": "“I need to go to sleep every night wondering what that means, you know?” says Albon Ishoda, leaning against a wall in a corridor at the UN climate summit in Turkey. “For us, it’s about existence.”",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNUemp6T1FGYXZJYjBrdFBwdHVjUUF0aWozcjNfSXF1Q3h2UXByQWhVbzF3X2Y5QWdzaGZlOTNmUkQ3UE1TbkxXa2RWRXNoTzQ4LVczZHJfYlZWeTBqSTdSNHlBeG5aNzlqYmd1SEk2Njd1LVBOb3BiZHJmWV9yeFhsWmJndnFuc1dCX1NtazY4ZVBPdTRSbV9tbHJtLVk4M3loR2pIWjJEQ1BqYXo2VjdB?oc=5",
-   "title": "Nextdc Says It Will No Longer Develop Data Centers Near Homes",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T03:23:00+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeHB2M3RIWnBkWEVneC01QmZUS1NwQk9aMVo3V3Z5VW9NaVp5RlR1U0dWY01hNUhvLUtVMEs0el95alp1M2RsczJ0SEdFOGRtU2xQSEJ2LVBZN3g0Q3gxQmJiY1RJcE9VYlFDVm16cS1MWDM5cmlRdmlCYUhHMXlKMHBzbnNEczE2YzlmTlQwUEF1OUx4UGc?oc=5",
-   "title": "UK ‘playing catch up’ with Nordic countries on crisis preparations, says minister",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-20T03:00:00+00:00",
-   "seen": "2026-11-20T10:04:06+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [

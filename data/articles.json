@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T03:27:55+00:00",
+ "updated": "2026-11-30T15:30:20+00:00",
  "briefing": {
-  "headline": "COP31, fossil fuels and flooding",
-  "period": "Nov 23–29",
-  "made": "2026-11-29T13:26:07+00:00",
+  "headline": "COP31, flooding and fossil fuels",
+  "period": "Nov 24–30",
+  "made": "2026-11-30T15:30:20+00:00",
   "bullets": [
    {
     "text": "Going into COP31, co-president Australia had talked up its plan to use the summit as an opportunity to make it easier for vulnerable countries to access climate finance.",
@@ -12,16 +12,16 @@
     "theme": "COP31"
    },
    {
-    "text": "When Terry Engelder estimated that trillions of cubic feet of gas lay beneath Appalachia, he thought it would serve as a transition to renewables.",
-    "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/27112026/marcellus-shale-geoscientist-pennsylvania-fracking-boom/",
-    "theme": "fossil fuels"
-   },
-   {
     "text": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by the middle of the century, according to new research.",
     "source": "Carbon Brief",
     "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
     "theme": "flooding"
+   },
+   {
+    "text": "When Terry Engelder estimated that trillions of cubic feet of gas lay beneath Appalachia, he thought it would serve as a transition to renewables.",
+    "source": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/27112026/marcellus-shale-geoscientist-pennsylvania-fracking-boom/",
+    "theme": "fossil fuels"
    },
    {
     "text": "At COP31, Indigenous representatives warned that growing demand for lithium and uranium is threatening their lands, water, and rights.",
@@ -36,14 +36,429 @@
     "theme": "El Niño"
    },
    {
-    "text": "T he small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry.",
+    "text": "double quotation mark What I can say to the committee is that, obviously, investigations have been going on over the weekend.",
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-    "theme": "Washington"
+    "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+    "theme": "AI’s power demand"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+   "title": "Burnham tells liaison committee cyber-attack on DWP was ‘enabled by AI’",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-11-30T15:26:49+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cats": [
+    "Politics",
+    "UK news",
+    "Labour",
+    "Andy Burnham",
+    "Education",
+    "Schools",
+    "Curriculums",
+    "Local government"
+   ],
+   "description": "PM is answering committee questions on domestic and global challenges for first time",
+   "image": "https://i.guim.co.uk/img/media/f759063bb994a73d19d0d75247471dbcc3b72c83/293_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=9d07da905aac86913f5ab027c7a77aa4",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "double quotation mark What I can say to the committee is that, obviously, investigations have been going on over the weekend.",
+    "But the speed and nature of the, activity we observed when the attack became apparent does indicate that this was an attack enabled using AI tools.",
+    "We were prepared for this scenario. And a well-rehearsed plan was then put into action and services were taken offline as a precaution."
+   ],
+   "lede": "double quotation mark What I can say to the committee is that, obviously, investigations have been going on over the weekend."
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/11/dreamlike-paintings-capture-the-heartbreak-of-a-warming-world/",
+   "title": "Dreamlike paintings capture the heartbreak of a warming world",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-11-30T15:03:23+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cats": [
+    "Arts & Culture",
+    "Feature Article",
+    "Yessenia Funes"
+   ],
+   "description": "Artist Ludi Leiva brings together themes of nature, immigration, and loss.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/11/1126_Ludi_1600.jpg",
+   "paragraphs": [
+    "There was a time in Ludi Leiva’s career when all she drew were people. Her debut solo exhibition in London features a striking number of them: zero. Instead, the focus is on nature: vines, lakes, and vibrant suns.",
+    "“Climate grief is a huge driver in that,” Leiva said. The Stockholm-based artist said she can no longer admire a landscape without also feeling a pang of melancholy over how humans may soon disrupt it.",
+    "“There’s a word in Swedish called vemod ,” Leiva said. “It’s this pre-grief feeling where in the moment of enjoying something, you are already grieving the loss of it because you know it’s fleeting.”",
+    "Leiva knows that fleeting sensation well. Over the last 12 years, she’s bounced from Canada to Latin America to New York to Europe, but nature is where she often finds her sense of belonging. “ In This Light ,” her debut show, captures that distinct experience of feeling at home among unfamiliar branches and waterways. The exhibit also shares an urgent message: The natural world surrounding you may not always look the same – whether due to climate change or your own migration – so appreciate its wonder while it’s there.",
+    "Leiva’s paintings incorporate a diversity of landscapes, layering modest mountains atop colossal ones. Because she paints from memory, Leiva uses a solvent to soften the paint and create an ethereal glow in her work.",
+    "Left to right: “Al atardecer,” artist portrait by Gustav Hjelmgren, “Moonrise in the Archipelago”",
+    "As Sweden loses glaciers to climate change while descending into far-right nationalism, her exhibition’s exploration of ecology and diaspora feels especially fitting. Despite her marriage to a Swedish citizen, Leiva’s Swedish citizenship application was recently rejected after changes to the country’s migration rules.",
+    "“It’s a weird time to be an immigrant here,” she said. “My work is asking the question of ‘Who does the Swedish landscape belong to?’ ‘Who belongs here?’”",
+    "The 36-year-old artist grew up in Vancouver but spent many childhood summers in Guatemala, where her mom was born. Her paternal grandparents were part of a group of Slovak artists and academics who fled their homeland after speaking out against the communist regime.",
+    "“I always loved to draw and paint,” she said. “That was my creative outlet as a child as soon as I could hold a paintbrush.”"
+   ],
+   "lede": "Artist Ludi Leiva brings together themes of nature, immigration, and loss."
+  },
+  {
+   "url": "https://www.theguardian.com/lifeandstyle/2026/nov/30/holly-berries-christmas-trees-traditional-festive-decorations-shortages-climate",
+   "title": "Love traditional Christmas decorations? Get ready for some bad news",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-11-30T14:42:43+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cats": [
+    "Christmas",
+    "Life and style",
+    "Climate crisis",
+    "Trees and forests",
+    "Environment"
+   ],
+   "description": "This year’s ferocious summer has led to a shortage of holly berries, and soaring prices. And the outlook is not good for Christmas trees",
+   "image": "https://i.guim.co.uk/img/media/105aa1a70d68e83b5aeceee3f57a9fb0fd579ffc/551_230_3541_2833/master/3541.jpg?width=140&quality=85&auto=format&fit=max&s=8440944784f13973d938a236401c6ce1",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Are you telling me all the holly berries have gone missing? Largely, yes. And it is an absolute disaster for …",
+    "My wreath-making plans! Our climate. It is a sign of absolute disaster for our climate, you numbskull.",
+    "But also my wreath-making plans a little bit? Well, sure, if you’re willing to ignore the fact that it is also indicative of an environmental catastrophe, then yes, this inconveniences your plans to make your front door look festive this year.",
+    "How inconvenient are we talking? Really quite inconvenient. The Mail quotes holly seller Nick Champion as saying that, while last year holly berries cost £3.50/kg, this year the price has rocketed to £15/kg.",
+    "But I use several dozen kilos of holly berries on my wreath! I can’t afford this! Few can, but such is the state of the world. Remember that long, hot summer we had? It meant that holly fruited earlier than usual this year, and in smaller quantities. Most of that fruit has already been eaten by birds.",
+    "Those bloody birds! In fairness, they do need them to survive, which is probably a more important use than adorning your door.",
+    "How does this affect other Christmas traditions? Can I still buy a tree? Yes you can, and prices have held steady. But a lot of saplings died in the heat of the summer, so expect trees to become unfeasibly expensive at some point within the next six years.",
+    "This is all so depressing. Hey, it’s not all bad. Are you by any chance a notorious Christmas creep?",
+    "Why, yes, yes I am. Then you’re in luck! There’s plenty of affordable mistletoe this year. May God have mercy on anyone who comes near you."
+   ],
+   "lede": "Are you telling me all the holly berries have gone missing? And it is an absolute disaster for …"
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/11/30/china-daily-historic-climate-polluters-owe-poor-countries-subsidies-for-buying-chinese-solar/",
+   "title": "China Daily: Historic Climate Polluters Owe Poor Countries",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-11-30T14:00:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cats": [
+    "Climate Hypocrisy",
+    "Opinion"
+   ],
+   "note": "Skeptic blog",
+   "description": "CCP Comedy? \"... While the West continues to rely on fossil fuels, China has executed the largest clean energy expansion in human history. ...\"",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/China-Renewables-and-Coal.webp?fit=800%2C400&quality=75&ssl=1",
+   "paragraphs": [
+    "CCP Comedy? “… While the West continues to rely on fossil fuels, China has executed the largest clean energy expansion in human history. …”",
+    "Climate debt is a measurable obligation stemming from the carbon emissions of industrialized nations since 1850, compounded by their failure to fulfill financial pledges. Countries that built their wealth on coal, oil and colonial labor have no moral ground to tell developing countries to halt their growth. The principle of “Common but Differentiated Responsibilities” must remain the bedrock of climate justice.",
+    "However, the EU’s Carbon Border Adjustment Mechanism, fully implemented in 2026, reverses this logic. By imposing new costs on developing nations for goods consumed in Western markets, historical polluters are effectively charging interest on their unpaid climate debt. Demanding that these historical polluters pay is not just a moral stance; it is an economic necessity for the survival of industries in the Global South.",
+    "While the West continues to rely on fossil fuels, China has executed the largest clean energy expansion in human history. According to China’s 2026 climate report, its carbon emissions per unit of GDP fell by 17.7 percent in 2025 compared to 2020. The most telling comparison comes from the International Renewable Energy Agency: half the global photovoltaic solar capacity of 2,383 gigawatts is located in China. China’s solar power capacity is roughly 2.4 times the combined total of the G7 nations.",
+    "China’s example proves that developing nations can pursue industrialization while achieving clean production. Emissions are reduced through strategic planning, scaled manufacturing, and technological advancements. In China, climate policy is inseparable from industrial policy.",
+    "Last time I checked China still burns a lot of coal, so their clean energy transition hasn’t reduced their gigantic carbon footprint by much. From September;",
+    "Obviously this is a temporary blip. Greens regularly assure us renewables are the cheapest form of energy, so I’m sure customers will flock to China’s product without the need for additional financial incentives. Do I need a /sarc tag?"
+   ],
+   "lede": "While the West continues to rely on fossil fuels, China has executed the largest clean energy expansion in human history. ...\""
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rYnk1VlozUW15TE1wQ1FvbXZoY2pqZnZYYVA0SE1qamxwTGFOM3o3MHloQlRnUVRCRU9ZYnVyVzl1OWc1Q0ZITlhFX0NQeENrSGZLZjM3VFE1WmJuU3ZRc2RtZVRwME14enpjZzVkQlE1R0pGMEt1Q21fZFYwUQ?oc=5",
+   "title": "How the right won in Spain, in maps and charts",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-30T13:13:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/11/this-holiday-gift-could-help-someone-through-a-disaster/",
+   "title": "This holiday gift could help someone through a disaster",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-11-30T11:59:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cats": [
+    "Adaptation",
+    "Audio",
+    "Solutions",
+    "Weather Extremes"
+   ],
+   "description": "A simple kit with nonperishable food, water, and basic cooking supplies can help loved ones prepare for extreme weather.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/11/113026_emergencykit_1600.jpg?fit=1600%2C900&ssl=1",
+   "paragraphs": [
+    "But Carla Ramsdell, creator of the Resilient Kitchen video series, has a solution: a preparedness kit to ensure your friends and loved ones have food and water if a disaster hits.",
+    "Ramsdell: “Maybe people you know are just not in a position that can do this for themselves. Buy a couple extra items for them. To have that stashed is a really a generous and beautiful thing to do for someone else.”",
+    "She says that as the climate changes, people should be ready for more extreme weather, which can leave them stranded without access to food and water. But most people never find the time to prepare.",
+    "Ramsdell: “I think that no one really thinks they’ll be in this extreme of a situation. But with these increasing effects of climate change, we are seeing this over and over again, and often and increasingly, without enough warning.”",
+    "Ramsdell says a resilient kitchen kit can include nonperishable food, a camp stove, matches, and a freezer thermometer, among other items.",
+    "Ramsdell: “Having this peace of mind that you have this stash, and you know you have enough food and water for a week really can alleviate some pre-storm, during storm and after storm stress.”"
+   ],
+   "lede": "A simple kit with nonperishable food, water, and basic cooking supplies can help loved ones prepare for extreme weather."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLUNPY1RKWDd0QkxyLU5neS1hT2lYZHBiSFdzY1Vhd3EyOGwtYzZWVnlScE5fZ2Z6S21GUjV6S3dSYlJJcmtDSGpzZXByVVJlLWwtYjBSX3M2c1pnb09jeS1RMl9ieDVjRVJkNEt2dGRRc3hPMXhtc2Ntb2VJWEJlV1hQNXRIVWg1U3ZIWmpoUnU2QVNaMndLdGFtd0FGem1uTE5qZUVteGNTcHl5?oc=5",
+   "title": "Meta agrees to EU demands on reporting illegal content",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-30T11:21:52+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.theguardian.com/commentisfree/2026/nov/30/democrats-energy-prices-climate-crisis",
+   "title": "A simple way Democrats can ease energy prices – and fight the climate crisis",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-11-30T11:00:59+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cats": [
+    "Democrats",
+    "US politics",
+    "US Congress",
+    "Fossil fuels",
+    "Oil",
+    "US news",
+    "Environment",
+    "Energy"
+   ],
+   "description": "An excess profit tax on fossil fuels would ease pain at the pump and limit rank profiteering as oil companies rake in cash",
+   "image": "https://i.guim.co.uk/img/media/6e4df939c29d2ddfa0982f831abe6d4c5b2594a5/328_0_3280_2624/master/3280.jpg?width=140&quality=85&auto=format&fit=max&s=72fc6dbb4684bda9be2162445b07f7fe",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "T here’s no single explanation for the voter angst that just delivered Democrats their best midterm results since Watergate. But if you had to identify one particularly potent dynamic, Americans’ pain at the pump is an obvious choice, especially viewed in the context of US oil companies’ soaring profits.",
+    "These divergent experiences – the best of times for major fossil fuel companies, the worst of times for American families – are not disconnected phenomena.",
+    "Americans are suffering so that big oil can accumulate excess cash, which, as the CFO of Valero Energy recently said, “will ultimately be directed toward our owners”. That means increased dividends and stock buybacks for executives at the top, sucked straight from the wallets of working people at the bottom.",
+    "Some CEOs are already making plans for their expected windfall. In the words of one fossil fuel billionaire: “I’m 78 years old. If I don’t buy a new airplane now, when am I going to buy it?”",
+    "As the incoming majorities in the House and Senate work to develop their legislative agenda, addressing this big oil profiteering – which so many candidates ran against – should rank among their highest priorities.",
+    "Fortunately, there is a proven policy solution whose passage would demonstrate that newly elected members intend to keep their campaign promise to lower energy costs: an excess profits tax on fossil fuels.",
+    "The idea is simple: pass a tax on major oil and gas companies based not on their sales, which could be passed down to the consumer, but rather on their excess profits – measured, for example, as profits above those reported in a given year, or above a specified return on capital – and use those revenues to provide concrete, material relief to the American public.",
+    "This isn’t a groundbreaking idea. It’s been implemented in other countries – for example, in response to fossil fuel profiteering at the start of the war in Ukraine, the UK instituted a windfall tax on oil and gas companies that has raised billions of pounds every year since 2022.",
+    "And it’s not a new proposal in the US, either. Senator Adam Schiff introduced legislation this year that would combine an excess profits tax on fossil fuels with a suspension of the federal gas tax. Senator Sheldon Whitehouse and Representative Ro Khanna have similarly introduced the Big Oil Windfall Profits Tax, which would return excess profits to consumers via a quarterly rebate."
+   ],
+   "lede": "T here’s no single explanation for the voter angst that just delivered Democrats their best midterm results since Watergate."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYmRKNE1qaVFXd1pDSTNicVZOel9kb1E4S2ZMQW9IRTJ5VjdsZjFBdFFfYzhUajRORUZLeHJFSDdSb09CVEVCSlp1c0RMZEZBUDhFX2hZWENBaGJwdTZpTGtlZTJsRlhNeVNEenctZFdSaVNFaFFTSGlyX1pCY21SdUVCUThGMnpPVUV6Q1g5UWFfOXdNeTloZw?oc=5",
+   "title": "Spain’s Sánchez quits as Socialist leader after election defeat",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-30T10:56:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.theguardian.com/sport/2026/nov/30/horse-racing-climate-crisis-sustainability-strategy-the-hotspot-newsletter",
+   "title": "The Hotspot | British horse racing takes the reins in challenge against climate crisis",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-11-30T10:32:06+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cats": [
+    "British Horseracing Authority",
+    "Horse racing",
+    "Sport",
+    "Climate crisis",
+    "Environment"
+   ],
+   "description": "With droughts threatening meetings, will the sport’s new sustainability strategy build a greener, more resilient future?",
+   "image": "https://i.guim.co.uk/img/media/0728280fa6921727919f3c59341184ed8cc61811/959_195_4151_3321/master/4151.jpg?width=140&quality=85&auto=format&fit=max&s=1ffb8b1f9d8c490a4ee1e91d62d82980",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "“I always think: how do you eat an elephant?” Katie Carr says of her role as head of environmental sustainability at the British Horseracing Authority. “The answer is bite by bite, because if you try to do it all at once, you will never get anywhere.”",
+    "Horse racing is Britain’s second-biggest spectator sport, behind only professional football, with more than 5 million racegoers annually – 2 million more than rugby union or cricket and around 4 million more than tennis.",
+    "It contributes £4.1bn annually to the British economy, supports an estimated 80,000 jobs and stages around 1,500 race meetings annually at 59 different tracks. In some rural areas, it is the No 1 employer, while a major event such as the Cheltenham festival in March has an estimated worth to the West Country economy of £275m.",
+    "However, the sheer scale and national scope of the racing industry means that it comes with a significant carbon footprint attached. Diesel-driven horseboxes rack up huge mileages annually, including some trips from one end of the country to the other and back again.",
+    "Water, meanwhile, has become an increasingly precious resource for the sport, as a prolonged drought through the summer and autumn has highlighted the extent to which it is exposed to the effects of the climate crisis.",
+    "Which is where Carr and her elephant-sized job spec come in, after her arrival at the BHA in 2024 from a similar role at the 11,000-acre Goodwood estate in Sussex.",
+    "“I’m leading British racing’s environmental strategy across the whole industry,” Carr says. “It isn’t the BHA strategy, it’s the industry strategy, and covers all the work we need to do around adaptation and mitigation.",
+    "“I think we’ve probably switched focus a little bit, as have many sports and industries, into adaptation and resilience, but we are not forgetting mitigation, and still doing the necessary work around measuring and reducing our carbon impacts.”",
+    "The availability of sufficient water to maintain safe racing ground has become an increasing priority in recent months. Watering has been a central part of racing’s welfare strategy over the last two decades, and has helped to drive the rate of fatal injuries while racing to historically low levels of one fatality for every 1,000 starts in Flat racing, and four per 1,000 starts over jumps."
+   ],
+   "lede": "With droughts threatening meetings, will the sport’s new sustainability strategy build a greener, more resilient future?"
+  },
+  {
+   "url": "https://insideclimatenews.org/news/30112026/florida-quiet-hurricane-season/",
+   "title": "Damaging Rains in Florida Cap One of the Quietest Hurricane Seasons on Record",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-11-30T10:00:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cats": [
+    "Science",
+    "el nino",
+    "El Niño",
+    "Florida",
+    "Hurricane",
+    "hurricane season",
+    "hurricanes",
+    "rain"
+   ],
+   "description": "A particularly strong El Niño was a factor in both the recent heavy rains and the one-hurricane season.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2305763518-1024x683.jpg",
+   "paragraphs": [
+    "Damaging back-to-back rain events that swamped Florida this month coincided with the end of one of the quietest hurricane seasons on record, with only one storm, Isaias, reaching hurricane strength—the fewest since 1925.",
+    "Parts of the state were drenched with up to 20 inches of rain the week before Thanksgiving, flooding homes and forcing the closure of roadways and schools across the eastern half of the state. Gov. Ron DeSantis announced the deployment of hundreds of first responders with the Florida National Guard, Florida Fish and Wildlife Conservation Commission and Florida Department of Transportation, among other agencies. He said the first responders had conducted nearly 500 rescues, including four pets.",
+    "The governor said more than 10,000 feet of flood barriers were ready to protect critical infrastructure such as around the HCA Florida Lake Monroe Hospital in Sanford and Seminole County government buildings and lift stations. He characterized the rains as “biblical.”",
+    "“It was massive amounts of water all over,” DeSantis said Nov. 23 in hard-hit Melbourne, south of the Kennedy Space Center. “Much of the rainfall occurred in the same communities that experienced historic flooding earlier this month.”",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Major flooding was forecast along the St. Johns River, the state’s longest. By Nov. 19, the river west of Cocoa had exceeded record flood stage, according to the National Weather Service. The state, which receives some 50 inches of rain a year on average, typically transitions in October and November from a wet season to dry season.",
+    "The torrential downpours were an effect of one of the strongest El Niños on record. An El Niño is a naturally occurring climate phenomenon that begins with unusually warm waters in the central and eastern equatorial Pacific Ocean and can affect weather patterns globally. During an El Niño, the world warms, pushing temperatures already rising because of climate change even higher. Winters are milder, and in the American South the colder months are wetter."
+   ],
+   "lede": "A particularly strong El Niño was a factor in both the recent heavy rains and the one-hurricane season."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/11/30/gwpf-challenges-bbc-over-distressing-childrens-climate-film/",
+   "title": "GWPF challenges BBC over distressing children’s climate film",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-11-30T10:00:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cats": [
+    "Alarmism",
+    "Climate Propaganda",
+    "BBC",
+    "Climate Anxiety",
+    "GWPF",
+    "Mail on Sunday"
+   ],
+   "note": "Skeptic blog",
+   "description": "Clover Hogan, the programme presenter, is, by her own admission, a climate activist. That fact alone should have prevented this film from ever being made, never mind shown.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/gwpf-challenges-bbc-childrens-climate-film-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "London, 29th November: The Global Warming Policy Foundation (GWPF) has challenged the BBC over a children’s documentary which has left young children in tears after presenting climate change as a frightening threat to their future.",
+    "The programme, Climate Change And Me: Future Council, follows eight children on a road trip to explore environmental challenges. However, scenes showing children under the age of ten crying and expressing fears about the future have prompted serious questions about the BBC’s editorial judgement, impartiality and duty of care towards young audiences.",
+    "The GWPF’s complaint, which has been reported in the Mail on Sunday, shows how a climate activist was misleadingly introduced to children as an “expert” and encourages them to embrace “climate anxiety.”",
+    "“It was deeply distressing to see how the children’s emotions were exploited and manipulated by a political activist.",
+    "“Climate change is real, but to be presenting such anxiety-inducing content to children is deeply irresponsible and it is not supported by the scientific evidence.",
+    "Running through this programme is a pervasive pre-modern mindset which seeks to undermine children’s faith in material progress and instil a sense of shame about our industrial heritage, which has lifted billions of people out of poverty.” Shadow Education Secretary Laura Trott also condemned the programme, saying:",
+    "“This programme shows frightened children, portrays economic growth as a monster, and makes a mockery of the people who work in our oil and gas industry.",
+    "“Parents should be able to trust the BBC to educate and entertain their children, not indoctrinate them. The BBC must withdraw this programme.”",
+    "The BBC has a responsibility to inform and educate children, not frighten them or use its platform to advance a particular political agenda. The GWPF is asking the BBC to withdraw the programme from its streaming platform and prevent future broadcasts.",
+    "Clover Hogan, the programme presenter, is, by her own admission, a climate activist. That fact alone should have prevented this film from ever being made, never mind shown."
+   ],
+   "lede": "Clover Hogan, the programme presenter, is, by her own admission, a climate activist. That fact alone should have prevented this film from ever being made, never mind shown."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/11/29/storm-arwen-what-happens-when-the-lights-go-out/",
+   "title": "Storm Arwen: What Happens When the Lights Go Out?",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-11-30T06:05:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cats": [
+    "Energy",
+    "extreme weather",
+    "The Grid",
+    "Blackouts",
+    "Ofgem"
+   ],
+   "note": "Skeptic blog",
+   "description": "We have built a society around just-in-time supply chains, electronic transactions and digital communications.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/storm-arwen-fallen-tree-road-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "It was about six o’clock in the evening on Friday, 26th November 2021, when the power went off. It was off for about five minutes before coming back on again. We’d lit the coal stove and had just sat down to watch some television. It wasn’t particularly unusual.",
+    "We live on a hill farm in Upper Tynedale in Northumberland. Our 350-year-old farmhouse has oil-fired central heating and we’re off the gas grid. Our water comes from an aquifer some 300 feet beneath us. It is pumped to the surface, treated and pressurised. Getting a glass of drinking water from our kitchen tap is a surprisingly electricity-intensive process.",
+    "This part of the North Tyne Valley wasn’t connected to mains electricity until the late 1940s. We still experience anything between five and 12 power cuts a year. Some of the original electricity poles are considerably older than me.",
+    "Quite what the Government expects people in our circumstances to do is anybody’s guess. A heat pump and electric vehicle would require a costly upgrade to our electricity connection.",
+    "The Met Office issued a rare red weather warning. Gusts of 98mph were recorded at Brizlee Wood in Northumberland. Around a million electricity customers lost their supply and nearly 4,000 households would remain without electricity for more than a week. In our case, it would be about a fortnight.",
+    "Rural households tend to be rather better prepared for power cuts. We ordinarily have about a week’s worth of dried food and a month’s worth of frozen food. Many families had already bought their Christmas provisions; people were losing hundreds of pounds’ worth of food they couldn’t even cook because their ovens and hobs were electric.",
+    "I’m in my mid-fifties and just old enough to remember the power cuts of the 1970s. I remember being bathed in a tin bath in front of a coal fire, the water having been heated in an iron kettle over the fire. I remember the candles. It was inconvenient, but society still functioned. We had cash in our pockets, battery-powered radios and telephones which didn’t depend upon an internet connection or a domestic electricity supply. You could still call an ambulance, the police or your grandmother to find out how she was.",
+    "In many respects we were considerably more resilient 50 years ago than we are today. The reality of our predicament became quite terrifying after about three days.",
+    "The penny began to drop when I contacted the council about an elderly lady who lived further up the valley. Normally, she was perfectly independent and quite active, but I knew she was recovering from an operation. My initial attempt to discuss her circumstances was met with concerns about GDPR and privacy. I was then reassured that the council was already looking after vulnerable households.",
+    "The problem was that the council’s lists of vulnerable households had been compiled largely from existing social services and healthcare records. From conversations at the time, it appeared that some of the households receiving assistance were in towns where the electricity supply hadn’t even been interrupted. Meanwhile, the council had very little visibility of the rural poor or those living independently in isolated properties."
+   ],
+   "lede": "We have built a society around just-in-time supply chains, electronic transactions and digital communications."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFBUaGhwLUxjc3JySFNxV0phblRla2JuQVAyX0d1Ri03cUpGVERpYzFYeTA0VnFwYUxucVRxVVNlNUdLZFl5Y0x1dGVWNVZUanE2c2d6R3ZDcDRiRS1rRHNaX1NIUy1aanU1ckMxYldzbHFTbHVGbUtEVWtyTXdzMWxtakNPbnAyUFFFTGQ5YWNGdVNTWmYyVXI3MHFtWUlYdDFmV2pJam5UeWVXT2N4cWJOTTU4dw?oc=5",
+   "title": "Ampol Hits Pause on Australia’s Largest Green Fuel Refinery Plan",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-30T05:57:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2JNS1E5UDFZWEpzeHMzcEhyRVpwVzRsYVNacHdZLXJpYTlsX200dWRtbEtudHQxcWNjOHgyRzRqMXRBTGZSQlpQTHZ0UkVhRUhQX1hKQlV2WmNNYUo5bnlLTXdmOWFkV2g5RWc0Y1VLTG5TUHhPSlBzSGpQLXB4SVRuVmIwUjJNcGtuWmRNSXZJeHZKV09QUlBqWktOcDAzcjlycnBQVGZMVE9RUW9LMzl1Ym42MWlaZ1hJNG1xRk8?oc=5",
+   "title": "France’s Tax-the-Rich Debate Is Unsettling Its Wealthy Residents",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-30T05:00:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaE5UVjJWNUNpWk5CTE1CSWRBNzU3V2V2LUk1dHY1a3FhR2dIbzRwS2tJNVp1TTFRbmN1c2k1VXJSLTMwTFh0TjR1S3p6NmdqSkJWanVhNXJNYzl1Y2tRbjFsZm92Z2lGYmZ5LXFqLWNCdzNhZkduXzVuZy13V3ZNZkZuNVdJXzEtYjBkUDRaa1p3bC1kUVhwVXVzSFowZ2k2YXNfMXNQWnFlMUlEdVpETHpR?oc=5",
+   "title": "Solar’s Long Boom Faces a Reckoning as Chinese Growth Craters",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-30T04:50:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVVWVTVrcUNBN09xcnFsU0Y3Rmphb0dzZndnd29ac3l6aHlPMXVjLXFpSGUzTGt1NmY0WTZzU3E4OGxHTGRwcVRkS1dUdE8xU2tfWlFoSlpobmk3MTZUX1RtUkFGYjlwQXV1X09kZXNvcTBTem5vZGZFWnkxRFpIQk1BRkxtNERERzMxVGtJWERvOW4zSUg2cW8tdnN2eS1pUmpPbjhWdkV6OFBlWElUMzg3SV9CclN1WlBv?oc=5",
+   "title": "Newcomer Lisnard surges into third place in new French election poll",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-30T03:00:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONklSZWFjVkhrdXVpOW0wc3YwSzRNUkFhSS11RXdmSjNyelV6anJfWTRiemprSVZjbC1XQ3NSa0NoOW82Vlp1azF1ZFF1a1NPTE1GUV8wZ2xjcFB1RlV4NmNmenAtbzcxRzduaVFkSVZiWnJCRGV4R3RYUjBFVHNSeDE5REJJWkU?oc=5",
+   "title": "António Costa bets his legacy on EU fear",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-30T03:00:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNVY2Vzd2RXZMQzdUMHhYSnhoRkJveE9XYnY3Q2o4Y2tkY2Z6UzFlMkdoTnVYRUIwQ01Bd1ZLcVZZQ3hBYm0tdGlKMlhPS3ZxbmlTNFo2bDRSSVFDcHdtM2I3Rnl6S1o0c0ttN1Rac0Eyd2Flc0JlMWtma3o5bldDTzItNjZDNXM5aTdUV05TRWlvb1ltOWt3OFg4QkF0UTJsbmh3czRfNTdCUkJXUFI4TmIzSkR4bDN6LXI0?oc=5",
+   "title": "The biggest winners and losers of Spain’s election night",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-30T03:00:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://wattsupwiththat.com/2026/11/29/two-earthquakes-followed-by-robust-aftershocks-strike-los-angeles-area/",
    "title": "Two Earthquakes Followed by “Robust Aftershocks” Strike Los Angeles Area",
@@ -363,6 +778,28 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPelRHNGtIVmJnMzlHS2ozTTlMS004UExxeHdhYkl0d2tSTzFhSmdaUlhvOXBuSUpRc05LNXhKREI1Tm05UjgxQ2FlM1hXb1NFenBma3AyWnFrLTAwZVI0Mml1TWc2N3F3YkJmRjJrTXQ1V2xQRmR4LU4yU19UV1FHSmZVV3QwRjY2SjE3RkVsb0E4a3NhNUY1aXFmZDZGb25EdVRadEZwVVBSVFU?oc=5",
+   "title": "IEA Head Says Rosebank Isn’t a ‘Gamechanger’ for UK Energy",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-29T12:09:27+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcUlHRXB3ME5ER0FvR1p0bDV4R09MejdpOUk2Z21fZUlJd3ZHd2wza1lUUWwzX3pLUnpwb3J3Tl96NUZsVTc1cFZMUW9XTDVDd3I4Qlc1OTQ5WUdqck9LMTBQejNDbGR0dWRDeVdtbDRfRVVLQV9PSFZzMzBiekFxMkRmYktoV3VhbEhIYUhiR1IxdFU5VmNWWXBETjVoTGgxNVBGazlR?oc=5",
+   "title": "New Forest commoners bid to bolster an ancient way of life",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-29T11:55:48+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vSWtnQ19PazY3c3RLaU1sSno1MHhuYmFtYW5BaUZIS2U0SjIzY3pNRzFTNnpxRTc4cDlKRzREY2hublRkV0ctVjRGeHc2U1pKdGpGQ0hQc1FtOGdiSllsNUZud3VKbWhFZ2QtRTRsMzdnYjlSeWc?oc=5",
    "title": "The Romanisation of Hindi",
    "source": "The Economist",
@@ -406,6 +843,29 @@
     "On the morning of Sept. 16, lifeguards in Orange County, California, walked up to what they took for an injured animal thrashing in the sand and found, instead, an olive ridley digging a nest. It was the first sea turtle nest ever documented on the United States’ West Coast, of any species. Three days later, a second olive ridley was found nesting eight miles down the coast, near the Huntington Beach Pier. (Cali Turner Tomaszewicz, a NOAA biologist, later confirmed that, based on analyzing the barnacles on their shells and the shape of their bodies, they were in fact two different turtles.) And then, on the first of November, a third nest appeared, farther north still, on a state beach in Ventura—the northernmost sea turtle nest ever recorded in the country."
    ],
    "lede": "This year, olive ridley sea turtles laid eggs on both U.S. coasts for the first time on record. The obvious explanation is a warming ocean, but the scientists who study them aren’t so sure."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOczQ0aEJHR0FXRHdKenhDMW9qb0M2T1FWMllqMlluU1ozdmNrMkkwTVV5V01SSVQzbmN6b3R3Z2QwMnNUZF9TYVNPOFRzbUxGRHo5d2FDUTNIVklVOE1PZHhUVnVZWUZzdWozMFRVM0d5ZXhtMk5lRHJsSFZjVjRhT1V5RU1VOUxjcXA5OHYxTUI4RUh4Rk9URlhYQQ?oc=5",
+   "title": "The first skirmish over the Democrats’ future",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-29T09:20:30+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNak5lWEExamFoSFY3R2x1RVhWbkltTl9GNkpJWkZ2SnBoVF9xMXlfQnJiTXZvVy1uVGhDQzMxU0tDazRJTVNPMjYtRUFnd0JidWtnTi03Wk1UMkFHWTFZRFRCVDczQlZhd3hYbjN5Mmxpd2pMVDdFS2tmRlVtc0JVTjJpQXhzTUhnQUNMeDE3TExMd2RhV0xDLUpiUkJqbC1mNjlSTXZvMA?oc=5",
+   "title": "Apple launches fresh battle with ‘free-rider’ banks over tap-to-pay rules",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-11-29T08:53:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
@@ -943,6 +1403,17 @@
    "desk": "opinion",
    "published": "2026-11-28T09:12:40+00:00",
    "seen": "2026-11-28T16:54:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRG1WR1ZyRUlLVDk4bFJvcS1jeW5lb3NDOVlPb25BREZUUWVEbHFpekQwRlhlbzFVRkFKcmRuTGMwcTdrNkk2SEd3TGliU3I4SVNvclhzNl9zc3JreXdCclFYc0FlQWZiN1huUi0zcGcwcmJaUlhaS09xdFJaNFRFM2JXcWI1X2FtLXJCOXQ3NVJOYkd6eHlB?oc=5",
+   "title": "World in Brief: Spain goes to the polls; Israel’s leaders negotiate",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-28T08:00:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2102,6 +2573,28 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRXVHWnEtQ25PLVZZRHhmNGY0WHd4U25BNlY5aWRNN2prTkRFQUE4RTRXcFhRS1g0aTlHVTRMLXhyVURmUmVVNlFWakJENDA3OGh4NlJNMTRORkZTOW9XWW0tN1lKYlN5c0xsQ3luYmwtYVBHNlh4M1pfaURSNHVtMUpNbm1wNjlLejJQcV9NQjFOV1lOQU5VRmxsdDZGblV6MmdXYi1JMEhJUV9qZzhTUXRDSW5ab1U?oc=5",
+   "title": "Cyril Ramaphosa is letting South Africa drift into chaos",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-26T13:45:02+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0RIX3RBNkRldzk3QjJLX0RsMVZrS09zcHI0OS1MOGZIZzdOQXhpQTlKZVVrTm9NMUYyeUhJYktKVGtERzdBRkQ0M0VIbDN2d0cyTDFha2Z3OXFBRGllWEdRNjJjRkFWOVhRMTNhckZ0cmgzX1ktTnhrb2xzdDVJZFhRZ296WkNRbmhOODZEYkwwYUd6cmRJdHNn?oc=5",
+   "title": "The Dutch try to perfect taxes on savings, and fail",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-26T13:45:02+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFdEdDF6UV93bG5BZ09Jd25CLUlLTmlITDF5V1l6allwWThRZG1WQ2ZWa2QzQ1I4OG1KSmVRRS1SMlpnMTdZdzB3emdWOFJ1S1lkY055TjFwelp2cWNFSzdWWXlVanptbnktS2xHM2NENlJzTEhwU216OG9DSy1PTzVWYVdfV2RQYkFFTEZENHVueVJiQnFod2F3?oc=5",
    "title": "The best books of 2026, as chosen by The Economist",
    "source": "The Economist",
@@ -2391,6 +2884,17 @@
     "The greatest danger is not seepage during a single storm, but the cumulative damage caused by repeated flooding. Over time, water moving through the soil could erode the ground supporting the wall, potentially undermining the entire structure."
    ],
    "lede": "Inspired by rising sea levels and Hurricane Sandy’s epic flooding in 2012, the $1.4 billion system of walls, berms and movable floodgates is designed to hold back 18.5-foot storm surges."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVM4MzdwZzRuOTBMQUJqTUc2Tk53VmFmRm9wQThGeE0wQ0hodzJDVDZXUlc5YndxLS1vWDZlSzMxcVV5cnRCZEx0TkdxOVFuMXlGNjh3ejV3NFJHTUg5STg2UktRVEFaT285UXN6SU5GaWc2VFZhM3ZaNHlnaXpvdkU1cEd1UmtYYkVHb18wa0RsbzV0RHpCNFhRUU9DRkk1c0ZseEp0NDY?oc=5",
+   "title": "The fall of China’s most trusted wealth manager",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-11-26T09:47:52+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOelJ3YmtXX00yVWlBSXNiWFZSSzhuTU5ldllBYXVFYkYyVzh3QUZzaVUyV0g3RDhTRW1kNmlnaGlqTU40Q2dMamc3OUxCeE1QR05RR1pzdExTb1h0N1g1czB2elQ3Y0tlelEyR0p5MEt3Q1p6dEo2X2dLWDBxblI4RFpSdjVTMlE5Y3VFNElsZXpxOUU1Y1pXT1huajF2QzVaR3I4UXpQTDJ0OW42cHl5UnlR?oc=5",
@@ -3570,6 +4074,17 @@
    "desk": "reporting",
    "published": "2026-11-25T04:44:00+00:00",
    "seen": "2026-11-29T03:45:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWWxfckl0OHdZRG9MVXBEXzFlT3czQm96MExjVloyQlg2aDFvUkNYVUpqRUNBYmhTSG5kb1cySWZ6akRqV1ZWQ3h0ZjhEMFprTExLRGxadno3c05kYl81aHEta2NfOFpBdVFjR09yVFJWeFNoQjdEY0ZpYnY0Q2tUbW5YQUVEamkyZVVVOC1vZDMtRWlmMkdOWjU2UlQzRjVSNGp6LVVFdlM4WjAwMDBmeGtUSHlPdDdCcFJRU2xsMUJvdWg3?oc=5",
+   "title": "Ebola Tied to Rising Violence Against Women and Girls in Congo, Unicef Says",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-25T03:45:00+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -5321,6 +5836,18 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUHVZX1ZzekdQZTlTc0ctWHNFS0ZKUS1sdnJiOTZpTlBwTFpGbmxRWEdkNDBBNFBXTnBSb0oxSE1fU25HVlIzSkVMa1Mwc09Ea2xtU19hV0MzWW9YQVJKNUppNHQwbl9TWnl4MUFtVm52VUJUamFxdnctQWVVSXFRT1l5SjU2SFNuelExR3p2MHdvempFQS04WGNnTFIwYlZLalBlMEprMEdsM1RhLXl0SmI3Nld3Unh4?oc=5",
+   "title": "How a Divide Over Fossil Fuels Led to Talks Collapsing at COP31",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-23T16:44:30+00:00",
+   "seen": "2026-11-30T15:30:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "cop": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0FVX0tRR2pkdHFXbnV2cGtIRGF6Tm9XZ0hyZTBCbDZOcGZXQlQ5UVViOEFkOU5VaVJvcy03UVhDVExwNV9hYXNpbjJpZ3ZITTlEbkVwOWVQdTJjYzhaUHZQSFh6UTZFakNrR0w0UUdEbjRFRkZMRkJrWFZGLTNTRjdCQ0FON3EwOWpDQjFaTmxRR1llc09LdDd0WlcxYVM1SXc?oc=5",
@@ -8386,415 +8913,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40d1JkQUFUSVdmemJRYlBxOTFRazBfdmNaZlhuNjJENlc4VTFVRTNyYnBTaTNCd1RnWmdiWmRzQkpKc0t5ellEbGJkZjloS3VpZklfRmJJekFHMmVlODFQWkpHMl9yQlpuZVdOelVpMmZCalVIWEFKaWdn?oc=5",
-   "title": "Andy Burnham discovers nothing in Brussels is ever easy",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-20T17:03:08+00:00",
-   "seen": "2026-11-21T00:49:24+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM0VvaW05TlBOeE5mMkRsNk5oWmlJclB4ZTU4RjVBc2pWQXktcTVoUDJoSXBTdWJ5eWkzaEdLZVAxd3FXRWJpeWw3WDJoRmhwNjFBSUZ3LWJQTUdKNEpCQ0J6UDB4emczU0NYckNZYjhkSzQycXVtaHpvclIwcTFJTGV3SVQxb0Rja21DeGpONjBqU1RjcmlYX3hOWGx6Z3F5VjVicWd1S1RfTGhNMnFEd29CZ1NWb0k?oc=5",
-   "title": "One Secret to the Success of ‘Grand Theft Auto VI’: Veteran Staff",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T17:00:01+00:00",
-   "seen": "2026-11-21T00:49:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaXdLTndYc0J0SENSN3ZLSDR2Z1ZUVjB3cTFITXVPeVBFcERkNWktaWVPTElwNXhqUXhmdlhLOUxPQmh0ejB5OVlVN2N6d0dzX3hKb21NNzlsa0Z2UlRVMndUdjNLY0ZNalBrTkVsNGNvWkptS2RfcGNYTkJDVW5UTlRNZFRXU0xTYnQyTG1FXzNzb0J0?oc=5",
-   "title": "France and Germany complete political deal for ECB leadership",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-20T16:50:00+00:00",
-   "seen": "2026-11-21T22:11:58+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT203dWpPR19PY3FGeGlGWkNqRklXMDA0cEtFTXBoY21LbVhhaEVNNzVXWTJfOUhUOURwUVVtQXBVazBOdjRjNmVnRktLOGxHam9tZ3ZneGp3bXNfQ2lHOU0yY0I2WF9qdnJxSkNrVm1Pc0REblNaMXJxRHZqRnpDcmY5MEhOdkNaeUZMUVFQYUxDUXRKbmhmckRvQnBHZUlXclh6ZEJJSUJQYll3SUNfdGJ5WQ?oc=5",
-   "title": "Student protests held across Europe with demands from school funding to climate",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-20T16:25:00+00:00",
-   "seen": "2026-11-21T16:49:04+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaWt5VzFEOHVoMUpBTDJGQ1Y3WF9TTGZSV2VDeTQyelhyQmx4c1BBc3lFTGNzci1adjN5bjR2N1VFTVhHcHZ1S3FtUExYZnFBU3hTS21xLXBvV1FYWnVwbDExaTQ5MzY2SWNVdlJtYV9wbFZPblJ6dGp0ajhxZExiZDdiS3FMT3ZKOWdCOXhfQkh2bm5SMmlnM1pBc0YyNW9pNzFGVW5yTV9rOUw3LUoyU0dRbw?oc=5",
-   "title": "Novo Foundation Considers Funding Scientific Research in China",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T16:14:47+00:00",
-   "seen": "2026-11-22T09:55:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObjIxMlZVeTJjMm9DQlZwdWRjblpRdXdqcWdPU0VUWVd4czEzMVRJcV92UjJLaklVWVdPMFh1aUZSQWpRU29UdFZYOWMxRmpVZ3dRMTMxTG9fUnhRaUJFZmpfcnNvcGNPU01SRHFIdy1Tc2QwOWd2Q3FZbEpXWXhYaHhLdi1TMUs2RHVYblRhYlVNRjRRLUd2OUtOMTlIN1k0MFNOamF4QndqOWJHd00xVExR?oc=5",
-   "title": "ING’s $500 Million Data Center Loan Auction Stalls on Low Bids",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T16:13:30+00:00",
-   "seen": "2026-11-21T00:49:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYndjZHNtUGpOSDVuUXRaVmE3a0xwQ1RxS3BzRkJraWxVM2owMDlGR2Q5RVFudTdzVkdsOUNIbF9xTXVjSTh6RGlMa3pFOUt3ejlRVVVnS2NORXc3d3hKNFVGNW1GQ2lWNDIyLW9ZZjhHTzlQeXBmcFI0QmItWmM2Qm55cmpzUkRadWtvRUJB?oc=5",
-   "title": "EU warns against COP31 becoming a ‘fossil fuel summit’",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-20T16:03:00+00:00",
-   "seen": "2026-11-21T00:49:24+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmZ3VkJrck5YcXIwNmkwclNOcmNUNmlOVlYycXQ2SHhkWWNsMXk0bzJPZVJwZU12Rm5RZmJVRW1jSk1fUkc0T3ozNWVCQkVMQnUwMk9ZdUZ3Ri03NWl1cWtPM0tjV2taQ0VzcWNtQWdYWDFZZVNUTDFKTXZDTUdwQ1o5bFI4Ym9kUndrdVpqV2FlSUhaVEgzMjJxcG4?oc=5",
-   "title": "Are some salts healthier than others?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-20T16:01:15+00:00",
-   "seen": "2026-11-21T08:18:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeEsxZWdzVlg3VzZ5MjRHbjR2TEcwbkoycXB5TlFFSmxWZEhEQktPVXFmX0VpYUlUbUtrYzRKV3BpYUhpdkRidFBRakgwNk1DQndrNm1oRFA4UkpRZmwtNmV2eDk1MXAwdUN0NU45YmRGWm5FSDAtQVIzbTZrZkViMHo3UVB0cVRTRk9ZeHZnMkJWSHdVVi11b2RUMHlmajE5YmR0WW9yaFlTSVNXeVk0d3BWbG8?oc=5",
-   "title": "Nations Blast Fossil Fuel Sector’s Sway on UN Climate Deal",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T15:39:24+00:00",
-   "seen": "2026-11-22T02:16:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMU4tN0lkenRDSjFTZ2JzT3pWSTB1aXQyc3JDbTNXUjIzQk1yTFI5ck5GbE82UGw5Wl92NE1rMklMTW9sMnhKYVlYODhTVDVhWHplU0J1R2M3aE13eFE3RlMyNGtBS2hXbVhpVDFDVjlaZThmdjJ2QVF0WG9CRTItZmo5S0Q2bzg4SjEtZ0lRakRPWUxDQWJEdVNBZU5uSXJzVjNsY3h2SHNJQXBHV0tBcDNRRVNrMkhpT29TVldTLUg?oc=5",
-   "title": "Spain's burgeoning data centres become election issue with new rules",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-20T15:30:33+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWTg0RkZYbXBNTmhZUmcxaEVmNEF5SUpMVDhzaWd3Vkd4dDAxNDZUMklELXkxSXJQTlJRSnVuTC14S0RvOTRKczhPWXo1cUtESUJLdnRfZVpSN0VLdkQ0MVdXVjV6dUs1VUhGV1VLeXU4N2Vwd1JiRFZnUjNrc1NEOW9kekcyTFlrVEZLSWF2NjItdTl2ZURyWFBfR0pNOGNad21pWEg3RDlxRXFoeGRv?oc=5",
-   "title": "NYC Lawmakers Weigh Overhaul of Amazon Delivery Worker Bill",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T14:51:41+00:00",
-   "seen": "2026-11-25T00:46:46+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSU9hMlFrcEZIVE83a2g5eEs1ejU1V0lDOVkzMDVCcU9xdVM3bUJkZU9OcVNVTGl4YXRIN2JfTnoyRG43Ui1VZjFiZ25Cb2F3Z3dTWnVzT0tzcjY2RERidnRqbU9vYWtfX2xob3FhaUJwOXRBSVM2RHIzR2dTQWZibkRkNGd5REZBaTRULVFpWjk3TXRGblRxOERiZ1liaUlla01PVGlWQU5KWncyQ3p0Tw?oc=5",
-   "title": "Climate Focus: COP31 draft deal strips fossil fuel references",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-20T14:43:00+00:00",
-   "seen": "2026-11-21T08:18:38+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjFZei1MOUFlTXpsX1RGZTFUMm5zWDhmRVNYX2tLcHIwTVJtbmlzOWNTanNpRVFxRFhrZ0xTMGNLaGpqTXpxa0pVV0RiRldTSzJMX0M1c2lWbFBqd2JiVTJoUmotNDFSR2RsNi1nQVJrYndjQV83MFVHb1VocUxlS2hiMlhsY2I0SUlCckgxSm13Vms?oc=5",
-   "title": "UN climate talks slammed by activists, leaders as fossil fuels go unmentioned in draft agreement",
-   "source": "Associated Press",
-   "desk": "reporting",
-   "published": "2026-11-20T14:10:00+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/20/if-the-floods-dont-get-you-the-fires-will/",
-   "title": "If the Floods Don’t Get You, the Fires Will!",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-20T14:08:00+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "cats": [
-    "Alarmism",
-    "extreme weather",
-    "flooding",
-    "Wildfires",
-    "BBC",
-    "BBC Panorama",
-    "Justin Rowlatt"
-   ],
-   "note": "Skeptic blog",
-   "description": "A sunny summer is a weather phenomenon, not a climatic one. Fossil fuels don’t make it sunnier.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/england-properties-flooded-feature-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Panorama aired the disgraced BBC Climate Editor Justin Rowlatt’s latest barrel of climate hogwash this week. It’s title, “ Fire and Floods: Our Extreme Weather ”, probably tells you all you need to know – half the country is underwater, and the other half aflame, you might think from the introduction.",
-    "It is not long since Rowlatt’s previous outing on Panorama was found by the BBC Executive Complaints Unit to have contained not one, but two serious misstatements of fact.",
-    "With COP31 here, the BBC of course had to do its bit to persuade the world and its aunt that we must drag society back to the Middle Ages. And what better way than to tell us we will either drown or fry if we don’t.",
-    "Rowlatt began by harking back to the summer of 1976, which he said was a freak event. (It was not – it was nearly as hot the year before, and there have been plenty of other hot summers at home in the past, like 1911 and 1947.)",
-    "But this opening gambit highlights a flaw running through the whole programme, namely conflation of WEATHER and CLIMATE. Hot summers occur when the weather is predominantly dry and sunny, just as it was this year and just as it was in 1976.",
-    "A sunny summer is a weather phenomenon, not a climatic one. Fossil fuels don’t make it sunnier.",
-    "To most, it has been a lovely summer – most people would regard the winter of 1962/63 as being extreme, not a summer when we have flocked to the beach. But, apparently, we should all be worried by wildfires, which, Rowlatt says, global warming is making worse.",
-    "He offers zero evidence for this claim, probably because all the evidence shows that wildfires have been declining globally. There are always wildfires in Britain when summers are dry, and this one was a long way from being the driest on record. The area affected is infinitesimally tiny and nearly all on remote moorland.",
-    "If you want to limit wildfires, the answer is simple – controlled burns in winter. It would also help if people did not leave portable BBQs in tinderbox areas or think it a good idea to deliberately set fire to vegetation!",
-    "Again, there is a conflation of WEATHER and CLIMATE. When Atlantic fronts dominate the weather in winter, mild, wet weather dominates. It has nothing to do with CLIMATE CHANGE or fossil fuels. We have had these type of winters in the past and will have them in the future."
-   ],
-   "lede": "A sunny summer is a weather phenomenon, not a climatic one. Fossil fuels don’t make it sunnier."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVjV0OVRhWXlWUnlTSnFPZjlkRjUwdWV1bXpUbUVnTmhMa1pNTVpHVDNHMFhsaXVBeHVKV1o5eEJqejU2TDZ0YktveWEtNnV4NldXQVUxSkhwTlFjTlc2R01qNTM1dE1sY2F5NlpjVVVNcWpUWVRQVmFBZWFaWVlIYUtaVXBaSXNkUTZ0dFM5aGpzNE1XUmtFNVFIam0wV3FRUUtlMkJwV1QwNE0?oc=5",
-   "title": "Why China is unwilling to be the world's next climate leader",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-20T13:49:05+00:00",
-   "seen": "2026-11-21T00:49:24+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbDdhS3NmTHkwLUt3RXZmVVc0eUd0WUxwR3RCUDc3X0hvY1RLRnN2bWhGanFtQzYtSjF4WllaNk9xV2FFNTdLMUhkOGNzRzAyb0FIOXJGZDlUWXItdm1PaWZRd0l4blNBdDdJamgyQ0R1bkNVbndMQWM3OWlSay1tQlVjS0RqZHRFSjNGSkhGSmVHVTZoRGhHNERZSk54aE9sWHBTejhmQkRRTzZ6anpFV2RTMWY?oc=5",
-   "title": "China Focuses on Crusade Against Trade Barriers at Climate Talks",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T13:45:20+00:00",
-   "seen": "2026-11-21T16:49:04+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX19PeE5HajNpc01Ta0hzTVJTNjVkQUx4NWdPM09NaG5FM3JfdklQS205ZWQ4QnNxazk3SWVabnY5bUhXVWo2ek5zem5UY21lLXpvby1DUTRtNkV4QkZEUG5KdmVSVEotWWUxNVVDZVlYSnNwMTB4bVNOTkJTLWVVNV9vTFVCbjROdmQtUzY2b25BejFxbzNuakpzMEtrOHEyV0t3S2NKeU4zcmFRbUJFbDFVUUxMSFZGQUFVLVVn?oc=5",
-   "title": "We Were Promised Homes of the Future. Where’d They Go?",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T13:30:04+00:00",
-   "seen": "2026-11-21T16:49:04+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVhLeDVRNGJfN2d5RGs2bG5MN1J3aFFTZ2hMU2FyRjRYX1A0YWI2NmhKdnhNbXdXU21xZVE2QkQ1dlVOVExyMjhOaEVsZHJOR25xaElwTWdxODZFcnlJQmFoeE9kaHZZTHk3Mm5wYVJXY1YteV9pRlFmakh6WURLWHBURjNrSGVLZmU2cDJwZnF4UVN0cFZSblhJdlhZLV9zNnRjUlhLRjFkRFhNc0VmR0FR?oc=5",
-   "title": "COP31 delivers deals for host Turkey as climate diplomacy stalls",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-20T13:26:20+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd216OGZPLUdjY2xkajFrZ25jTy1WSHBZSUs1QzFRYnlEdGJIYklZX1BzaDhoZTFJTWxYRWNPRjczd29nVFBxSEtDbjJFN09KdHdSaUtBT2Q4UUJLRGpTSGtFa2RVb2YyZnQ3NWdMWUtOcE0yakRtdFM2T2l6bERHTk1sRVptdlhEbmUyLWlBUFZMV002TWRBVURTY0hUSnk3c1RzcWlGeUVEZWhtLWQ4?oc=5",
-   "title": "India’s Scotch Mess Undercuts Modi’s Lecture to Business",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T12:30:01+00:00",
-   "seen": "2026-11-21T08:18:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUNmVG1sTDZDSkU5c01HMVdmbWR0UHBta1BMQjZSajJ6Y0w1NjV0cE1hSGkzUXhKNVRieUQxOTVad3JOcjJZcTdoZ21sWmNTdVV1VEMtS3pXSWFtWEdKV01HSElMNEljbHdsRGEwNGVuQUljampXMDFRWnVBZXNtZkM3dmZya0IzdzRyRk1MNVdLYWVFRFI5S20zakEwdlJiX0FDc2R1ZGpuclAyQVE?oc=5",
-   "title": "Gold’s Rout Tests the Myth of an All-Weather Safe Haven",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T12:13:18+00:00",
-   "seen": "2026-11-21T00:49:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbmNvZzNaUkhMeDB2TEpfbEtJaDBlSlhpR2FhZk1SVlJEZGJKeTQyTFJadmR3UUw4QUlyMl9JaWVVaVByZUlaRm9rbGhUN0w3dnphWjhfV0hsLTUtMThmUUtuY21ObUNJV3JxRHphbXRkZVVPdTl5Umw5WTJ1Wm96SnZ6RTV3QnBVQnhDWG9pS2tsRHdqS0l4b2N1Mmgwek96ZEo1Z1M0QQ?oc=5",
-   "title": "German defense minister apologizes for calling US criticism of Ukraine strikes ‘stupid’",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-20T12:01:00+00:00",
-   "seen": "2026-11-21T00:49:24+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTjlWRmtRU3doUUpLTDVzUnk5MXRRdktGLW40cFVCSjhWd2JfTkYzMEExdU1IeDVOdHJZS0ItelNJTWh3Z0g2RURjTVc4ZVh4bVAyVmtrOG5WSDY4RGVBV2pBb0Nld3dCTUxQTnA1cnBVWE83d19renR0cVBwYlN3X0UzRkV2OTFNRk1GNWNuV2JIMWRLdHE4WkVldDVPb2xUbWtCVHpHSXhVSUMzWE5TWVh4ZkJtdThu?oc=5",
-   "title": "JPMorgan Warns Long Tail of El Niño Will Hurt Crops, Water Supplies",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T12:00:02+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQblN3am5VRU90cGRzc05rYmp5UUs0NFJ3Smo4REs3ZktyRkoyYjdmZDFyb2xyQXRiY3ptRGZVb2dieldMQk9aMFpERk9TZ19paVkzeW5BVUNScnhGZmlZZ1VaM21sM2pZdHNBUmVQWFRIQk41UUZPT1czMS1ldl81dlNPZ3lHYUh0Y3JhaEpDZ3A2NTRpdjFyTVY0V1I0dW1w?oc=5",
-   "title": "The Climate Conscious World Is Devouring Beef",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-20T12:00:01+00:00",
-   "seen": "2026-11-21T08:18:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/11/what-is-baaja-your-permitting-reform-questions-answered/",
-   "title": "What is BAAJA? Your permitting reform questions, answered",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-11-20T12:00:00+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "cats": [
-    "Energy",
-    "Feature Article",
-    "Policy & Politics",
-    "federal",
-    "government"
-   ],
-   "description": "The Bipartisan American Affordability and Jobs Act, known as BAAJA, aims to speed up permitting for big energy projects. Readers had a slew of questions about it.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/11/202611-baaja-questions-and-answers.jpg?fit=1600%2C900&ssl=1",
-   "paragraphs": [
-    "We recently invited Yale Climate Connections readers to ask questions about the divisive Senate permitting reform bill moving through Congress. The result: More emails from readers on this topic than on any other subject in recent memory.",
-    "The Bipartisan American Affordability and Jobs Act, or BAAJA, aims to accelerate the permitting process for big energy projects like gas pipelines and wind farms, fulfilling a longtime goal of the clean energy industry. But environmental groups and tribes have fiercely criticized the bill for substantially changing bedrock environmental laws and the federal process for consulting tribes.",
-    "“The bill, the culmination of years of negotiations, is very good for the proponents of many kinds of energy projects (both clean and fossil), especially electricity transmission,” explained Michael Gerrard, founder and faculty director of the Sabin Center for Climate Change Law at Columbia University, in an analysis of the bill. “It is very bad for environmental groups and other project opponents who want to challenge these projects in court.”",
-    "Can proponents give examples of specific good projects needlessly held up? (I can think of plenty of bad projects pending, held up, or canceled.) – Yale Climate Connections reader BS",
-    "Bill sponsor Sen. Martin Heinrich, a Democrat from New Mexico, points to the SunZia wind and transmission project in New Mexico and Arizona. It went online earlier this year – 20 years after it was proposed. Meanwhile, about 400 onshore wind projects are awaiting review by the Pentagon, which doesn’t have enough staff to get through the list, Utility Dive reported last week.",
-    "Supporters of permitting reform have also highlighted a transmission line in Oregon that took 17 years to get a permit. On average, it takes about 10 years to complete a new transmission line project, according to the U.S. Department of Energy.",
-    "Can you explain to us the more specific ways BAAJA weakens current environmental bills and tribal control of sacred lands? This would be very helpful to know to possibly improve the bill as it goes through the amendment process, and what to ask House representatives to amend as they take up the bill. – Reader MH",
-    "Many groups are worried about the ways that BAAJA weakens the Clean Water Act, the Endangered Species Act, the National Historic Preservation Act, and the National Environmental Policy Act, known as NEPA.",
-    "“BAAJA would pull NEPA’s principal teeth – the possibility of a court order blocking a project for violating NEPA,” wrote Michael Gerrard, the Columbia climate law expert. “If there are no serious consequences for violating NEPA, many may come to ignore it. Especially during a hostile administration, agencies might completely disregard NEPA, and everyone will lose the crucial information and public input that it provides.”",
-    "Earthjustice’s team of environmental lawyers put together a detailed guide to the potential implications of the permitting reform bill. See also the team’s analysis of an update to the bill called the manager’s amendment."
-   ],
-   "lede": "The Bipartisan American Affordability and Jobs Act, known as BAAJA, aims to speed up permitting for big energy projects. Readers had a slew of questions about it."
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/11/free-online-tool-helps-landowners-understand-growing-threats-to-u-s-forests/",
-   "title": "Free online tool helps landowners understand growing threats to U.S. forests",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-11-20T11:59:00+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "cats": [
-    "Adaptation",
-    "Audio",
-    "Species & Ecosystems",
-    "United States"
-   ],
-   "description": "The tool allows users to zoom in on any forest area and toggle between current and future climate conditions and risks.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/11/112026_forest_1600.jpg?fit=1600%2C900&ssl=1",
-   "paragraphs": [
-    "As the climate changes, forests across the U.S. face many growing threats – from wildfires to pests, heat, drought, and storms.",
-    "Truettner: “But where the most vulnerability comes from for our forests is when a lot of these different risks are combined.”",
-    "So Charlie Truettner of the nonprofit American Forests says evaluating these risks all at once can help forest managers and landowners make better decisions about logging, conservation, or other activities.",
-    "Truettner: “Our goal is to be able to combine some of the most important of those data sets … and instead of it taking months to years, you could do it in an afternoon.”",
-    "The tool allows users to zoom in on any forest area in the U.S. Then they can toggle between different layers to see current and future climate conditions and risks – like wildfire and insect damage.",
-    "Truettner says aggregating this data in one place will help landowners and forest managers assess and respond to emerging threats faster so they can better protect forests in the face of rapid change."
-   ],
-   "lede": "The tool allows users to zoom in on any forest area and toggle between current and future climate conditions and risks."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSFM4RkZPNXFwaDdDRFVoREliQmFCME1lUFMwV3lidDdpSzRqRFc4NFFIeVRodGlvc3FITnFWRGtub3llZWFYa1BTeDBkWjFJWkxwTk1Icy1iaFFQMXZ6eEpzUjJ3RFhnN3habmJTSDhOMm52Zy1KcjBVNWJLZXlnWVROODNiWVFZRUpfUjQ2NHAwNnpZZkNsQl9sTmNoN2xk?oc=5",
-   "title": "Marine Le Pen’s party faces scrutiny over alleged leaks from interior ministry",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-20T11:56:00+00:00",
-   "seen": "2026-11-21T08:18:38+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZFNlV2ZaYzVuUHdCWXhUU1RqMTY3VklKVzNlVllNNndLZ2pnWGRFNGRxNC1GOS1mSzItcnlqQzZ5YXNiblhybWNBeXNzTk9LVFE0bVY4WlJHQ0h2TmNFeG1sQV9tMkZDaWU0UWVxRmVGVjVvdlVqQ0ludVlxQWMyQlFxLVBZRmw0NEcwdGZKZHBCTXN0UThpbktn?oc=5",
-   "title": "Delayed but not denied: justice for the Rohingyas",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-20T11:44:43+00:00",
-   "seen": "2026-11-21T08:18:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNblNaVy10RVNyNnZMeDd4OGZOSzFEX1lxX1EwdGJLa19TTmhpTkUzQ21Jd1cxd1F5Rkc1WjVHd3BsQjg4MTFFOEZfbXNPaE8tNGhDSXVmM0dvaFEyUVNXNEhiREpYanh5Mm1Gd1VORTdZUFRWSDJSaVlpMHktcjNURG1TNzBLbjI3cnBmQzlPeDFYNGVSLWZ2LWc4UHpxZzk5ZGtrWjh3?oc=5",
-   "title": "Some oil giants to be labeled green under EU finance rules",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-20T11:38:00+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.climatechangenews.com/2026/11/20/cop31-bulletin-day-11-best-cop-worst-cop-weary-negotiators-seek-to-strengthen-outcome/",
-   "title": "COP31 Bulletin Day 11: Countries decry cover text for omitting fossil fuels",
-   "source": "Climate Home News",
-   "desk": "politics",
-   "published": "2026-11-20T10:08:40+00:00",
-   "seen": "2026-11-20T18:38:27+00:00",
-   "cats": [
-    "Energy",
-    "Finance",
-    "News",
-    "Politics",
-    "Climate finance",
-    "cop31",
-    "Just transition"
-   ],
-   "description": "Small island states and a group of Global North and South nations say the draft decision is too weak on issues ranging from the transition away from fossil fuels to finance provision",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.climatechangenews.com/wp-content/files/2026/11/COP31-Navarro-huddle-Sat.jpg",
-   "paragraphs": [
-    "The last official day of COP was yanked out of its early torpor on Friday afternoon as a group of countries from both the Global North and the Global South threw down the gauntlet on the latest version of the cover text, calling it out for not naming the cause of the climate problem: fossil fuels.",
-    "Panama, France, Belgium, Finland, Sweden, Spain, Vanuatu, Cote d’Ivoire and Guatemala said they would not accept the text as it is, and insisted it must comply with six main demands."
-   ],
-   "lede": "The last official day of COP was yanked out of its early torpor on Friday afternoon as a group of countries from both the Global North and the Global South threw down the gauntlet on the latest version of the cover…",
-   "cop": true
   }
  ],
  "dropped": [

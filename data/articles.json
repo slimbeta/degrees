@@ -1,21 +1,15 @@
 {
- "updated": "2026-12-03T05:05:06+00:00",
+ "updated": "2026-12-04T05:58:42+00:00",
  "briefing": {
-  "headline": "El Niño, AI’s power demand and clean energy",
-  "period": "Nov 27–Dec 3",
-  "made": "2026-12-03T05:05:06+00:00",
+  "headline": "El Niño, clean energy and AI’s power demand",
+  "period": "Nov 28–Dec 4",
+  "made": "2026-12-04T05:58:42+00:00",
   "bullets": [
    {
-    "text": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters)…",
-    "source": "NASA",
-    "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
-    "theme": "El Niño"
-   },
-   {
-    "text": "A state law that would set stringent regulations on data centers is making its way to the governor’s desk.",
+    "text": "New projections by the United Nations’ weather agency suggest the phenomenon will continue to push disastrous weather extremes across the globe.",
     "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/02122026/new-york-data-center-moratorium-legislation/",
-    "theme": "AI’s power demand"
+    "url": "https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/",
+    "theme": "El Niño"
    },
    {
     "text": "The prime minister, Pedro Sánchez, oversaw one of Europe’s most aggressive moves to clean power.",
@@ -24,26 +18,810 @@
     "theme": "clean energy"
    },
    {
+    "text": "double quotation mark What I can say to the committee is that, obviously, investigations have been going on over the weekend.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+    "theme": "AI’s power demand"
+   },
+   {
     "text": "Widespread, potentially extreme flash flooding posed a serious threat on Tuesday across the L.A. metro area.",
     "source": "Yale Climate Connections",
     "url": "https://yaleclimateconnections.org/2026/12/this-could-be-the-wettest-day-in-modern-la-history/",
     "theme": "flooding"
    },
    {
-    "text": "More than a third of the countries said to back COP31's flagship electrification pledge have not been publicly named, with analysts warning that the Turkish presidency's failure to publish a list makes it impossible to…",
+    "text": "UN climate officials will seek a stronger hand in shaping the negotiating strategies of COP presidencies, their chief said, after Türkiye and Australia’s handling of COP31 led to a failure to agree on an overarching…",
     "source": "Climate Home News",
-    "url": "https://www.climatechangenews.com/2026/12/02/who-signed-up-to-cop31s-electrification-pledge-turkiye-wont-say/",
+    "url": "https://www.climatechangenews.com/2026/12/03/un-climate-chief-seeks-bigger-role-in-steering-cop-presidencies-after-antalya-disarray/",
     "theme": "COP31"
    },
    {
-    "text": "Donald Trump has routinely dismissed or mocked the threat posed by the seas rising due to the climate crisis.",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall",
-    "theme": "Washington"
+    "text": "By storing energy as heat, thermal batteries could help data center developers reduce their reliance on natural gas.",
+    "source": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/03122026/inside-clean-energy-thermal-batteries-data-centers/",
+    "theme": "fossil fuels"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+   "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-04T05:24:32+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Canada",
+    "Mark Carney",
+    "Climate crisis",
+    "Fossil fuels",
+    "Americas",
+    "Environment",
+    "Energy",
+    "Greenhouse gas emissions"
+   ],
+   "description": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations",
+   "image": "https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=140&quality=85&auto=format&fit=max&s=6a367353f78b6f4d6d6f1c95863c4e81",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations.",
+    "The prime minister said on Thursday that the previous climate plan, launched after his predecessor Justin Trudeau took office in 2015, “was well intentioned and well-suited to its times”.",
+    "“But the certainties of 2015 are long gone,” Carney said. “We won’t get to where we need to be by simply banning gas-powered cars or by raising costs for Canadian families and businesses right when they are being hit by global shocks.”",
+    "He said Canada was on track to cut emissions by about 25% from 2005 levels by 2030 – a figure that’s well short of Trudeau’s target of 40-45%.",
+    "Carney’s remarks came just hours before the House of Commons passed his signature bill to fast-track major energy and infrastructure projects, such as pipelines – part of his push to make Canada an energy superpower.",
+    "Carney championed climate action as Bank of England governor, as a United Nations climate envoy and in his book Value(s). In 2021, he said carbon prices needed to be much higher to help limit global warming to 1.5C (2.7F).",
+    "But since becoming prime minister last year, Carney has rolled back several of Trudeau’s climate policies, including a carbon tax on households.",
+    "Carney said the government would invest in clean power and transmission and keep electric vehicle rebates in place through 2027.",
+    "On Thursday, Carney’s bill – the Building Canada Strong Act – passed 169-153 along party lines in the House of Commons and now goes to the Senate."
+   ],
+   "lede": "Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations."
+  },
+  {
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/04/hunter-valley-coal-mine-approve-federal-government-climate-environment-ecology",
+   "title": "I have spent my life studying the impact of our rapidly heating world. How can the PM approve this coalmine?",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-04T04:21:26+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Australian politics",
+    "Coal",
+    "Fossil fuels",
+    "Climate crisis",
+    "Environment",
+    "Australia news"
+   ],
+   "description": "Australia deserves better than a government that says it wants to be part of the climate solution – and then does the exact opposite",
+   "image": "https://i.guim.co.uk/img/media/182a9cf889d2ff7369d700096160087c147ace75/0_0_1218_974/master/1218.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a45a76c1386ca1c7d883caaa8d186",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "O n Wednesday, while families across five states were being warned to stay out of the extreme heat bearing down on Australia, the Albanese government approved the largest coalmine expansion in New South Wales history.",
+    "Hunter Valley Operations (HVO) has been cutting coal out of the Hunter since 1949. Now it has permission to keep cutting until 2045. Almost a century of two mining areas – this government’s 40th and 41st fossil fuel approval – rubber-stamped by a government freshly back from leading climate negotiations at Cop31.",
+    "Last month the global average temperature reached 2.05C above preindustrial levels, the first month since record keeping began.",
+    "One hot month is not the same as permanently breaching the temperature limit noted in the Paris climate agreement, which is measured as a 20-year average. But the first month above a threshold has historically arrived 10 to 20 years before the long-term average catches up, and that gap is narrowing as warming speeds up. Current trends put the 20-year average reaching 2C between 2043 and 2047.",
+    "I have spent my working life studying what a rapidly heating world does to living things, and work like this makes you very sensitive to change and loss. You learn to count it. A first bloom that arrives a week earlier. A species’ habitat range that has crept ever further south. A population that was in the last survey and is not in this one. None of it is dramatic on its own, but all of it accumulates to threaten the very ecosystems on which we rely.",
+    "The HVO approval carries conditions. HVO is required to sell only to countries party to the Paris agreement, which excludes only four countries on Earth. The planning commission accepted that the 794m tonnes released when the coal is burned would be “handled” through that agreement, without saying how. The federal environment minister, Murray Watt, says the mine must cut its pollution by 5% a year under our national industrial pollution law. Its pollution rose 46% in the last two years under that same law.",
+    "People who work at HVO deserve a better deal. Australian coal production is projected to fall by up to half by 2035, and workers deserve better than extensions that only kick the can down the road. KPMG expects about 34,000 new jobs in the Hunter over the next five years as more clean energy and storage projects arrive. The region deserves a real plan for its future, not a limping postponement.",
+    "This government knows how to cut climate pollution. It has backed renewables and home batteries, with more than 340,000 households installing a battery in the last year alone. As a result, pollution from electricity is on track to fall by two-thirds, compared to 2005 levels, by 2030. That’s what makes this approval so hard to square. The same government can, if it chooses, close the loopholes in our pollution laws, hold expansions to modern standards rather than waving them through, and cut climate pollution further and faster. It has had the power to do all three for years."
+   ],
+   "lede": "O n Wednesday, while families across five states were being warned to stay out of the extreme heat bearing down on Australia, the Albanese government approved the largest coalmine expansion in New South Wales history."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/03/china-launches-a-major-orbital-component-of-its-lunar-landing-mission/",
+   "title": "China Launches a Major Orbital Component of its Lunar Landing Mission",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-04T02:00:00+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "NASA",
+    "Opinion",
+    "Space",
+    "China",
+    "Lunar Colony",
+    "Lunar exploration",
+    "Tiangong Space Station"
+   ],
+   "note": "Skeptic blog",
+   "description": "The Chinese mission will be in two parts, a launch to China's Tiangong Space Station, and a second Lunar mission which will carry taikonauts from the space station to the Lunar surface.",
+   "ftries": 1,
+   "lede": "The Chinese mission will be in two parts, a launch to China's Tiangong Space Station, and a second Lunar mission which will carry taikonauts from the space station to the Lunar surface."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTJkejhFU3I0ZGY5RE9hck41OGFiNVlLYVp3ejYzRmxkSk0xY3lBdjF5TGZxSmdRTnRlbi13R2RnQzl3RUZaWU9POExYeDhWc1AtS1FoeVdHRGtsaDhZRFIyNlRLbUhJSzFVWEx3M0FjWUhDT2doOVRMUy1aRHpiYWkyeHV4VjBBRVFqNlptSGVNdGxYa24zelo4allCSWg5Q2w2R0R2anJZZEVOZEE2N0VkX1FpMGJvRk13MkVBY0Q?oc=5",
+   "title": "Carney Drops 2030 Emissions Target in New Canada Climate Plan",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-03T22:30:44+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/03122026/congress-plastic-bills-promote-greenwashing/",
+   "title": "New Bills Could Entrench ‘False Solutions’ to Plastic Pollution",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-03T22:24:57+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Fossil Fuels",
+    "Politics",
+    "advanced recycling",
+    "Bipartisan American Affordability and Jobs Act",
+    "chemical recycling",
+    "Congress",
+    "plastic",
+    "plastic recycling"
+   ],
+   "description": "The plastics industry is urging Congress to pass two bills that environmental activists say help corporate polluters deceive consumers about recycling.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1860796675-1024x681.jpg",
+   "paragraphs": [
+    "Congress may soon consider legislation that would lock in unsustainable rates of plastic production by promoting false claims about recycling, environmental advocates warn.",
+    "Legislators could act on two “terrible anti-environmental bills,” said former regional Environmental Protection Agency administrator Judith Enck at a briefing Wednesday, after passing what she called “the worst anti-environmental bill in recent memory.”",
+    "Enck, president of the nonprofit Beyond Plastics, was referring to the Bipartisan American Affordability and Jobs Act, a permitting bill that backers said would lower energy costs. If signed by President Donald Trump, Enck said, BAAJA will step on tribal sovereignty and “take a sledgehammer to bedrock environmental statutes.”",
+    "The plastics and fossil fuels industries are jumping on the affordability bandwagon with ads urging Congress to pass recycling legislation they say “offers a practical way to help keep costs down for American families while decreasing plastic waste.”",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "The ads, part of a digital campaign to promote “a bipartisan solution to reduce plastic waste,” are sponsored by The Recycling Leadership Council, an industry trade group led by the Consumer Brands Association that includes the Plastics Industry Association, building and product manufacturers and the American Chemistry Council, which represents ExxonMobil, Shell and other multi-hundred-billion dollar chemical and plastics producers. The ads target more than two dozen members of Congress, urging them to support the Recycled Materials Attribution Act or thanking them for signing on.",
+    "Both the RMAA and the Packaging and Claims Knowledge, or PACK, Act advanced through the House Energy and Commerce Committee in September. Enck and her allies fear that the recycling council’s self-described “ six-figure ad buy” could push both chambers of Congress to act on the bills during the final days of the lame duck session or attach them to the upcoming appropriations bills."
+   ],
+   "lede": "The plastics industry is urging Congress to pass two bills that environmental activists say help corporate polluters deceive consumers about recycling."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/03/new-biography-of-physicist-william-happer-defends-intellectual-independence/",
+   "title": "New Biography of Physicist William Happer Defends Intellectual Independence",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-03T22:00:00+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Book Review",
+    "Climate Politics",
+    "Co2 coalition",
+    "Steve Koonin",
+    "William Happer"
+   ],
+   "note": "Skeptic blog",
+   "description": "At a time when disagreement is often treated as heresy, William Happer’s story is a powerful defense of intellectual independence and a reminder that science is never truly settled.",
+   "ftries": 1,
+   "lede": "At a time when disagreement is often treated as heresy, William Happer’s story is a powerful defense of intellectual independence and a reminder that science is never truly settled."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/",
+   "title": "UN Climate Chief Says Global Talks Need a Reset",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-03T21:31:55+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Justice & Health",
+    "Climate Change",
+    "COP",
+    "COP31",
+    "Simon Stiell",
+    "U.N.",
+    "U.N. Framework Convention on Climate Change",
+    "UNFCCC"
+   ],
+   "description": "Independent experts call for prioritizing human rights and adopting new voting rules at annual climate conferences.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2304538405.jpg",
+   "paragraphs": [
+    "As global warming accelerates and impacts intensify, calls to reform the United Nations framework for climate negotiations are growing louder.",
+    "In separate statements published Thursday, Simon Stiell, executive secretary of the United Nations Framework Convention on Climate Change, and three independent United Nations human rights experts warned that the process could fail without significant changes.",
+    "Stiell wrote that this year’s Conference of the Parties talks in Turkey, COP31, showed that progress is “nowhere near fast enough.” The negotiations ended without agreement on any meaningful new steps to curb emissions from burning fossil fuels, which is overheating the planet.",
+    "As climate impacts become more severe and widespread, “the next phase of global climate cooperation demands a stronger, more strategic and more impactful multilateral process,” he added.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Stiell heads the UNFCCC secretariat, which is the administrative backbone of the global climate effort. In the past, he has emphasized that the negotiation framework is controlled by the member states, but this week he proposed that the organization could take a more assertive role.",
+    "Instead of just administering the negotiations, the UNFCCC could help shape priorities, ensure continuity between the annual Conference of the Parties, or COP, presidencies, and maintain diplomatic momentum throughout the year. Stiell said countries need stronger systems for reporting greenhouse gas emissions, measuring progress on adapting to climate impacts and tracking their climate finance pledges."
+   ],
+   "lede": "Independent experts call for prioritizing human rights and adopting new voting rules at annual climate conferences.",
+   "cop": true
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/12/charlotte-north-carolina-has-ambitious-plans-to-reduce-car-dependency/",
+   "title": "Charlotte, North Carolina, has ambitious plans to reduce car dependency",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-12-03T20:48:16+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Feature Article",
+    "Interview",
+    "Solutions",
+    "Transportation",
+    "Charlotte",
+    "government",
+    "local",
+    "North Carolina"
+   ],
+   "description": "One local advocate says many residents are looking for options beyond cars.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/12/202612-charlotte-cars-climate-change.jpg",
+   "paragraphs": [
+    "In one of the nation’s fastest-growing cities, officials are creating options for residents to get around without cars.",
+    "Charlotte, North Carolina, has expanded by almost a quarter-million people in the past 15 years, drawing newcomers with its mild winters, relatively low cost of living, and strong job market.",
+    "This growth has brought economic and cultural opportunities to the city, but also worsening traffic jams, urban sprawl, and climate pollution. Passenger vehicles are a leading source of U.S. climate pollution.",
+    "In response, the city has developed ambitious plans to reduce car dependency. Yale Climate Connections spoke with Meg Fencil of Sustain Charlotte, a leading local advocate for equitable, environmentally friendly urban development.",
+    "Yale Climate Connections: Can you give a general overview of Charlotte’s transportation situation? How easy is it to get around without a car?",
+    "Meg Fencil: In most of the city, the population grew after cars were invented. So like many southern cities, we’re very sprawling. The vast majority of the city has a very suburban street network, and that’s created a lot of challenges today as we’re trying to make getting around without a car more accessible.",
+    "When people move to Charlotte, because it is such a large city in terms of population, they often expect that there will be really fantastic public transportation and a great bike network and that it’s going to be very walkable. There are pockets of Charlotte where that is true, but for the great majority of the city, it’s still very challenging to get everywhere you need to go without a car.",
+    "YCC: In a lot of the U.S., the neighborhoods where it’s easier to live without a car are more expensive. Is that true in Charlotte as well?",
+    "Fencil: Yes. The areas that are most walkable, bikeable, and accessible by public transit are our downtown area, which we call Uptown, and the areas along the Blue Line light rail. Both are expensive to live in. So we have a real challenge where the housing that’s most accessible without a car is also unaffordable for many people that most need it.",
+    "YCC: How do you think about the primary opportunities and challenges facing Charlotte in terms of sustainable transportation?"
+   ],
+   "lede": "One local advocate says many residents are looking for options beyond cars."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/",
+   "title": "Effects of the Strongest El Niño on Record Will Last Well Into 2027",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-03T20:46:30+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Science",
+    "Drought",
+    "El Niño",
+    "el nino",
+    "Food",
+    "Weather",
+    "World Meteorological Organization"
+   ],
+   "description": "New projections by the United Nations’ weather agency suggest the phenomenon will continue to push disastrous weather extremes across the globe.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2294970467-1024x683.jpg",
+   "paragraphs": [
+    "The World Meteorological Organization said Thursday that the record-breaking “super” El Niño, which has already stoked temperatures and natural disasters around the world, will continue well into next year, longer than previously projected.",
+    "The weather phenomenon has already ushered extreme drought to parts of South America, fanned wildfires across a huge swath of Indonesia’s peatlands and unleashed flooding and dangerously elevated seas from California to Peru. Its impacts will peak over the next month, but will likely continue well into May of 2027.",
+    "“There is nothing higher in WMO classifications than ‘very strong’ but it is quite clear that we are running out of superlatives for this event,” said WMO Secretary-General Celeste Saulo in a statement released Thursday.",
+    "Already 2026 is shaping up to be one of the hottest years on record, potentially surpassing temperature targets set in the 2015 Paris Agreement. On Tuesday, the European Union’s Copernicus Climate Change Service reported preliminary data showing that November was the first month since the end of the preindustrial era in 1900 with a global daily average 2 degrees Celsius above preindustrial levels.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "“November 2026 didn’t just break the record, it shattered it,” said climatologist Zeke Hausfather in an email to Inside Climate News, noting that the Copernicus data show November being 2.05 degrees Celsius above preindustrial levels, which beats the previous highest anomaly, set in December 2023, by more than one-quarter of a degree—the biggest jump in the record.",
+    "“With El Niño expected to last until at least March 2027, we may not have seen the worst of it yet, since global temperatures tend to lag the tropical Pacific by about three months,” Hausfather explained. “That makes 2027 a strong candidate for another record year.”"
+   ],
+   "lede": "New projections by the United Nations’ weather agency suggest the phenomenon will continue to push disastrous weather extremes across the globe."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ0pIb3hNVlpKZjFWSVM5VHdubHdPaF9LZHFWVXlrVnVlSW5wYjZjZGNlU2lMa1BRaUFDUkRoclBod2VXaXR3VmkwcENIZEhQNHlmTmlNUmQxTUZJTW15OHNxV0JTbzMtc0hZeEdOUUZHSlBjVi1welVSMUtJTy1Fa1QxUlhMcjNlWkN1cVJjbmtWN0xpcEdfM2tMUThGNGJLSm40YlExNUFuR0Fzb2F3QXl4VnE?oc=5",
+   "title": "Trump, Avowed Foe of Green Energy, Just Unleashed Much More of It",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-03T20:25:35+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/03/how-clouds-regulate-the-temperature/",
+   "title": "How Clouds Regulate The Temperature",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-03T18:00:00+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Climate News"
+   ],
+   "note": "Skeptic blog",
+   "description": "My monkey mind, easily distracted by shiny objects, wanders into strange corners of the climate universe. In this case, I started thinking about the correlation of albedo and temperature. I…",
+   "ftries": 1,
+   "lede": "My monkey mind, easily distracted by shiny objects, wanders into strange corners of the climate universe. In this case, I started thinking about the correlation of albedo and temperature."
+  },
+  {
+   "url": "https://www.theguardian.com/environment/2026/dec/03/as-weather-gets-rocky-at-vineyards-winemakers-turn-to-geologists",
+   "title": "As weather gets rocky at vineyards, winemakers turn to geologists",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-03T17:00:20+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Wine",
+    "Soil",
+    "Geology",
+    "Climate crisis",
+    "Food",
+    "Environment"
+   ],
+   "description": "Grapevines have very long roots, so understanding the rock underneath and its capacity to hold water is invaluable during our climate crisis",
+   "image": "https://i.guim.co.uk/img/media/f9b1e39ffb622ee5e803bca0d6bf04a791dbe435/0_843_2000_1599/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=aaecd54a1fee5515c2e02576167c076f",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Download Feast, with more than 8,000 global recipes from Guardian chefs such as Yotam Ottolenghi and Meera Sodha",
+    "R ebekah Wineburg could always count on March’s slow, drizzly start to the Napa growing season, certain as the sunrise. The northern California valley, framed by the Vaca mountains to the east and the Mayacamas to the west, usually slides into spring with fog and cool temperatures. Under these conditions, the merlot, carménère and four other wine grape varieties planted on 160 rolling acres at the Quintessa estate, where Wineburg is winemaker, would bud at their accustomed pace.",
+    "Not this year. Instead, March 2026 was “so warm that the whole season just started early”, with vines erupting into budbreak weeks ahead of schedule, Wineburg said. As a result, the estate harvested cabernet sauvignon historically early, in August. “The plants don’t care about the calendar,” she added.",
+    "As the climate crisis upends growing seasons around the world – France’s Rhône valley got clobbered by hail last May and Spain’s Castilla-La Mancha region experienced damaging heatwaves – farmers are scrambling to lessen the shocks of weather-related curveballs.",
+    "And at some vineyards, viticulturists are looking for answers in their rocks – and they’re seeking out the highly specific expertise offered by geologists.",
+    "It may be gospel in agriculture that healthy soil is essential to healthy plants and resilient ecosystems. But Pedro Parra, a geologist and vineyard consultant who calls himself “the Terroir Guy”, says that when it comes to producing wine grapes, a grower needs to understand the relationship between soils and geology – a connection that doesn’t come up much (if at all) in raising food crops. In grape growing, as another geologist put it, “you need a geologist with you”.",
+    "Vineyards in France have been hiring geologists for years, to use science to prop up their claims of terroir – how environment and place give a wine its distinctive taste or character. The practice has been slowly catching on in California, where Brenna Quigley, a geoscientist who trained as a geologist, is using her rock knowhow to help some vineyards understand to how to adapt to an increasingly chaotic climate; this represents “a small but impactful mindset shift”, Quigley said.",
+    "Viticulture is an inherently complicated industry, where so many factors – the type of soil, how the underlying rock breaks down into it, which way a slope faces, the elevation of a vineyard block, how these things work in tandem – determine what makes a quality wine. When Quigley is hired as a consultant by vineyards like Quintessa, she might start off by consulting existing soil and geographical maps and walking the property with whoever’s knowledgable about its quirks. This is the jumping-off point to figuring out the adaptability of a vineyard’s landscape to climate impacts."
+   ],
+   "lede": "Download Feast, with more than 8,000 global recipes from Guardian chefs such as Yotam Ottolenghi and Meera Sodha"
+  },
+  {
+   "url": "https://www.climatechangenews.com/2026/12/03/un-climate-chief-seeks-bigger-role-in-steering-cop-presidencies-after-antalya-disarray/",
+   "title": "UN climate chief seeks bigger role in steering COP presidencies after Antalya disarray",
+   "source": "Climate Home News",
+   "desk": "politics",
+   "published": "2026-12-03T16:37:35+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "News",
+    "Politics",
+    "cop31",
+    "UNFCCC"
+   ],
+   "description": "Simon Stiell wants UN climate officials' advice to shape COP hosts' negotiating strategies, as calls grow louder to overhaul how the annual summits are run",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.climatechangenews.com/wp-content/files/2026/12/GettyImages-2306348796-scaled.jpg",
+   "paragraphs": [
+    "UN climate officials will seek a stronger hand in shaping the negotiating strategies of COP presidencies, their chief said, after Türkiye and Australia’s handling of COP31 led to a failure to agree on an overarching political deal for the summit.",
+    "In a statement published on Thursday, UNFCCC Executive Secretary Simon Stiell announced new steps the UN body will take to help build “a stronger, more strategic and more impactful multilateral process”."
+   ],
+   "lede": "UN climate officials will seek a stronger hand in shaping the negotiating strategies of COP presidencies, their chief said, after Türkiye and Australia’s handling of COP31 led to a failure to agree on an overarching…",
+   "cop": true
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/03/extreme-weather-costs-eu-europe-2026-heat-drought-floods",
+   "title": "Extreme weather this summer cost EU €112bn, double last year’s total, experts say",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-03T16:00:19+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Extreme weather",
+    "European Union",
+    "Extreme heat",
+    "Drought",
+    "Flooding",
+    "Europe",
+    "European Central Bank",
+    "Climate crisis"
+   ],
+   "description": "Annual loss from heat, drought and floods – made worse by climate breakdown – is expected to rise as damage accumulates",
+   "image": "https://i.guim.co.uk/img/media/c4bd7da589268e26445f41e50ecc80b2a8dcc2a4/615_0_6119_4898/master/6119.jpg?width=140&quality=85&auto=format&fit=max&s=1ee8743c0bed32757163631527f25a82",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Extreme weather this summer cost the EU more than €112bn (£93bn), research co-authored with the European Central Bank has found, more than double the amount in 2025.",
+    "Heat, drought and floods hit the EU’s overall economic output by an estimated 0.66%, according to the study published on Thursday. Because the costs of extreme weather accumulate, the annual loss is projected to reach €304bn by 2030, or 1.8% of the EU’s gross value added (GVA).",
+    "The estimates for damages between June and August 2026 are far greater than those made for the same period last year, when the researchers pegged short-term costs at €43bn. They estimated that weather extremes this summer had also pushed up food prices by 0.3 to 0.8 percentage points.",
+    "“The impacts on regions extends far [beyond] just physical destruction,” said Miles Parker, a senior lead economist at the European Central Bank and co-author of the study. “It’s not just about crops lost; it’s not just about roads or bridges destroyed. The impact continues over several years and, in fact, it worsens.”",
+    "Heatwaves were the leading cause of economic harm in 2026, accounting for €163bn of the total losses expected by 2030, while droughts added a further €128bn. Floods, which hit only 21 of the 718 regions that the research considered to be affected by weather extremes this summer, were responsible for €13bn.",
+    "The researchers estimated this summer’s figures using the historical effects of hot, dry and wet weather on regional economic output at a granular level. They did not account for wildfires, which led this year to the third-worst fire season on record, or compound climate disasters such as simultaneous heatwaves and droughts, and said the results were therefore “likely conservative”.",
+    "Several countries – Croatia, Hungary, Slovenia, Italy, Malta, France and Spain – suffered short-term losses this summer that were greater than 1% of their national GVA in 2025, the study found. By 2030, these were forecast to rise as high as 6.2% in Croatia and 4.4% in Slovenia.",
+    "“What stands out about this summer’s extreme weather is how little of Europe escaped it,” said Dr Sehrish Usman, an economist at the University of Mannheim and lead author of the study. “Two-thirds of European regions were hit by extreme heat, droughts or flooding, compared to one-quarter the previous year. The losses are also distributed very unevenly: in the worst-affected economies of southern and south-eastern Europe, economic output is likely to be 4-6% lower by 2030 than it would have been without these extreme events.”",
+    "Fossil fuel pollution and the destruction of nature were responsible for two-thirds of the staggering death toll from extreme heat this summer, a study found in October, while separate research at the start of summer found climate breakdown had made soil dryness five times more likely in western Europe and 11 times more likely in eastern Europe."
+   ],
+   "lede": "Extreme weather this summer cost the EU more than €112bn (£93bn), research co-authored with the European Central Bank has found, more than double the amount in 2025."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHFxNkt1ZTRQZlhOLXdySWExdlJkTWFOUVBtekxnaDJWVHBkalB5U0MwRUh6Nlk0WThGcWhrX1hxRXFZSXNlS29mYmZOQmk4Y1BLZzhJejV2SURHZTJubmZXRjFJY3hmTFBHdmtNcmRkZVhJNVA2a253aEJHcnhyNFJNWDdIUy1BNUhGQm83V1VCWG9leEtPV2p1TDJEeGtUdkpwMDI0c0JFRXVVXzZ3bzFZSHg?oc=5",
+   "title": "Extreme Weather Seen Driving Up EU Food Prices in Coming Months",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-03T16:00:00+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVXVqOGlhcEZwd1pmcWxYMVY0YUFGX1Q0S1R6V0hBT25ZdkhOR1UySExlVjRoVTU2TlQ4eEYxMWdwV2NIUFVHWFNkdHh6QmthUWxnN3VnOFBfRTRzcVVwWlJJNm1BTEU5R3pxeUFqbjVCczVyQTdreHBFalVCcURab0xqOHJvR0VLTmU1VkRORmxBMWozWU82ZHFlbW56eDkzNUhBandIRjZGN09XaWc?oc=5",
+   "title": "OpenAI Faces Human Rights Complaint Over Climate Emissions",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-03T15:44:22+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNktEMi1fUExqdzZ1RGRnYTc0M05laWxSODJNSll2U05MdmcyTDhsY1plai03NFljbHN2cWxNRWNva0NQMEhIQVUybGZfS1lrZ3cxNm1DclJyMHZtZXZjQ2Y4N3VvZ2swQ3dHYnBuOHhKQVd0Nk9zdlFQelVqUV9FVG9JeldVYXlqemVKTE1tYllHa2Fib2Nud2ZsNHlUcjVObFFUOUZkQllZOElaOS1ENy1jaXM3NGY2cnpzeEpsT1lhS1FqZDM4?oc=5",
+   "title": "Ethiopia's Prime Minister Abiy to become president following constitutional changes",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-03T14:43:36+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/03/climate-fracture-net-zero-meets-the-wind-solar-and-battery-cronies-baha-over-baaja/",
+   "title": "Climate Fracture: Net Zero meets the Wind, Solar, and Battery Cronies (Baha over BAAJA)",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-03T14:13:00+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Climate Politics",
+    "Energy",
+    "Regulation",
+    "Renewable energy",
+    "Permitting reform",
+    "Robert Bradley Jr."
+   ],
+   "note": "Skeptic blog",
+   "description": "Rent-seeking and “concentrated benefits – diffused costs” are at work with political heft.",
+   "ftries": 1,
+   "lede": "Rent-seeking and “concentrated benefits – diffused costs” are at work with political heft."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/03122026/inside-clean-energy-thermal-batteries-data-centers/",
+   "title": "Could Hot Bricks Make Data Centers Cleaner?",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-03T14:00:00+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Clean Energy",
+    "Batteries",
+    "Data Center",
+    "Data Centers",
+    "Energy",
+    "Energy Innovation",
+    "Inside Clean Energy",
+    "renewable energy"
+   ],
+   "description": "By storing energy as heat, thermal batteries could help data center developers reduce their reliance on natural gas.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Antora_Project-Big-Stone_Low-1024x683.jpg",
+   "paragraphs": [
+    "Data centers’ ravenous appetite for electricity could create an opportunity to showcase a new kind of battery that stores energy as heat rather than electricity, according to recent research.",
+    "The technology converts electricity into thermal energy by heating bricks, salt or other substances. The heat can be discharged over several days.",
+    "The thermal energy could have multiple uses, including generating steam to drive a turbine and produce electricity.",
+    "An observer may ask, “Why convert electricity to heat only to turn it back into electricity?”",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "The answer is flexibility. Thermal batteries could provide some of the same advantages as natural-gas power plants, including the ability to ramp electricity production up or down quickly, without burning fossil fuels.",
+    "A recent report by Energy Innovation, a San Francisco-based think tank, explains how these resources could work together, with data centers serving as a proving ground for wider adoption of the technology across the economy."
+   ],
+   "lede": "By storing energy as heat, thermal batteries could help data center developers reduce their reliance on natural gas."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORzNnWlBRcXkzcF9XdzJZdlppOXZhWmRkZkRKa2lpb3hiVGRRS29BRjZlbm9ZdDRaZVdRSHVmekNEZk5hTDlXbVVvc2hSalVZRldteVlZLUtEdjkybU5rYXMtYXlQT2ZfbWxwM0ZrU2taNzFDX05qSzNKV0tOeFo1RUVxOA?oc=5",
+   "title": "What Bill Gates expects from AI",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-03T13:57:54+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGJCRk1iNk9BS2FmMUxwVHdLZkZLNER1VGVrcjk4cjI4bEtKT29fRndQWXNhWVJpRHowbXdOcHFOcUxuVXNxTXVnYmRfV3pER2R1ZWh4Rml1SlZWQUYwQVlMNWRuMDV3cVdwcFR6VExMdDJ5bW4tRzhrRjJXWWJvd1k2VWVpS0M3TXgyRFF3?oc=5",
+   "title": "The contradictions of Mario Vargas Llosa",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-03T13:57:54+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbWJaVnhENWh0cl9XSXBSb25VYi1td1hhZm9XRUYzNjhkclhBMDdGSGJJU2NYR3M2N1UtMHBhV0RGVng2YnFvQTFVYlpzXzE5UHRldkxja1VwVzRnYldySUpnb1IxUFhxSktuQ3dycEJqem44ZEtFYmdwMnZHbUpZdjNFLTItb1BBdTRiWmhJU3hfRTEwUWhYZzlQVlVlOFZlaHVJX1o0cFpfMnJGdVJpVA?oc=5",
+   "title": "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-03T12:31:14+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.theguardian.com/environment/2026/dec/03/baaja-environment-permitting-bill-congress",
+   "title": "The Baaja permit reform: a win for Trump – and a desperate gamble for some climate Democrats",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-03T12:30:50+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Environment",
+    "US Congress",
+    "US politics",
+    "Democrats",
+    "Climate crisis",
+    "Republicans",
+    "US news",
+    "Trump administration"
+   ],
+   "description": "The new bill could turbocharge the response to the climate crisis, or usher in fossil fuels, datacenters and other polluting projects",
+   "image": "https://i.guim.co.uk/img/media/8c38bbafb2cfa4b86317df4e7811fc8f0909ced7/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b54b8a987c77f1a6d6c1abe29a87b9fa",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "The sweeping permitting bill passed by Congress, the largest rewrite of US environmental laws in decades, has riven green groups and Democrats over its high-stakes gamble – one that could turbocharge the response to the climate crisis or usher in fossil fuels, datacenters and other polluting projects.",
+    "Rather than wait until Democrats gained control of Congress in January, a large chunk of the party acquiesced to a contentious compromise in the Bipartisan American Affordability and Jobs Act (Baaja) that will speed up the building of all sorts of things, such as solar and windfarms, but also oil pipelines, datacenters and gas export terminals.",
+    "But for other staunch climate advocates, Baaja is a gamble that will backfire. The bill was “a massive Big Oil, Big Tech, Trump-donor wishlist and it will go down as the biggest rollback of environmental protections in modern history”, said Jared Huffman, a California Democrat who is set to chair the House of Representatives’ natural resources committee.",
+    "Huffman said he was incredulous that so many of his fellow Democrats would side with Republicans to pass such a bill after an emphatic midterms victory. “Voters told us to bring down their bills and get corporate greed out of Washington,” he said. “But all they got was a bill that lets Trump block clean, affordable energy while making it easier for him to hand out favors to his billionaire buddies.”",
+    "There is widespread acceptance that it takes too long to approve and build things, from high-speed rail to housing to power lines, in the US. The thicket of environmental laws that arose in the 1970s has radically cleaned up Americans’ smoggy cities and befouled waterways, but also helped foster countless veto points and legal hurdles that can stymie good projects as well as bad.",
+    "Limiting the scope of these laws, Baaja advocates contend, will unleash a slew of clean energy projects currently mired in delays. The bill sets a 150-day deadline for legal challenges and makes it much harder to later overturn projects, as the president has attempted to do to windfarms, once they are approved.",
+    "Solar, wind and batteries make up the bulk of the energy currently in regulatory limbo – uncork this queue and the transmission lines to bring this electricity to population centers and, the reasoning goes, a climate crisis that is overheating our world at an accelerating rate can be better confronted.",
+    "“This bill is a decisive response to a status quo that is not working for the climate or for American families,” said Nat Keohane, president of the Center for Climate and Energy Solutions. “We cannot meet our climate goals, keep electricity affordable, or maintain a reliable power system without making it easier and faster to build more clean energy, connect it to the grid, and deliver the power to where it’s needed.”",
+    "But this bet rests upon two key variables – that Trump, who has called wind a “major loser” and vowed to not allow more turbines regardless of Baaja, abide by the law rather than spending the next two years embedding fossil fuel projects, and that future market and political variables will favor renewables over their dirtier counterparts."
+   ],
+   "lede": "The sweeping permitting bill passed by Congress, the largest rewrite of US environmental laws in decades, has riven green groups and Democrats over its high-stakes gamble – one that could turbocharge the response to the…"
+  },
+  {
+   "url": "https://www.climatechangenews.com/2026/12/03/whats-on-the-climate-calendar-for-december-2026/",
+   "title": "What’s on the climate calendar for December 2026?",
+   "source": "Climate Home News",
+   "desk": "politics",
+   "published": "2026-12-03T12:12:45+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "News",
+    "Oceans",
+    "Politics",
+    "Science",
+    "G20",
+    "IMO",
+    "IPCC"
+   ],
+   "description": "In the wake of a disappointing COP31, key talks on green shipping and the IPCC's next set of science reports may not make much progress, while the G20 summit is set to focus on \"energy abundance\"",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.climatechangenews.com/wp-content/files/2026/12/G20-Miami-White-House.jpg",
+   "paragraphs": [
+    "While this post-COP month looks quieter, we’ll be reporting on the closely watched outcome of green shipping talks in London, the next instalment in the IPCC row over when to bring out its key science reports, and the first projects approved by the UN’s loss and damage fund."
+   ],
+   "lede": "In the wake of a disappointing COP31, key talks on green shipping and the IPCC's next set of science reports may not make much progress, while the G20 summit is set to focus on \"energy abundance\"",
+   "cop": true
+  },
+  {
+   "url": "https://www.theguardian.com/environment/video/2026/dec/03/this-el-nino-is-off-our-charts-says-world-meteorologist-video",
+   "title": "'This El Niño is off our charts', says world meteorologist",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-03T12:07:35+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "El Niño southern oscillation",
+    "Climate crisis",
+    "Climate science"
+   ],
+   "description": "The current El Niño is the strongest since modern measurements began, according to Celeste Saulo, the secretary general of the World Meteorological Organization",
+   "image": "https://i.guim.co.uk/img/media/f3fa673d6ec5605d06792e094c4877a741f97bff/285_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=898560d028a31072c1e77dfd0d777fae",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "The current El Niño is the strongest since modern measurements began, according to Celeste Saulo, the secretary general of the World Meteorological Organization (WMO). The climate event has already caused devastating floods, droughts and crop failures and Saulo warned: 'This El Niño will hurt and is already hurting.'",
+    "The WMO forecasts it will peak in December and January but that its impact will continue well beyond into 2027, exacerbated by global heating"
+   ],
+   "lede": "The current El Niño is the strongest since modern measurements began, according to Celeste Saulo, the secretary general of the World Meteorological Organization (WMO)."
+  },
+  {
+   "url": "https://www.theguardian.com/global-development/2026/dec/03/you-could-die-on-your-first-day-the-miners-on-bolivias-mountain-that-eats-men",
+   "title": "‘You could die on your first day’: the miners on Bolivia’s ‘mountain that eats men’",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-03T12:00:49+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Workers' rights",
+    "Mining",
+    "Mining",
+    "Bolivia",
+    "Americas",
+    "Business",
+    "Environment",
+    "Global development"
+   ],
+   "description": "As the climate crisis forces more farmers to toil for silver in Cerro Rico’s toxic tunnels, exploitation is thriving in a ‘parallel state’ run by apparently progressive cooperatives",
+   "image": "https://i.guim.co.uk/img/media/ef2129752d74bb81e325e05ba13bce0d5ed917bb/865_0_4628_3703/master/4628.jpg?width=140&quality=85&auto=format&fit=max&s=c9b75d7f45553931d8045d4c9a307f5e",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "A t an altitude of 4,500 metres in the Bolivian Andes and deep inside a tunnel, a light appears and a rumble builds to a roar. Sergio Escobar Flores hugs the jagged wall as soot-covered men known as trammers grunt and jog past, pushing a trolley heavy with ore towards the pit entrance.",
+    "When the men have passed, Escobar leans against a ghostly eucalyptus beam – the only bulwark against increasingly frequent cave-ins – and stuffs coca leaves into his ruddy cheeks. He has worked inside Cerro Rico, known as “the mountain that eats men”, for nearly a decade, but exudes a cheeriness at odds with his surroundings.",
+    "“It’s all just luck. You could die on your first day,” he says. “After my first day, I cried. I didn’t want to go back. But you have to push through. And in the end, I got used to it.”",
+    "Escobar works as a day labourer for one of nearly 3,400 cooperatives that make up Bolivia’s small-scale mining sector and employ an estimated 90% of the country’s miners.",
+    "Artisanal mining sustains 150 million people worldwide – twice as many as two decades ago – but most work informally, without secure legal rights to the minerals they extract. Over the last decade, donor governments and international bodies have begun pushing formalisation of the sector to improve working conditions and environmental standards.",
+    "Yet unlike most small-scale mines worldwide, Bolivia’s cooperatives already hold legally protected mining rights – and have for decades. The problem, experts and campaigners say, is that instead of improving conditions, these laws have created a new oligarchy.",
+    "Spanish conquistadors first began mining Cerro Rico (“rich mountain”) nearly 500 years ago, forcing Indigenous workers and enslaved Africans to toil in one of the richest silver deposits ever discovered, and catapulting the Spanish empire to new heights.",
+    "But these subjugated miners also mined silver for themselves during their off-hours, laying the groundwork for Bolivia’s small-scale mining sector – one that would face alternating waves of repression and tolerance over the centuries.",
+    "In recent decades, awareness of problems in this industry has grown. In 2001, the International Labour Organization documented child labour in Bolivia’s small mines; in 2006, Anti-Slavery International denounced “contemporary forms of slavery” there. Unicef has also opposed “the perils of young children living near and working in one of the most dangerous mines on Earth ”."
+   ],
+   "lede": "A t an altitude of 4,500 metres in the Bolivian Andes and deep inside a tunnel, a light appears and a rumble builds to a roar."
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/12/warm-winters-prompt-nebraska-park-to-switch-to-synthetic-ice-skating-rink/",
+   "title": "Warm winters prompt Nebraska park to switch to synthetic ice skating rink",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-12-03T11:59:00+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Adaptation",
+    "Arts & Culture",
+    "Audio",
+    "Snow & Ice",
+    "Why we care",
+    "Nebraska",
+    "United States"
+   ],
+   "description": "The Eugene T. Mahoney State Park installed a plastic skating surface.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/120326_skating_1600.jpg?fit=1600%2C900&ssl=1",
+   "paragraphs": [
+    "At a Nebraska park, people can now celebrate the holidays by going ice skating – even on days warm enough for shorts.",
+    "But Regional Park Superintendent Michael Townsend says in recent years, the rink’s aging refrigeration system struggled to keep up with wildly fluctuating temperatures.",
+    "Townsend: “The customers, they felt an unpredictable experience. … They were often left disappointed when they’d come out for a day of skating and the rink would be a puddle.”",
+    "And Nebraska’s winters are warming as the climate changes. So last year, the park replaced the ice with a synthetic surface.",
+    "Synthetic ice is made of plastic with a slippery lubricant that mimics the feel of real ice, and skaters can still use their normal skates.",
+    "And while there is some concern that synthetic rinks could spread microplastics, they also use less water and energy than traditional ice rinks.",
+    "And the new rink means holiday skating traditions can live on – even as the climate warms.",
+    "Townsend: “Last year at Christmas, the temperature outside was like 60 degrees, and so if we wouldn’t have switched to a synthetic system, we wouldn’t have had an ice rink for the holiday.”"
+   ],
+   "lede": "Mahoney State Park installed a plastic skating surface."
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+   "title": "Thousands missing since Nepal flood disaster declared dead",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-03T10:29:57+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Nepal-Tibet flood disaster",
+    "World news",
+    "Nepal",
+    "Natural disasters",
+    "South and central Asia",
+    "Climate crisis",
+    "Flooding",
+    "Environment"
+   ],
+   "description": "Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000",
+   "image": "https://i.guim.co.uk/img/media/b585b3b975054b5ee413c41fd9233a84f222978c/179_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=348c36d9806db5efb0721cd8fe9e9caa",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Nepal has declared dead thousands of people who went missing during the catastrophic floods in August, taking the death toll from one of the worst natural disasters to hit the Himalayan country to more than 5,000.",
+    "For months officials in Nepal have worked to identify the bodies of people who were killed when a towering wave of water, ice and debris swept down a valley in Nepal, caused by the collapse of a high-altitude glacier on the Nepal-China border.",
+    "The disaster was unprecedented in scale for the small mountainous country, washing away entire villages. Rescue workers managed to recover 1,451 bodies, pulled from the mud and the river. But identifying them has proved an overwhelming task, with only 112 people formally identified in the months since.",
+    "On Thursday, the Nepal government finally declared dead 3,915 people still missing after the floods, pushing the probable death toll to more than 5,000. Among them were 623 foreigners from 19 countries, including the UK, Australia, India and the US. Many had been in Nepal on holiday, trekking on popular routes along the China border that were directly in the pathway of the flood waters.",
+    "Nepal’s government said the full death toll from the disaster remained unclear, as some of the missing people could be among the 1,451 bodies that had been recovered but not identified.",
+    "“The toll is not a clear addition as there might be an overlap with the bodies and body parts found,” said the disaster authority chief, Dharam Raj Uprety.",
+    "Nepal’s laws previously required a person to have been ​missing for 12 years before a declaration of death could be made, leaving families in limbo. However, the absence of death certificates for flood victims left many families unable to claim compensation, transfer property or settle other legal matters.",
+    "Uprety emphasised that by recategorising the missing as dead it would “enable victims’ families to get ​the death certificates required to get the ‌financial assistance”.",
+    "In China, where information about the flood was tightly controlled, 43 people have been declared dead and 519 missing, according to state media."
+   ],
+   "lede": "Nepal has declared dead thousands of people who went missing during the catastrophic floods in August, taking the death toll from one of the worst natural disasters to hit the Himalayan country to more than 5,000."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/03/the-wet-stormy-autumn-that-was-not/",
+   "title": "The Wet & Stormy Autumn That Was Not!",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-03T10:10:00+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Forecasting",
+    "Weather",
+    "El Niño",
+    "Met Office"
+   ],
+   "note": "Skeptic blog",
+   "description": "What is the point of employing a “Head of Long Range Forecasts”, if he cannot get his forecasts right?",
+   "ftries": 1,
+   "lede": "What is the point of employing a “Head of Long Range Forecasts”, if he cannot get his forecasts right?"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYVZSbXJHcFJFemw5NXI4YTB2aG5BNVltSXJaRjBJWW5TSi00bkM0WXNhYjdaVjI0VFFwelBaSEo5TUozSmJWeFZ0Z1VMdVlLeFN0NVo4SjBRT1YzckM5X3dBYmFMNW1NV08zLTRvSGs4bHRfTDlVOXFXRzFEeWR2c0EwQ3Nmb1E1MmNUZHdHZmhSS0tnNDRLQ2piWE4zNEE?oc=5",
+   "title": "In search of an ethics of AI on the battlefield",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-03T10:09:55+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTzg2VlBpU1cyNldkNnVHZG1Ma0tvUHBiclgtTUk3MTB3Y1V6MnhnQzJkQk1YdTlvb0lKaXVsQkFoaGRWOGFxT3FpYjJTWVVvZ3BXQm9wMVFXdmJGMk1MM1pSTUZqUEkyVDBlNGFYSEM4anFnNUhxMjgwWW5aakNabTRZTUZjb1hvQXI3aGNDUTZ5MnRGWnJidVJaRnhIT0pjRExzbkxB?oc=5",
+   "title": "China’s obsession with celebrity beauty may have gone too far",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-03T10:03:35+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/03122026/utah-natural-gas-deal-extends-fossil-fuel-use/",
+   "title": "A $485 Million Gas Deal Could Lock Utah Into Fossil Fuels for Decades",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-03T10:00:00+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Fossil Fuels",
+    "Colorado",
+    "Enbridge",
+    "Laramie Energy",
+    "natural gas",
+    "Utah",
+    "Wexpro"
+   ],
+   "description": "A settlement allowing the sale of western Colorado gas operations requires well inspections and methane monitoring, but activists still worry about long-term costs, pollution and climate impacts.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2205675943-1024x683.jpg",
+   "paragraphs": [
+    "On November 9, the Utah Public Service Commission approved the acquisition through a negotiated settlement, allowing Wexpro to acquire Denver-based Laramie’s natural gas properties in western Colorado’s Piceance Basin. The deal, which closed on November 17, was part of Laramie’s sale of the vast majority of its oil and gas assets, according to Par Pacific Holdings, which previously held a 46 percent stake in Laramie. Wyoming regulators also approved the transaction.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Environmental organizations, including Utah Clean Energy and the Environmental Defense Fund, intervened in the regulatory proceeding and helped negotiate a settlement requiring greater transparency in methane emissions reporting by Wexpro and commitments by the company to examine long-term gas demand and energy planning.",
+    "The acquisition allows Wexpro to add Laramie’s existing natural gas wells and potential future drilling sites in Colorado to its production portfolio. The company provides gas to Enbridge customers in Utah and Wyoming through a cost-of-service arrangement. Under this system, customers pay the costs of producing the gas, including operating expenses and a regulated return on Wexpro’s investment, rather than relying entirely on gas purchased at market prices. The arrangement has operated for more than four decades and can protect customers from sudden increases in natural gas prices.",
+    "But Logan Mitchell, a climate scientist and regulatory manager at Utah Clean Energy, told Inside Climate News that the proposed acquisition could extend dependence on natural gas long into the future. Mitchell is particularly concerned about what happens if gas demand declines as more households and businesses adopt electric heating systems.",
+    "“It could introduce stranded assets,” Mitchell said, referring to gas production infrastructure investments that may no longer be economically viable if customers shift toward electricity.",
+    "As heat pumps and other electric alternatives to natural gas heating become more common, the need for gas infrastructure could decrease. In written testimony filed October 13, Mitchell recommended that regulators reject the original acquisition proposal, arguing that the investment would commit customers to decades of gas production despite uncertainty about future demand."
+   ],
+   "lede": "A settlement allowing the sale of western Colorado gas operations requires well inspections and methane monitoring, but activists still worry about long-term costs, pollution and climate impacts."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/02/ceo-of-german-energy-giant-rwe-warns-of-dramatic-natural-gas-price-spikes/",
+   "title": "CEO Of German Energy Giant, RWE, Warns Of Dramatic Natural Gas Price Spikes",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-03T06:08:00+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "Energy",
+    "natural gas",
+    "Energiewende",
+    "Germany"
+   ],
+   "note": "Skeptic blog",
+   "description": "Krebber warned that although Germany would not completely run out of gas in the event of a supply interruption, prices would spike dramatically, stressing that an energy system should not operate with such thin margins and that larger winter reserves are needed.",
+   "ftries": 1,
+   "lede": "Krebber warned that although Germany would not completely run out of gas in the event of a supply interruption, prices would spike dramatically, stressing that an energy system should not operate with such thin margins…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSG5QNlRBaHBXMXhyQ1BsRE1qRXVjWWV6NkVNT3g4eVVOTmk4ZHJSNkxDR0JfU0lsT1VVSVNJZ0Z3MEo4cHVIb3RHRmo5a09JT2FSOG9VNHBYY3JhVlVFNnJYd0gyUGFGS19sdWhYSHVONExrQzZjRHctMW1JTy1oSXAyc1dQTE9VXzFUWUpMbDNBX2FKR29Pd3JwX3F1YUIyYnRqTmRZODVpZTRkQ01YenA1NUtfdEJtY1dIT2FvOVF1bW5lbV9vU0lCYw?oc=5",
+   "title": "Australia Allows Major Coal Project to Keep Going Into 2040s",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-03T05:52:00+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://www.theguardian.com/environment/2026/dec/03/dream-home-falling-off-a-cliff-uk",
    "title": "She bought her dream home – then found out it’s falling off a cliff. Should she have been allowed to buy it?",
@@ -106,6 +884,18 @@
     "He said the development would have to comply with the safeguard mechanism, a federal government policy applied to industrial emissions."
    ],
    "lede": "The Albanese government has approved the largest coalmine expansion in New South Wales history, allowing mining to continue until 2045 at a Hunter Valley project that is expected to lead to more than 800m tonnes of…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcTdQblFndEdjcXlDN0F3RUdXYVg3X1lta1lEdjBvUkdUbDdaa3MtWThiY1pfc3VTaThPRjNoU1lmMWdmdmtMWlJqck9uS1NuaWhKalFVT1dMbk9tTW5adDR3eEdIVFpWZ21OWVVOWlBfQW0tSW1ab2t6cjdISm8xZTdxb2g0LXc1dC1VU3hBcjR3RWFoQ1lGY3lTMzhQSU1oQUhnOVVXSVl2bUJhSzVXR2tfUHJ2d1pCQVU3bG5uZ2t5bGh0OXNtTw?oc=5",
+   "title": "DayOne cuts ties with MegaSpeed after US chip curbs, Bloomberg News reports",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-03T02:24:00+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://wattsupwiththat.com/2026/12/02/naomi-oreskes-capitalist-cash-grab/",
@@ -240,6 +1030,17 @@
    "lede": "Findings by University of Iowa scientists back EPA reports that the explosion of five tons of unstable lead azide did not release a toxic plume, defying expectations."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVGhRSkpIM0FCaUxhUGVIcFE5MjVELTR0dEZLbkpfMTlEaXQyVzFwUWN5Y1NBaE5BVU1uRnhCOE1aZHRYTnB2QnItMUMyVEdvdGxjNGVEV2xyVjZNaTJXTjNqbGtrUWVFLTV5NVc3OUJFYkNxWlRkWThFdVozeThNemp6cFluYmtfYnJza090QUZENUkxSW1R?oc=5",
+   "title": "More heat for Jensen Huang in Washington",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-03T00:00:00+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.theguardian.com/commentisfree/2026/dec/03/australia-housing-renting-summer-heat-health-electricity-power-bills-energy-efficient-homes",
    "title": "As an older woman living in social housing I'm dreading this first of many heatwaves – my bills can only stretch so far",
    "source": "The Guardian",
@@ -348,6 +1149,17 @@
    "desk": "opinion",
    "published": "2026-12-02T19:40:10+00:00",
    "seen": "2026-12-03T05:05:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sdU9aUXpKTjNScEFhdE5EZWNDc1U3R0pfR1ZGdDNwWDlkem1WQUFzV09TV1Z5VDVLaUd5ZGgyVGlEbzc2VC1uRncySlNzNndCMHpWbEJWbEFQUnpUWTU5Rm9PWGpwc180SkxCc3RoNHpobE5iN3doR3I1azJnQQ?oc=5",
+   "title": "AI is coming for encryption",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-02T19:00:15+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -503,7 +1315,7 @@
    "byline": "Lisa Friedman",
    "description": "The prime minister, Pedro Sánchez, oversaw one of Europe’s most aggressive moves to clean power. Now, questions are emerging about a prospective conservative government’s policies.",
    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02Biz-Spain-Energy-01-gbmz/02Biz-Spain-Energy-01-gbmz-mediumSquareAt3X.jpg",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The prime minister, Pedro Sánchez, oversaw one of Europe’s most aggressive moves to clean power. Now, questions are emerging about a prospective conservative government’s policies."
   },
   {
@@ -550,7 +1362,7 @@
    "seen": "2026-12-03T05:05:06+00:00",
    "description": "Fires. Mudslides. Floods. Earthquakes. The state can’t catch a break.",
    "image": "https://cdn.theatlantic.com/thumbor/8dF93It-HbJqsMrxMbKQuc20G0Y=/media/img/mt/2026/12/2026_12_02_California_is_Stuck_in_Disaster_Mode/original.jpg",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The state can’t catch a break."
   },
   {
@@ -657,6 +1469,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcml4d0VfeVNNd2V2NXI0dGk4MlIxdG93YUJVWmdMaGNkanpsZVJ2bUhUWHZmM1JRWmpVQWdpM29GRmx5dWFsdi0xb256UWhOTmZvNEFsS20tbkI1dHFzcXdtaUtodE1McUhHRlhlU2JKSERUa3BEamo3Vktoa0k2RkpISmFMWXB4Vk5uS2hQM1dxWHlENzlwaVAtM01VTXNUS3dCMTdzR2hZdm8?oc=5",
+   "title": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-02T13:33:59+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/02122026/is-grand-theft-autos-florida-accurate/",
    "title": "Is Grand Theft Auto’s Florida Accurate?",
    "source": "Inside Climate News",
@@ -685,6 +1509,17 @@
     "The reporters also mentioned the things that Leonida is missing. The game reproduces Florida’s overdevelopment and heavy industry, but mostly without the pollution—and its aftereffects. In the game, when players went scuba diving, they found healthy coral reefs without any trace of bleaching. This is starkly different from reality: The Florida Keys have been through four severe regional bleaching events since 1997, most recently in 2023."
    ],
    "lede": "This week, I’m back in my home state of Florida both physically and virtually. Yes, that’s right, I spent the holiday week playing Grand Theft Auto VI, which is modeled after South Florida—called “Leonida” in the game."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbnJLZ0dPZHY3T3hDVld2ZHg2Z0tVS1pyTHhmVHBYOFlpNGVZLVVlZmpXM1BMVVZNSUpwREExNmlDdFp4bjVKMWwzU2gxWThTd2thQzJyazBmb2hwQTBwSmx1ZXdjc0FqaDEyc1oyQ2ZjdmVaa3ZBVTBEdU1uN1pVajk3djZXdnU1NlI0Z2l6RmJRU2x2RTBNZzJzdWh1QXVZSk1Yc0VMdUc4aFZCUUppSXJqd0YwT0tDanRDMg?oc=5",
+   "title": "After Taking on Exxon Over Climate, Engine No. 1 Bets on Gas and AI",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-02T13:00:04+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYkVpRHlSMVQ5ZkFrVGxiOGFKN3pkc2wybWpRYVNyYmpJRjVHcjh0QVRCX0ZUcjJjSWdUbDhGRG9fcHV5M241QVpjYVRQTk9EbWpNRmlkT0swUFFxU3V5Y2hjR3dmUEVsMU94TlMwYlc2ajcwdDZoMVV3MC1oci1FSWhRSC1mcWlQSjAtUkswRkNtMzVoWG5FRmJudVRrcXpXclFhcXJYdGx0dHNidTBBTGRfamU?oc=5",
@@ -1751,6 +2586,18 @@
    "lede": "Scientists are learning more about how abrupt, climate-driven changes to rivers in northwestern Alaska are threatening aquatic life."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFBocVVxeDQtNUMwNDMxaG5MelU0cmRWWHdZRktpOW5NaGlQUWxwUGRfMlRTU1hHRWRseThjQ2JvZnk2amtFVEpmem1ibG9DZ3ZrNzFxczRVWUxSUjVlY25LcE52UmtGNVc2c0tqdmRlTEpZcGR3ampqY0hlRWF2bnp5LVI5eWl3TDBYUklyZzdTLUNJaVdRbEJ1RDdBdlhydkNzbnBmaEN0NlhSZEluZk9sQmZ4QWZSM0VldTRTWVB2MlViVXZrQmJQMUlMVUNUVHc?oc=5",
+   "title": "South Korea pursues new Arctic shipping route as a hedge against Suez risks",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-01T09:40:59+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.theguardian.com/commentisfree/2026/dec/01/cop-31-failure-andy-burnham-ed-miliband-labour-climate-crisis",
    "title": "Cop31 was a failure, and a disaster for us in the global south. Britain can put things right",
    "source": "The Guardian",
@@ -2447,6 +3294,17 @@
    "lede": "While the West continues to rely on fossil fuels, China has executed the largest clean energy expansion in human history. ...\""
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUHo4WHFCd1RXRXYtdHdlQ29YczNKc1ZwRVJoU1lOSmZXN0JTUHdPdHRpU2tMTldoNmpJakExTS1GcFp0SWg3SlFqQkpQUENCLWRoc1NZNHVyenUxOVZoQ3VXcnIwcTlsVnhla2JiS3QyS29UaFI5YU9zZnBkVV9VSGw4WTRWeWxkVmVvQXphaWxBR0MtMFhzZEk4QkVfSWRfenRZbkphd05leHdDNGllMw?oc=5",
+   "title": "How Governments Can Make Polluters Pay for Climate Damage",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-11-30T13:55:08+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rYnk1VlozUW15TE1wQ1FvbXZoY2pqZnZYYVA0SE1qamxwTGFOM3o3MHloQlRnUVRCRU9ZYnVyVzl1OWc1Q0ZITlhFX0NQeENrSGZLZjM3VFE1WmJuU3ZRc2RtZVRwME14enpjZzVkQlE1R0pGMEt1Q21fZFYwUQ?oc=5",
    "title": "How the right won in Spain, in maps and charts",
    "source": "POLITICO.eu",
@@ -2620,6 +3478,18 @@
    "lede": "With droughts threatening meetings, will the sport’s new sustainability strategy build a greener, more resilient future?"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPci03RVdsdHM4OThNUWVGTzhSOWFOR214YzhVbUVMeGhKMTJlcGZpYWJ0QlpsSXg1RDVBVGszUjBEVFd3OFB3bTY2TmFkWTF0eG01QUtYTEsxM00weW1KVGhQbnlGVUlfZ0ZXa1lJbFNzWk5famxqVHZaVlVGbGxMTWdzNkV0ZW5FLWFSbVpOWUc1a2xxTXdReHIyYlhMUE0tSzdILTE3NHpvbnljSEoyLTlnYl9SZnVwbUFJcW1aTUhTLXI3ajl3NG5uNnI?oc=5",
+   "title": "COMMENTARY: The race to lead the age of electricity has begun, regardless of the COP31 result",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-11-30T10:09:09+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/30112026/florida-quiet-hurricane-season/",
    "title": "Damaging Rains in Florida Cap One of the Quietest Hurricane Seasons on Record",
    "source": "Inside Climate News",
@@ -2695,6 +3565,18 @@
    "desk": "opinion",
    "published": "2026-11-30T09:53:37+00:00",
    "seen": "2026-12-01T06:54:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOGFTeGtTVjRyUHhLaGxiaHZtTm5nSENoek9ZOFFzbDM2cF81bS15dGNKVmQzcnVJczJrYXg1cEVQdVY1a21uUndfcHFFaFlRMVlyM2Q4RWhkLUNkTl9ZMkNNTldoWGtWSmFzZjJyWFpfTU5ISnprMjA0Nkt3UHktd2d1QmVEeU9VczlNdTl6WFdzckdmVkFpMHNxcWFMRmd1cjJsS1ptc1BkTjAwQUlvczNpcEdBVHln?oc=5",
+   "title": "Swiss chemicals maker Clariant steps up consumer push with $4.7 billion Ashland buy",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-11-30T09:47:59+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -8217,6 +9099,30 @@
    "fetched": true
   },
   {
+   "url": "https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html",
+   "title": "COP31 Talks Collapse in Turkey in a Clash Over Fossil Fuels",
+   "source": "The New York Times",
+   "desk": "reporting",
+   "published": "2026-11-23T19:27:13+00:00",
+   "seen": "2026-12-04T05:58:42+00:00",
+   "cats": [
+    "COP31",
+    "United Nations Framework Convention on Climate Change",
+    "Global Warming",
+    "Greenhouse Gas Emissions",
+    "Oil (Petroleum) and Gasoline",
+    "Coal",
+    "Europe",
+    "Saudi Arabia"
+   ],
+   "byline": "Lisa Friedman",
+   "description": "European and vulnerable nations rejected a proposed agreement after Saudi Arabia and other oil producers blocked any mention of phasing out coal, oil and gas.",
+   "image": "https://static01.nyt.com/images/2026/11/22/multimedia/22cli-cop31-final3-fmcb/22cli-cop31-final3-fmcb-mediumSquareAt3X-v2.jpg",
+   "ftries": 1,
+   "lede": "European and vulnerable nations rejected a proposed agreement after Saudi Arabia and other oil producers blocked any mention of phasing out coal, oil and gas.",
+   "cop": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVpoNThjdTd1Z0dXY0ZjNVFUSDFSdE9QM0FZdGJvdElodGNZVVNDZTNIMDl5ajJUSGZvd0FJbFF6RllkQ1Q1TWlEakhzb3RMdHplbTM1QlB5cnlUTmNDQktIM0ZjbTVtMEt5N2JHVWVFOU81cWhvOTg2d3BJX0RWYUdXUndTRVk3QU1IY3M4NmtuUFdveFZwQVhHTXRMUHExcUJDcw?oc=5",
    "title": "The world’s back office aims to become a “deep-tech” powerhouse",
    "source": "The Economist",
@@ -8621,772 +9527,6 @@
    "ftries": 1,
    "fetched": true,
    "cop": true
-  },
-  {
-   "url": "https://www.theguardian.com/us-news/2026/nov/23/cranberry-growing-climate-crisis",
-   "title": "Cranberry jam: warming winters and extreme weather threaten a traditional holiday fruit",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-11-23T15:00:49+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "cats": [
-    "US news",
-    "Climate crisis",
-    "Fruit",
-    "Agriculture",
-    "Extreme weather",
-    "Food science",
-    "Food",
-    "Farming"
-   ],
-   "description": "Scientists are racing to identify and breed new berry varieties that can thrive on an increasingly warmer planet",
-   "image": "https://i.guim.co.uk/img/media/226638b0d64c231e0aad8f2c1ccfc9781cea65b3/512_0_5120_4096/master/5120.jpg?width=140&quality=85&auto=format&fit=max&s=c1ea00f532c1a7c81653a88730f8e3e0",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "It is harvest time in rural Wisconsin, and the Badger state’s most vibrant crop is painting the rolling countryside a brilliant, unmistakable red.",
-    "For nearly three decades, Nicole Hansen has been farming cranberries here. Wisconsin produces more than 60% of the nation’s supply. On a crisp fall morning, we waded into a marsh with her to round up the floating harvest.",
-    "Cranberries are one of the few fruits native to North America. Contrary to popular belief, they do not grow submerged in water; instead, they thrive on low-lying vines in dry soil. But when harvest time arrives, the growing beds are flooded. Specialized machines shake the fruit loose, and the buoyant berries rise to the surface.",
-    "Growing and harvesting cranberries relies on a highly choreographed combination of machines and manual labor, but the process is ultimately driven by Mother Nature. “So we are checking the weather, I don’t know, five to 10 times a day because everything we do is controlled by the weather,” Hansen said.",
-    "Across the US, that weather is growing increasingly erratic, due in large part to the human-caused climate crisis.",
-    "In cranberry-producing states such as Massachusetts and New Jersey, record-breaking summer heatwaves frequently trigger fruit scalding, in which berries literally bake on the vine before they can be harvested. At the same time, increasingly humid conditions and heavy rainfall during the growing season create stagnant, moisture-rich environments that invite fungal pathogens, resulting in devastating crop rots.",
-    "In Wisconsin, the threats often emerge after the harvest is done. To protect the plants from winter’s bitter cold and damaging winds, growers spray water over the vines, building up several inches of ice that act as a natural thermal blanket.",
-    "“So if you don’t protect them, they do get cold damage,” Amaya Atucha, a fruit scientist at the University of Wisconsin-Madison, explained.",
-    "Atucha spends a lot of time thinking about cranberries and the changing climate affecting them. Data from Climate Central shows that winters in the upper midwest are among the fastest-warming in the nation. Cranberry-growing regions now experience an average of 14 more warm winter days than they did in 1970, triggering erratic cycles of thawing and freezing."
-   ],
-   "lede": "It is harvest time in rural Wisconsin, and the Badger state’s most vibrant crop is painting the rolling countryside a brilliant, unmistakable red."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcGR4NmR2ZjJxY3lYS3V1bkdybEhES2VCaXZ2YUZXSjNMUnBkWDNfd0toemRhejFOUjBNRDRYVTVfSFlvWmdCYUkwcmNHTHMxeFo5ZUdTRTRlS1R3YlVIUDAzd1lVa09aZjd6RzR0aEgwaTlOdEFjeUZZMHZ1NW9PM2lCUHFPTGdhckE?oc=5",
-   "title": "Bartleby newsletter: Valley mentality",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-23T14:54:47+00:00",
-   "seen": "2026-11-24T04:50:33+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOajN3aC1jdWFCU0xLNTRoQ1ptX0pxeXE1NlVaU1phTjRseWtkdkNOU2YzVVB6M0pzWlZORkVNdURILUZwNjNEWEk1QWV2MDFtaXU4bHFFbjJYRTIyekI3bmIzaFlqN21ZdWdsZURBZFpKbmhqMWtKQmxDcENUcENtMF83SDR0R2preFpPTHc2ckZKSlpsT3Y2X201NnRtS0tIM0JVWHZCa2Q0Y3ZH?oc=5",
-   "title": "‘Guerrilla Solar’ Goes Mainstream in the US as More States Allow It",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T14:07:46+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/23/renewables-still-dearer-than-gas/",
-   "title": "Renewables Still Dearer Than Gas",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-23T14:06:00+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "cats": [
-    "Climate Economics",
-    "Renewable energy",
-    "Contracts for Differences"
-   ],
-   "note": "Skeptic blog",
-   "description": "Despite high wholesale electricity prices currently, it is significant that we are still paying subsidies to renewables – £87 million so far for Q4.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/lccc-cfd-payments-2026-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Sorry for the optics, but this is the LCCC dashboard for CfD subsidies by quarter for this year so far.",
-    "Despite high wholesale electricity prices currently, it is significant that we are still paying subsidies to renewables – £87 million so far for Q4."
-   ],
-   "lede": "Despite high wholesale electricity prices currently, it is significant that we are still paying subsidies to renewables – £87 million so far for Q4."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOVVFT0VYMEEwRzB2WTZKZlZtdV9NOVJCMV84Wmp2Qy12X2xOSE44cTRPUUxsNTVGUlFzU1paZ1NDeFRSVFdKaU9XbGN2VU5CU2NCSWdwd0Znbm1laE8zM2M1WDk2LXVKcWprUWx0TWhTakhGZHZvSXhITXhnaWVPV3A2bk8xZFJjYjhwbWVETE4xb2hOa1RNRVRkLVF5cXA4eVdNNlJVNnlnS2lSa1l2cDRUVVF5ekRtQU52LXJHUENtNkNKd2hlYXN3?oc=5",
-   "title": "Nations Fail to Secure Climate Deal as Global Fault Lines Widen",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T14:00:10+00:00",
-   "seen": "2026-11-28T22:48:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/nov/23/plant-based-lunches-could-cut-australia-emissions-by-15m-tonnes-new-research-shows",
-   "title": "Plant-based lunches could cut Australia’s emissions by 15m tonnes, new research shows",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-11-23T13:58:01+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "cats": [
-    "Environment",
-    "Food",
-    "Australia news",
-    "Climate crisis",
-    "Agriculture",
-    "Vegetarianism",
-    "Veganism"
-   ],
-   "description": "Nationwide change in lunch habits could cut more climate pollution than grounding every domestic flight",
-   "image": "https://i.guim.co.uk/img/media/e50b5a6eff849b3a981e6a6c376ecefbca08a976/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=27e549713bf8802b112762a29a163166",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Australians could collectively cut climate pollution by more than 15m tonnes – more than grounding every domestic flight – simply by changing what they eat for lunch.",
-    "Nadia Schilling, the executive director of ProVeg Australia, said the findings highlighted the “huge difference” that relatively modest changes, such as a meat-free Monday or a plant-based lunch, could make.",
-    "That might mean opting for a black bean burrito, a poké bowl with tofu, or a lunchbox with hummus and fresh vegetables – instead of a cheese and ham wrap – she said.",
-    "“We realise that Australians aren’t going to change their diets overnight,” Schilling said. “This is a really practical change where everyone wins. Lunch is a huge missed opportunity.”",
-    "Australia has the highest per capita food-related emissions in the world, the report found. It modelled the environmental, health and economic impacts for a range of Australia-wide dietary changes, finding the shift to 100% plant-based meals would cut dietary emissions by two-thirds, while just switching lunches would cut nearly one-third.",
-    "Emissions from domestic aviation are about 10m tonnes a year, according to government data.",
-    "The organisations behind the report, which promote moving from meat to plant-rich foods and alternative protein sources, called for a national campaign to increase vegetable consumption along with policy and funding support for plant proteins.",
-    "Almost one-third of global greenhouse gas emissions are connected to the global food system through land-clearing, raising animals, growing crops, processing, packaging, transport and waste.",
-    "The National Health and Medical Research Council (NHMRC) is reviewing the evidence about sustainability and diet as part of the first update of Australian dietary guidelines in more than 13 years. Draft guidelines are expected to be released for public consultation in December 2026."
-   ],
-   "lede": "Australians could collectively cut climate pollution by more than 15m tonnes – more than grounding every domestic flight – simply by changing what they eat for lunch."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUxuSTRacGV4X3VSTUFoY0FYY3JZVHIzRlBWTVhDOTNmRm41MVRBVWZCSVRvMURxd09nNk9DUHNuVnBmcERZLXhZY3ZobVNRaG9lcDl6OC05b1M1djMwVkplelM2U2wxd21sRUxQUDU3T0t3ZjJaN25LWGxUb2p6MVFPLTRhSlI3LUlSWHhXVGRnNWRRN01r?oc=5",
-   "title": "World in Brief: Asian tech stock sell-off continues; COP31 collapses",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-23T13:27:45+00:00",
-   "seen": "2026-11-24T04:50:33+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3BsN2Q3OXptc19QVjlwa1FsTnUzb1d2UWw3anpFblFOcFpnTW1HQTB1dzIzZXdCSEp5TUlJQWVlV0N2R2VsbFJadldyY3RYbWdQemNkYm1FQmx5RXNCdlF6Y09LOFVXVGwwQW1BYkNTS19fb1JSX3R4c2ZCS0ZWZDZXcm1LUWd2Tk8tOFl6RWl3NG14Y2RwaDZUeGZwamRCYWNrZUR3?oc=5",
-   "title": "US Oil Refining’s Stellar Run Is Starting to Slow",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T13:26:01+00:00",
-   "seen": "2026-11-29T21:46:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWFcxS2RWczREZzdBenZnTkU3MzUzRTFIejhxSnlSTEFiRTVuRUIzcnVubm8tRlpqUDd6UUE5MG1YdnI4cHF5U2Z2SHRnekQ2czFCZkpMcDJ4cU83cmxwNGp6dFUyek9pMjVwN09oVm56WGR0Uk4xSzJETkk4NVRITjBORC1pSkIxOGpDbU9mTC1yWmw2bnR1cmln?oc=5",
-   "title": "Cover Story newsletter: Axis of malice",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-23T12:54:57+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/nov/23/failure-cop31-calls-urgent-reform-un-climate-summits",
-   "title": "Failure of Cop31 prompts calls for urgent reform of UN climate summits",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-11-23T12:21:23+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "cats": [
-    "Cop31",
-    "Climate crisis",
-    "Al Gore",
-    "US news",
-    "Environment",
-    "World news",
-    "United Nations",
-    "Global climate talks"
-   ],
-   "description": "Former US vice-president Al Gore among climate leaders demanding change to consensus rule after Antalya summit",
-   "image": "https://i.guim.co.uk/img/media/9f3afbe1e7378450a625c5b7e95926fb65e79fa7/1064_0_6136_4911/master/6136.jpg?width=140&quality=85&auto=format&fit=max&s=a5b0f7ea6b86198a677555477b682837",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "The failure at Cop31 to reach a keystone agreement has exposed the need to reform how the UN’s climate summits make decisions, say international climate diplomacy experts and scientists.",
-    "The talks in Antalya, co-chaired by Turkey and Australia, were supposed to agree a sweeping pact that would have injected urgency into calls for climate action around the world and support for countries exposed to the crisis.",
-    "But because decisions at summits can only be made by consensus, the “Antalya pact” was stopped in its tracks at the final plenary meeting, after countries became entrenched. Faced with the final draft of the cover decision, many were angry it did not “meet the moment” of the climate crisis, nor even mention the words “fossil fuels” – an omission seen as a sop to petrostates.",
-    "The former US vice-president and climate activist Al Gore said the failure at Cop31 was an outrage and significant reform was needed. “World leaders no longer want to settle for the lowest common denominator. They want real action to implement and finance a just transition away from fossil fuels. It has been clear for years that the Cop process is in need of significant reform,” he said.",
-    "He said most countries had come to Antalya to move forward “in good faith” and it was “time that we empower those leaders with a reinvigorated multilateral process that reflects the latest science and represents the will of the majority of the world”.",
-    "In the moments after the pact died, the Australian climate minister, Chris Bowen, co-chair of Cop31, said: “The fundamental root problem is that when Cops were created, for reasons I understand, it was made consensus only. That’s a very tough ask when you also need consensus to change consensus, which is a particular challenge.” He said there had been at attempt at Cop31 to introduce efficiency reforms.",
-    "The UN’s chief climate negotiator, Simon Stiell, defended the consensus-based approach, saying it had succeeded with the 2015 Paris agreement, helping to lower expected global heating at the end of the century from almost 5C to 2.6C. But as the talks wound up, he conceded the consensus system had fallen short in Antalya.",
-    "Stiell said he was championing a review process within the UN climate convention to seek external advice on “areas of potential reform”.",
-    "Johan Rockström, the director of the Potsdam Institute for Climate Impact Research, said Cops needed to transition from “negotiating promises and commitments that we never deliver on” to a focus on accountability for promises made and their implementation."
-   ],
-   "lede": "The failure at Cop31 to reach a keystone agreement has exposed the need to reform how the UN’s climate summits make decisions, say international climate diplomacy experts and scientists.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObWtLUG9GTEdmR1hsWDJwMHk4WFVvR0RNM2YxWFV2b1pEMFJSNU9yZ05od0hpaTVpczM0STRBLUQtS1NteHQzNVRJS2xPcHJjZURtTF9sSGhzSU5jRm1lTk9kcEIwTDNael9UOW5YUkdYaE1kM01GbVBMUzFWREdkSU00LXota3dCSDNfUHJqN0lyV21OSWw5WTgxNVc5VnFMVHVvUjROY2xoRERzTnBF?oc=5",
-   "title": "Democrats Set to Wield Major Power Across States in 2027",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T12:05:56+00:00",
-   "seen": "2026-11-29T13:26:07+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/11/pasos-para-comunicarse-con-la-comunidad-sorda-de-puerto-rico/",
-   "title": "Pasos para comunicarse con la comunidad sorda de Puerto Rico",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-11-23T12:00:00+00:00",
-   "seen": "2026-11-25T19:57:33+00:00",
-   "cats": [
-    "En español",
-    "La justicia ambiental",
-    "Puerto Rico",
-    "soluciones",
-    "La justicia climática"
-   ],
-   "description": "Entre ellos se encuentra reconocer su derecho a la inclusión",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/11/image-3.jpeg",
-   "paragraphs": [
-    "Este artículo es el cuarto y final de una serie. Puedes leer el primero aquí, el segundo aquí, y el tercero aquí.",
-    "En Puerto Rico, los sordos enfrentan inaccesibilidad en muchos aspectos, incluyendo la comunicación durante casos de emergencia como huracanes y otros tipos de clima extremo. Pero hay una organización que ayuda a reducir esta brecha. Fundada durante la pandemia del COVID-19, ASL Caribe Access ofrece sus servicios para todo tipo de organizaciones en el archipiélago de Puerto Rico.",
-    "Caroll Ramírez es intérprete de lenguajes de señas y presidenta de ASL Caribe Access, una plataforma puertorriqueña que se dedica a ofrecer servicios de interpretación de lenguaje de señas utilizando su aplicación Sign Connect.",
-    "“Contamos con un equipo central de aproximadamente 10 profesionales que colaboran regularmente con nuestra empresa en interpretación, coordinación de proyectos y mentoría especializada”, señaló Ramírez. “Este equipo forma parte de nuestra red de más de 50 intérpretes profesionales independientes.”",
-    "Entre los servicios que ofrecen está la interpretación de lenguaje de señas presencial y virtual, traducción de material ya escrito o grabado a lenguaje de señas, así como ofrecen mentoría y talleres.",
-    "Ramírez dijo que se especializan en crear videos en lenguaje de señas – en particular en lenguaje de señas de Puerto Rico (LSPR), americano (ASL) u otro lenguaje visual— con el intérprete de tamaño real, ocupando el centro o la mitad de la pantalla.",
-    "La intérprete de lenguajes de señas, quien trabaja mayormente con agencias de gobierno que contratan a su agencia, indicó que uno de los servicios que ofrecen es el de traducción escrita, en donde “todo lo que a ella le provean, escrito u oído, lo cambian a señas”. A su vez, apuntó que pueden hacer que videos preexistentes sean accesibles al cambiar la información y/o colocar un intérprete en el video.",
-    "Por otra parte, detalló que se enfocan en ir de la mano con la agencia o individuo público o privado que le contrate para ofrecer consultoría y asegurarse de que la interpretación solicitada vaya a ser accesible, efectiva y lógica para no oyentes.",
-    "Ramírez ofreció algunos consejos para mejorar la comunicación con la comunidad sorda, especialmente durante emergencias.",
-    "Ramírez manifestó que es importante no asumir que una persona sorda va a saber todo lo que para un oyente puede ser implícito. “Tú tienes que llevarlo paso a paso”, dijo Ramírez. “Tú le tienes que explicar que hay sequía porque no está lloviendo. En esencia, utilizar ejemplos que se puedan visualizar”."
-   ],
-   "lede": "Este artículo es el cuarto y final de una serie. Puedes leer el primero aquí, el segundo aquí, y el tercero aquí."
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/11/colorado-ski-hill-struggles-to-stay-open-as-winters-warm/",
-   "title": "Colorado ski hill struggles to stay open as winters warm",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-11-23T11:59:00+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "cats": [
-    "Audio",
-    "Snow & Ice",
-    "Why we care",
-    "Colorado",
-    "United States",
-    "Windsor"
-   ],
-   "description": "Hoedown Hill was built to make skiing affordable for local families. But increasingly warm winters are making it difficult to keep the slopes open.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/11/112326_skiier_1600.jpg?fit=1600%2C900&ssl=1",
-   "paragraphs": [
-    "The Lind family opened Hoedown Hill to give people in their hometown of Windsor, Colorado, a place to try skiing or snowtubing without breaking the bank. It featured gentle slopes and low-cost lift tickets.",
-    "Tyler Lind of the Water Valley Company says they were inspired by his dad’s fond memories of a small local hill with a rope tow.",
-    "Lind: “As a child, he would go there and didn’t have a lot of money growing up … and so it was like a dollar a day, and they could go up and down that hill as many times as they want.”",
-    "But giving a new generation similar memories has been tough. Since Hoedown Hill opened in January 2024, they’ve struggled with warm winters.",
-    "They were optimistic conditions would improve. But last winter, temperatures repeatedly climbed into the sixties.",
-    "And this winter, Lind expects a lot of rain because of El Niño, so he says it was too risky to open at all.",
-    "Lind: “But my father did not want to give up on this, and so we are keeping all of the equipment, all the infrastructure.”",
-    "… and hoping that even as the climate warms, they’ll get some cold winters to keep his dream alive."
-   ],
-   "lede": "Hoedown Hill was built to make skiing affordable for local families. But increasingly warm winters are making it difficult to keep the slopes open."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQWZDU3JCelVoUVQwcTVmRVJvZWs5YnlBVk42T21CbnV3Smk1c0I4dml0cnVMa0FoeHIwaTA2NVU1N2RNUENpTmpUVExSN3pTSk8zZF9JSy1IczlXbkVmMUpicVJ3VHBIZnB2T05DbUJnUVhHcVk5ZDhwd29kTW1NYS1nUGZyZHNxQ2YxaERxamlZV3loNXA0cTBCZV8xRTc1U2FVdHh5aVIxRE1WWVlrUw?oc=5",
-   "title": "Grand Theft Auto VI Turns Weather Into Blockbuster Game Appeal",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T11:28:50+00:00",
-   "seen": "2026-11-24T04:50:33+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWctNE9Ea29uVXRhbDlKc1NZQ1p0RnhoUE9pR3hZRzlBbDdnaEwwN0RNTmJMWDlLZkhOaFBzV1RsWDRIbldKNHZ4LW9raFFnVXMxd1RlbDNuR0tjRURMNDJlYUxZcTRPYjNnNl9ORFU1dnRIbE50NGMzWnptUldCRkY3NHRHV3lCSnA3cENOUGFCVElpT3c?oc=5",
-   "title": "In the life of prime: AI’s latest maths triumph",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-23T11:18:45+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcU12LXk5N2xMOE1ySTR6eXpMOFFJRkN6R2FjOHdCd0EwWVdYc2NjTW5nbVJKdWVQZDFDQ20yaWxDMTlMMUhlNWlvYWQ0WkQxTmprWHRpNHJzVElNOFM5dGRzQ3V0LWVvQ3czSENfR09SOTNwTXF0d2lFUF9Bc2c0YXlrZ19EYkIxdy1ScmlNM1hURFNWMUxzU040TWR6YVpnNDhORlZFRE1CQW1RZEpGYg?oc=5",
-   "title": "Korea Replaces Foreign Minister and Spy Chief After US Ties Sour",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T11:11:02+00:00",
-   "seen": "2026-11-28T22:48:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbzZRV0pJaFBNLURxcG1wY0NIVGVuWmxvbkt2Y0tkZGxEcUExdjBPbjkwUktadjYwckQ2WnlGSXVySmVudF9GX2s0RmZ4NnlrcmpTUWt1MmdnLXpJTUJfb0Ntc0k1cjBQUVZVanNheFFNUVVjWWlheWl4YzJVRTB1TThNWWFFSHAyaXIxTk9UX2ZKQkctZFNKaENGa0l5clk3TllrRXRwbWQxOXo2UEE1WQ?oc=5",
-   "title": "European Gas Surges as Cold Snap Threatens Tight Inventories",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T11:07:27+00:00",
-   "seen": "2026-11-24T15:55:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd0tTdzFnVVpmQkQ5Xy1yYTNkRnFab2d4R2tIVEJJT19zWmMwMDF5bWJHcnJqc0dUdGxieHBIa3pfVW9IZjA1cVhqb3IwdEJfelcwWTNSQ1p0MUhiQzhmRHhNbU44blVQOEprNzluVHZ5OGlKc0hSLUpEei02MF95VEpKVUR1MTYyd29SVUJESUZQZ2tWbWt2Q1RYNDFvZmV5dzVRQnpzWm5sRVZidy1iTmtPMUVMZw?oc=5",
-   "title": "Poland Targets Early 2027 Contract to Sign Final Contract for Flagship Nuclear Power Plant",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T11:01:47+00:00",
-   "seen": "2026-11-24T04:50:33+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/nov/23/tiny-rare-frog-warning-sign-madagascar-illegal-gold-mining-aoe",
-   "title": "How a tiny rare frog became an ecological warning sign for Madagascar",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-11-23T11:00:54+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "cats": [
-    "Madagascar",
-    "Mining",
-    "Africa",
-    "Deforestation",
-    "Wildlife",
-    "World news",
-    "Environment",
-    "Amphibians"
-   ],
-   "description": "The golden mantella is said to be found wherever gold is, making its habitat a target for illegal mining, which is destroying fragile ecosystems across the country",
-   "image": "https://i.guim.co.uk/img/media/6172e1fd7410075dbf9568eb1dd1580c8fea1dc7/1354_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=c3b00fd2bb26c14b60ad2529eab3dd60",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "A s Albert Rakotoarisoa emerges from the forest into a clearing in Mangabe reserve in the east of Madagascar, he sees dozens of holes dug in the marshy ground, a sign that people have been here to search for gold.",
-    "“I came a couple of weeks ago, and these weren’t here,” he says as he surveys the damage, counting 40 holes. “I’m really disappointed.”",
-    "Rakotoarisoa, 52, patrols the area regularly on behalf of a local group of volunteers and Madagasikara Voakajy, an organisation that protects the island’s endemic species and their habitats. He has noticed an increase in illegal artisanal gold mining over the last year, as the price of the precious metal has hit record highs.",
-    "Standing on a felled tree branch amid the holes, most of which have filled with water, he remembers this as a former haven for golden mantella frogs, an endangered species that exists only in two or possibly three sites in a small area of Madagascar.",
-    "“I haven’t seen any here since 2024,” says Rakotoarisoa. “The golden mantella is a source of pride for me, because I remember my father telling me as a child that it is only found in these parts.”",
-    "The size of a fingernail, and coloured a bright red-orange with black eyes, the frog is classed as endangered on the International Union for Conservation of Nature’s red list. There is a Malagasy saying: “ Rehefa misy sahona menc dia misy volamena ”(“Where there is a red frog [the golden mantella], there is gold”).",
-    "Its scientific name, Mantella aurantiaca, contains the letters Au, which is also the chemical symbol for gold. Now, the species has become a warning sign of the wider threat that goldmining poses to Madagascar as it destroys the frog’s habitats and populations shrink.",
-    "Madagascar, located off the east African coast, is a biodiversity hotspot: approximately 95% of Madagascar’s reptiles, 89% of its plant life and 92% of its mammals exist nowhere else on Earth. The rate of deforestation in the country is alarming. According to Global Nature Watch, from 2001 to 2025, Madagascar lost 5.4m hectares (ha) – 14.5m acres – of tree cover, which is 32% of the tree cover that existed in 2000.",
-    "To try to safeguard some of Madagascar’s wildlife and forest cover, the government had created 122 protected areas by 2015. Mangabe, which is also home to 10 species of endangered lemur, stretches over 27,188ha. It is one of five protected areas that have lost half of their forest cover and is classified as critically endangered."
-   ],
-   "lede": "A s Albert Rakotoarisoa emerges from the forest into a clearing in Mangabe reserve in the east of Madagascar, he sees dozens of holes dug in the marshy ground, a sign that people have been here to search for gold."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1RRWWNIVEVna0c4Q21WYmtrdW5xTk9URjAwbk82VzVvZlAzSnJoZDlRWVg3S0FQZ1pLVUdld2NNT0k3Qk9Fd25ycTdkNTZ2T1lMb214c0R3dUJQdmpoN0FpY3FLM3VsVmY1TGQtcjhScDM1SlNSbjFWTkZ0Tl9Oa1JQQ0ZENkV4dDVNRDRMenpfSElSNjFocTh0VFo4Ymt2aUVmTVB3WkVrOEJPVzJR?oc=5",
-   "title": "Companies Haven’t Been This Worried About El Niño in a Decade",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T11:00:08+00:00",
-   "seen": "2026-11-24T04:50:33+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWl4M3loR2ZqSE1seVRPS0NXYV9idUk3R3VlLXRsd2thbmg3UHlPNmtZRVdaSHo3eTQySTR6ZHFqZXNaZlRiR3NMOXpJWWUwMGZlb1EzdFVmdHZfYmpMcGQxY003c1lmZUlGcE1aLUZsTXlyTFJDeFBnSWRaYVZnZEtGdTI0RDA5Yk9HQlVRUmdnblJaTlV4SGowY0Rma1BQQXFCZ2JieUp1QVg0eTdYMW1TVUNNVklCZUE?oc=5",
-   "title": "Revenge of Fossil Fuels Sparks Collapse of COP",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T10:59:07+00:00",
-   "seen": "2026-11-29T21:46:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa1RTQ0dNM2FaaTJRb3RVLVZQTWgzTGM0WENLZjBxLXc2SE5xcGstcG1nbC1PZ0JNUnVMVklJQjNnMzgzWDducGc1dzRqeTBVWG9PMjNqNVVWNjliRjRYMVczV0hCQUx1aXdrVHNtQjEzM1ZUX29lMGY0YXZFMDRQTENnVE1rYWhJTmlZMjd0ZmlldmpUdDhfUXpwaklEUDQ?oc=5",
-   "title": "Inside the Collapse of the COP31 Climate Summit",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T10:58:17+00:00",
-   "seen": "2026-11-24T15:55:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZEQzendwNm1yNWRTcUdOekNKa2JhVzNBTUlfUmtEWlpPNkpsZV9IcDFTTE5QMWZtN1A4bXlNWWluanhzMG9XTXBTRFY2WjBVdURMTHlWUXlPazZyMTN1QlVVYUJTRVEtU1lFYVZJTkZVdVp0WGV6VXpHbmh5eXRBU2k2eWxLODVGTl9zZ2c1QTRYWGh5RHdGNDU4MFV0Skp1T3A3VFBqUWhPcUE1VXdHSGZVTGJROEFHc3A1b3hYNDdOUy1GYk5HMQ?oc=5",
-   "title": "Zero: Inside the Collapse of the COP31 Climate Summit",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T10:53:33+00:00",
-   "seen": "2026-11-26T02:52:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNjZTcUZnNVlkemlhMmVkZGpXVk5fck4tNDB2ZlVTTEVPajM5QnNKTmE4TEg4M0lzSVVjcVpwdmtrbWtKUVZnT3MtbUZWYmMzMXR4VU1iYmNoNlYwZTl5c3p0X25lMDMwWmJZaFFwYUkxbFo1VFRNR2J5eHcwMk5zVllOSHBlaGtsanljeTY4azRnOWJ1blNJNXNMNmRzNEp2cDlKU2ZxVXU3NW9nMG9GWWR6UDRSN0t3Sm5PQXBLQm9JLTA?oc=5",
-   "title": "Ukraine Farm Failures Loom as War Drains Financial Buffers, Top Trader Says",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T10:48:52+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVGlrdFo4OXUyVVhEUmdwZ1dKN1F6UnJ4YWtNeGR2TUt4SlJqMkpvekhCemtuTWZiblJEVXhoeHZLTEhyX0ZaT1U2cWg4eWY5NUl0Q0QwekxjRUNwaFB3aDZCWWt6R0wwRW5Lc3ZnOU5nVzFmRnZPdUtqdlY5S01USTB3cVF3TmNuREFkQl9PRmJuZ3VHR281M1kweU81NE5XM002SnlxVDZ4Yy1CU1RON2JtYw?oc=5",
-   "title": "As public markets hog the limelight, dangers lie in the shadows",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-23T10:35:48+00:00",
-   "seen": "2026-11-24T15:55:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/23112026/inside-climate-podcast-glimmers-of-hope/",
-   "title": "Climate Hope",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-11-23T10:30:00+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "cats": [
-    "Inside Climate"
-   ],
-   "description": "As Thanksgiving approaches, Inside Climate News reporters join co-host Kiley Price to discuss the glimmers of hope they’ve seen in a brutal year for the environment.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/InsideClimate-preview-1.jpg",
-   "paragraphs": [
-    "2026 has been a year of brutal climate realities, from record-high sea surface temperatures:",
-    "TERESA TOMASSONI: 96 percent of the world’s shallow coral reefs, including the Great Barrier Reef, others in the Coral Triangle and the Pacific, face a real risk of collapse in the next 50 years.",
-    "KATIE SURMA: Last year in Brazil, environmental defenders, so those are people who peacefully act to protect nature, were killed at twice the level they were the year before.",
-    "But as Thanksgiving approaches, Inside Climate is highlighting stories that show progress on climate and environmental issues.",
-    "DAN GEARINO: I expect in the next two years to see major actions at the state level on climate policy.",
-    "KATIE SURMA: Ecuador became the only country in the world to recognize nature’s rights in its constitution.",
-    "The climate beat is constantly awash in negative news. From deadly heatwaves this summer to a glacier collapse that caused flash floods and killed thousands in Nepal, 2026 has been a stunning year for catastrophic climate events.",
-    "So as Americans take a moment this week to pause and unite with friends and family for the Thanksgiving holiday, Inside Climate decided to check in with newsroom colleagues to hear about stories that provide hope and some good news for climate action.",
-    "We’ll begin with Dan Gearino to understand what the outcome of the midterm elections means for U.S. climate policy and clean energy.",
-    "Then, we’ll check in with oceans reporter Teresa Tomassoni about the latest research to protect coral reefs around the world."
-   ],
-   "lede": "As Thanksgiving approaches, Inside Climate News reporters join co-host Kiley Price to discuss the glimmers of hope they’ve seen in a brutal year for the environment."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/23/weekly-climate-and-energy-news-roundup-716/",
-   "title": "Weekly Climate and Energy News Roundup #716",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-23T10:08:00+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "cats": [
-    "Climate News Roundup",
-    "twtw"
-   ],
-   "note": "Skeptic blog",
-   "description": "“The most revolutionary aspect of technology is its mobility. Anybody can learn it. It jumps easily over barriers of race and language. … The new technology of microchips and computer software is learned much faster than the old technology of coal and iron. It took three generations of misery for the older industrial countries to master the technology of coal and iron. The new industrial countries of East Asia, South Korea, and Singapore and Taiwan, mastered the new technology and made the jump from poverty to wealth in a single generation..”— Freeman Dyson",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/twtw-mono-lake-tufa-dawn-ai.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Quote of the Week: “The most revolutionary aspect of technology is its mobility. Anybody can learn it. It jumps easily over barriers of race and language. … The new technology of microchips and computer software is learned much faster than the old technology of coal and iron. It took three generations of misery for the older industrial countries to master the technology of coal and iron. The new industrial countries of East Asia, South Korea, and Singapore and Taiwan, mastered the new technology and made the jump from poverty to wealth in a single generation..” — Freeman Dyson",
-    "Scope: This TWTW begins with a discussion of the UN COP-31. Then it discusses a model by Bjron Lomborg to calculate the costs v. benefits of curtailing fossil fuel use. TWTW discusses a critique by Tilak Doshi of an annual report from the World Bank. TWTW discusses absurd policy suggests coming from those who rail against global warming and concludes by congratulating Anthony Watts on the 20 th anniversary of WUWT.",
-    "Cop 31: The thirty-first annual meeting of the Conference of Parties (COP-31) to the United Nations Framework Convention on Climate Change is over. As of 6:15 pm on November 20, the final agreement of the parties has not been released. As usual, there have been many grandiose statements from the UN and other participants, such as:",
-    "“Speaking at a press conference at COP31 this afternoon, UN Climate Change Executive Secretary Simon Stiell said getting to strong and balanced outcomes across all the issues will be very complex.",
-    "‘But it is essential, so that COP31, like all recent COPs can take another serious step forward in the world’s climate fight,’ said Stiell. ‘These are crucial days ahead for climate cooperation. And we have no time to lose .’” [Boldface added]",
-    "The demand for immediate stopping of a modest warming by reducing carbon dioxide emissions is contradicted by physical evidence which the UN consistently ignores in its reports.",
-    "The UN and its followers have no excuse for ignoring the physical evidence contradicting their efforts to control climate by limiting carbon dioxide emissions. Regardless of claims of “science” their efforts are not physical science. Once the final text of any decisions is published, TWTW will comment on them. For current comments see links under After Paris.",
-    "Costs v. Benefits: Bjorn Lomborg, author of The Skeptical Environmentalist and president of the Copenhagen Consensus does not question that carbon dioxide causes global warming or the extent of the warming calculated by the UN Intergovernmental Panel on Climate Change (IPCC). (TWTW asserts that adding CO 2 to today’s atmosphere will result in warming that is insignificant.) In an article in the New York Post, Lomborg references COP-31 in Antalya, Turkey, then writes: [Boldface added]",
-    "“The demand will be the one made repeatedly at previous conferences: net zero by 2050. What nobody will say is what [are those] costs, or what it buys. In 30 summits, nobody has calculated the price versus the benefit. So, I have."
-   ],
-   "lede": "Quote of the Week: “The most revolutionary aspect of technology is its mobility."
-  },
-  {
-   "url": "https://insideclimatenews.org/news/23112026/indiana-magnesium-recycler-stopped-releasing-super-pollutant/",
-   "title": "A Midwest Manufacturer Ditched a Potent Greenhouse Gas. Will Others Follow?",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-11-23T10:00:00+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "cats": [
-    "Science",
-    "greenhouse gas",
-    "greenhouse gas emissions",
-    "Indiana",
-    "SF6",
-    "sulfur hexafluoride",
-    "Super Pollutants"
-   ],
-   "description": "An Indiana magnesium recycler offers a model for an industry struggling to curb a climate-wrecker.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/SF6-Magnesium_Outside-of-Facility2_Advanced-Magnesium-Alloys-Corp.jpg",
-   "paragraphs": [
-    "ANDERSON, Ind.—Inside a cavernous former General Motors plant, furnaces melt scrap metal into high-purity metal ingots at one of the world’s largest magnesium recyclers.",
-    "Until recently, Advanced Magnesium Alloys Corp. was also the country’s largest emitter of sulfur hexafluoride, the most potent greenhouse gas on the planet.",
-    "In 2023, the company used 10 metric tons of the climate pollutant as a “cover gas” to prevent molten magnesium from burning. Once used, the gas was released directly into the atmosphere. The emissions from a plant with just 40 employees were equivalent to the annual greenhouse gas pollution of nearly 60,000 automobiles.",
-    "Then, in 2024, the company switched to a climate-friendly alternative. Its SF6 emissions fell to zero.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "SF6 “served this industry for many years, but it’s also proven to be not very good for civilization,” said Arie Shaked, chief operations officer for Advanced Magnesium Alloys.",
-    "During a recent tour of the facility, Shaked walked past rows of freshly cooled, carefully stacked bricks of lightweight magnesium alloy that others will cast into automobile parts, such as steering wheels or car seat frames, or blend into aluminum alloys. A cloud of magnesium oxide dust rose from the open hatch of a nearby furnace as workers scrubbed the unit between production cycles."
-   ],
-   "lede": "An Indiana magnesium recycler offers a model for an industry struggling to curb a climate-wrecker."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa2VUOVgtMFphNXRJdWdqdnNDT0t2dDVISWstZTFSbGk1eVlEdXRoeWl3bk01OE9IQjRiN0ZLek5vdXEwQUhtN2RlZThmV1RIdERCWmtsaFphSGYwRnlrM0VId2h4R1cyUHJGaXc1THVXcUVTNnJpQlc3VUxmT1NEQ25DYUhlNk44OXdwc0l6Smc0OGwxMk9zQjU4VzdENFZt?oc=5",
-   "title": "COP31 failure is both healthy and a sideshow",
-   "source": "Breakingviews",
-   "desk": "reporting",
-   "published": "2026-11-23T08:36:37+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON21HdDk1MHE2TUpvMmJnWUxCNGY0NVk4cmV5YUMxQ0QtdlpESl9KSjRnc25WRkU3NjNkUUpxYnREOENFN1JaSFFlRnliMWtuT3cyRE9GOFJEanBmNnEzZUtOTDVvWHZBZEduNzFjbUlGYWtSTTF3TXFrV29Db2hvbmtIdEtjdEV3b3dpNl94cTlEVXU0dmJFNmJiQVhwYUgwbGN1Z1ZPQTU5VUNEbjQxR0gzUlY?oc=5",
-   "title": "COP31 Collapse Shows Widening Fault Lines in Climate Diplomacy",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T06:54:00+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NWFdXOXBqenhpMmhHNzlYTnpBeU5JLWY4ZkptU3hjT1RFRWdjY0d4ZzJZN281TmYzcDIyVUFEbmZMd1A1NkkzbEFKX2RPU3k4bnRDZEZnVVlyV28?oc=5",
-   "title": "Five takeaways from the failed climate talks COP31",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-11-23T06:33:50+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lbHdvRVZWal9xVEg0amgxN0hHa3NHSjZ3dzNISmNFLTQyTzFzUGpBZ0FUMlJKdklzNlFQeU9aUzZEWWJOZWJfM0tCekg4d1ZJ?oc=5",
-   "title": "Global News Podcast",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-11-23T06:28:43+00:00",
-   "seen": "2026-11-23T07:42:22+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVndpTWVxWkV6LXR6Z2JkNENyN2NiVW1ia1pIY0pxX2hYaE8zR1RPV3FieTZWZTNuXzRPS2hxN3hZeE51WHNQMkdOWlZ0ejBuUHJGdlEyTTR4RE1DeDM1VGc3Vm5OX3VqTTN0eEdJWEpwS0ZramxkT1RheGhvMF9vdUpGN2s4M3JaU0RZckVncE5YS2FBT3hlc3ZTcU00UW5CeVpaT1VtM1llZ0NNZWFTZTNVV3V1Rm81akxNUVUtZWk?oc=5",
-   "title": "COP flop triggers backlash in Australia; Pacific nations express despair",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-23T06:12:00+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/22/germanys-renewable-energies-lead-to-1-4-billion-euro-electric-power-trade-deficit/",
-   "title": "Germany’s Renewable Energies Lead to 1.4 Billion Euro Electric Power Trade Deficit",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-23T06:05:00+00:00",
-   "seen": "2026-11-23T07:42:22+00:00",
-   "cats": [
-    "Energy",
-    "Intermittent Wind and Solar",
-    "Energiewende",
-    "Germany"
-   ],
-   "note": "Skeptic blog",
-   "description": "Financially, however, Germany spent €5.7 billion on electricity imports while earning just €4.3 billion from exports—a monetary deficit of €1.4 billion.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/germany-power-lines-pylons-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Germany’s electricity trade deficit soars to 1.4 billion euros as renewables disrupt markets!",
-    "Germany’s Apollo News reports on figures from the Federal Statistical Office (Destatis) regarding cross-border electricity trade in the first nine months of 2026.",
-    "Between January and September 2026, Germany imported 49.2 terawatt-hours (TWh) of electricity and exported 48.8 TWh, leaving a near-zero net volume import surplus of just 0.4 TWh.",
-    "Financially, however, Germany spent €5.7 billion on electricity imports while earning just €4.3 billion from exports—a monetary deficit of €1.4 billion.",
-    "Imported electricity averaged €116 per megawatt-hour (MWh) (up nearly 39% year-over-year), roughly one-third higher than the average €87 per MWh earned on exported electricity (up ~20.6% year-over-year).",
-    "The top suppliers to Germany were Denmark (11.9 TWh), the Netherlands (8.7 TWh), and France (7.6 TWh).",
-    "Apollo News frames this price discrepancy, alongside the headline phrasing about “giving away” power abroad—as a consequence of Germany’s energy transition (Energiewende) and high reliance on weather-dependent wind and solar power, which tends to generate surpluses at lower prices – and at times negative prices – while requiring pricier imports during periods of shortfall.",
-    "In the interconnected European grid, electricity flows automatically toward whichever country has higher prices at any given hour. When Germany exports, usually on windy or sunny afternoons when domestic supply exceeds demand, pushing wholesale prices down (averaging €87/MWh in Jan–Sep 2026), neighboring countries like Austria buy this cheap power—often to pump water up into hydro reservoirs.",
-    "When Germany imports: Usually on calm, overcast evenings or peak winter demand hours when domestic supply is tight and wholesale prices spike (averaging €116/MWh). Germany buys power back from neighbors (such as Denmark’s wind/transit grid, Dutch gas/offshore wind, or French nuclear) to meet demand. The higher costs enbd up being paid by German consumers."
-   ],
-   "lede": "Financially, however, Germany spent €5.7 billion on electricity imports while earning just €4.3 billion from exports—a monetary deficit of €1.4 billion."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNnhJTXRxZlFyUFJieU1NVTNVQm83eHV3WEl6NFY4ZDNINnFsM2tqMUl3a3FKQ081ajBxN2Q2eklydHIyLUJOSU95N0dGSjZ4a2hKLXdKaVRQMXpMQ3RtR0I1c1JUd19jSUd0RFZIV2V3UFJEX0FCN01jV3hyRE9Vb1FFN1hicW12S1VyYU1kcVZWaHUzRjNKMlI2VlBpRUFfRHBKNGJwcw?oc=5",
-   "title": "Pakistan Minister Says India Terrorism Talks Must Be Fact-Based",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T05:53:00+00:00",
-   "seen": "2026-11-23T20:15:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWlFZUWxVXzVGODZvQmlkT2JFYW0yakxJUElHSHRLdVlLRGI0Sm1EWnJQMWo3cWZoeGdlX3RQSFpSX1d0ZDZMeUVYc1RvaVV5U1hZQW9fVW5SeF9VdGJvY3JMQURHUHpWZ2RsdGtzYkNsNVRWYmtQRURiZnBZRXctdGxSYWswZDIyQ2RiYzNTMG15d1U3d18w?oc=5",
-   "title": "World in Brief: COP31 collapses; Russian ship hit in Baltic Sea",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-23T05:20:48+00:00",
-   "seen": "2026-11-23T07:42:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvRWF3Y3JKZG1EWjB1Q2dMVnV1aGQ0eVdYanVnS1dhUTVraDVDb0VyTW5PZE5yOU9OUklfakxVZzhYcV9lQ3o4aXRRa3BlVTVvcDNEQW9WdWpaWmItdkRkMzZvRTNFOTJXc1BwTnB3OC1fZG5FT3V6Nk5ETQ?oc=5",
-   "title": "Germany braces for possible US troop cuts as Pentagon nears decision",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-23T05:00:00+00:00",
-   "seen": "2026-11-25T19:57:33+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOazd5Zkc5dUItYnZaUjFVZzVuRVZlYllmcmRmeW4tVXBlZ1J5Y1MwNU5yWFNRbV9lclRLT3F4OFJWYTFGc095dTZDbWhwR3Z0U1doVWwtS1dHQ055Nll2YnZDalRrMWJBZUpjQlRPRzQyMGc5bnlkUkNCc3BoT1hZcVltZDBMS0x4Z241N0hDNm80anV5bUdlTUtoSnU5UDV1aDl3SnlXMURmNFBYWElUSUhHUQ?oc=5",
-   "title": "San Francisco Faces Historic Flood Threat as Major Storm Nears",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T04:41:00+00:00",
-   "seen": "2026-11-23T07:42:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/australia-news/2026/nov/23/difficult-geopolitical-times-albanese-defends-bowen-after-cop31-deal-failure",
-   "title": "‘Difficult geopolitical times’: Albanese defends Bowen after Cop31 deal failure",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-11-23T04:21:00+00:00",
-   "seen": "2026-11-23T07:42:22+00:00",
-   "cats": [
-    "Anthony Albanese",
-    "Cop31",
-    "Australia news",
-    "Climate crisis",
-    "Chris Bowen",
-    "Dan Tehan",
-    "Coalition",
-    "Labor party"
-   ],
-   "description": "Coalition calls for climate change minister to resign immediately or be sacked over ‘catastrophic diplomatic disaster’, despite offering no alternatives on reducing emissions",
-   "image": "https://i.guim.co.uk/img/media/b9df393984e43418731394be8b2ebe70ca5aaf7c/845_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=28bab54fc38ecf4a33876f8afc5fb12d",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Anthony Albanese has defended Chris Bowen from criticism following the failure of the UN Cop31 climate summit, blaming the result on “difficult geopolitical times” as the Coalition called for the minister to resign.",
-    "Bowen served as president of negotiations at the talks in Turkey, helping run the conference with his Turkish counterpart, Murat Kurum.",
-    "Speaking to journalists late on Sunday after a list of countries rejected a proposed “cover decision” – an overarching agreement – for the conference, Bowen said “Australia left nothing on the field” but the “red lines” he and his staff tried to negotiate to find consensus between nearly 200 countries were unbridgeable.",
-    "The biggest sticking point was whether the agreement would mention the need for the world to transition away from fossil fuels. The European Union, Panama, the Marshall Islands, Vanuatu, Norway and Belize told the conference they would not accept a deal without it.",
-    "Saudi Arabia and Russia led a group of oil-rich countries that vowed to veto a decision that included mention of fossil fuels.",
-    "Bowen told reporters: “I would have been happy with [a] transition away from fossil fuels being in the text, but that was not going to get support.”",
-    "He said despite the breakdown, “in the real world” the transition away from fossil fuels was inevitable and happening at speed. He said more than 90 countries had signed a pledge to increase electrification to 35% by 2035 – a step that should help cut fossil fuel use if delivered – but acknowledged the result was “very disappointing”.",
-    "Australia was sharply criticised during the conference for its continued support for new coal and gas export developments. Speaking on Monday, Albanese said Australia’s efforts had been critical in building relationships with Pacific neighbours.",
-    "“It’s evidence that we’re living in difficult geopolitical times,” he said of the result. “That is the reality. The important work of Cop is the work that we’ve done with the Pacific, where Australia and our Pacific leaders have worked constructively together."
-   ],
-   "lede": "Anthony Albanese has defended Chris Bowen from criticism following the failure of the UN Cop31 climate summit, blaming the result on “difficult geopolitical times” as the Coalition called for the minister to resign.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXBOb2xLa2dvY1FndktNbDVucUtnWmNNc0pjR2FYZUFiQ0RGUHNVRm1fTk5LOFhHWmlkLV9DeVBZdmxtdE5RRGxoMWJOd0RibEZGTGlqZVJxUTJrZ3J3ZUpyOXFPekI3aFgzOUhfdkpUNkk0NGVlZ0RGOGJiQ0tjbVhWR0lya1U2RXpuZVhmYTZ5NXpVSmJmZnhGUU9wOXlDbEJzUmFjWDBnUQ?oc=5",
-   "title": "Watch India’s Appeal Grows as Global Tech Selloff Deepens",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-23T03:13:39+00:00",
-   "seen": "2026-11-24T15:55:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTlIwMm16SERFRUIwTHpnYXA5RE1pZDIyd3hSM3YxZUVDZTVkOVU0bnl6emlESm1ja0dEaFptdXN4V3FwZzFDNWN0ZE9iSS02ZDIxTFFkTXJsek5RX2duZjdrVk1CUnhXRkhjbTBEWG1WeWR6R0k0T2VVTFVSamJubUxfZi1lY2g1NXpvTmZiMllacVFfR21fbEVfbG1scTBzTUNybkF5cHpWUnBwV0RYOGdUaWg?oc=5",
-   "title": "Saudi Arabia's influence loomed large over failed COP31 deal",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-23T03:03:00+00:00",
-   "seen": "2026-11-23T07:42:22+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91U0JlNmc4eUZfWEhnc1JVN19zTXJzMU13amlFb0V4UzZRRDQweHBXbU9hWi1RUG54RWdMdEk0VzNuZ2QwZnM1SXg5S1RrMUx3WHVraE5FZkVCeHFFV0FCMXg0Y3BlNFhoNGw3NWxNV2ZyV0pZ?oc=5",
-   "title": "In the new world order, Europe doesn’t have a seat at the table",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-23T03:00:00+00:00",
-   "seen": "2026-11-26T12:39:22+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzajRwOXJobW1icW8yQXJjOWNkMU9WTEtBZlg4SnV6VWxvOHhkb0xqOUQxejJUX0tjM2dpc1ZRNUpxb2lLY2U3czJxNThUTnA4XzlLcDlwQXNibWs?oc=5",
-   "title": "'Complete COP-out' and Tyson Fury's 'torment'",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-11-23T02:24:41+00:00",
-   "seen": "2026-11-23T07:42:22+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/22/as-texans-vote-against-their-future-louisiana-is-wide-open/",
-   "title": "As Texans vote against their future, Louisiana is wide open",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-23T02:06:00+00:00",
-   "seen": "2026-11-23T07:42:22+00:00",
-   "cats": [
-    "Energy",
-    "Space",
-    "Elon Musk",
-    "Louisiana",
-    "SpaceX"
-   ],
-   "note": "Skeptic blog",
-   "description": "That’s how a state works together for economic development and high-paying manufacturing jobs.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/spacex-starship-launch-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Since Elon Musk moved his headquarters from California to Texas, an estimated 22,000 Texans now work directly for one of Musk’s enterprises. That may be changing soon, as Governor-elect Gina Hinojosa has announced her intentions to go on the attack against Musk’s corporate empire.",
-    "Texas Democrats, like their counterparts nationally, are also seeking to control the growth of artificial intelligence, data centers, and other innovative technologies through burdensome regulations and to impose growth-killing regulations on the Texas oil and gas industry that has for decades been the state’s engine of economic growth.",
-    "Construction of what will be SpaceX’s fourth and largest launch site is expected to begin in 2027, with the first launch as soon as 2029. Louisiana Economic Development (LED) Secretary Susan B. Bourgeois said the project puts Louisiana at the epicenter of the growing private aerospace industry and “is an undisputable signal to the world that we are executing at the highest level and leading in the next generation of industry.”",
-    "LED welcomed SpaceX into Source Louisiana, the state’s online database connecting Louisiana businesses with contract and vendor opportunities tied to major development projects – of which there are many since Landry took office in January 2024. In Landry’s first year, Louisiana enacted historic tax cuts that lured major corporations to expand operations or build new facilities, moving the Pelican State from 31 st to 18 th in economic outlook.",
-    "The win for Vermilion Parish is, says LED, a direct result of Louisiana Lightning Speed, a whole-of-government approach, formalized by a Landry executive order, which brings state agencies together early on major economic development projects and focuses on infrastructure, workforce, permitting, regulations, wildlife, and coastal issues relevant to a project.",
-    "In addition, the River Parishes Community College and the Louisiana Community and Technical College System agreed to develop a new local workforce training center equipped with hands-on skills coaches from LED’s FastStart program. Hyundai Steel will have access to the full suite of LED FastStart workforce recruitment, training, and sustainability services.",
-    "That’s how a state works together for economic development and high-paying manufacturing jobs.",
-    "The closed loan, first of its kind made possible by President Trump’s Working Families Tax Cut, will enable Arena to complete the upgrades sooner and thus get more oil and gas to market sooner. The project is also expected to generate thousands of new jobs in Louisiana.",
-    "There also many other new projects aided by Governor Landry’s tax cuts and Louisiana’s pro-growth policies, with more likely to come soon.",
-    "One can imagine the folksy outdoorsman and angler explaining the reason behind Louisiana’s rapid economic growth: “The fish are there. If you use the right bait, you can keep reeling them in.”"
-   ],
-   "lede": "That’s how a state works together for economic development and high-paying manufacturing jobs."
   }
  ],
  "dropped": [

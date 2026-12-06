@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:33:23+00:00",
+ "updated": "2026-12-06T21:54:28+00:00",
  "briefing": {
   "headline": "El Niño, clean energy and AI’s power demand",
   "period": "Nov 30–Dec 6",
@@ -45,6 +45,173 @@
  },
  "articles": [
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3lCaXFneG9SQjhhM092RVZNM2czX2QyaGNUMFhmeW03R19SdEFmbnh4TGNjdTRYQ0Z4MklSMTBzUVFNZTB1bTFqUDVoUm9WOVFkSzlZWjRLRlRaNWdfYkhLYnVSMTYwRTBzOEJpWV8wM1BEeU1PUlFuNGR2ck9uNjRSN2VSR3JZdktWV3dVZ0l1ZEwzUHBQakJFSmxkVFhYcTM5RG9PV1RpU1dCblYtcTBQODk?oc=5",
+   "title": "Clean-Tech Bets Backfire as Investors Navigate AI ‘Recalibration’",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-06T19:18:29+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWViZTRleENZNWZ1Q0NDZUtEUDkwRzV1dktZanQyLVlSS0VWR3ZqdzJ4OFVrczc1UEk2NldFbDhvWnBKRnd6eTFSZEZENkJyVWo4MG51anBPSktNeEFJeFpBeGRQLUhhUTJ0TEJhQWlUYzhiaWpGU3dZWnFTQ0hPdWM2SFktTHMzRkVfOVQxa3h3TWUydVFQT2hR?oc=5",
+   "title": "Why a President Marine Le Pen could cripple the EU",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-06T18:39:06+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNelc1ZEg1LUtyTU5oWkhTVkZmaEVMcnVFSkNOa3l1UnE0cnRNSEhRRVJNY213SW1lelh0MlA5LTNPMlpmc2d0YlJHdjB1VFQtc2ptS19BT0R0V29TbGtIZEF1dnhXc3V2RFdmUVhFT0xkRlNmOWxfT3BKcUNfUThHOHBQRFNmZldHUHR2MUViMjFDNUs1SlV4UGFSMjV6djZ3Sm50Wnp3NG1JS0E?oc=5",
+   "title": "Verstappen passes Piastri on penultimate lap to seal Abu Dhabi thriller",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-06T18:26:02+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjBiYmhOSElMS2tsVjhCekt5UHh2NExtWmpPR1V2N3VkNTBRaVI4LUY3OTdVejY2WTRiZG1va2QtazNrcklHQUhDOF9JcmRreWQyUjM5aUJwQzZ6cTZPc3diZXNxOTRuUGU2dGJxSm4tejRmUm9zZlliUG9lYVNhcHJnNGpzY3NrN1pJa3FtOWdCLUwxc2xWTlN2TWNzOUFBS2FENzZPcEFqdw?oc=5",
+   "title": "The stock market has become impossible to value",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-06T18:19:02+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOckFIQ0xPcVJuZi12OUQ3MUo4WEctSGpZRWFYbzk0VXh3OWVpd2I1ZHBHVDBEMWlxcGN1aDY1RzJYTkRscXpmSnEtcmkzRm1vaU9QSHZTZWJ4QkNGa3M0dVZ6TmUyOXZlZlhkbEh4SVVzbmVNYkhvbV9ibFZZVEpHOWNqMnk4dnFlTHdFTWw4aHB5Mi05dG9NY0JYWTR5QWYwNUE?oc=5",
+   "title": "China’s mighty oil majors have had a rollercoaster year",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-06T18:17:17+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUhfblpfZF8tSVVaYjBlNzgtNndKN3ctakNGRTJ6VkxmUGFHMW1XMGMzTDZ6TzRScFlNV2hsd1M5UXhzMVBjODg2Umc0NUN4U0RidUFONEI0WWZtMW0xNFlDTXJ4VnpKek0wVlBTMDl6dVg4RkFOV1RxV0NrejlhdWVqa2dPa2F5ZHo0WEJURmFfSktPTFNwNlFIci1lTTJNWDJ0V29uQVVFZTFTeE5VWTdXcWtXUlpq?oc=5",
+   "title": "Authentic Brands lines up banks for New York IPO, Sky News reports",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-06T18:14:55+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/06/king-charles-releases-his-dumfries-house-principles-for-artificial-intelligence/",
+   "title": "King Charles Releases his “Dumfries House Principles” for Artificial Intelligence",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-06T18:00:00+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "cats": [
+    "Artificial Intelligence",
+    "Opinion"
+   ],
+   "note": "Skeptic blog",
+   "description": "\"... 3. AI must serve human beings and the environment ...\", \"... 8. The benefits of AI and its burdens should be shared fairly ...\"",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/King-Charles-and-Lady-Camilla.webp?fit=800%2C400&quality=75&ssl=1",
+   "paragraphs": [
+    "“… 3. AI must serve human beings and the environment …”, “… 8. The benefits of AI and its burdens should be shared fairly …”",
+    "Big tech firms such as Nvidia, Google and Microsoft have agreed to 10 principles for guiding artificial intelligence (AI) development after meeting King Charles III.",
+    "The Dumfries House Principles were drawn up with the participation of big tech companies, alongside government and academic figures.",
+    "The guidelines the firms agreed to include a commitment to protect the environment and to ensure AI serves humans.",
+    "The King warned the world had “little time to lose” in ensuring the safety and security of humanity from AI, saying responsible use of the technology had become “even more acute”.",
+    "Principle 7 has been broken ever since Turkey figured out how to use AI to defeat Russian drone jammers in 2021, by building killer drones which don’t need a control signal. Ukraine has also enthusiastically embraced AI controlled drones to defeat Russian anti-drone technology. So I’m guessing AI controlled weapons where the AI makes the kill decision are here to stay.",
+    "As for sharing the benefits of AI fairly, if I ever make a major AI breakthrough, that profit is staying in my account. If I share any of it, it will be my choice who to share it with.",
+    "Some of the principles aren’t too bad, I mean principle 1 is self evident, and 9 and 10 would be nice to haves, but are not exactly guaranteed.",
+    "I’ll rate this 5 out of 10. I mean its not as offensive as some of the things King Charles has said over the years, but it doesn’t really add much to the AI debate.",
+    "So, a silly old man with sticking-out ears, who strongly promoted the WEF’s “Great Reset,” and travelled from Gloucestershire to Cambridge and back by helicopter to give a lecture about reducing carbon dioxide emissions, expects anyone to have any respect for him? That the big tech boys want to use him to increase their profits is just par for the course."
+   ],
+   "lede": "AI must serve human beings and the environment ...\", \"... The benefits of AI and its burdens should be shared fairly ...\""
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3JiQUlnUXFwQ2lIeVFRY3B1cWZTeGJsOXBYby1iNGVSVHU4QWJiTlE2dTZ1cmh3RnFGWTVZUlozUUg0eTFVdkUtZS1RM0dYekljZ0Rzdk1JeThzLVN1STJ5bGJRdzVnOHA1ZlRVUU1VWGE5b1djNjlzajdjd1JINTB0XzBXakNyUnRNWlJqdU1DWTFvUVBXVHljNWVxdkd0b29iSUNTUC1zZm00STdJ?oc=5",
+   "title": "Americans, anxious about costs, are spending as if they aren’t",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-06T15:02:31+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/06/the-wider-system-costs-of-renewable-energy/",
+   "title": "The Wider System Costs of Renewable Energy",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-06T13:57:00+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "cats": [
+    "Climate Economics",
+    "Energy",
+    "Intermittent Wind and Solar",
+    "Claire Coutinho",
+    "Ed Miliband",
+    "NESO",
+    "OBR"
+   ],
+   "note": "Skeptic blog",
+   "description": "NESO have also advised that achieving Clean Power 2030 would increase balancing and grid costs by £25/MWh. assuming annual demand of 300 TWh, that equates to an additional annual cost of £7.5 billion. In other words, a total cost of £15.3 billion.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/burbo-bank-offshore-wind-farm-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "When in office, Claire Coutinho launched an investigation into the wider, system costs of rolling out renewable electricity.",
+    "But why does it even need a long, drawn out process? The basic numbers are already established.",
+    "This year, the OBR have forecast Capacity Market costs of £2.8 billion, to pay for standby capacity. In addition, NESO project system balancing costs of £5.0 billion, making a total of £7.8 billion.",
+    "NESO have also advised that achieving Clean Power 2030 would increase balancing and grid costs by £25/MWh. assuming annual demand of 300 TWh, that equates to an additional annual cost of £7.5 billion.",
+    "My table of Environmental Levies has been updated since I published it after the Budget, to include NESO’s latest Balancing Costs Report.",
+    "It’s isn’t clear, to me, what table 4 is telling me in the context of what precedes. It seems to sit there on its own without explanation. Where do standby and balancing costs get put in table 4? Where is table 4 from? Do the numbers align?",
+    "Despite obscuration by the green lobby, it makes clear that “Renewable” electricity generation costs more than it saves.",
+    "Yes, but it just sounds good because it’s supposedly saving civilization, the planet and everything in between.",
+    "There is the question of why the system balancing costs drop in 2031 and 2032 while none of the other categories appear to change all that much? I’d guess the balancing costs would continue to increase as more green energy sources come on line.",
+    "According to the National Audit Office electricity generating sites in Britain rose from 179 in 2000 to 1317 in 2025 and balancing costs were £2.7bn in 2024/25. I agree it seems strange that the balancing costs decline considerably after 2029/30."
+   ],
+   "lede": "NESO have also advised that achieving Clean Power 2030 would increase balancing and grid costs by £25/MWh. assuming annual demand of 300 TWh, that equates to an additional annual cost of £7.5 billion."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR1UxN01uaElFbjFCTXpYSDNmTVFQcFlHcjVibXlmTDFaWlU0VWxIbDIyTFhrVDBYZG43bXE3TmZyWG5jcFRvZXpvTkhUMzF6YkJyd0lza0tKbFRDdlZTcFZHYVRaRWRMVzFYNnpocmFSaWx4UnlmQXppRFpGbkdMazNzdHhMY0w3MDRiRjhXaw?oc=5",
+   "title": "India’s lawmakers have just made things worse",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-06T12:18:53+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjdMNE52bHVmVFB3cUV2N3UxUmVtQmtRZkZhbDhLN3JSbnkzeThqdkhrQkNKcFdqdGk3a3ZSSU5ZLXhRZVhidXR1Q216YnFmek5jX0JscmpVYndQVExaYkw5anJ2STRvSlIwNUFRTHp2M1h3VDZuZ1NrSUxrT3BLNk5jWHUzcHNCUUQ4dk5OR2EzSS1MVGJ2b3FWZHpsTW4zd2xLZGUtODg1QnlNUEZUd2Z0R05LdVBsSFRUeHdMS28?oc=5",
+   "title": "South Africa's Transnet declares force majeure after cybersecurity incident",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-06T12:09:03+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/06122026/plastic-waste-burning-pollution/",
    "title": "The Toxic Toll of Burning Plastic Waste",
    "source": "Inside Climate News",
@@ -80,6 +247,18 @@
    "lede": "Billions of people in developing countries like Guatemala burn plastic in open fires, releasing a toxic stew of hazardous chemicals and climate pollutants. Scientists still don’t know the health costs."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjJvd1VEaHFrTnFhVzg0NUJYYmtVQmtXSVJ4RTR2Ni11S2R0RFpQbExQSmhlQWdUWk1vTDEtQWJxS3laa2JTbXZwcnItbzNFVGIyc2trSTZYVHlNRk1DUGlQaURNQ3EzMHRvVHVpWUJoRVRLUUsxczQ0RmZuRWwzX3Mza1BEU3RRb2JvUkNsNUV6YXBXZmNmQnNSa2tyNlgtb3gyYXdPbjRQTllRVW15Rk9QV0FiMGU0TVdXWE9hcDBoNE1kbXlDTE5jOA?oc=5",
+   "title": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-06T09:12:10+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/05/the-bipartisan-energy-permitting-reform-has-shattered-the-green-stranglehold-on-democrat-energy-policy/",
    "title": "President Trump’s Energy Permitting Reform has Pitted Green Against Green",
    "source": "Watts Up With That",
@@ -108,6 +287,17 @@
     "Supporters of the bill argue the changes are needed to speed up the cumbersome federal permitting process for complex projects such as power transmission lines, solar and wind farms and pipelines, which often takes a decade or longer."
    ],
    "lede": "President Trump just signed an energy permitting bill into law which infuriated some greens, yet has been hailed by others as necessary streamlining."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRTZnVjRXdzRtT1c5c0RySmhQSmdXcUNuYU44VktOOHctQmNVY2RzbDY2bUUxMWczcFVTTXBjemtEUkZ5LVlBa0JhTjQzUm50d2N4LThkNlNNZXRSa25ycHNZeXItUmhzbW5Eb1BCUzFVbld6NmFiTHlSOXNwTDhZakY5cllRY2hWS2hybHBKQXRnYm1Td0xj?oc=5",
+   "title": "World in Brief: AI giants restrict access to cryptographic research; US Army completes execution by firing squad",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-06T05:32:38+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
@@ -360,6 +550,18 @@
    "desk": "opinion",
    "published": "2026-12-05T12:44:10+00:00",
    "seen": "2026-12-05T22:19:46+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQjEtVFhsV2JTYkdDcmhmSllKdmtwMzRXTWh6WWs5MWV0ckV3V0kwRURKOHRoaWFTSlFkZnZweVMyMW91cnJLSHdYa0pGeGdveVU3M004dE5sSGpKY0k3ZW1Bei1WVHFHZXMzLWdjcFhxbnhJTDc1clhGYlNWc2x0cHZzZmN0M3pmSWdCOG4xbzBpZ3l6aUlxNWpFWWdvWlpRQ3NzZWZMeXlXUms2V0JiMTlUNElYMmJSUjhsaDByOA?oc=5",
+   "title": "Mangione asks US judge for no more than 25-year sentence for CEO killing",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-05T12:01:21+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -770,6 +972,17 @@
    "lede": "NASA’s INjected Smoke and PYRocumulonimbus Experiment (INSPYRE) campaign is designed to investigate how extreme wildfires can generate powerful thunderstorm-like clouds that inject smoke high into the atmosphere."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQm5faTIxMW9BdmlpVm9qT3Y2UzBmaUZEaTFPUjZNdVJET2FzY0NvRWd3VHBIUEJsX2s0Ry1nMmhDWnBOUy1mOWdYXzZlMTdmRG9EbXU2SEtFTGxQRDNfQ2xPdlZHUTdTMzNBakdDQk8xdFR1b0FUX3d3UVlxUzFkTWhnQ2thX0dXd3pmZ1psQ3NSQWJFRkVIT1o0MUEzenkteVlsMVZScW15MzB5?oc=5",
+   "title": "OpenAI’s Dour Revenue Report Sours Nascent AI Recovery",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-04T22:42:04+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/04/hochul-to-scrap-green-energy-program-after-ny-residents-paid-up-to-39-more-a-year/",
    "title": "Hochul to Scrap Green Energy Program After NY Residents Paid Up to 39% More a Year",
    "source": "Watts Up With That",
@@ -1126,6 +1339,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnptWmtaZWE2TTJDeDU2dWJFd0JYZk9WQ0ZyanNQLUFQX1ZOWW5jWGxFX0t0N21PNDlTaHFEQ2RpM3ozQmM1VTVRUFB3TkVaYVZtbTNGUWJudzFGRUF5RWxPS0lOUE15czQ1SGRmTDNpOTJkSDhVbEVnU3hzR2l6ckhQM1U2aXhFN3YtX1F3QXZXMF9NNjZTeDJ6MlNHR0Y5TWN2U1JxOFJ3Q1NyQlE?oc=5",
+   "title": "New UK Grid Chief Makes ‘Keeping the Lights On’ Top Priority",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-04T14:45:23+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://yaleclimateconnections.org/2026/12/ai-is-transforming-weather-forecasting-but-observation-gaps-could-undermine-its-potential/",
    "title": "AI is transforming weather forecasting. But observation gaps could undermine its potential.",
    "source": "Yale Climate Connections",
@@ -1220,6 +1444,17 @@
    "published": "2026-12-04T13:39:00+00:00",
    "seen": "2026-12-04T14:54:06+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEptN3M3YVhEQ25wa1lUOVp2eTNDRmhnemRNM05mYWNzSm1yQUxybkJpZTZMZVZHZHZ0eUhFSWprbWVoaWpXM2RDSGhsMFo0VlJTck81Y2Frb2wxclZLUGg0bkdydWRIWWRXTW1vVUw4YnAyUjI0bngzc0RLQ3NCcERYN1lldHQ0UGQtTWFxTHIzZ2JlRG9saEF5N3hObzBzSE0tVE9Fd2s0d1kyek1UMk9BTUktLTZqTm80?oc=5",
+   "title": "Ethiopia’s Abiy Gets an Extension in Popular African Playbook",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-04T13:05:21+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1787,6 +2022,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlF2N3JrTnhDZUNHenVMUjQ3OVFneXdnYzduYjladzVDVm5vLV9Md1VPSDJCNEJfRXNFVG1xanUxSEItenZwb1hLeUdLNWlONDNlcEFDVDJHa1FaOGJ4d2lmTnhac2xBeVNNbUtGd0tOM1d3NkFTekxnaTFDaDVJRV9keDZSN2RHZ2doZ0NwVGQxT0ZIMUI2YXlwcWE2UUZFeXIyNDN4RUoyU1llbTNzQy1oMk91VThqWkE5ZkltU3RBU2VM?oc=5",
+   "title": "How Australia’s Mortgage Machine Could Be Making Its Economy Even Worse",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-03T21:39:49+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/",
    "title": "UN Climate Chief Says Global Talks Need a Reset",
    "source": "Inside Climate News",
@@ -1821,6 +2067,17 @@
    ],
    "lede": "Independent experts call for prioritizing human rights and adopting new voting rules at annual climate conferences.",
    "cop": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQWctZFQ1TllWRVFoVEpHUVBVQlUzb2FFSS1GcG1YM2loVC10U2c0VEV6TnUxR1IzSmNjanJkUkJzbkIzckcxbFlWWUo4bml6M0tDaTNLWXFXWUhSZUJ4Z0dkNW0yVHo2bm80bFp4TXI2M3JPT0xSUjR1THVZejFKTzY4TE5VQTlEQUNaSHhBZ2ptSkFYM0lpNEktWHNZRldGNDNNYWcwQ1RqYUNMdXJsSA?oc=5",
+   "title": "Cyber Outage Plagues Texas Pollution Watchdog for Second Day",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-03T21:20:33+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://yaleclimateconnections.org/2026/12/charlotte-north-carolina-has-ambitious-plans-to-reduce-car-dependency/",
@@ -2431,6 +2688,17 @@
    "published": "2026-12-03T13:54:22+00:00",
    "seen": "2026-12-05T22:19:46+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGpLQ3R1bkNmaU9rS3BITXBKa05NRi1wbUZBazlpZnJoQkROdHE1NV9HR3VlZEgyVS1naTZMZDdtQVVEMGpPM3p1bUlzSVViaGVzY3hCS0V0c01lUE9SU0NXNDBjT01KSkJXYlFkbUhDbmpJdm0yMWYwUlcydEdWTGplYksxc2RPR21OZ0RQVW1ZSTlEeU5TUFZibk9jQUo1SzhJS0dUUHFMaHhWdTkzNA?oc=5",
+   "title": "OpenAI Has a New Challenge Over Its Climate Change Impact",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-03T12:54:33+00:00",
+   "seen": "2026-12-06T21:54:28+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -8704,331 +8972,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lY1JaX0xucmU1N3dDa0IweXhVemtQLXNjRnRDcmVobXo1Y3AwREl2QkRlR1ZyUzJRRUNuOXhOUXZmZHNaVlBrZWZxcVkyMEJlaDkxV3p6eU9NY3VxaWNUakl1X1RLbDI5UURSUC1hd056aFk?oc=5",
-   "title": "Politics",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-26T13:45:02+00:00",
-   "seen": "2026-11-27T23:28:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQamZyQ0M2SmJBWXl6akV2WlNNbGh0ZXFDTHFLTXZhMktiUUwtckZ3bVVCTzJ2YXRGTy1WMjVLTjlhd0ZQSTl4T25IeV82RmFjR2JzTEpUa2d4R2h6dXBwdUxfSklVa0ZZUjhxcjJuYVN5MlpCZkFCQUxOMWxJQTRzbG9VelNrYVcwd1ROSTlPcFFYY1hPNDlKWWZtTG9IU1o0UXAxS0F5aU4?oc=5",
-   "title": "Meet the world’s favourite African coup leader",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-26T13:45:02+00:00",
-   "seen": "2026-11-27T23:28:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdURKcWNJbURVaE1BZDhjMmNwY3dzMjl4N1IwNVFoN3BVNlJBMnY0RjllMEZEa1FaNmE4MTl5QjNSNzV0dnpMSWR5YXpGbWlfbkhoOVJ4ZXJPQ1pSRmp5ZFA4WnhPOEpqS2dBdW5Kc3NNLVJVcWZBTDlNcVJGOUFZMXpNdVUyYlRDbWNIWFpSNA?oc=5",
-   "title": "America needs to slash red tape and build",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-26T13:45:02+00:00",
-   "seen": "2026-11-27T15:08:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcDdtWEpTSThFWFV5UHZzVW80LVlnaURzRWdkcTE2SUFYNklYMG50SFdKSDBOWWptZEQzZFlJSElvczlKdVVnckpaVFNCN09HVWJMTE4tNXNaVGo2alZQR0Z3eWhMdTRZQVRzTlhrQ1NqSzFabVRmVmp2OURJajREUWs3NGhuM1NRbk0wZlp0TFhLT1NGRlZ0dGUzS2k3OXBQaGxpdExR?oc=5",
-   "title": "How Democrats and Donald Trump can make it easier to build",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-26T13:45:02+00:00",
-   "seen": "2026-11-27T05:05:07+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmdydWhERzVYaWpZRkd2SVdVSU12OXdhcWdDQnRoams3c2ZRYVdCMUt4NHFIZy12MlEtLTJRV01pc0szRnJKQ0RCam1kM0J6bXB2VDhKS29KWm9WRGxMWjNnUVNCSWRVd3dLXzBrMTBCZXJHSjR4OWI4SFZwOGdOU2xzaDdybGw0YnNvcENBTDlNMk5yTGVINzdVa2FQTkZUT1hvRjJPN2NpWW8?oc=5",
-   "title": "The maker of M&Ms is earning big money keeping pets healthy",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-26T13:45:02+00:00",
-   "seen": "2026-11-27T05:05:07+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUzU0Y05uZU45RG5LQjJqNWFRaml5akh5RDExbnBQTEF5S3FmN0VEYlBONmFUTjYzMEVpUjNTaGpWaEJKT1FGRFNlVndtd293NzFyN1NmZXcyWG9DSnVoNVZDR09MeWl4QXNQR004amx6TzI3VXNjM3NtRjljYTBYdVdSanJfVjE1OU0yTnNnZWlZazg4ZVRmRjZQQVpfLXdOMmFTdllNTlZta2ZJVXZqYTc2QQ?oc=5",
-   "title": "Congress takes aim at the red tape that makes it hard to build",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-26T13:45:02+00:00",
-   "seen": "2026-11-26T22:22:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbTFMTXEzaHROeEVGTzlPZk42S1JQOG5YejVpT3RKUTh2OEFRN0FBbThqTDZzVmIyNm1IUVM1ZGEzXzFBZ2NuM1ByV1JocVJVZDJKQnRSVVpDR2h4dUhwZVpUVE5vbHVqM2hrN0hDMUNRM3NGZmNWd0ZQWm1EVC1RUzlJa0lLUG8?oc=5",
-   "title": "Iowa's Thanksgiving week blast",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-26T12:56:00+00:00",
-   "seen": "2026-11-27T05:05:07+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/11/a-retired-cranberry-bog-is-helping-nantucket-fight-flooding/",
-   "title": "A retired cranberry bog is helping Nantucket fight flooding",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-11-26T11:59:00+00:00",
-   "seen": "2026-11-26T12:39:22+00:00",
-   "cats": [
-    "Adaptation",
-    "Audio",
-    "Food & Agriculture",
-    "Solutions",
-    "flood",
-    "Massachusetts",
-    "nantucket",
-    "United States"
-   ],
-   "description": "As warming temperatures made cranberry farming more difficult, one group restored a former bog to its natural wetland state.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/11/112626_cranberries_1600.jpg?fit=1600%2C900&ssl=1",
-   "paragraphs": [
-    "For more than a century, the cranberries on many Thanksgiving tables came from Nantucket Island in Massachusetts.",
-    "Karen Beattie is with the Nantucket Conservation Foundation, which has grown cranberries for decades. She says they used to thrive in the island’s wetlands and cool climate.",
-    "Beattie: “Cranberries are a northern plant species, and they require cold winters and cooler summers.”",
-    "But global warming is making it harder to grow them on Nantucket. So her group decided to stop farming cranberries in an area called Windswept Bog and to instead restore the former farm as a wetland.",
-    "First, crews scraped off thick layers of sand that growers had spread to promote cranberry growth.",
-    "And they filled in drainage channels that crisscrossed the bog. So now water flows naturally across the area.",
-    "Beattie says wetland plants and soils filter polluted runoff before it flows toward Nantucket Harbor.",
-    "And by soaking up water like a sponge, the wetland reduces the risk of nearby flooding, as seas rise and storms grow more extreme.",
-    "So the retired cranberry bog is now helping build Nantucket’s resilience to climate change.",
-    "We love it when others republish our articles. Most of our content – other than images – is available to republish for free under a Creative Commons license (CC BY-NC-ND 4.0). Here’s what to do:"
-   ],
-   "lede": "As warming temperatures made cranberry farming more difficult, one group restored a former bog to its natural wetland state."
-  },
-  {
-   "url": "https://www.climatechangenews.com/2026/11/26/despite-political-divisions-cop31-showed-the-real-economy-does-not-wait/",
-   "title": "Despite political divisions, COP31 showed the real economy does not wait",
-   "source": "Climate Home News",
-   "desk": "politics",
-   "published": "2026-11-26T11:40:43+00:00",
-   "seen": "2026-12-03T05:05:06+00:00",
-   "cats": [
-    "Comment",
-    "Energy",
-    "Finance",
-    "Nature",
-    "Politics"
-   ],
-   "description": "Governments, businesses, finance and technical expertise are coming together to accelerate solutions with the potential to reach positive tipping points",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.climatechangenews.com/wp-content/files/2026/09/GettyImages-1472564771-scaled.jpg",
-   "paragraphs": [
-    "A year ago at COP30 in Belém, we said this would be the decade of implementation for climate action. Simply put, implementation is the fastest way to promote sustainable socio-economic development. But implementation is not about words. It is about action, on the ground, at speed and scale."
-   ],
-   "lede": "A year ago at COP30 in Belém, we said this would be the decade of implementation for climate action. Simply put, implementation is the fastest way to promote sustainable socio-economic development.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmFaekZkXy1DMFpvdmFRMkpoSnVwcm45d2dZYnFDeVFma1hBUURCb0RPNDFKdVdSajZ2Znk1Y0ltZDlYODVYbTFBTFlxVExKVzY2My1tVzF5NnRNXzZpRExpQ0FjU3MxaEhORTdlM2tWWWxzc2o5XzVBRzV3NlZ2MVVMZGV2MWkzZnI2ZDJsaW84WmY0azEyVQ?oc=5",
-   "title": "US warns EU leaders against Big Tech tax",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-26T11:21:00+00:00",
-   "seen": "2026-11-26T22:22:51+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX1RzTC1HN1RYTHh3czgtbTdvSVhuVlY3aDNYTGZUQWtNVkJSazlLUVhUZGdCdnQ2cmM2czFCOTR1MURseUV2NkFGSVR5Y01NOVFua1lWVlRia0d2aGdiaFJ6WFNOVEY2ajFYa1FXd19KOURIWHN6QXVqbm9IYnowLUZzUXprblpxWEhHNzNvemcxYXZXVl9GVg?oc=5",
-   "title": "Nepal’s ex-rapper prime minister asks India for cash",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-26T11:16:08+00:00",
-   "seen": "2026-11-26T22:22:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUEd4WlRDNlIyRnBHdFRWWDJYOFFwRmZ1LWJ5WlUtUmVtajFXQXBnbUV1OERLaGxBQVNfWDVNSjNma3hVNUxWaHJkbjNMUk1xRWYwNExzTXJuYWxPNXdEbUFMNE56V3RrLTlPalpGdmtnM3hyMHl2b3lHOWRlVWtMNGZmQVktcFUwWHEzck1VN1REMlNjUGxSSUY0Vm16SEFqcjFCOEtTR0hUNkhYS1FvUDBCY052S2Y2RXhjMFU2UHFVd1NM?oc=5",
-   "title": "How Spain’s Election Will Shape Policy on Renewables and Nuclear",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-26T11:00:22+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXVGRjE5dERHSklyWnlwcGlXQzhHMHp4aUFrWlE2UFE2OTBrczh1WlE4b1pzRUdjVngyeTZEc3FYVXV3eVBsSF9VRW8yVG5rNm9QZlN6Zk44ZTFTMU1mV3hLaTR5WGszcGM4Q0YteTdWNWhuLTJSM1FSYUI2YVdlZGlJVmpJOWV3YVRteTZuZHhJUGZT?oc=5",
-   "title": "Robots will have a staggering economic impact",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-26T10:49:33+00:00",
-   "seen": "2026-11-29T13:26:07+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/26/ccc-campaign-for-heat-pumps-evs/",
-   "title": "CCC Campaign for Heat Pumps & EVs",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-26T10:07:00+00:00",
-   "seen": "2026-11-26T12:39:22+00:00",
-   "cats": [
-    "Climate Politics",
-    "Electric Vehicles",
-    "Climate Change Committee",
-    "heat pumps"
-   ],
-   "note": "Skeptic blog",
-   "description": "It is simply dishonest to claim savings on heat pump running costs, without factoring in the capital cost, which is unaffordable for most people.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/air-source-heat-pump-terraced-house-uk-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Is it just me? Or is the Climate Change Committee now taking a much more active role in influencing public policy?",
-    "In the last two months, they have interfered in decision making around Heathrow, attempted to prevent the weakening of EV mandates and published some deliberately misleading propaganda about energy costs.",
-    "It contains the misleading statement that a typical household can save £800 a year by switching to EV.",
-    "a) It makes no recognition of the fact that EVs typically cost between £10 and 15K more to buy than a proper car.",
-    "d) CCC estimated savings are based on currently high fuel prices – at last year’s prices, the fuel saving would be at best £600 a year.",
-    "e) Charging costs for an EV are much dearer than fuel, where a public charger has to be used.",
-    "The argument about savings is, in any event, a red herring – drivers will still have the choice of buying an EV if that is what they want, regardless of the ZEV mandate.",
-    "Meanwhile, the Telegraph reported yesterday that yet another leading carmaker has slammed ERV targets:",
-    "A leading carmaker has called Britain’s electric vehicle (EV) targets “the most aggressive regulatory regime in the world”, piling more pressure on Labour to water down the rules.",
-    "Paul Philpott, president and chief executive of Kia UK, accused the Government of imposing “eye-watering” costs on the UK’s automotive industry with the controversial zero-emission vehicle (ZEV) mandate."
-   ],
-   "lede": "It is simply dishonest to claim savings on heat pump running costs, without factoring in the capital cost, which is unaffordable for most people."
-  },
-  {
-   "url": "https://insideclimatenews.org/news/26112026/manhattan-east-river-park-flood-resiliency/",
-   "title": "Concrete Floods Walls and an Elevated East River Park Now Protect a Swath of Lower Manhattan",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-11-26T10:00:00+00:00",
-   "seen": "2026-11-26T12:39:22+00:00",
-   "cats": [
-    "Science",
-    "climate resiliency",
-    "development",
-    "East Side Coastal Resiliency Project",
-    "Flood",
-    "flooding",
-    "manhattan",
-    "New York"
-   ],
-   "description": "Inspired by rising sea levels and Hurricane Sandy’s epic flooding in 2012, the $1.4 billion system of walls, berms and movable floodgates is designed to hold back 18.5-foot storm surges.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/9_barges_to_the_north-1024x683.jpg",
-   "paragraphs": [
-    "The most critical parts of the East Side Coastal Resiliency Project’s flood protection system may be the ones New Yorkers will never see.",
-    "In the new John V. Lindsay East River Park in lower Manhattan, engineers have been working on an ambitious challenge: protecting the park and surrounding neighborhoods from coastal flooding.",
-    "Beneath a 2-foot-thick concrete wall designed to hold back coastal flooding, steel structures extend deep underground, anchoring the barrier and helping prevent water from finding a way underneath it.",
-    "Depending on the location, engineers supported the wall with steel sheets driven into the ground or large underground pipes. The latter were used in areas where existing utility lines prevented the installation of a continuous barrier, explained Eric Ilijevich, a director at the city’s Department of Design and Construction.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "But keeping floodwater from flowing over the wall is only part of the challenge. Water can also seep through the soil beneath it. To prevent this, engineers installed underground barriers using a technique called jet grouting, which involves injecting cement-based material into the ground to seal gaps.",
-    "The greatest danger is not seepage during a single storm, but the cumulative damage caused by repeated flooding. Over time, water moving through the soil could erode the ground supporting the wall, potentially undermining the entire structure."
-   ],
-   "lede": "Inspired by rising sea levels and Hurricane Sandy’s epic flooding in 2012, the $1.4 billion system of walls, berms and movable floodgates is designed to hold back 18.5-foot storm surges."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVM4MzdwZzRuOTBMQUJqTUc2Tk53VmFmRm9wQThGeE0wQ0hodzJDVDZXUlc5YndxLS1vWDZlSzMxcVV5cnRCZEx0TkdxOVFuMXlGNjh3ejV3NFJHTUg5STg2UktRVEFaT285UXN6SU5GaWc2VFZhM3ZaNHlnaXpvdkU1cEd1UmtYYkVHb18wa0RsbzV0RHpCNFhRUU9DRkk1c0ZseEp0NDY?oc=5",
-   "title": "The fall of China’s most trusted wealth manager",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-26T09:47:52+00:00",
-   "seen": "2026-11-30T15:30:20+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOelJ3YmtXX00yVWlBSXNiWFZSSzhuTU5ldllBYXVFYkYyVzh3QUZzaVUyV0g3RDhTRW1kNmlnaGlqTU40Q2dMamc3OUxCeE1QR05RR1pzdExTb1h0N1g1czB2elQ3Y0tlelEyR0p5MEt3Q1p6dEo2X2dLWDBxblI4RFpSdjVTMlE5Y3VFNElsZXpxOUU1Y1pXT1huajF2QzVaR3I4UXpQTDJ0OW42cHl5UnlR?oc=5",
-   "title": "China Courts Global South With Energy Security and Clean Tech",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-26T08:22:17+00:00",
-   "seen": "2026-11-26T22:22:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MWnQ0ZWZEZkpTU09aQl9neWREQkFPTXhsVFJVRnM0MkVsTl80S05UWWNFQ042YTg3a1BkTTgxbjFQTks3M1NnX3B6U1VHeFBPQmFYNXlpUkxkWUk?oc=5",
-   "title": "Muhoozi Kainerugaba: Ugandan president's son angers DR Congo with social media posts",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-11-26T07:24:39+00:00",
-   "seen": "2026-11-29T13:26:07+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYTMwdFFNR3ZkUzJ5LUcxWkFpRDQ2UHllRWY5RW9Jam5nWVh4bGVsQTJTNk5EZWc2eEJaMnlRaE4yYUx6VWNVeVNFNjROSjEyM3FVYmNDNmtsUENLN1hDWTZadjBPTVo2SGtWLXJBYjFGU3FFVHEwZ1FNOUExb25JMHFhdlV0emNGZDNyektsOVR0eDVfenJRVGlRUTJsc1lnQ1VQOFlGX2RHUEVsN0ZEWTNB?oc=5",
-   "title": "Kenya Emerges as Top Destination for Chinese Solar Components",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-26T07:18:00+00:00",
-   "seen": "2026-11-27T23:28:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/25/electricity-bill-payers-charged-258-billion-for-net-zero-subsidies/",
-   "title": "Electricity Bill-Payers Charged £258 Billion for Net Zero Subsidies",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-26T06:06:00+00:00",
-   "seen": "2026-11-26T12:39:22+00:00",
-   "cats": [
-    "Climate Economics",
-    "Energy",
-    "Electricity Bills",
-    "Net Zero",
-    "renewable subsidies"
-   ],
-   "note": "Skeptic blog",
-   "description": "Britain’s electricity bill-payers have paid £258.6 billion through climate policy since 2002 and £172.3 billion more is already owed.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/inside-the-electricity-bill-2025-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Britain’s electricity bill-payers have paid £258.6 billion through climate policy since 2002 and £172.3 billion more is already owed. Yet no official body publishes either figure. In 2025, 38.7% of Britain’s electricity bills were due to the cost of subsidies and other climate policies.",
-    "On June 24th 2019 the House of Commons approved the order committing Britain to Net Zero by 2050. When Graham Stringer asked why there was no impact assessment, the minister replied that “impact assessments are not needed specifically for the SI” (the order itself). The debate took about an hour and a half, and the order was approved without a recorded vote.",
-    "Two days later Peter Lilley, by then Lord Lilley, pressed the point in the Lords. He wasn’t opposing the order, he said. He wanted “a proper impact assessment”, because “I just think we ought to know what the rough total is, as assessed by the Treasury”. Without one, “we are really buying a pig in a poke”. The Lords then passed a Labour amendment, by 155 votes to 116, that backed the target but regretted “a substantial change in policy without the full and proper scrutiny that such a change deserves”. The order went through all the same.",
-    "Seven years on, no official body publishes what bill-payers pay through climate policy on their electricity bills, scheme by scheme, each year. So I’ve counted it. My new report, The Price of Climate Policy, the second in the Affordable Energy series, finds that bill-payers paid £258.6 billion through climate policy on their electricity bills from 2002 to 2024, in 2024 prices. That’s about a quarter of everything they paid for electricity. And what has already been granted, in contracts, accreditations and entitlements, obliges bill-payers and taxpayers to pay a further £172.3 billion from 2026. That figure is modelled, in 2024 prices before discounting.",
-    "Last month, in Report No. 1 of the series, I put the net cost at £140.3 billion. That figure asked how much worse off climate policy left us, after giving it credit for what it saved such as wind lowering the price of power. This one shows the gross £258.6 billion that was paid through each scheme, year by year, as a receipt would show it.",
-    "More than half of it doesn’t depend on a model: £144.5 billion comes from the records of the payments themselves, such as the energy regulator Ofgem’s figures for the Renewables Obligation, a duty on electricity suppliers that pays renewable generators. It’s the largest single line. The rest is modelled or estimated. The second largest line, £82.9 billion, is the carbon charge: the cost to fossil-fuel power stations of their carbon dioxide. I count all of it. Without it, and the VAT on it, the total would still be £174.2 billion.",
-    "In 2024 alone climate policy took £22.0 billion, a third of that year’s electricity bill. Over the whole period an average household was charged £3,425 on its own electricity bills, before the Government’s help with bills in 2022 and 2023. Businesses paid £166.1 billion.",
-    "The bill doesn’t stop in 2024. Counting only what was granted by November 9th 2026, the Renewables Obligation alone has £47.8 billion still to run, until 2037, and the last renewable Contracts for Difference, which top a generator’s income up to an agreed price and take money back when prices are above it, run to 2052. Changing each disputed assumption in turn moves the £172.3 billion between £126.6 billion and £221.8 billion. And the £172.3 billion leaves out every cost not already fixed in contracts, among them the carbon charge, the grid and auctions not yet held."
-   ],
-   "lede": "Britain’s electricity bill-payers have paid £258.6 billion through climate policy since 2002 and £172.3 billion more is already owed."
   }
  ],
  "dropped": [

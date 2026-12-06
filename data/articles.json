@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-06T03:58:05+00:00",
+ "updated": "2026-12-06T13:33:23+00:00",
  "briefing": {
-  "headline": "Clean energy, El Niño and AI’s power demand",
-  "period": "Nov 29–Dec 5",
-  "made": "2026-12-05T14:24:48+00:00",
+  "headline": "El Niño, clean energy and AI’s power demand",
+  "period": "Nov 30–Dec 6",
+  "made": "2026-12-06T13:33:23+00:00",
   "bullets": [
+   {
+    "text": "‘The California coastline won’t be the same after this winter’ – Stateside with Kai and Carter",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/05/california-el-nino-winter",
+    "theme": "El Niño"
+   },
    {
     "text": "The IEA’s World Energy Outlook 2026 (WEO) highlights the “profound uncertainty\" created by the Hormuz crisis.",
     "source": "Carbon Brief",
@@ -12,16 +18,16 @@
     "theme": "clean energy"
    },
    {
-    "text": "New projections by the United Nations’ weather agency suggest the phenomenon will continue to push disastrous weather extremes across the globe.",
+    "text": "The bill seeks to rein in data centers’ water, energy and affordability impacts.",
     "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/",
-    "theme": "El Niño"
+    "url": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/",
+    "theme": "AI’s power demand"
    },
    {
-    "text": "The accuracy of any model — AI or otherwise — is ultimately limited by the quality, quantity, and timeliness of the observations that feed into it.",
+    "text": "Supporters and opponents of the major permitting reform bill make the case, in their own words.",
     "source": "Yale Climate Connections",
-    "url": "https://yaleclimateconnections.org/2026/12/ai-is-transforming-weather-forecasting-but-observation-gaps-could-undermine-its-potential/",
-    "theme": "AI’s power demand"
+    "url": "https://yaleclimateconnections.org/2026/11/the-arguments-for-and-against-baaja/",
+    "theme": "permitting reform"
    },
    {
     "text": "Republicans this week stepped up attacks on the use in US courts of climate attribution science, a powerful, well-established field that is being used to connect fossil fuel emission sources to climate disasters.",
@@ -30,20 +36,100 @@
     "theme": "fossil fuels"
    },
    {
-    "text": "The sweeping permitting bill passed by Congress, the largest rewrite of US environmental laws in decades, has riven green groups and Democrats over its high-stakes gamble – one that could turbocharge the response to the…",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/environment/2026/dec/03/baaja-environment-permitting-bill-congress",
-    "theme": "Washington"
-   },
-   {
-    "text": "NASA’s INjected Smoke and PYRocumulonimbus Experiment (INSPYRE) campaign is designed to investigate how extreme wildfires can generate powerful thunderstorm-like clouds that inject smoke high into the atmosphere.",
-    "source": "NASA",
-    "url": "https://science.nasa.gov/gallery/inspyre/",
-    "theme": "wildfires"
+    "text": "UN climate officials will seek a stronger hand in shaping the negotiating strategies of COP presidencies, their chief said, after Türkiye and Australia’s handling of COP31 led to a failure to agree on an overarching…",
+    "source": "Climate Home News",
+    "url": "https://www.climatechangenews.com/2026/12/03/un-climate-chief-seeks-bigger-role-in-steering-cop-presidencies-after-antalya-disarray/",
+    "theme": "COP31"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://insideclimatenews.org/news/06122026/plastic-waste-burning-pollution/",
+   "title": "The Toxic Toll of Burning Plastic Waste",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-06T10:00:00+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "cats": [
+    "Justice & Health",
+    "air pollution",
+    "Ecolectivos",
+    "Guatemala",
+    "Health",
+    "plastic",
+    "plastic waste",
+    "Plastics"
+   ],
+   "description": "Billions of people in developing countries like Guatemala burn plastic in open fires, releasing a toxic stew of hazardous chemicals and climate pollutants. Scientists still don’t know the health costs.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Guatemala-Plastic-Waste-0330.jpg",
+   "paragraphs": [
+    "Lisa Thompson was studying the hazards of cooking on open wood fires in Guatemala’s highlands about a decade ago when a chance sighting led her to the epicenter of a global environmental health crisis.",
+    "Thompson spotted a pair of Crocs, the popular plastic clogs, smoldering in an outdoor fire where a woman was cooking food for her pigs.",
+    "“It was a trigger moment,” said Thompson, a nurse-scientist who had spent years trying to reduce rural Guatemalans’ reliance on unventilated wood-fired stoves with her advisor, the late Kirk Smith, who pioneered the study of indoor air pollution. Exposure to pollutants from open burning of solid fuels like wood kills millions around the world every year. And smoldering fires, even without plastic, release more pollution than flaming fires. Thompson was horrified to consider all the noxious chemicals burnt plastic was adding to that deadly smoke.",
+    "“When you walk by a house that’s burning plastic, you smell it right away—a really distinct, awful smell like tires burning,” said Thompson, a professor in the Department of Family Health Care Nursing at the University of California, San Francisco. “It’s definitely not something we want people to breathe.”",
+    "More than 2 billion people cook with solid fuels in poorly ventilated areas, producing hazardous emissions that Smith’s groundbreaking research identified as one of the leading causes of death and disease in the developing world. Around the same number live in areas without waste collection.",
+    "People who can’t afford clean stoves and cook over open fires are more likely to burn plastic, usually because they have no other way to get rid of it, Thompson said.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities."
+   ],
+   "lede": "Billions of people in developing countries like Guatemala burn plastic in open fires, releasing a toxic stew of hazardous chemicals and climate pollutants. Scientists still don’t know the health costs."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/05/the-bipartisan-energy-permitting-reform-has-shattered-the-green-stranglehold-on-democrat-energy-policy/",
+   "title": "President Trump’s Energy Permitting Reform has Pitted Green Against Green",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-06T06:00:00+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "cats": [
+    "Climate Lawsuits",
+    "Climate Politics",
+    "Opinion"
+   ],
+   "note": "Skeptic blog",
+   "description": "President Trump just signed an energy permitting bill into law which infuriated some greens, yet has been hailed by others as necessary streamlining.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/07/Trump-steamroller.webp?fit=800%2C400&quality=75&ssl=1",
+   "paragraphs": [
+    "President Trump signed into law Thursday a sweeping bill to overhaul the federal permitting process. The reforms, which curtail public input and weaken environmental safeguards, are aimed at speeding the construction of energy and infrastructure projects.",
+    "The Bipartisan American Affordability ​and Jobs Act won the support of both Democrats and Republicans in Congress and was backed by a broad coalition of interest groups, including oil and gas firms, wind and solar developers, and labor unions.",
+    "But the law has sparked backlash from environmentalists over reforms that limit the ability of the public, federal officials, and the courts to block potentially harmful developments. It narrows environmental reviews, with some projects exempted entirely. It prevents the courts from halting projects with inadequate environmental reviews. And it allows developers to sue the government for “disparate treatment” of an energy source, a provision that could protect renewable energy projects from attacks by a hostile administration but could also conceivably lock in the continued use of fossil fuels.",
+    "The permitting reform could also streamline renewable projects, if anyone can be bothered to build them – but some greens prefer the current permit circus.",
+    "A bill headed to President Trump’s desk that overhauls the federal permitting process for energy projects has split environmental groups around the country, including those here in Minnesota.",
+    "The legislation is poised to accelerate the buildout of solar, wind and other green energy infrastructure needed to address climate change. But to accomplish that goal, critics contend, it weakens several landmark federal environmental laws.",
+    "To do so, it loosens several of the country’s landmark, foundational environmental laws, including the Clean Water Act, the National Environmental Policy Act and the Endangered Species Act. It puts firm deadlines on federal reviews, reducing a process that often takes years. It also makes it more difficult to challenge permits in court.",
+    "Tribal elected officials also say the bill weakens the tribal consultation process by amending the National Historic Preservation Act, which requires federal agencies to consult with tribes before approving a project that could harm sacred places or disturb burial sites.",
+    "Supporters of the bill argue the changes are needed to speed up the cumbersome federal permitting process for complex projects such as power transmission lines, solar and wind farms and pipelines, which often takes a decade or longer."
+   ],
+   "lede": "President Trump just signed an energy permitting bill into law which infuriated some greens, yet has been hailed by others as necessary streamlining."
+  },
+  {
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+   "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+   "source": "NASA",
+   "desk": "science",
+   "published": "2026-12-06T05:05:00+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "cats": [
+    "APOD"
+   ],
+   "description": "",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
+   "paragraphs": [
+    "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+    "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video",
+    "Explanation: What does the solar wind sound like? A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being translated into sound. The disarming audio track of the featured video recounts several of these reverberations, including spooky-sounding plasma oscillations ( heard first ), hurricane-sounding whistler mode waves ( heard next ), and hard-to-describe dispersive chirping waves ( heard last ). Also impressive is the video's time-lapse visual track which shows Parker's view to the side of its sun shield, and where the planets Earth, Jupiter, Mercury and Venus appear in succession, interspersed with bursts of powerful cosmic ray s impacting the imager. The nature of the solar wind near Mercury is surprisingly different from near the Earth, and much study is underway to better understand the differences. Tomorrow's picture: Andromeda Deep"
+   ],
+   "lede": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+  },
   {
    "url": "https://wattsupwiththat.com/2026/12/05/dont-look-for-the-american-meteorological-society-to-change-course/",
    "title": "Don’t Look for the American Meteorological Society to Change Course",
@@ -108,6 +194,18 @@
    ],
    "lede": "COP 31 has passed with no agreement on ‘moving away from fossil fuels.’ In fact, vast cracks in the veneer of solidarity appeared, with more support for fossil fuels than ever before.",
    "cop": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVThxMndkRTVrZFczWXNDU1l5VjlFQVZyNUJrODZ6Tk9nczNLVGJmNThLY1kzSlZMQkFEcWhCUFpnbldLS1V0LXlCS2kyWG93MENCTzV3MDdjWUJHTUlDM3AzQzFIN09LSERELXF2d0ZJWkFiLWhDMnRWaVJaOG14bWVaTnhlZ2YzMXVZQW9wQW9RVVFRNTVwQmF1VGl2SzdQaFRGc1ctVHRxMTU0eTVwUG5JTEQwLWZybUlRaGtaaHY?oc=5",
+   "title": "Ghanaian woman's ordeal shows stakes of US Supreme Court deportation clash",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-05T20:55:02+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTS1HbTR6MkdqWHdaUlVHVHhFT3BSTzh2Nlh3LW9mMDFUWGZTUUxvSUFPeVN3WldUNzRGQ3NqN3p1RkRsdWhBRjA0SkwwT29LbDVPZ3hBN1d3d0N4cDJVRWRRblJnam5VSmdPMEFCVVY3X2JaVVhPVHdkekgyOGhtMmEyME1wMjhvdHJwLTdCX0NzdEJoSmI0?oc=5",
@@ -233,6 +331,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXk5anlRUTRfQ3pmanVFWS1YMXlKbF9DNmMzV1dIamlreFU5aE9uTHowYUE1RWNJT1YxeC1fNC1vRjNneTFCQnJfcUk3VHBnWUg1UkMxZWYydWpTSVRKR25Ca2xiZFY0d2dSRi1tT29xS1pROUNmc1NLb2dIS1F6ZGxqQmNlZWpPWnkzS0xaUE1GTG9kLUNGRjYyOUZwck5IVXhTdnlVdzRIOGY1VnMtVVB1VEo0U2FjbDdOZGlZTi1WU3VuSktaag?oc=5",
+   "title": "Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-05T13:05:43+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT2hhczVaWndobERFN0p1RG85aWRHTm5UZzZZUVdOUFlmdWhYX01RaUktamhQTnQyWjZVUmZES3VPOVpBSEN6LVJoOEV6cWtqVTVZVzBCMXRZWmt1WEJFOUpLN3RGZ3htUTZkanY3RUo0Z3FEOFlBaGpFalJtN0oxeFZGT3RMbWJPUThqNXJvSWpkbVJzRzZXRkRMZXJYM1N5cWlYU2pzZmFWQzFMay1fajkxOEZ2SXhzZG9xTDI3OXdqRjV6TjVPckJn?oc=5",
    "title": "Midwest Steel Hub Hoping for Revival Gets More Pollution Under Trump",
    "source": "Bloomberg Green",
@@ -284,6 +394,18 @@
    "desk": "reporting",
    "published": "2026-12-05T11:12:00+00:00",
    "seen": "2026-12-05T14:24:48+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZndJdWxSY00zcTFLakZLUHlKLVhVZUVzLXFnWW1mdjR3UFAySmVuNFZRaTFjTTVLcUkzbHFPT3FFVDJhWXBGMVpLR21qUzVPYlNTNU9QZlh3XzlEMGRqdU5vMF9jUmxFTHRDRDRPSHZZUk9tbFBaUDJJTU9kNE4ybDZXMmFZRHlGYk5yRmVtWkRMQ1VaLUVHQmlIVWtEdw?oc=5",
+   "title": "Malcolm McDowell on the lost art of curiosity",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-05T11:00:00+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -449,6 +571,29 @@
    "desk": "opinion",
    "published": "2026-12-05T08:59:31+00:00",
    "seen": "2026-12-05T22:19:46+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRGFlMi1NZGg3Z182NTJISnloRTRSdHd2Rl84RzdJaUlEdGhpaXN3VWRPRHJFaDEzeVlCWHJOODJUMlBKWVN0aDVsSm1USjNfeTgwNEk0N2plRUFOTWdXbVJkRzVKNVNDU0NIUGZSRUpnekxrQUxTOU05UHJDaDQ4M2Q3ZEM5SlBGVGhPd3VkX1NhX3YtUVE5QkNZTWJlVkJCLWVkQklqZFFqODRyNHJNNDVLcw?oc=5",
+   "title": "Germany's AfD in push to appoint first-ever state premier in Saxony-Anhalt",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-05T08:09:43+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxVkc0dU5TOHZYQ2RKN3lSdkpKSWJlWjAwV0lSaWpfMFo1REdfVFVLTXJRaXhjUC1NaDFJLTVJSWIxVjMyXzdibHdyZ0QzUl92bHVhV0ZfWWE0MHZFdHFr?oc=5",
+   "title": "When China makes everything",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-05T08:00:00+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -736,6 +881,28 @@
    "lede": "The unalarming truth is there is no increasing trend of turbulence caused accident or injuries."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWNwYkZwaDY4ZGthZXlZS1dBaUhKbkhIa2h3RnI3QUJFT2VUWWRtZ1VuMWx3bUNKTTNjQjNudy1MZDV3Vi0xSVFNdXVHVUpiQ2ZFaUl3aVFISGVnVEt5LUxpSkxSWjlnY25qTmhud2cyVS1JdGRFX2VSYkYwdXVrVTgzZFZxYVpGREdwZDViWGFUa0FVa1hzNkk0bG9XV2lYT1ZMTnlXT1ozUUJqODJMT1RGRmlSU0w2?oc=5",
+   "title": "Israel Awaits the ‘Sane’ Government Eisenkot Has Promised",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-04T18:22:49+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEQxTmtGNTUzOFlJcHpiQ1ctdG93SUxUVmlIZ2pwU05YSVluR0x6aXN4UV8wZ29HOXRTTi1Mc2NPYnNNVUhaOXVUUWFYOGNKUzhZcFFjbnNKbVpjMGlmT2NPdlFIS3dnREU1aXlTSmstWFRpT0pJZVhwTDQxQmQ1a0lNal9MU3AtUlZUNDRnWUU2SVpuU1B6UTFHbXhUblhPdTNuX3lyTlJuNTdLcW9FdTZ2YlF3dw?oc=5",
+   "title": "Oklo Tests System for Burying Nuclear Waste Deep Underground",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-04T17:51:13+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0VTQVZnb0N1SzRlZmd4cHJCeDZCMG1NUGZham1HOVZ6RmhaV3pkREFjU0IwR3N0VFlDTFpMMmd1MXR0eHBfX1NLM0MzWTdmSFN0VERJT2IwVVJKZWFmczBYcF8wX1hKdC0wc0xCZlpVRkx5OHVla1RodzNiWjk1Nko5ZS0wY0Z3al9zUG9ULTIwTy0xeUl0YnhlXzJtUkNHRnllVkFLT0JlNnJyTEdxd25YMVdSYWxGVWVfeVdFYlUzaHF2bHVoR2RR?oc=5",
    "title": "UN shipping agency talks end without carbon price deal",
    "source": "Reuters",
@@ -862,6 +1029,18 @@
    "desk": "opinion",
    "published": "2026-12-04T16:35:19+00:00",
    "seen": "2026-12-05T14:24:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM1hHREx4Sjg5OVU4RXZiWm83SWFHSGFnSFZIUUIyUlFPM2F6ejVwbEhBSFNRNHh1MlQ3MkU3OUp4Szk5d2I5dWFrc2Jod2xaX0ZpaTBQWmlyYWZaWHdwem11VnZnc2hkVVRLcWtLX2VfT25RLTlXbnlta09GN2lnWXpmS2JwZVM5UG8xVWFRcTRHTldVTjNvSkNYR0ozUQ?oc=5",
+   "title": "Canada's Ivey PMI falls to four-month low in November",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-04T15:19:43+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1057,6 +1236,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeW43UGhkVVA0cER2NU80RnNCcm0tNUZPb1hFMzNXY3Q5MEt0WlVWNm8zSy1VT2dtN1dCNnZqWFRyV1lzejI2VFFHZF9qZGp3UkIwSW9PdUI4VnFlS05fN3ZYamFRZzhwRllGWndWOHZtaU1qZmVBcVYwdDBFOWtGdThoaUhSOFhxUTFpZTl4eXVDSDFuLUxFa1RhT0lZS3JYNGRKQnZ2UlFYU2hkTkM0RUdUZG54bVV4Zmc?oc=5",
+   "title": "Trump’s New Energy Law Will Give US Renewables a Major Boost",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-04T12:59:01+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
    "title": "Republicans attack climate program teaching judges about ties to fossil fuels",
    "source": "The Guardian",
@@ -1126,6 +1316,17 @@
    "desk": "reporting",
    "published": "2026-12-04T11:39:35+00:00",
    "seen": "2026-12-05T04:24:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd1BXWmNqMEJENG9XNC1QVUhjbmF6MEthNUN6Q0RIWUVjRkdOczdMRUp2LVVjOUg5bW1hdjlZNnpTUjRkSk5UNlpEZUc1YnFtb2pRaXo3NEg0eFpMejhFQkJyek1IWm42VGJaX3NBblpkVFdSby1yWmxyRmIzQ0l5cExaVFM1Slp6cFc5QjFqbDJ3dUhMeWFXZ3V6QTJJUTVIdXRaeGxkVmZCNXdYaEJaTURiYUo?oc=5",
+   "title": "Thailand Touts Use of Biofuels With Vehicle Trade-in Incentives",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-04T11:22:36+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1469,6 +1670,17 @@
    "desk": "reporting",
    "published": "2026-12-03T22:30:44+00:00",
    "seen": "2026-12-04T05:58:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX0E5T2JQeDVoNDRsVmY1ZDNYaTZRU1BCbUVlcVlBSmUtTVJRMEx6LWVKQTQxcExxa1J2c2VjeTc3WHNhS1E4eEtKbjRqOUVLWkxKcDNOc0ZmLXhWSngwMXYzZ1k5bndGbmdJa2VRWGNoM0plcmphb3pwRHVacm1SVHFSZmllanF5UktZRXBSS3kxMThyTnJIQW9MVmhKV3hrbmRHb2JqMWlGUk1wNktEWFJfOFhUdGh5R0lpWHV5MDByR3Z2VjVJUVZ1VG11UQ?oc=5",
+   "title": "Private Equity Buys Canada’s Best-Performing Utility Company",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-03T22:26:16+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1911,6 +2123,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmRSLUVKOUtIbWhLQjRKWDhTRHpBVUpHV25DWmlaTDVMWFRoT0twWmtFeV84SlUzbFF6bXNSbGFUVVhZdmppUzQ2N2wyOVU3aFh5dkdCNUF4OVc1YVZIamhMbzU5ekNOclM2c3VGMkcwakRMUUJSTFNxZVBGLWtZQjEwSWJFUkI4LW5tY3Mxc2NfaVpnd2JzcTMxVGVFLXViZHpISlJLblg?oc=5",
+   "title": "Russia strikes Ukraine’s cities because of front-line failures",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-03T15:03:33+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLVZMWGNzZUlZY1d0TDJhbmhha21rdjBGWVM0eGh1Z0F6X21feUlRWnBZN0RLUUdQU0tFZGlXSTRHT2JUaU53cjVUUE5NNFppYUFhcUpMM2VNYm1CV1Z4R3E3VW1BQUNNN1JyUkpXWVFHZVdlTVVqM3pWbjJpV1BoYUpNN3lOQ0RNdjNWV20zVzdGWGU1VTVTQVV2YkRqVXJsalZyQmhtUzQ4dw?oc=5",
    "title": "Russia, failing on the front lines, hits Ukraine’s cities instead",
    "source": "The Economist",
@@ -2034,6 +2257,39 @@
     "A recent report by Energy Innovation, a San Francisco-based think tank, explains how these resources could work together, with data centers serving as a proving ground for wider adoption of the technology across the economy."
    ],
    "lede": "By storing energy as heat, thermal batteries could help data center developers reduce their reliance on natural gas."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUG1GSUg1ZWVxMkszbVFYcTQxLWFUWmtVODVreDhYOW16S1gyS29Db2NySEQ2aDdSQU5ybE5vY3M4ZFFPMUtFU1VxdVNHSGc3ckFNLTEwSENSQmJxN1lTaUF2d0pNNk1teDZZVFhRS1Q5STVmc3hpR0kwUGpfVXNQcVM0S1pDcTdOVHR6NkNHOWc3UQ?oc=5",
+   "title": "Hungary’s government is off to a decent start",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-03T13:57:54+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVXp2d1FYWmhaZngtdTJTRE1yS2stdVFPQjNVMkxSWUN5cGpqeGF1WHlrWGJUaE41Vk1BMzZtdHpmSllaaFBYaWxSSVQ2VTM3ZnY3X2FJWjZMdmExenhsWWo5S0hvOFR5bHJYaGUzX1c2QXlxTDBVcTB2NTN5LWVRNHNVM05MSjNVZ1FpMFFTbDhIME0xOUF5d1QzM0xVbTA?oc=5",
+   "title": "Why EU-bashing nationalists need the EU more than ever",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-03T13:57:54+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWFRMlVVbTlqbVpfRWc3dXRrSFpPbUZVSGxkSXJXR2c0NWxWM1hROXVwRlBGYXRqb0RPblRyd1FvZ1ppUkZ4RDd3aVVXWlNnc0kySV9wdGNmV2R3T0NQZzBvMFRJZm5UZm1XMGpWNXoyVHdtMzh2TmJKbXFtVmdPX1FIWWFzV2xhV3JkU3l4eXFqWEVQVGtGT2FSQ1Q?oc=5",
+   "title": "Andy Burnham wants to change Britain’s voting system",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-03T13:57:54+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMUp1UnUtYmZVUHQ0TjBUNDBuSWpxUTdJMTdsLUVXVWx6ZkVjODNGYmtYckJfNHVkdjNNX0tVTnVaVV91TGVzU0JHQ1dmYkQtZU5ja25kcURlc1lYM1RXeldQVDdqMTRDM0xmbHJyNUF0NGlYRFo1eXJPUEFtRTJBWGlWM3VFY2lYQThJcGFmRnRwNkJzU2cwaG9qaE9XVkwta3k1VEhsME1LZEk?oc=5",
@@ -2933,6 +3189,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaHlPSEkxZ2YzN1pncnFteWRyQ1dfUV8wVWVBOE5FOUVlZ3pRaEV6T2ZjVHFBMDBJeXlWRXlQZWZ6UjVjSjdQOERiTDZVQlhjMnluaFhzb2JBOVhBLVV5MWtkZkV5Rl9feEM1LXRYNUdydUFQZ1RTYUJ1S1JnNmFmVm1hcXRfZTAxcUdWTXlZUlR0WGZPV2FESnhyOFU0YmhKYmZ6NQ?oc=5",
+   "title": "Unpacking Warren Buffett’s remarkable record",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-02T22:49:25+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFotUFZhWWVfUHhnYjI5T1MxYnpxYW5XdGxmbE9NUk5qUUs1REY1aWZVaV9OaGVXQzBYdEwtSVlLOHVjQ3NVZUhGMlRCLWF6dmxuMl9JYWZKRHBnWlNvcGpsTkdCNjNJY0pwcFowbkVmMHFIbkNvdC1Mclo0ZXpvVHhQM3Y5Wl80aXdiT2lMczdvcW5KWFJBZWRLQVFBSG8?oc=5",
    "title": "Leopold Aschenbrenner’s letter is wacky—and important",
    "source": "The Economist",
@@ -3073,6 +3340,17 @@
    "desk": "reporting",
    "published": "2026-12-02T18:09:19+00:00",
    "seen": "2026-12-04T14:54:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMERtcUMzeVh0ZEtHTXE1Wmx4TW50UHItQXFxUUxIaVYwR09SWHNpRWtoVHV3OTRZVDJOUFh5cjBXQXI2c3ZJdUxwR0wxbGNxX0w1UDRZalRUd0ZxZTU5NVNhMnM3LVhYUV9xclJranhSVXo1M08zcm1SZVp5UGhLZHNBcXpLMGJrTVFLMGJPLTdsVzBhMG9oZVN1VmtOWm5pVGc5cGtBa3I2bmkx?oc=5",
+   "title": "What the New US Permitting Bill Means for Clean Energy",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-02T18:05:11+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3421,6 +3699,17 @@
    "desk": "opinion",
    "published": "2026-12-02T13:21:08+00:00",
    "seen": "2026-12-05T14:24:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTDFyY3lWcUpZUTFNYW1mXzl6bTMwX293bFdLX2hLSWlQQWpkVmRKdEhqX0xKVDgxWDN5LWlGeURONlJ3WllBNnBxbXlBOEpNMmJmeEhNa29uSUItbVhrTEtrWTBjaDNtYlB2ZzdZWUJsR3pZX3Q5QW9YSmk4cG9VOVZES0Fqa1RyZ0Y3NV9VVXE5VmJpeGZqZ0oweXVRNVZaVnU1NlhucWRVaVY1QTJQbzJkc2VMZw?oc=5",
+   "title": "California Storm Triggers Flooding as Rain Pounds Region",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-02T13:17:36+00:00",
+   "seen": "2026-12-06T13:33:23+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -8740,341 +9029,6 @@
     "The bill doesn’t stop in 2024. Counting only what was granted by November 9th 2026, the Renewables Obligation alone has £47.8 billion still to run, until 2037, and the last renewable Contracts for Difference, which top a generator’s income up to an agreed price and take money back when prices are above it, run to 2052. Changing each disputed assumption in turn moves the £172.3 billion between £126.6 billion and £221.8 billion. And the £172.3 billion leaves out every cost not already fixed in contracts, among them the carbon charge, the grid and auctions not yet held."
    ],
    "lede": "Britain’s electricity bill-payers have paid £258.6 billion through climate policy since 2002 and £172.3 billion more is already owed."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPanpxT2QzZEVSSUIzUkYxUW9sTFlvT0pDNjc2UnY0eldpYXdJSWxuSjlNTkhtOFVEOHl2bF9FRC1VaDNjcnZPRDlET1dYUXd4YzVDNDRMRW1SYTR0WGRnTXdlMGhQcUtpN3IxUzFzVjhiRS1kS3dVc2ZuMG8xcnZiN0pLVWFrVTJnSC1Ga1hNWklramlXR0wwZGZjVlYxWFFUUXpZSTlQZ1d0blIzMm45emFtVzdtQQ?oc=5",
-   "title": "Luxury Home Insurance Payouts Under Threat From UK Flood Reforms",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-26T06:00:00+00:00",
-   "seen": "2026-12-01T06:54:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNellJZTFIb0l3MlFJb2swTHFLUEpsanJEQTJSRFV0bGhkVG9ESFlPNEsxR1RZcTRSMHVybTdLUnd1cElMYjBWQW56WTdobUhIMUpQWW81ZmdoUFl5V0h6Vy1oTy1NOU80T1dGMmhuejRUc082ZzNuV2lqMDYxQWY5VXJhQW5OWlBJRnJpYnVVNEFwNUZnUmNkWnBGck1QcHQyekhaTklXZ0s0X3hkOTc5OWJLQQ?oc=5",
-   "title": "Diesel’s Slump Offers Brief Respite From Global Energy Turmoil",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-26T05:32:00+00:00",
-   "seen": "2026-11-26T12:39:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYTBqRHh2YzhqS0VDYk1Gak40WHhuOXNoVm1TN1RyOE9nOUR1WTJ3T3dwR1FQMGtBRi1RNjhEdVpqMEVFb1RySWtOVFBldlY2RVJvMU55Wl94U2w4WnBjRzU0RHlCTDBZbUYxMTkxQUx6a3hYZVBNakxmOEd3UnRoUVlqcHVlMjl1bG85ZjFGaFZkNGZyVE1YV21GckQ?oc=5",
-   "title": "Costa tries to head off a budget ‘bloodbath’",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-26T05:26:00+00:00",
-   "seen": "2026-11-28T07:53:14+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVkN3SWVnNmdPSFNhM0w3NWZTX2hDVFI0eWh2ME5ibVRlMDNrZ1pHZDVaZVp6MExraWdmV0laQXpNTmhGbVQ5UGpnMEdsRVQ0MmQxRTRpZUsxakhhVFJRd2tZbHhidE80d2dnVV9tLUd0bFltdEM5ZFc5V1VpVFJWWGU2b0QzZ1JvdkZIMHVXWWRUWktsMnEzbVFrY2diclk?oc=5",
-   "title": "EU leaders brace for a summit ‘bloodbath’",
-   "source": "politico.eu",
-   "desk": "reporting",
-   "published": "2026-11-26T05:05:00+00:00",
-   "seen": "2026-11-26T22:22:51+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRENja0JkWDdhN1IxV05MWGpJc1laZGVDQ09BMjl4MjBJVEVFTmNUeEE2V2FGWWhQazBaN2F1cy1jTzUxOHIxaHNJTmQ1bUtyZWhsRlVZMVlXWkFCbG1rRDJkaU1mUHhkNlJwdGxCSnBCbFpUbkNEeGZta2lhLVJPbW9vVl9vS0RVMG1Ha3I5Uk1PTndYVzRUcmdBZV94bkUzaGVTYjNBa08?oc=5",
-   "title": "Why the Global Solar Buildout Is Starting to Slow Down",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-26T05:00:00+00:00",
-   "seen": "2026-11-26T12:39:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0d2VXNiaWpldm1PNUhWWnNOM0lYazlualJrSlpoSGR5VHVhS2o0ekhLUHYxRmRiaEFPYXVwZV9FTnVaS1lVaHhHaEhmbEZHWUZ1ZVRzd0pOVE81ZkQxYkFjclBMU2N5bUdPOUc0ZkNuSV9UMmcxNmFYdDRCcko4QkFmb2JLTHpXYTZ2SlpIbzRJdDZ1ck1mN2xzaUlZWUotVnJTdFNQc2JlVUp4SW02WnMwTG4?oc=5",
-   "title": "Macy’s Thanksgiving Parade Moved to Saturday on NYC Storm",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-26T03:45:00+00:00",
-   "seen": "2026-11-27T15:08:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb09ZVVB3eEJlREZXRUxKVC1GaEtlemkzbmhhQUp0NVR2S1lySVY2Q0h5YzRLd3ZCRkpQbFpzYzBCbXVQT3YtTFdyVnk5NEQyQU1XRUxOaXVRa1Nrc1FuTWlDYjd5cVpXbTRSTkVXSld0eVBMSDFKTkxKZ3d3U09Hekpwb2E5OFZuN3VSdHRJSkFUZWQ3SW5TX3p2QnNfYWhUbERWVFVhaXJLYXI2MkdfbFB3?oc=5",
-   "title": "Japan Gets First Malaysia Bio-LNG Shipment in Green Fuel Push",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-26T03:24:00+00:00",
-   "seen": "2026-11-27T05:05:07+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUkZlQjV2UmFDM0pyc3hHZzZMUDBzd2xjQjExaVRlTHlObkpvb0gybEJJRnBPODEyTkhyaUJzaURIaDRUS1VuYlB2bTZnNV9WbTFpNGF3elEyZGFyWjBMS2xBYUJaODBnWm94c1YxaFpObm9NbUNLczRsNEFpdjVTQQ?oc=5",
-   "title": "5 budget battles to watch at the EU summit",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-26T03:00:00+00:00",
-   "seen": "2026-11-26T12:39:22+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSmtJdlRfeUtjb19ENjdfTk1YbmFvcGFQQ0UtWWtwV2F6MUdfcjZWVDRaeU5BbXplVUozRnpaandjeXFqRWRiMTJyT3puOUdKSVE1d3liRmRhVXA2VVRnNWdQRExuZlYyc3prcFVTdnRaYlVSekVqMmJLaVdzYlhENkZmaw?oc=5",
-   "title": "Why Jean-Luc Mélenchon has it in for Germany",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-26T03:00:00+00:00",
-   "seen": "2026-11-26T12:39:22+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/australia-news/2026/nov/26/australia-projected-to-miss-2035-emissions-targets-climate-policies",
-   "title": "Australia projected to completely miss 2035 emissions targets without new climate policies",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-11-26T02:26:10+00:00",
-   "seen": "2026-11-26T02:52:29+00:00",
-   "cats": [
-    "Energy",
-    "Greenhouse gas emissions",
-    "Climate crisis",
-    "Australian politics",
-    "Chris Bowen"
-   ],
-   "description": "New official projections show country nearly on track for 2030 goal but Chris Bowen warns of ‘undeniable headwinds’",
-   "image": "https://i.guim.co.uk/img/media/6bc9fc5f6a817cf2c3f2ae94fa662f095a4a7e4a/152_0_2369_1896/master/2369.jpg?width=140&quality=85&auto=format&fit=max&s=cfed3809fab50aa7547ab0cc010d00dc",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Australia is nearly on track to reach its 2030 emissions reduction target but will fall massively short of a 2035 target unless the federal government substantially ramps up its climate policies, according to new official projections.",
-    "Under existing policies, the country is on track by 2035 to cut climate pollution by only 48% compared with 2005 levels – far below its target reduction of between 62% and 70% by that date, climate department projections suggest.",
-    "Australia’s progress towards the 2035 target has not improved since the last projection released a year ago.",
-    "In an annual climate statement to parliament on Thursday, the climate change and energy minister, Chris Bowen, said that while the country was “making good progress, we are facing undeniable headwinds”.",
-    "Bowen, speaking after a bruising experience over failed climate talks at Cop31, attacked the Queensland Liberal National government’s decision to “abandon its renewable energy targets and extend the operation of coal-fired power plants”, saying it would “significantly impact” national emissions.",
-    "“Continuing to sweat intermittent and unreliable coal just isn’t the answer to the question of our future energy security. And walking back previously approved renewable projects creates uncertainty, which then goes on to jeopardise future renewable investments,” he said. “Our system needs certainty. It does not need sovereign risk.”",
-    "The projections suggested Australia’s climate pollution was on track to be 42% below 2005 levels by 2030 – “within reach” of its 43% 2030 emissions reduction target.",
-    "However, that forecast assumes the government will reach its goal of 82% of electricity coming from renewable energy nationally by 2030. Several experts say that is unlikely to happen due to delays in the rollout of large-scale wind and farms and new transmission lines.",
-    "The department’s assessment said if unforeseen delays and supply chain bottlenecks pushed the 82% target back to 2032, Australia would only cut emissions by only 38% by 2030."
-   ],
-   "lede": "Australia is nearly on track to reach its 2030 emissions reduction target but will fall massively short of a 2035 target unless the federal government substantially ramps up its climate policies, according to new…"
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/25/cop31-after-31-climate-summits-failure-is-always-an-option/",
-   "title": "COP31: After 31 Climate Summits, Failure Is Always an Option",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-26T02:03:00+00:00",
-   "seen": "2026-11-26T02:52:29+00:00",
-   "cats": [
-    "Climate Politics",
-    "COP conferences",
-    "Opinion",
-    "Antalya",
-    "CO2",
-    "COP31",
-    "fossil fuels",
-    "The Heartland Institute"
-   ],
-   "note": "Skeptic blog",
-   "description": "COP31 didn't merely fail to produce an agreement. After 31 meetings, it provided a remarkably clear demonstration of the futility of the entire exercise.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/cop31-antalya-energy-ministerial-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "After two weeks of climate urgency speeches, warnings, negotiations, protests, draft agreements, revised draft agreements, and more than two days of overtime, COP31 ended in Antalya, Turkey, without an overarching agreement. Nearly 200 countries couldn’t agree on the central issue supposedly bringing them together in the first place: fossil fuels. If the purpose of these annual United Nations climate conferences is to demonstrate a unified global commitment to transforming the world’s energy system, COP31 demonstrated precisely the opposite.",
-    "Even The New York Times couldn’t sugarcoat the outcome. Its headline read, “ U.N. Climate Talks Collapse in a Bitter Clash Over Fossil Fuels .” The NYT reported that the negotiations broke down with no final agreement after tensions paralyzed the talks. European nations and smaller countries demanding stronger climate action rejected the proposed agreement, while Saudi Arabia, Russia, and other fossil fuel-producing nations resisted language calling for a transition away from coal, oil, and natural gas.",
-    "The failure was historically unusual. COP31 was the first UN climate summit since COP15 in Copenhagen in 2009 to fail to adopt a final consensus agreement. Negotiators spent two days beyond the scheduled conclusion trying to find language everyone could tolerate. Flights were rebooked. Closed-door meetings dragged on. Diplomats bargained through the night. COP31 eventually became the longest UN climate summit on record.",
-    "The failure was telegraphed before negotiations even got serious. The heads of state or government of the world’s five largest carbon dioxide emitters, China, the United States, India, Russia, and Japan, didn’t attend the leaders’ summit. According to The Guardian’s analysis, countries whose national leaders attended represented just 14 percent of global carbon dioxide emissions. Only two of the world’s 10 largest emitters, Saudi Arabia and Iran, were represented by their national leaders. Think about what that says.",
-    "For decades, we have been told climate change is an existential crisis requiring immediate, coordinated global action. Yet when the world’s leaders had an opportunity to demonstrate that urgency, the leaders representing the vast majority of global emissions had more important things to do. Their negotiating delegations may have been present, but their leaders weren’t. That is hardly the picture of a world mobilizing to confront an imminent planetary emergency. Then things got worse.",
-    "Before COP31 collapsed, climate activist organization 350.org complained that the near-final draft had eliminated all language about transitioning away from fossil fuels. Not weakened it. Not postponed the deadline. Eliminated it. The organization called the development an “outrage” and complained that the summit was sidelining efforts to phase out coal, oil, and natural gas.",
-    "This wasn’t climate skeptics mocking the process from outside. These were climate activists inside the tent admitting that the central objective of decades of climate diplomacy had effectively disappeared from the document."
-   ],
-   "lede": "COP31 didn't merely fail to produce an agreement. After 31 meetings, it provided a remarkably clear demonstration of the futility of the entire exercise.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWWFqZkdFZ0VsOHh4dk9EZWc4RkpzNjFDZEFQNi1uVmFvNnRONnZkZGl6c2xlX3BIcWh6T21CbmFVRlVHb2dCdlpEN24yREI4bUZ3N2N2VDVpZVdtWXUtYmRYV0JHZ3hwSlFKV2ZraEpuNk1yUVhPdlZaSWptWUhrczE2OTllUkg0R3hBdzhFV08zUHhEX0w1NndjQnhLb1J0UFBYa0lxOEFlaGQwdkVvajJDR1h0dw?oc=5",
-   "title": "Rupee Has Room to Rally Before RBI Steps In, Strategists Say",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-26T01:30:00+00:00",
-   "seen": "2026-11-26T12:39:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MTFJqcGJlWm13M0puUXpXRUVYZzZaamdkQmVYQmJ0ZUpvdkNCLVl5N2VVTURTRGJRODhzYUMzeWZDSEdoMTVXSzRXU05INDZNOUJXeklITEY2UHRYZ1ZRREZ0c3Q4dXc?oc=5",
-   "title": "King tides pound Northern California coast amid flood warnings",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-26T00:14:18+00:00",
-   "seen": "2026-11-27T05:05:07+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR1VYSkV6czVycUFWd0t1bDdZMWhuY05hV3RuYjhjVnhrSXZfdXBfd1VDRjZzaFJOYnlGNDhiWDhIeTBIQV9oMGZOaTJQNmlMdll1a285bDkyYmgyVEVvTkVfcG5XNEV2Nzg5d19VbzBlTmxBeE1YeWgzd0ZwWHR3REYwTzBXS1dyc3l6R3FGUVdxU29objAwM1o3Zl9MdjJBRzN5Y3BBMjVrR0o1TkswQXRxMjkydw?oc=5",
-   "title": "Houthis Launch Retaliatory Attacks on Two Saudi Ports on Red Sea",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-25T23:45:44+00:00",
-   "seen": "2026-11-27T15:08:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZU55SnAtSmRUcDhYdmh4Z0pkR3h6WXZZRWZRNncxSERLVHhTeGVYa1lnaE9KRFM0YnpOb0pWeHF3SDgwSkF5ZjBkMEdURVFBQmNMR0xxSkg4czhlY1g0UzdVR0h2RV9Hb0JpbU9KMDBWR0s5RXpVZjE4RHNhdG9uYThmRzlWaE13N2tEY3piWDBSNHhCY0xQY2lsUFFicWU4SlFkTmk0cURWSTk3Q2c?oc=5",
-   "title": "Hong Kong Fire Shows Accountability Under Beijing’s Shadow",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-25T23:00:05+00:00",
-   "seen": "2026-11-26T02:52:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/25/why-dont-renewable-enthusiasts-just-stop-using-fossil-fuel/",
-   "title": "Why Don’t Renewable Enthusiasts Just Stop Using Fossil Fuel?",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-25T21:57:00+00:00",
-   "seen": "2026-11-26T02:52:29+00:00",
-   "cats": [
-    "Climate Politics",
-    "Opinion"
-   ],
-   "note": "Skeptic blog",
-   "description": "Why do they put their energy into whining about oil majors, when they could simply lead by example?",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2024/10/Unicorn-1727790486.6201.png?fit=869%2C507&quality=75&ssl=1",
-   "paragraphs": [
-    "The United Nations climate process has been quietly fragmenting for years. Now, longtime supporters are in open rebellion, demanding that the global talks be reshaped.",
-    "The spark: negotiators’ dramatic failure to finalize a global agreement Sunday, with officials from Africa to Europe expressing mistrust at a process that allowed oil-rich nations to override calls for including language to phase down fossil fuels — something that scientists have been saying must be done for years.",
-    "The current process in which petroleum-producing countries block efforts to name-check fossil fuels no longer works in a world that’s barreling toward worsening climate conditions, they say.",
-    "“We have all been kidnapped and are being held hostage by the oil producers and also by the biggest oil consumers,” Panama’s climate minister, Juan Carlos Navarro, told POLITICO.",
-    "“COP is a joke, and has been for years. It ought to be shut down,” Rohan Patel, a former White House climate and energy policy adviser in the Obama administration, posted Tuesday on X. “At its best, the conference provides moral energy to a spiraling problem we have been too slow to confront in many respects. But generally it is a huge dud and everyone (even yearly participants) know this to be the case.” …",
-    "Why not simply ban fossil fuel in their own nations and advance into their glorious green future?",
-    "The reason even green enthusiasts like Europe are focusing on the actions of others rather than simply getting on with their green revolution is, deep down, they know it isn’t working. Otherwise they’d be too busy greening their own economies to bother with whether others are dragging their feet."
-   ],
-   "lede": "Why do they put their energy into whining about oil majors, when they could simply lead by example?"
-  },
-  {
-   "url": "https://insideclimatenews.org/news/25112026/iowa-lead-explosives-health-risks-close-to-zero/",
-   "title": "After Detonating Five Tons of Lead Explosives, Army Says Health Risks Are ‘Close to Zero’",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-11-25T21:24:20+00:00",
-   "seen": "2026-11-26T02:52:29+00:00",
-   "cats": [
-    "Justice & Health",
-    "Environmental Justice",
-    "Health",
-    "Iowa",
-    "lead",
-    "U.S. Army"
-   ],
-   "description": "Mitigation measures helped limit the release of lead from Wednesday’s explosion, Army and EPA officials say.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/11/GettyImages-2306835116-1024x683.jpg",
-   "paragraphs": [
-    "The U.S. Army detonated five tons of degraded lead azide explosives in southeast Iowa this morning, following delays and legal challenges over concerns about toxic dust generated by the blast.",
-    "Shortly after 9 a.m. local time, a series of explosions ignited the bomb-making material, sending two plumes into the air that were visible for miles. Cars passed along the north end of the Iowa Army Ammunition Plant in Middletown a minute before the detonation, with more traffic passing soon afterward.",
-    "After the blast, Environmental Protection Agency administrator Lee Zeldin said initial air samples collected downwind of the explosion showed no detectable lead. “It looks like it caved inward perfectly,” he told CNN. At an 11 a.m. briefing, Army officials also said initial air monitoring had detected no airborne lead.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "But some scientists cautioned against drawing broad conclusions from the initial results, questioning whether the Army’s monitoring could totally rule out lead exposure from a blast of this scale.",
-    "Measuring airborne lead is more complicated than a single reading might suggest, said Bruce Lanphear, an expert on lead exposure and professor of health sciences at Simon Fraser University in British Columbia. The monitoring methods used, the size of the particles being measured and the height and location of monitoring equipment can all affect the results.",
-    "“The failure to detect an increase in airborne lead from preliminary samples does not establish that no lead was released or that no one was exposed,” Lanphear said in an email exchange with Inside Climate News on Wednesday. Lanphear submitted an expert witness statement in support of an emergency lawsuit filed last week on behalf of the Iowa Environmental Council and the Sierra Club’s Iowa Chapter."
-   ],
-   "lede": "Mitigation measures helped limit the release of lead from Wednesday’s explosion, Army and EPA officials say."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR1hmM01BSE00SkZJbmQ0MllwZGx0Tk01bmE5NmR1cDRvek9Gb3lpWEQyM0d6Y2tGS0JnMVowOUtFTllfeWt4bXFXQmRjRnZXNkltYlprX0dGOEVZLUJSazRIZzE1YXNEWVdYcERiYzBXSTVJUk9WZ0lzXzNxV0E5SzgyQ3JFMlFubFRRS2I4TVBWcEtLNTk2cUNtNkV1d2Q4eXc?oc=5",
-   "title": "Tourists are starting to return to Syria",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-25T20:44:46+00:00",
-   "seen": "2026-12-01T06:54:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/11/king-tides-bring-record-coastal-flooding-to-california/",
-   "title": "King tides bring record coastal flooding to California",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-11-25T19:51:10+00:00",
-   "seen": "2026-11-25T19:57:33+00:00",
-   "cats": [
-    "Eye on the Storm",
-    "Feature Article",
-    "Weather Extremes",
-    "Jeff Masters"
-   ],
-   "description": "The highest coastal water levels in over a century of record-keeping occurred in both San Diego and Los Angeles today, beating the records set just last month.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/11/king-tides-marin-nov24.jpg",
-   "paragraphs": [
-    "The king tides of November clobbered California during the morning high tide on Nov. 25, bringing the highest coastal water levels in over a century of record-keeping to both San Diego and Los Angeles, beating records set just last month. Monterey also had its highest water level on record (since 1973), Santa Monica, its second-highest (since 1933); Point Reyes, its fourth-highest (since 1975); Alameda, its sixth-highest (since 1939); Humboldt, its fifth-highest (since 1977); and San Francisco, its ninth-highest (since 1897). Oregon also got into the act, with Charleston, located about 100 miles north of the California border, experiencing its second-highest water level on record (since 1970), and South Beach, its eighth-highest (since 1967). Of the top-10 water levels on record for California’s three largest coastal cities, 60% are now from 2026 (see yellow-highlighted entries in Fig. 1).",
-    "The high-water records occurred during weather usually unfavorable for setting such records: clear skies, light winds, and above-average surface pressures. But this week marks the arrival of the king tides, when the elliptical orbit of the moon brings it closest to the Earth, resulting in the highest tides of the year.",
-    "The other key factor: a very strong El Niño event that brought record-warm water to the coast, resulting in local sea level rise. Sea surface temperatures more than 5°C (9°F) above average are present along most of the California coast. That’s substantially boosting sea levels because water expands as it warms. And with the king tide and El Niño-driven warm water arriving at a time when human-caused sea level rise has substantially boosted water levels, we now have a recipe for record flooding in the absence of a storm.",
-    "While today marks the peak amplitude of the astronomical high tides from this king tide event, Thanksgiving Day water levels will also be very high, likely setting top-10 water level marks all along the California coast. In southern California, the flooding will be worsened by the arrival of a long-period west swell Wednesday night that will prevail into Thursday. In San Diego, this swell will generate large breaking waves of 6-8 feet on Thursday, with sets of 10-12 feet on exposed west-facing beaches. Santa Barbara is expecting breaking waves of 15-22 feet, and in Los Angeles and Malibu, 6-11 feet. A High Surf Advisory is in effect for most of Southern California.",
-    "While the tides will be gradually decreasing through next week, we need to keep an eye on a strong Pacific storm predicted to hit central California on Tuesday, Dec. 1. Models are predicting that this storm will bring strong southerly winds, very low surface pressures, and heavy rain to the coast – conditions ideal for generating a significant storm surge, as explained in my post Monday, What’s causing major coastal flooding in California?",
-    "We’re not done with king tides after this week: The December 23-25 and January 21-22 full moon periods will have king tides similar in magnitude to this week’s (see the Bluesky post by Daniel Swain below to see the timing and severity of the coastal flooding possible). With this winter’s El Niño event not yet at its peak, the record-warm water by the coast isn’t going anywhere soon, and may spread farther north to the coasts of Oregon, Washington, and British Columbia, increasing coastal flooding odds there."
-   ],
-   "lede": "The highest coastal water levels in over a century of record-keeping occurred in both San Diego and Los Angeles today, beating the records set just last month."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNblVnV0tQbjBnOTRFVnp6bWFwUjBRQ2hXcHg4QmhVRHBUUXdjNXk3UVY3aGJza0RxMEw1Qnprc2VGNE9rbFhLWHJRcFFOZ0RIbkRpeHB3bmtsNTVIbk9aOXFza2JiaTJTdVI4bzFQd0lrTlBHb0p0TWkzSjZoS2FsMlFFOUgycUd3bWl6aQ?oc=5",
-   "title": "OPEC blames EU for COP31 collapse",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-25T19:22:01+00:00",
-   "seen": "2026-11-26T02:52:29+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BdzRxOWtoT3M0SndZY19WMGoyelVZZGdRSzN3aFN1dHc3MmVQVThQZzYzZ0t1M3hlS0lfZC1xUFREU3BFQ3dNZ2FWMG5rVFAz?oc=5",
-   "title": "Learning English from the News",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-11-25T18:48:30+00:00",
-   "seen": "2026-11-27T05:05:07+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [

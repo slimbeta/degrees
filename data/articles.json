@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:46:12+00:00",
+ "updated": "2026-12-09T02:39:09+00:00",
  "briefing": {
   "headline": "Clean energy, El Niño and fossil fuels",
   "period": "Dec 2–8",
@@ -45,6 +45,314 @@
  },
  "articles": [
   {
+   "url": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills/",
+   "title": "An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-09T01:12:45+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "cats": [
+    "Justice & Health",
+    "Data Center",
+    "Data Centers",
+    "electric bills",
+    "electricity",
+    "electricity bills",
+    "electricity grid",
+    "electricity prices"
+   ],
+   "description": "As regulators, advocates and the region’s grid operator fight over technical details, rising data center costs continue to be passed on to consumers.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2283604617-1024x682.jpg",
+   "paragraphs": [
+    "The agency is basing that estimate off figures factored into an auction the regional grid operator, PJM Interconnection, is holding over the next seven days to ensure there’s enough capacity to meet electricity demands.",
+    "In emailed comments, David Lapp, who represents residential electric consumers as the Maryland people’s counsel, said the estimate is based on demand from actual and forecasted data centers, noting that these computing facilities have already inflated capacity costs in the previous four auctions.",
+    "Lapp said his office would consider challenging the auction results and seeking a reduction in capacity costs for residential customers.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Capacity costs are payments made to power suppliers for staying available in times of peak demand or to meet future electricity needs. That expense is passed on to consumers in a charge on electricity bills that’s separate from the charge for the amount of electricity used, and it’s spread throughout the customer base, which is how big power demands by data centers ripples to everyone else.",
+    "In November, the Office of People’s Counsel and consumer advocates from four other states filed a complaint with the Federal Energy Regulatory Commission, seeking the auction’s postponement to avoid imposing massive data center costs on non-data-center customers.",
+    "The complaint argued that PJM’s existing tariff rules, which govern capacity auctions, electricity procurement and cost allocations, are “unjust, unreasonable and unduly discriminatory or preferential” and fail to protect 67 million consumers in the PJM region against the unprecedented impacts of power-hungry data centers."
+   ],
+   "lede": "As regulators, advocates and the region’s grid operator fight over technical details, rising data center costs continue to be passed on to consumers."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3B3LTdOdUZhV1ltbWhOeVBnZFZ3RjBEZHJPMUNvRjlZVjNwOVBYQm8weDREU3BlanpfVmN2ZXhZbEZlSlZBYXBIaURUQXJrYXQyNWJRUFJNTW1pOEk2SG91Y2E2NVgxZ2pseURYX1h3QnVZMTdfMld0UjJTY3p2Qjd3aWFkd01DNkloS1RyeFhmNjZadTFCc3VpN2o2R29pcW1VSjByMkp4LXZzeFJDTEozY1pLQWx6UlVn?oc=5",
+   "title": "Sheinbaum Seeks to Calm Business Fears Over Supreme Court Tax Ruling",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-08T23:22:21+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://berkeleyearth.org/berkeley-earth-at-agu26/",
+   "title": "Berkeley Earth at AGU26",
+   "source": "Berkeley Earth",
+   "desk": "science",
+   "published": "2026-12-08T22:07:22+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "cats": [
+    "Featured On Home",
+    "Uncategorized",
+    "AGU2026",
+    "climate change",
+    "climate model sythesis",
+    "climate science",
+    "cmip6",
+    "ERA5"
+   ],
+   "description": "AGU26 · Moscone Center, San Francisco · December 7–11 Berkeley Earth at AGU26 Moscone Center, San Francisco · December 7–11. Two presentations from our science team. Berkeley Earth is presenting new research at AGU26, the American Geophysical Union’s annual meeting, at the Moscone Center in San Francisco from December 7 to 11. Our science team will share…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://berkeley-earth-wp-offload.storage.googleapis.com/wp-content/uploads/2026/12/08185801/AGU26_AnnualMeeting_VT_RGB.webp",
+   "paragraphs": [
+    "Our science team will share work on two questions at the center of what we do: how to turn global climate models into reliable local projections, and how observation-based temperature records compare with reanalysis datasets.",
+    "On Thursday, Berkeley Earth’s Chief Scientist Dr. Robert Rohde will introduce Berkeley Earth Climate Model Synthesis, which pairs our historical observations with bias-corrected, observationally constrained projections drawn from across the CMIP6 models. On Friday, Bruce Calvert will present a poster comparing Berkeley Earth High Resolution with ERA5, with guidance on which dataset suits which applications.",
+    "Climate adaptation depends on information that connects observed change to future conditions at the scales where decisions get made. Synthesis couples Berkeley Earth’s historical observations with bias-corrected, observationally constrained projections drawn from the full span of CMIP6 climate models, downscaled to 0.25°.",
+    "Rohde will walk through the method. Model temperature fields are broken into climatology, seasonality, long-term trends and daily variability, and each component is corrected against observations, including the Berkeley Earth High Resolution dataset. Models are then weighted region by region on how well they reproduced the historical record. Within each emissions scenario, this typically reduces the spread of projected temperature outcomes by about 50%.",
+    "The result is ready-to-use projections of average, minimum and maximum temperature for thousands of cities, with full global coverage under all major SSP scenarios. These support hazard metrics such as heatwaves, annual maximum temperature, threshold-exceedance days and cooling degree days."
+   ],
+   "lede": "Our science team will share work on two questions at the center of what we do: how to turn global climate models into reliable local projections, and how observation-based temperature records compare with reanalysis datasets."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/08/shaken-not-stored-shells-quest-carbon-capture-project-set-off-magnitude-4-earthquakes-felt-in-edmonton/",
+   "title": "Shaken, Not Stored. Shell’s Quest Carbon Capture Project Set Off Magnitude 4 Earthquakes Felt in Edmonton",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-08T22:00:00+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "cats": [
+    "Carbon sequestration",
+    "Earthquakes",
+    "Alberta",
+    "Canada",
+    "Carbon capture and storage",
+    "CCS",
+    "earthquake",
+    "Shell"
+   ],
+   "note": "Skeptic blog",
+   "description": "A Geophysical Research Letters paper ties Shell's Quest carbon capture project to magnitude 4 earthquakes felt in Edmonton, and its pressure models cannot say what happens under the city.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/quest-edmonton-feature-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "A paper published on November 18 in Geophysical Research Letters ties Shell’s Quest carbon capture and storage project, northeast of Edmonton, to the largest earthquakes ever linked to CCS. The lead author is Ryan Schultz of ETH Zurich, and he told CBC the findings challenge the idea that the practice carries only a minor risk. The abstract says many experts had assumed the risk was small.",
+    "Carbon Capture and Storage (CCS) projects have not yet induced significant earthquakes, and many experts assume that seismicity poses a small risk. Recent earthquakes in Canada challenge this assumption.",
+    "In the three decades before injection began, the area recorded only one earthquake of magnitude 2.5 or larger. In the decade since, there have been more than ten.",
+    "On April 1 a magnitude 4.1 quake struck near Bon Accord, 35 kilometres from the wells, and on May 9 a 4.3 hit near Waskatenau. Both were felt in Edmonton, about 70 kilometres away.",
+    "Given all this information, there is clear evidence that this sequence of earthquakes is induced by the Quest CCS project.",
+    "Injecting fluid raises the pressure underground, Schultz explained to CBC, and when that pressure reaches an existing fault in the rock below, it “acts like a hydraulic wedge” until the rock slips. The authors found the earthquake rate rose 20 to 40 times after injection began. The quakes started near the wells and spread outward over the decade at a speed that fits how pressure moves through that rock, with 98 to 100 per cent of the events falling inside the expected band. A separate study from the University of Bristol, Verdon, Lim and Rodriguez, looked at Quest and the nearby Redwater oilfield and concluded the quakes “were likely caused by CO2 injection at Quest, making this the first known example of felt induced seismicity caused by CCS operations.”",
+    "Shell halted injection for months and began a phased restart in August with extra monitoring. It says Quest “operates within strict regulatory requirements and defined operating limits with response plans in place.” Turning the pump off is the usual first remedy for induced earthquakes, but the authors’ pressure models say the rock keeps working after that. Even if Quest had stopped on May 1, the pressure at the Bon Accord site would have kept climbing until about 2033 to 2035. The abstract adds that pressure management “could take several years before reductions are realized at these distances.”",
+    "Then there is Edmonton. The authors ran two versions of the underground model, and both match the measurements near the wells, but they part company in the city:",
+    "Unfortunately, our current reservoir model ambiguities produce divergent predictions: the base case parameters indicate that no significant overpressure increases would be expected at Edmonton […]",
+    "The other version, according to ScienceAlert, has pressure beneath the city rising by up to 18 kilopascals. CBC reports the study suggests that if operations continue as they are, moderate earthquake activity would reach downtown Edmonton by 2032. Rebecca Swinscoe of the Geological Survey of Canada, who was not involved, cautioned that other industrial sites in the region can also cause quakes. She added that CCS “is still in its real infancy.”"
+   ],
+   "lede": "A Geophysical Research Letters paper ties Shell's Quest carbon capture project to magnitude 4 earthquakes felt in Edmonton, and its pressure models cannot say what happens under the city."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdFFONW1DQW55d3VZM0xOVDJDWGZtdUYxblNRalE4eHZjVV9tWHBuVGFTWC1FMnhMd19sZmd2WDZsYTNSV1BKeHBpeG85MnAyN3pfTzhVMl9aSHJLSmxrUnRfUl9mRUJhSHhGWDdMT242dVlQbXBpQlZaYU0wTTI3UVRna2R6T1lWb24wbmYybHhMUE15TDJFNDB6NzB6UFE2djRwMmtMSGVzRnVqdUZr?oc=5",
+   "title": "Gulf allies are angry with Donald Trump and Democrats alike",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-08T21:39:45+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5blpNc2xzbXBCSm1GckpoaEx6d1Y2b25kU016RmdtZnRpbUFfTjhDV0lpMGs0eXhmY1JJT0pMUGpZdkVlU0FEdVhXNkJTMHMzMU43YlFpUUhqd0xZdXRvYXVBU2FGYngzaGRUWk5ZUGZQZ2Z2dHQ0UEdKS0c?oc=5",
+   "title": "Westminster is falling down",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-08T20:39:37+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ09mREZPdEV5RHJobTNJX3gxblB6N3ZZYlhVZ0VtcUNtam1jOWwtS2Y5NU9XU3pkTWpxdUhXMkstYTJoei1zd1dhbWRjOHF1UmhqV0ZNOGFHZll2YzNFNFRweF8yWDZLMnpyaDJsSWJxTTVqWEg1SUhFdDdxNXBwSTI0Z3p1cHpGUXhHV1dnNEJ3Zk85cEt2dlhzckZ5ZnRs?oc=5",
+   "title": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-08T20:03:31+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/12/a-mild-november-wraps-up-the-warmest-autumn-in-u-s-history/",
+   "title": "A mild November wraps up the warmest autumn in U.S. history",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-12-08T19:54:27+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "cats": [
+    "Eye on the Storm",
+    "Feature Article",
+    "Weather Extremes",
+    "Bob Henson",
+    "Monthly summary"
+   ],
+   "description": "After a 5th-warmest November on record, 2026 is nearly certain to be the warmest year on record for the contiguous U.S.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/12/california-unclog-drains-freeway.jpg",
+   "paragraphs": [
+    "As a record-strong El Niño event began feeling its oats, the contiguous United States had its fifth warmest November on record in 2026 – coming in just behind last November, according to NOAA’s National Centers for Environmental Information. The warmest U.S. November on record occurred in 1999, followed by 2016, 2001, and 2o25.",
+    "Although moisture from the El Niño–warmed tropical Pacific fed into torrential rains over parts of the Southwest and Florida (see below), El Niño itself doesn’t always produce record U.S. warmth in November. In fact, three of the four warmest Novembers – 1999, 2016, and 2025 – played out during moderate La Niña conditions, and cool-neutral conditions prevailed in fall 2001. It’s a reminder that the most reliable U.S. effects of both El Niño and La Niña occur during winter rather than autumn.",
+    "Where El Niño did show its hand last month was in the geographic fingerprint of U.S. warmth. Just as it typically is in midwinter during a strong El Niño event, the nation’s warmth in November was concentrated along the northern tier of states (see Fig. 1). November placed among the ten warmest on record in 26 of the 48 contiguous states, and nearly all of those were north of the Mason-Dixon line. All six New England states had their warmest November on record, as did New York and New Jersey.",
+    "The national-scale warmth is even more dramatic when you pan out in time from last month. Autumn 2026 (September through November) ended up as the warmest in U.S. data going back to 1895. And the nation’s average temperature for this year to date (Jan.-Nov.) is head and shoulders above any other on record, coming in ahead of 2024 by nearly a full degree Fahrenheit (0.98°F). It’s now a virtual certainty that 2026 will be the hottest year in U.S. history once the full-year data are in.",
+    "As for moisture, November wasn’t a particularly wet month when averaged across the contiguous United States: it came in as the 41st-wettest among the 132 Novembers in the long-term record. That moisture was widely distributed, though, as all but eight of the 48 contiguous states had near- or above-average precipitation for the month.",
+    "East-central and southeast Florida were hammered with torrential rain, helping to make last month the second-wettest November in Florida history. Many counties from the Space Coast southward had four to five times their average amounts of rain for the month. Melbourne had already locked in a record-wet November just two days into the month, after racking up 2.00 inches on the 1st and 11.51 inches on the 2nd. The city’s eventual November total of 23.43 inches exceeded that of all other months across 90 years of recordkeeping. The broad, slow-moving St. Johns River ended up breaking all-time hurricane-induced record crests at both Cocoa and Stanford, and it remained at major flood stage into early December, as noted in a NASA analysis.",
+    "Moisture-packed systems also continued to flow across the U.S. Southwest, especially into southern and central California and across the Four Corners area. Both Arizona and Utah had top-ten-wettest Novembers, as did Minnesota. No states had a top-ten-driest November, although the normally moist Arkansas and Louisiana were substantially drier than average."
+   ],
+   "lede": "After a 5th-warmest November on record, 2026 is nearly certain to be the warmest year on record for the contiguous U.S."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYlU2VlhMeEVHSnRaOVRreWxYc0gtOGVYWllBV3dwVzI4MExFWGZYdngtb3NWclRnbXRSUDF4M0NVMWlIdHlKUjZwXzVaSlhxbXMxWWwxSkF1T0JiSXRtTVpILXZPbTc2MUNIQmRwZEdDUDQxYzMtLTBFZUFBUkEyM0hDVFFjRkdvYmNtanExbW9QYm1STmw1dQ?oc=5",
+   "title": "Is bitcoin dead, for real this time?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-08T19:02:14+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzJLSGRIeHRKc1BURHlkMEtmblZVajRXQlRIX2hhcmRZR0JTNkYwMV85OTJaOFMwR2VTRjB5b0hTenlPVzctUERKUTB1ZFN2TlUzU1NUTDFTeTZUZkY0TlZLeUozRGpPZnpOQjAxYW9lMERiNnBlRHBaNUdxQ3Z1ZjZuNmJaMjJlQk9qcnhpSmJTN2o5VjNLQ3otM2ZGZi0zSWFYV2ZZS0RHY2dz?oc=5",
+   "title": "AOC Seeks Ultimate Insider Club After Ditching ‘Crazy’ Woke",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-08T18:45:31+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdEZUZjNzVFhuSU82bmVSWFRtNmVOYzZqVkNFV1Ayb05MeHpaQ2RZb2VXTXFncWs3WDlOREo5enA4d29adjhlcXh1dHBmN01UYWtUSzFBS1pERTFrcjIwNHVjOS02MDk5TWllRjU5cDRmUElkM21kcnZoYUhaUVFHcHZ3S0ZpZHV2bXlhOUxuaWFUdE9YMXE4?oc=5",
+   "title": "Can a rudderless Substack thrive in the AI era?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-08T18:15:36+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/08/my-recent-presentation-why-you-should-no-longer-fear-global-warming-aka-climate-change/",
+   "title": "My recent presentation: Why You Should No Longer Fear Global Warming aka “Climate Change”",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-08T18:10:00+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "cats": [
+    "ClimateTV",
+    "Presentations",
+    "Anthony Watts",
+    "Friends of Science"
+   ],
+   "note": "Skeptic blog",
+   "description": "You should no longer fear global warming or climate change; the data supports calm, rational confidence in the future rather than fear.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://wattsupwiththat.com/wp-content/uploads/2026/12/fos-watts-no-longer-fear-global-warming-1024x512-1.webp",
+   "paragraphs": [
+    "I was honored to be invited to give a presentation in Calgary, Canada by the organization Friends of Science, which has been operating even longer than What’s Up With That has been. I was greeted warmly by everyone, and it was a real pleasure being there. I thank them for this opportunity – Anthony. From Friends of Science:",
+    "This is the recorded version of the Friends of Science Society’s special event of November 16, 2026, titled “Why You Should No Longer Fear Global Warming aka ‘Climate Change’,” with guest speaker Anthony Watts, meteorologist, author, and founder of Watts Up With That?",
+    "In 2006, Watts founded WUWT as a blog dedicated to exploring climate and energy stories that were not being presented in the mainstream press. According to the site, “WUWT has grown into the most widely read climate website in the world — with over 600-million-page views and contributions from scientists, engineers, statisticians, and independent researchers across dozens of countries.” WUWT celebrated its 20th anniversary the day after the Friends of Science Society’s live event.",
+    "The event coincided with the failed COP31 conference, where climate activists claimed that “Exceeding the 1.5°C limit is a moral failure” and that humanity faced an “unthinkable future.” Watts’s presentation calmly washed all such fears away.",
+    "In this video, Watts presents twenty-five climate topics grouped into four sections: Extreme Weather, Climate Impacts, Science & Models, and What We Were Told Was Wrong. The presentation draws on official climate datasets from NOAA, NASA, the IPCC, and the EPA. He has also incorporated data specific to Alberta and Canada, showing there is no cause for alarm and much cause for optimism.",
+    "Watts wraps it up with the bottom line: you should no longer fear global warming or climate change; the data supports calm, rational confidence in the future rather than fear.",
+    "As for me, I NEVER feared “global warming” aka “climate change” because I researched Earth’s history of glacial/interglacial cycles.",
+    "It is truly irrational to fear an IMPROVING climate. It is a COLD climate that should be feared, not a warm one.",
+    "I believe that there is an additional reason to not fear global warming. Unless we can control the oceans we cannot control atmospheric CO2 even if that causes global warming.",
+    "The IPCC data itself debunks the claim that emissions are the predominant cause of increasing CO2"
+   ],
+   "lede": "You should no longer fear global warming or climate change; the data supports calm, rational confidence in the future rather than fear."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/08/stay-tuned-climatetv-passes-3000-videos/",
+   "title": "Stay Tuned. ClimateTV Passes 3,000 Videos",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-08T18:04:00+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "cats": [
+    "Announcements",
+    "ClimateTV"
+   ],
+   "note": "Skeptic blog",
+   "description": "ClimateTV passed 3,000 videos this morning, from a 24-second Cronkite clip on a coming ice age to some 1,600 hours of panels, podcasts and full-length documentaries.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://wattsupwiththat.com/wp-content/uploads/2026/12/climatetv-3000-videos-feature-1024x512-1.webp",
+   "paragraphs": [
+    "The ClimateTV archive crossed 3,000 videos early this morning, and the count stood at 3,003 when I last checked.",
+    "Nearly all of them, 2,944, are YouTube embeds, with 36 from Rumble and six from Vimeo. The ones with a listed running time add up to roughly 1,600 hours, which is more than 66 days of nonstop viewing. The oldest is a 24-second clip of Walter Cronkite on the CBS Evening News, September 11, 1972, warning of a new ice age due to global cooling. The most recent is from December 4.",
+    "The speaker tagged most often is Peter Ridd at 87, then Bjorn Lomborg at 78 and Andrew Montford at 76.",
+    "For a place to start, try Richard Lindzen and William Happer on Joe Rogan, Judith Curry on climate science and pseudo-science, Nir Shaviv on cosmic rays, Willie Soon on wildfires, Patrick Moore on Triggernometry, or the 4K version of Climate: The Movie.",
+    "The archive sorts by date or by importance and filters by speaker, topic or organization. If there is a channel, speaker or video I have missed, put it in the comments and I will have a look.",
+    "Thanks 1e^6, WUWT, for making these videos available to the general public, including the misinformed lemmings."
+   ],
+   "lede": "ClimateTV passed 3,000 videos this morning, from a 24-second Cronkite clip on a coming ice age to some 1,600 hours of panels, podcasts and full-length documentaries."
+  },
+  {
+   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+   "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+   "source": "NASA",
+   "desk": "science",
+   "published": "2026-12-08T18:00:51+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "cats": [
+    "Heliophysics",
+    "Heliophysics Division",
+    "Heliosphere",
+    "IMAP (Interstellar Mapping and Acceleration Probe)",
+    "The Sun"
+   ],
+   "description": "Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=1024&h=576&fit=clip",
+   "paragraphs": [
+    "Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos.",
+    "“The IMAP mission is giving us a better view of our heliosphere and home in the universe than ever before,” said Joe Westlake, director of NASA’s Heliophysics Division at the agency’s headquarters in Washington. “The step-up in resolution IMAP provides is like seeing mountain ranges and rivers where before we could only see continents.”",
+    "The high-resolution data is unveiling structures like a wispy feature called the “filament,” which suggests the edges of the heliosphere are scalloped and change over time. It is also sharpening details of previously identified structures, offering insights about the heliosphere’s tail and the interstellar magnetic fields that surround the heliosphere. The results additionally pinpoint our location in the local stellar neighborhood with unprecedented precision, showing we’re situated where two interstellar clouds converge.",
+    "“These structures are important because each one of them represents a different physical process taking place in the outer heliosphere,” said Matina Gkioulidou, IMAP project scientist at Johns Hopkins Applied Physics Laboratory. “We have seen galaxies gazillions of light-years away, but we don't know what the outer reaches of our own solar system looks like. We’re finally getting a clearer picture.”",
+    "Launched in 2025, IMAP charts the heliosphere from its location at Lagrange point 1, a million miles from Earth toward the Sun. The mission builds on the legacy of NASA’s IBEX (Interstellar Boundary Explorer), which first mapped the heliosphere in 2009.",
+    "“The step-up in the quality of the observations is so great that even with six months of data from IMAP, we can already answer questions that nearly two decades of IBEX data couldn’t,” said David McComas, IMAP principal investigator at Princeton University. McComas is also the principal investigator of the IBEX mission.",
+    "The new findings from IMAP were presented in multiple sessions at the American Geophysical Union’s 2026 Annual Meeting in San Francisco on Dec. 7 and 8.",
+    "The IMAP mission charts the heliosphere with instruments that collect energetic neutral atoms, or ENAs. Many ENAs originate as positively charged particles in the solar wind — the material constantly expelled by the Sun in powerful gusts. After racing across the solar system, some of these particles pick up electrons at the edge of the heliosphere. In this interaction, those positively charged particles become neutral, creating energetic neutral atoms. Some newly formed ENAs then travel back toward the Sun.",
+    "Charged particles are forced to follow magnetic field lines, but ENAs travel in straight lines, unaffected by the twisting, turbulent magnetic fields that permeate space and shape the boundary of the heliosphere. This means scientists can track where these atomic messengers came from to map the heliosphere’s boundary and study distant regions of space."
+   ],
+   "lede": "Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTmxKOEYxY3lhUkYwMzhTVnhaTEdEQlhsT1Y0VjFJeTVtZVdwT3EwSDAwb0RobzZoaUpEeHUxZC1jZDZMZHB2UFBfLUhOSVZzcXFDYkRIWUdpTkcxNzEtZ3h2ZjhMYXl5MWNSWGhUS21iaXByb2VtcnRZdVBFZDdfcXVDY1JkQUYzZk1EWkdBMVNwaDBTel90YmNYS3Q0VEltSVlYd0JaOFItQ0xoTTI5SjVuMjR6TjZZTkhBUE5fSE1wcE9IS3F5QkkxX21VQ19fTDNj?oc=5",
+   "title": "Analysing Africa newsletter: Has Abiy Ahmed staged a constitutional power-grab?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-08T17:04:50+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://science.nasa.gov/blogs/notes-from-the-field/2026/12/08/into-and-high-above-the-ever-changing-woods/",
    "title": "Into (and High Above) the Ever-Changing Woods",
    "source": "NASA",
@@ -77,6 +385,29 @@
     "These new data will allow us to continue improving our remote sensing technologies and validate new observations from the NISAR (NASA-ISRO Synthetic Aperture Radar)."
    ],
    "lede": "Researchers in Quebec’s Foret Montmorency work to supporting a NASA airborne campaign."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM1I4NGFXOTQxSHlRSXlnZUNXVHFnMk5xSTh0S2ZUbW5PTDVlcWs3UTczUUY1QXZHTnd1RjFSV095MmZRWENTVl9xcGVHODcyQ3dHMWlfTTR3OHEwbnlOcF8zcXFzeWt1S3FBUjBoODVhdDNGZ1BTbXVNZm5aZ01VX01oaUx0VWd0UnRfZHpBSDRBN1N3LWFISFk1Z1JZNUVDUVJGbWJEWXVJb3JCRGVSMkdOTQ?oc=5",
+   "title": "COMMENTARY: In grow-or-die legal climate, even Cravath has eyes on expansion",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-08T15:45:34+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU0Zwd0xUT2dadEdIeTFiVGF3TzAxdkxCS0FwOTk2QndhbTUtTlhwVHQzN3lWRGFDU2FYRThXTHQxN0VkWjJqbHdhWUtYRWZVVHpvaE5DdXE4eHB6SC1PUng3bHkwV1ZRLVZLeHp4WnhoQWhKc2NEb0tBQjN4WkNHQmNvSHhyalB4RE1BU0YxNWc3dw?oc=5",
+   "title": "A modest proposal for an immodest president",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-08T15:43:56+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1lYanNndG1Mb09ESG9rNFljRy1QLUp2ZHZYRWpXbThGYzVjckZxNGlUWHFJSW1xd2hnMTFobi01OG1FY1l2WnBCMWFPWDVMVXMwelpLQ3NxOHVSTWhWVWxOVjJyOGotOEV4U0duUmZZTjl1dGJuWkZBX1RQd29fOEJtaHY5eFRtQm9vUVF1X0dwb3RMOWtVZVYyNzZGSGs3aDZiVmNGUGw4dkFqTmtoMk5LVQ?oc=5",
@@ -192,6 +523,39 @@
     "NASA’s Jeremy Werdell, an oceanographer who works on the PACE project, told me that the satellite operates similar to human eyes in understanding what a color indicates, (clear blue ocean is, in fact, clear, and green water suggests algae and productivity) but the satellite can go beyond human limitations to differentiate the particles, phytoplankton and other miniscule items in the upper water column. He said the data from PACE is useful to fisheries and water quality managers. Seeing beneficial phytoplankton helps with food security while seeing harmful phytoplankton helps with informing beach closures and drinking water regulation."
    ],
    "lede": "Pantone has just announced their newest color of the year for 2027."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU0xJblJRV1ZwTGJGN2V6eDZIWEhNODRWRS1YVU05VW9rWVFuc1FJVUcxem1tR2dPdUpmalVVOGkzdzVfM21mdy05LTIydFBCWWY4RWJjb0QtSENFRzhKRFBYNzhIY0JYNzFSNkcxM0VydHYxNWRxNUlXckdHaEl3ekI1UEtFZWcybi1MLUlidWxlUzh5VXFENHAwUjQ4bGNQNDVVaTZZbDBSc2E4bkFmZ1pkNWFmWDF5VmtyMXpibTBFZw?oc=5",
+   "title": "Bank of Canada to Hike as Inflation Fears Linger. Here’s Your Decision Guide",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-08T13:00:59+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHduWDMwbldtQUxERkNFWFJ6TXVKZ01hLThBZldVWmlsUlphQk5hemIxT05HQWNKYlo4WWtpTnk4cmZ0NHlFNV9NYTRIamhXanNYTjJvbEVCYUViNDV0d3NmZGtFUmZ6ZFR1NEpQR0ZUMFN3RGtkcFVxX1VPcWxieWJ2UndQRGNy?oc=5",
+   "title": "The price of Princess Diana’s revenge",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-08T12:53:17+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTRFdkVRZ0pPWjUza0tFeHVNQUtOM1IwNTZUN3lZVm1DWXE0M25XSTFDN1E0VWQ2WmJoWF82QjQ4Z2Y2YlBNUmpVR194MkZRZ3NfSHV0cnJubzhRQTNUYWN2X0Vna0t2UHg4NkRhZGRsWEhwbEcxZTF3NEp1SXIwd19JZ2QzY2tUUFZVbkgyR2xZMm04dV9fUGctMS04bnhGMDZyNUJRNkRTQWU1MVp1NGJCZ2w0cGZFVy01SjBUZHdkampCc2lMUA?oc=5",
+   "title": "Bayer Says Gene-Edited Seeds Likely to Hit Market in Next Decade",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-08T12:00:00+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://yaleclimateconnections.org/2026/12/satellite-data-reveals-more-than-a-hundred-methane-leaks-in-new-mexico-oil-fields/",
@@ -465,6 +829,29 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LZEY3a0g2T2pxUDVrbUZJU1UxbGozaF80a3FUNlRhMjFFdDQyUUFfd3FrWmU4TEhHWFRWS2FnaGtnWU4wU0Z5aDlpZ2NzbVhZdGVFT0RoU1QtZXhlekUzakRyZ1BLQUlrdnFNWnZyTGpDa05CSlFsYmxTWQ?oc=5",
+   "title": "How to curb killer robots",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-08T09:15:22+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXpPRXRIWkdWM1RoM1hBenJFckpCUGNIMDFRakhxOVZrbm9SbXY4Vm5nRk1xWENfa2NneFJnOUQxQjVBQTZVbTRMM3VaZUdlSVExSHZkSUgtWHM5UUhkczhjTG5sdGFEQlN6OUdIUHBCRmp3ZzN3akQ0dWh1WC1wTWV1VXAtRnNqQ3pRbHhEWFNTRnVuQk5WcTNnVV96ajhSTjZhc1JqSVhGcUdpcEhhZVk0Zk1NNzd3X2hkSU9CdGhFUQ?oc=5",
+   "title": "Bangladesh garment factories fire, suspend workers after wage protests",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-08T08:59:33+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
    "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
    "source": "The Guardian",
@@ -495,6 +882,29 @@
     "Among other issues raised were foreign policy, including the UK’s stance on Israel and Palestine, crime, the approach to immigration and the maintenance of public transport and infrastructure."
    ],
    "lede": "Andy Burnham is expected to unveil his much-anticipated 10-year plan this month. The prime minister has promised it will “lay a path for this country to go forward”."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWVIeGkwSmJPSHZ3U0pmbXZTcGRwdUNXYXVWTkdCNkxMRXhTZWdhNG50S3lBOVNDNzktVktQRWdYRmFVUkRDR0c1N2xEOFZvaDdzNXFGZVdFcFRRd1BXZzBwZVphUndJeDlhUGE0MHJTTGZWOUxpbjN0bU1lbmNWQTZwVU14VGZfQ05BM3ptUWgzUnRURHF1eFZiTFNmVUx6NC1tWWR1MHQtaFJlU21POUtpbHg?oc=5",
+   "title": "New York City teens charged with murder on subway, China protests killing",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-08T07:39:00+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa1AzMGIxQjdoX0JOUEVHNF92YTRoa3d5U3FjZXpTNk40SV8tMWNaYjVrWTg0Q0NMd3N4SHVHbDM4TjdhRGY4NXdfWXgyMFhGc3RyZWVpSHFvdVVnWE1KcjNqZU1qeW1nLThtWW9ISkYyZ1JVbXlNeE1qMzU0SlZxemEtbVJ3ZFZOQTVBNG45ZzVjUzA4emZrR0wwaFFYYTBMbWZSMVFlaE1SbFZPc3I3YQ?oc=5",
+   "title": "AFC Invests $306 Million in African Power Developer Gridworks",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-08T07:38:00+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUVkZXJuVFNPVzhwdDRlOThFXzRLdUMxNGZrNVgzWHJfdWU1emhMUWRMM29YcEVsT3IwU0liQzdibDJqd1JibWg5LW9uU2JJelp6VWZFY0Y2Um1pUWxRY2h0ZG0yU19FcG5PRlNiR2ZJdV9EZFc4Wl94QU92cGxhd2dJYWpveUZLWkhxZjdxb0ZGeU92dTdxWUJNLVQ3c3l4NlN6TUhrMGJ0RmtPMDVleA?oc=5",
@@ -597,6 +1007,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMFU1V2d1X3JzVnlSazZOdl9Cb1RoTmNDQUgtWWJ6cWRuWWNEcFE3d0lHLUVFZzBEdmYwYUdnbndIOFR5cWxENS0wVTZoRnloc0x5YlZfQ2tLenhOSnFZQ2cwWmtPeTE3Qnd6LVFUYTYyVW0zR0hWaE1BSTVvOWVKZEwxd0RwWUVreTlqYTN2RDJaYUxEMEFwRm9uTXBxdUtSdEJVOThjZ2psclN3T1E?oc=5",
+   "title": "Bonus Season at UK Banks Comes With a Stark Gender Divide",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-08T05:00:00+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
    "title": "Flooding Along the Saint Johns River",
    "source": "NASA",
@@ -641,6 +1062,17 @@
    "desk": "reporting",
    "published": "2026-12-08T03:32:00+00:00",
    "seen": "2026-12-08T16:46:12+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdk00clE2X2lBdlJZekVRcXVaNVV2WDVGLXlrWVFCWE5KRXprU0lkalZ4NUYtMnNXNThialBEbVVJZzZCTFlBcXdUWGdGY0hqaXBHRENmeUNjSHAyYzUzc3BMS0l1QkFRcTdpMElGQXpGNVZGbk1KZDVMOXZMSjdLcS1CT1ZaTEJDWVJKS2x3Sl9oVnJNOUt1OExLM3hYTHV5QnhHdkgzQ0hVTGE1WEEw?oc=5",
+   "title": "German Far Right Moves to Take State Power in Historic Test",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-08T03:00:00+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -959,6 +1391,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0Fvb2JtalQwemN2ckdaR21NZF9sbFVnT2ppVkp1a0dvenRhanVRSHA5RkZoc2VMeG9Ec21sV2FNNGU1cV9zUjRMc2tFdHJYM2p6MU9HY19OVVRQVjF5Y3cycUtEUzhYZkRSU3RWaW5YNlhjdE1DaG05N205Y2x1RW5VUzYweEZmSEwyNEZqdmtkVG02eTE2RFkyMlpzSFAwWUV3RzRfV0NRQQ?oc=5",
+   "title": "US soldier goes on trial over bets on Maduro ouster",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-07T19:07:00+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://yaleclimateconnections.org/2026/12/la-temporada-de-huracanes-de-2026-en-el-atlantico-ha-terminado/",
    "title": "La temporada de huracanes de 2026 en el Atlántico ha terminado",
    "source": "Yale Climate Connections",
@@ -989,6 +1433,18 @@
     "De los diez ciclones tropicales, los ocho primeros solo llegaron a tormenta tropical y la novena, Isaias, fue la única que llegó a huracán. Arthur (17-18 de junio) y Edouard (31 de agosto-2 de septiembre) tocaron tierra en el Golfo de México y causaron inundaciones en Texas y Luisiana; Bertha, entre el 19 y el 23 de julio, muy afectada por el viento cortante trajo rachas de viento, fuerte oleaje e inundaciones costeras entre leves y moderadas a la costa norte del golfo. Cristóbal, Dolly, Gonzalo y Hanna fueron sistemas efímeros que permanecieron mayormente sobre el mar. Fay, formada el 19 de septiembre al suroeste de las islas Azores, quedó a solo 4 mph de alcanzar la Categoría 1. La décima, Josephine, surgió el 21 de octubre, fue afectada por la Corriente del Golfo, adquirió características subtropicales y rozó la costa de Canadá en el Atlántico norte."
    ],
    "lede": "A pesar de una temporada tranquila, había impactos severos en el Golfo de México y el Caribe enfrentó un periodo de sequía causado por El Niño."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+   "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-07T18:39:32+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaHdJT0NKdDRvQURuelktVWxKLVFKNTRDUU1kSVhDN2hyc0cwNjJvMVlsRHc5WmxPUHBINFE3cVQySkU2OUNlcjJfQlNncVlucFE3TmtXaUZLWkJlc1FCM3ROX2FuZUhsSWJmZmdUdFpSRVVqbkJkLVRVSEVCYllNZmt5d2V3UkdGX3ZMZ3NDV0Vhb2g2WjRfM1ZteXVhWTBVa2prZUpkdUl4blBDbEdjOWJjX3Vqdw?oc=5",
@@ -3581,6 +4037,17 @@
     "“Attribution science is powerful because it can get to the root of the problem and help us identify the actors that are playing the largest roles in climate change,” she explained. “There is potential for it to lead to accountability.”"
    ],
    "lede": "Republicans this week stepped up attacks on the use in US courts of climate attribution science, a powerful, well-established field that is being used to connect fossil fuel emission sources to climate disasters."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnJidGZ4V2xHLVpYLTJESk5ucGxtajQ1cmF1UnNWT0kzNFBGZzB6d29JeHJkRHd0TWhTXzczWUdnUkVtem5ULTRZS1VPT2w0b1RKZmlYaER3MXh1UzlxbHZsZVBYWm4wc1piSkpvdU9zNjN0Z212OVkzTk41WFpWcTlHWllXeEZ6NE04QWljaUktQm45VENRZ0pnaV90bzN1ejZqVEx3MEFZRU5iOFNNalIwbURVX3E0aU9F?oc=5",
+   "title": "How Warren Buffett Shook Up Japan’s Storied Trading Houses",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-04T12:13:40+00:00",
+   "seen": "2026-12-09T02:39:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ25ZM0JmOXotNlJfaHFVd2ZZdXNkNGYyNmE0Vmg1ZTN6ZTVXZVQ4dFljc1J5V2FTTlRzUEVYbDhGTDFrZ0xmZTdrS2FBQUprTU4zdDBzeWxESEdDZ1ctVEZSZ1pIQUxhSEhJR0Uzcjl5b1J2Y3VyNXlQbGgzZXhWdm10VFAxUlVvTld2STVWVzh2bGpCcXRUeE1ONExrejhvWU1PMjZOb3d2enNlc0hFSmdLR2lZU3M?oc=5",
@@ -8708,437 +9175,6 @@
     "The problem was that the council’s lists of vulnerable households had been compiled largely from existing social services and healthcare records. From conversations at the time, it appeared that some of the households receiving assistance were in towns where the electricity supply hadn’t even been interrupted. Meanwhile, the council had very little visibility of the rural poor or those living independently in isolated properties."
    ],
    "lede": "We have built a society around just-in-time supply chains, electronic transactions and digital communications."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeFBUaGhwLUxjc3JySFNxV0phblRla2JuQVAyX0d1Ri03cUpGVERpYzFYeTA0VnFwYUxucVRxVVNlNUdLZFl5Y0x1dGVWNVZUanE2c2d6R3ZDcDRiRS1rRHNaX1NIUy1aanU1ckMxYldzbHFTbHVGbUtEVWtyTXdzMWxtakNPbnAyUFFFTGQ5YWNGdVNTWmYyVXI3MHFtWUlYdDFmV2pJam5UeWVXT2N4cWJOTTU4dw?oc=5",
-   "title": "Ampol Hits Pause on Australia’s Largest Green Fuel Refinery Plan",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-30T05:57:00+00:00",
-   "seen": "2026-11-30T15:30:20+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd2JNS1E5UDFZWEpzeHMzcEhyRVpwVzRsYVNacHdZLXJpYTlsX200dWRtbEtudHQxcWNjOHgyRzRqMXRBTGZSQlpQTHZ0UkVhRUhQX1hKQlV2WmNNYUo5bnlLTXdmOWFkV2g5RWc0Y1VLTG5TUHhPSlBzSGpQLXB4SVRuVmIwUjJNcGtuWmRNSXZJeHZKV09QUlBqWktOcDAzcjlycnBQVGZMVE9RUW9LMzl1Ym42MWlaZ1hJNG1xRk8?oc=5",
-   "title": "France’s Tax-the-Rich Debate Is Unsettling Its Wealthy Residents",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-30T05:00:00+00:00",
-   "seen": "2026-11-30T15:30:20+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaE5UVjJWNUNpWk5CTE1CSWRBNzU3V2V2LUk1dHY1a3FhR2dIbzRwS2tJNVp1TTFRbmN1c2k1VXJSLTMwTFh0TjR1S3p6NmdqSkJWanVhNXJNYzl1Y2tRbjFsZm92Z2lGYmZ5LXFqLWNCdzNhZkduXzVuZy13V3ZNZkZuNVdJXzEtYjBkUDRaa1p3bC1kUVhwVXVzSFowZ2k2YXNfMXNQWnFlMUlEdVpETHpR?oc=5",
-   "title": "Solar’s Long Boom Faces a Reckoning as Chinese Growth Craters",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-30T04:50:00+00:00",
-   "seen": "2026-11-30T15:30:20+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVVWVTVrcUNBN09xcnFsU0Y3Rmphb0dzZndnd29ac3l6aHlPMXVjLXFpSGUzTGt1NmY0WTZzU3E4OGxHTGRwcVRkS1dUdE8xU2tfWlFoSlpobmk3MTZUX1RtUkFGYjlwQXV1X09kZXNvcTBTem5vZGZFWnkxRFpIQk1BRkxtNERERzMxVGtJWERvOW4zSUg2cW8tdnN2eS1pUmpPbjhWdkV6OFBlWElUMzg3SV9CclN1WlBv?oc=5",
-   "title": "Newcomer Lisnard surges into third place in new French election poll",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-30T03:00:00+00:00",
-   "seen": "2026-11-30T15:30:20+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONklSZWFjVkhrdXVpOW0wc3YwSzRNUkFhSS11RXdmSjNyelV6anJfWTRiemprSVZjbC1XQ3NSa0NoOW82Vlp1azF1ZFF1a1NPTE1GUV8wZ2xjcFB1RlV4NmNmenAtbzcxRzduaVFkSVZiWnJCRGV4R3RYUjBFVHNSeDE5REJJWkU?oc=5",
-   "title": "António Costa bets his legacy on EU fear",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-30T03:00:00+00:00",
-   "seen": "2026-11-30T15:30:20+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNVY2Vzd2RXZMQzdUMHhYSnhoRkJveE9XYnY3Q2o4Y2tkY2Z6UzFlMkdoTnVYRUIwQ01Bd1ZLcVZZQ3hBYm0tdGlKMlhPS3ZxbmlTNFo2bDRSSVFDcHdtM2I3Rnl6S1o0c0ttN1Rac0Eyd2Flc0JlMWtma3o5bldDTzItNjZDNXM5aTdUV05TRWlvb1ltOWt3OFg4QkF0UTJsbmh3czRfNTdCUkJXUFI4TmIzSkR4bDN6LXI0?oc=5",
-   "title": "The biggest winners and losers of Spain’s election night",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-30T03:00:00+00:00",
-   "seen": "2026-11-30T15:30:20+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM19vdk9UUDZjMkktSFRna0p5ZVA4dWtKcjk0VnNqN0FqVWtUdUFobDBTZUVVRTRfYkhVaHJRcEZrYTVSM2IzUmx5ejhBYm9UVFczb2wybDZJSVVoYjRfOHBLVUJxRUFKMXc4bmI4dGxrVUpsajgwTjVCUzlBZ2pBR01ubWdXQUwwU29XVWJkNTZOS1dvQ3BwTS1ZVjBhaHNqOEx1UDNmTFRLNThpdUVudDYtbUM?oc=5",
-   "title": "Operational Risk to Australian Financial System Rising, RBA Says",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-30T02:20:00+00:00",
-   "seen": "2026-12-03T05:05:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/29/two-earthquakes-followed-by-robust-aftershocks-strike-los-angeles-area/",
-   "title": "Two Earthquakes Followed by “Robust Aftershocks” Strike Los Angeles Area",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-30T02:07:00+00:00",
-   "seen": "2026-11-30T03:27:55+00:00",
-   "cats": [
-    "Earthquakes",
-    "Science",
-    "california",
-    "Los Angeles",
-    "USGS"
-   ],
-   "note": "Skeptic blog",
-   "description": "Although the quakes caused no significant damage or injuries, the shattered windows at LAX, the leaking water lines, and the spilled wine were a reminder that Southern California sits on several active faults.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/usgs-shakemap-manhattan-beach-m5-20261128-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "A magnitude 5.0 quake hit off Manhattan Beach on Saturday morning, followed by a preliminary magnitude 4.6 a couple of hours later, along with several aftershocks.",
-    "A magnitude 5 earthquake shook the Los Angeles area on Saturday, followed by several aftershocks and a preliminary magnitude 4.6 earthquake, but officials said there were no immediate reports of significant damage or injuries.",
-    "The second earthquake off the coast of Manhattan Beach occurred at 11:41 a.m. local time on Saturday, the U.S. Geological Survey (USGS) reported.",
-    "The Los Angeles Fire Department (LAFD) is carrying out an earthquake mode assessment by land, air and sea of 106 neighborhoods across the city.",
-    "The first earthquake was reported 6 km west of Manhattan Beach, California, around 9:30 a.m. local time Saturday, the USGS said.",
-    "My son and I were sitting in our living room in San Diego when we felt the first tremor. I knew right away it was a good sized shaker, but not close to us.",
-    "[Seismologist Lucy} Jones said more than 40 total aftershocks of differing size followed up the initial quake.",
-    "The aftershocks, which all appeared in the same or similar locations, followed standard patterns for earthquakes of this size, she said.",
-    "The National Tsunami Warning Center said there was no tsunami danger. As a precaution, the Manhattan Beach and Hermosa Beach piers were closed.",
-    "The fault hasn’t been officially identified. The quake was a thrust-type event offshore in Santa Monica Bay, and the Palos Verdes and Redondo Beach faults are the leading candidates."
-   ],
-   "lede": "Although the quakes caused no significant damage or injuries, the shattered windows at LAX, the leaking water lines, and the spilled wine were a reminder that Southern California sits on several active faults."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelRPVDVZa2Jjc09WZ2dtcHNCbzdmUS03cnJpN1c2c2MxV01vcjQtTmxWUl9fRUQySDlKUWxRWlQ1MEU4VnF1b2hNaEVERVF2VkVxR2lxQlFlOWFOamthS05BcmFBQUI1eHhleEJqaXZuak5CbVQxc0g1SmJVVFJHTWRfTzQ2enNyb2NHWm9hSmFVMDJ3bl92R2psUWV3c2c?oc=5",
-   "title": "Trump taunts Sánchez over Spanish election defeat",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-30T00:18:00+00:00",
-   "seen": "2026-11-30T03:27:55+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUFY1SGZDcW1vZEZhSEdndVN4SUxqU3RpaklNbHNOTGJZSkhFdDQxdTZmQmR4WnpCcEVkRnhuX041Szlud2ZoMzBvMklzZXdXYmxjWnY4TGF4bEszRGlYRzNJU1djRkhLTmNYZW13c1FaM2tZX0puYUpWNzhLX1p4Zmw1NlFrbWkxTEhNTGRvSEdDTXczbGNyYWNDTmhIalRsUHhXMGhxZVA5QQ?oc=5",
-   "title": "Singapore Prosus Spinout Targets $100 Million Debut Fund",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-30T00:07:00+00:00",
-   "seen": "2026-11-30T03:27:55+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNDd3RFlneTQ1VDJYVEFoV1lLa0VUeTJ5dHhjOUhMUGhtM1d6ZHpfSmRBdnlLNkhfeTFETl8zci1Fd0JVMUViX05CNXhXb3R2Tm5ZYUhkSHhTaEpHWmszdFFDRHBkVlprTmlQcTV4eExrdG5kUTN1eEF6aDRZUUYwQzkzUzZJRi1tT21IcFpnb2piUW9YQ0l4SGV5TllIZ3hGaDUtQmhtcndmLU9tejlWWg?oc=5",
-   "title": "Watch Nvidia's Huang to Face Congress After Latest Chip Reveal",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-30T00:00:00+00:00",
-   "seen": "2026-12-01T06:54:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY1VvZ1paWjNKb0g4ZE5Ib0FiamlxdDBsREg5ZkpNZVV4VmZHMXd2c1NIQmJ0bTMyQ0N5VXZmOGhwcU9LRXV5d2RJaF9reDdaaThjd2FhZElFYnlsQ0hmUDl3QnJvMXJBTXNCR2U2c004TzFhV0RhOFFEdWY0TDc3S3JFN25lcndvWFdITklwSGNSb0U?oc=5",
-   "title": "Spanish voters eject Pedro Sánchez from power",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-29T22:30:56+00:00",
-   "seen": "2026-11-30T03:27:55+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ2hicGFtS21OSG5tZEljc3VkdHdjeENTbVV6U25SYkV3YkdEZThKb1BST2xPWnB4bG92Z0tqYjAwZXpYNlIzVDQ3TkQtazloWXFPak9NWm9sS3pnRlUwc2U1dm9yN3pNdU9veDNVNWI4UjhnajFlanRnNkFKTjM2a1B4eXJIQTA3OXdielRoVEtvZ1l3MDZIYlBraVR0a3JHczd4UnRZbEtWNUFTUGlXZjczbHU4Z3hfcmZaYkx1M3VyYWt2bkVV?oc=5",
-   "title": "Labor’s Victoria State Election Loss to Coalition Raises a Bigger Question",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-29T22:21:35+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/29/know-your-place-in-the-queue-the-conversations-guide-to-avoiding-ev-charger-rage/",
-   "title": "“Know Your Place in the Queue” – The Conversation’s Guide to Avoiding EV Charger Rage",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-29T22:00:00+00:00",
-   "seen": "2026-11-30T03:27:55+00:00",
-   "cats": [
-    "Electric Vehicles",
-    "Opinion",
-    "Ridiculae",
-    "Charger Rage",
-    "MGUY",
-    "Road Rage"
-   ],
-   "note": "Skeptic blog",
-   "description": "Public EV chargers are a new source of disputes and potential violence, as people endure long queues during busy periods.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/EV-Charger-Rage-in-California.webp?fit=800%2C400&quality=75&ssl=1",
-   "paragraphs": [
-    "Published: November 23, 2026 12.48pm AEDT Milad Haghani Associate Professor and Principal Fellow in Urban Risk and Resilience, The University of Melbourne",
-    "Australia’s electric vehicle (EV) market is growing at a remarkable pace. In just the first six months of 2026, almost 158,000 EVs were sold. That makes up 26% of all new car sales during the period, up from 12.1% a year earlier.",
-    "A recent international comparison of 46 countries ranked Australia seventh highest for the number of EVs per public charging point (around 39 vehicles per charger).",
-    "This means more drivers are sharing a limited number of chargers, waiting for others to finish, and negotiating who gets to charge next. The pressure can become particularly notable during busy travel periods, sometimes leading to frustration and disputes described as “ charger rage ”.",
-    "Know your place in the queue. At petrol stations, cars usually line up behind pumps, making it obvious who’s next. However, EV charging stations can be different, with several bays and waiting vehicles scattered around the site. If all chargers are occupied, identify who is already waiting and establish your place in the queue. Don’t assume being closest to a newly available charger gives you priority. A quick conversation can prevent misunderstandings.",
-    "Think about how much charge you need. EV charging gets slower as the battery approaches full capacity. When others are waiting and you haven’t yet reached 100%, consider whether you have enough charge to reach your destination or next charging stop. …",
-    "No wonder hybrids are outpacing EVs, with the end of previous tax breaks. Who needs to put up with that kind of nonsense?",
-    "Gas prices are causing many drivers to consider hybrid and electric vehicle ownership because refueling costs have spiked. Hybrid sales have picked up year-over-year, but EV sales are slumping according to sales data from automotive news site Motor1.com.",
-    "Without the tax incentive, most EVs are more expensive than their gas and hybrid counterparts, which makes them unattractive options for budget-focused consumers. Additionally, many drivers find electric vehicle charging to be inconvenient compared to gas and hybrid vehicle refueling. …"
-   ],
-   "lede": "Public EV chargers are a new source of disputes and potential violence, as people endure long queues during busy periods."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVZSYmR5dW9tOUpYLXNMVHBhODUwcFFHTGJqSlJKNWFtUFUzZTZmMFBKOUlZWUZBRmJVTEJFU1M5OHNPS0I3R0VhcDExY2lvNllPOVJfSnVTWThreGpRVUJJdDBGSEx2eFZDSTRzTGUwRnJWMHRZMVhkLTVNck1sSWFMdnFGdGhRanV6eVNFSVpSMkRGRXVRTUV2bVhDVmtMa2xF?oc=5",
-   "title": "Antonelli wins in Qatar as debris dashes Russell's hopes",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-11-29T21:23:49+00:00",
-   "seen": "2026-11-30T03:27:55+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX2ZnYXB0bElQd0x5WkJaWWJyMDFQc2ZULV9TRW5yVmltSTJOZC1aUXFwMldITkNfcEVSQjNJVXBHVEVwVHh5b2tENUo4c0JyTzQ0NTNibE9WSEVfcng3a04xTzdpQkh5bFZoczNVYXZERDFNWWVDbE1qa2RvNHZFQW1FR2FmYWZ4WlA4UE1xZjk0WmtLdlBxaHR5bTU?oc=5",
-   "title": "America is snatching many of Europe’s best founders",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-29T20:53:47+00:00",
-   "seen": "2026-11-30T03:27:55+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZVNmaTBmS19ac1d1VUNuRWo3NHNGWjBuLThzR29FWnBjMzA5Qno5ZS1jX3phRFp4M0xILUplM2x5N0Q4aGNVSlZvLW5LSlZwQUVPdVpMYWN1SzFRNm92MmNSbE15TFk0cThMVm9adnZEN1I3UXplZlJqVk5FeWRzbl9PeWF5UkJRZDJvS1d3?oc=5",
-   "title": "Spain’s right sweeps Sánchez out of power",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-29T20:22:00+00:00",
-   "seen": "2026-11-30T03:27:55+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/",
-   "title": "Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-11-29T20:16:31+00:00",
-   "seen": "2026-11-29T21:46:38+00:00",
-   "cats": [
-    "Commercial Resupply",
-    "International Space Station (ISS)",
-    "ISS Research",
-    "Northrop Grumman Commercial Resupply"
-   ],
-   "description": "Northrop Grumman's Cygnus XL spacecraft deployed its two solar arrays after launching at 10:47 a.m. EST on a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.nasa.gov/wp-content/uploads/2023/03/iss066e154853.jpg",
-   "paragraphs": [
-    "Northrop Grumman’s Cygnus XL spacecraft deployed its two solar arrays after launching at 10:47 a.m. EST on a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida. The mission is known as NASA’s Northrop Grumman Commercial Resupply Services-25 mission, or Northrop Grumman CRS-25.",
-    "Live coverage of the spacecraft’s arrival will begin at 1:10 a.m. Tuesday, Dec. 1, across a variety of platforms. Learn where to watch online:",
-    "NASA astronauts Jessica Watkins and Luke Delaney will capture Cygnus XL with the station’s Canadarm2 robotic arm at approximately 2:35 a.m. After capture, ground controllers will install the spacecraft on the Earth-facing port of the Unity module, where it will remain until May 2027. NASA will not provide live coverage of the installation.",
-    "Learn more about station activities by following the space station blog, @space_station on X, as well as the ISS Facebook and ISS Instagram accounts."
-   ],
-   "lede": "Northrop Grumman's Cygnus XL spacecraft deployed its two solar arrays after launching at 10:47 a.m. EST on a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/29/houston-we-have-a-zoning-solution-spacex-plans-data-centers-in-orbit/",
-   "title": "Houston, We Have a Zoning Solution: SpaceX Plans Data Centers in Orbit",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-29T18:10:00+00:00",
-   "seen": "2026-11-29T21:46:38+00:00",
-   "cats": [
-    "Artificial Intelligence",
-    "Space",
-    "Data Centers",
-    "Elon Musk",
-    "SpaceX",
-    "Starlink"
-   ],
-   "note": "Skeptic blog",
-   "description": "If American activists and their alleged Chinese-linked backers can’t stop AI data centers on the ground, perhaps the answer is to build them off the planet.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/falcon-9-starlink-launch-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "With voters curbing ground-based data centers after a campaign tied to China-linked groups, Elon Musk is taking America’s AI buildout off the planet while handing the next generation a stake through SpaceX shares.",
-    "If American activists and their alleged Chinese-linked backers can’t stop AI data centers on the ground, perhaps the answer is to build them off the planet.",
-    "The Federal Communications Commission (FCC) has authorized Elon Musk’s SpaceX to deploy and operate 1 million satellites for orbital data centers.",
-    "The FCC authorization was granted despite objections from Amazon, Viasat, and the American Astronomical Society, which flagged concerns over orbital debris and congestion, radiofrequency interference, and environmental consequences. Amazon, which is building a competitor to SpaceX’s Starlink service, argued in its petition that the application lacked basic details and described it as a “lofty ambition rather than a real plan.” Despite that lack of detail, Amazon also said the proposal “risks real harm.”",
-    "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-    "FCC Chair Brendan Carr said in a statement that the action “opens a bold new frontier for the computing infrastructure needed to power America’s leadership and growth.”",
-    "This license sets specific metrics for SpaceX to meet. Per the FCC’s order, SpaceX must have 50 percent of the Starlink constellation deployed by Nov. 25, 2038, and the full constellation by Nov. 25, 2040.",
-    "The initiative has drawn criticism from the scientific community, however, who have argued that the technology could disrupt views of the night sky and increase pollution. In a statement Wednesday, the American Astronomical Society said it was “dismayed” by the FCC’s decision, which it had opposed in earlier filings to the agency.",
-    "The “proposed constellation would significantly undermine (i) decades of federal investment in astronomical facilities and (ii) the ability of astronomers and the public to enjoy and study the night sky,” the organization said.",
-    "It noted that the satellites would be visible as “extremely bright objects for longer periods in the night sky” and would generate “radio emissions” and “waste heat” that would “threaten… sensitive instruments used in regular astronomy research.” It also warned of “atmospheric pollution” from the launches and reentries so many satellites."
-   ],
-   "lede": "If American activists and their alleged Chinese-linked backers can’t stop AI data centers on the ground, perhaps the answer is to build them off the planet."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORmUzY19TYVZyQ2dsM0tJaEZpOHR3NWpEcXM2NEJUVERsRlpKelpGQXRKUEEzdmdHeG1FSHFNeXZ1YlJRd083Q01lYzVuQ21zRmRUaVhtcGFLemdwdGZPWnNDVGJORE8yWnJPVENQNk9Zc3otZ1N4ZDh4bGhvYjVZUnFqeERLQnMzVjlGX0dOZnJOV0t1WEh3ZHg3cWYzUHNsclZQSkFreVRUa3ZtZlZ5UWdfaUFxem9keXBqUzlVVW1NdUVnZXlFVmVsRmw1dw?oc=5",
-   "title": "How Dallas Built a Cutting Edge Network of Contemporary Architecture Park Pavilions",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-29T15:37:52+00:00",
-   "seen": "2026-11-30T03:27:55+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcEVYa2phQlR5dy1NX0V0VFFBTXBtUTBwYVlvVnBtSk5Wb3d0Wmpmck40LXh1VV9iMkYxN2xoZGxLWC01MFVudi02Z1FGOEdvNUxkakFpMnRDV3NRbXl2T3JaVTREQU5vUFo1RHVQOWRTN2pTdjVPdzhxTnFvb01IY2hRMnNuZm1fdGhwU3N4akh1SktPdHMw?oc=5",
-   "title": "World in Brief: Netanyahu’s proposal to Eisenkot; Pakistan sends troops to Saudi Arabia",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-29T15:15:43+00:00",
-   "seen": "2026-11-29T21:46:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb20xTWFxcFpYTWtRS19EOHN2SDhOVE5mRi1pQ2w0bFlSVFRFZm9oekw5UHJHdkRyWG9Udi1EVjBYMFpCT1p1WWgtcHBhbE42ZFZoX0MxMDVnbGFuSXJRZTVzWFFFZ19nS3pEMlFtV3U1eDdFMXlsXzBWRHR6T3VHeFhUNEFFX2RTa1Rj?oc=5",
-   "title": "Record turnout in pivotal Spanish election",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-29T14:27:00+00:00",
-   "seen": "2026-11-29T21:46:38+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGk3aXJoRHI2TGlETl9UcGlTcExFT1JLcl9Fc1R4VTI1WldwTE9fTjBFX1hLZW44V2Q0alFZWUY2b2pJajF4QnY3SllibnNpS09ETjZPZGFkTmtJTWNoY1RGdUlDckFjREJxbV9CeVl3OHVzWURld0ZHclYyUG1GamhFNzVhalRieXVwQWt2MXY4dTBUQjc2N0FnLXNyYWRDNEFfNG5fWmpaTThacG1Rc3hrSzk?oc=5",
-   "title": "Ireland Floats Plan to Bridge EU Divide on Carbon Market Reform",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-29T14:11:48+00:00",
-   "seen": "2026-11-30T03:27:55+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/11/29/a-humble-inquiry-concerning-the-climate-counsel-reaching-the-chair-of-peter/",
-   "title": "A humble inquiry concerning the climate counsel reaching the Chair of Peter",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-11-29T14:10:00+00:00",
-   "seen": "2026-11-29T21:46:38+00:00",
-   "cats": [
-    "Alarmism",
-    "Climate Politics",
-    "catholic church",
-    "COP31",
-    "Joe Bastardi",
-    "Pope Leo XIV"
-   ],
-   "note": "Skeptic blog",
-   "description": "With four times the number of people on the planet, deaths from climate and weather are but one twenty-eighth of what they were a century ago.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/pope-leo-xiv-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Seeing is never believing: We interpret what we see in the light of what we believe. Faith is confidence in God before you see God emerging; therefore, the nature of faith is that it must be tried. Oswald Chambers",
-    "In the matter of climate, there is a definite trial of faith over the question: Does man’s input outweigh the divine design of a system that was not created by him? There is a bigger spiritual question here, and since the pope is wading into the city of man that the climate debate is, I felt this response is appropriate.",
-    "Given the increasing frequency of extreme weather events linked to the climate crisis, it is a cause for concern that #COP31 ended without the adoption by the international community of clear commitments to tackle the crisis seriously and responsibly. Let us never forget the human face of the climate crisis, which affects the lives of millions of people, impacts entire communities and jeopardizes the prospects of future generations.",
-    "With the deepest respect and humility, I write this hoping it makes its way to you, seeking only to understand and to speak with sincerity.",
-    "I have observed with gratitude the many ways in which the Holy See has accompanied humanity through its trials. Yet a question has arisen in my heart that I place before you in filial confidence: Who is briefing Your Holiness on the impacts of manmade climate on the world?",
-    "The Apostle Paul reminds us that those who know what they know do not yet know what they ought to know. It seems Your Holiness may have been presented only one side of these questions; otherwise, as the upright spiritual man I know you to be, you would surely be aware of the remarkable advancement of the human condition relative to the divine mandate to “be fruitful and multiply.” None of this progress would be possible under colder, harsher conditions.",
-    "For when I look upon the long arc of human history — the steady lengthening of life, the retreat of extreme poverty, the decline of famine and disease, the spread of literacy, and the extraordinary advances in the material well-being of the average person — I am led to conclude that life has never been better on planet Earth than it is today. More of the planet’s population lives closer to the equator than to the poles, and the reason for this is obvious.",
-    "Even regarding climate and weather, the costs relative to global prosperity have been decreasing. Any appearance of greater damage arises largely because so many more people, and so much more property of far greater value, now stand in the path of storms that have always occurred. With four times the number of people on the planet, deaths from climate and weather are but one twenty-eighth of what they were a century ago. This remarkable progress is not possible without the advancements made possible by fossil fuels — gifts from our Heavenly Father, given to be used that we might enhance our reach beyond our grasp.",
-    "Yet energy policies now advanced in Europe, and proposed more widely, seek to restrain a challenge that remains largely within the natural order. Such measures appear anti-human in their effects. The discouragement of air conditioning in summer and the conviction that winters cannot grow severely cold and therefore natural gas storage need not be filled, risk costing both treasure and lives. Should this winter resemble that of 2009–10, much of Europe could be brought to its knees by sky-high energy prices. There is no excuse for this. God has given us the means to adapt to such conditions. These trials are a call to spiritual and humble responses, not to the arrogance of believing that we can control a majestic and infinite system created by a mighty and merciful Heavenly Father."
-   ],
-   "lede": "With four times the number of people on the planet, deaths from climate and weather are but one twenty-eighth of what they were a century ago.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVGp1RHA4aktFQ1psS3QtOXkxOGR0N3g3RmhmZS1teW5rcnR2RldQSmM4X3dtZ1J1TlFsYnFVMTRNU1VoUnFGQVNLY1FoMUpOY1h1bTVvZ0V1Uk5YZzdSTHVnZ09HR1RJeUJBZkFwRjlZRnpsQlFsWnY5V2VldlFYVjdmUzl1d3BFcXlIT1RBS01FdlJFaWdlYkxybWE0X2oxY08xYkppTDB5V0RMa0V3emJuM0ZSSVU2?oc=5",
-   "title": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-11-29T14:00:00+00:00",
-   "seen": "2026-11-29T21:46:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaERtdC1Zcml4SHo5RTJQX0N3VUNwZWN6VlhRQ2lPQTVnbVloVkgta3N0czhKTmZyVnVoYl9seUdnM2JEdC1fR3lzY05PX0RBQ3ZtU0pWREdJQURUOFVRbWtvcEJ6QnM1ajZtR0FsczF1RlhFQlNuN2gyeVM2QXNocEwyYkVjTHBOeU9BRmJRY0tUNnJhZTRQTlNYSWZHbTZQNFZTOVJ3c1BpYlZMZFBlUFY4b1RsaWp5TlVETUkwU2pwYkRE?oc=5",
-   "title": "Famine may strike four countries in the Horn of Africa all at once",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-29T12:53:51+00:00",
-   "seen": "2026-12-03T05:05:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRWNpX1hPX0FjczB6SWhWMVZQYXBqVU9jamxrQklBclpFa19xY2lYa2hkQkFXaHFBcWFUWG54cUw3R1hRZUdnd1Q4SWpFRUlSSU10ZHo1Z1FxOExJXzFPbHRXVXp1djd1c0lLV1RraHFIQ1dmeld4V0tvVUs2bDFreFJYYjNIQWVULWZVSEwwZTh3R2x2X1dhd0MtTHc3bmtLTVpPQnZNdTdQRENO?oc=5",
-   "title": "Why El Niño spells famine for the Horn of Africa",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-29T12:53:51+00:00",
-   "seen": "2026-11-29T21:46:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYkJyVWdsMkZrWUlUY3RGOFJDUThBYTVKZEgxY3Flb3pKbTRTYWdPQVdmYnJlb1pDWGQyR09tT1FhUHlsWVZzR2hIM1F1MUw3bXotdjZlVVJhblRzcGV4dGc4R2NmcmRPUlBYbm12WG9yRWw5TGRDaXhnY1h3ZG1UcnhsYkVHT0ZkTTVCalpqTkRlY3p1VWl4LXdqdVQ4WG01dXI2QVV2UlFUZw?oc=5",
-   "title": "Expect more frequent cyberattacks, warns minister after UK government hack",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-11-29T12:47:00+00:00",
-   "seen": "2026-11-29T21:46:38+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWktUSUljV1ZJcmduaDNpX0xaZGxqaW5jVm1lT19XYzNjSnY1c1cwRFJNVjhVdHlocWJ4QnQ3QThQYTFhTDVPOTF1R1F5cTJEWmgzcVpJWlhCM3MtZ21hM1ZrTnptcmFCU0wtb19nbU1IZGExX1R3NE01RU5uWS1CNkNhWXQtSWZicnlsMVg3MDE?oc=5",
-   "title": "Taiwan’s ruling party gains in local elections",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-11-29T12:31:23+00:00",
-   "seen": "2026-12-04T14:54:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [

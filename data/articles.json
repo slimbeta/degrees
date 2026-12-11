@@ -1,49 +1,757 @@
 {
- "updated": "2026-12-10T06:53:43+00:00",
+ "updated": "2026-12-11T00:14:17+00:00",
  "briefing": {
-  "headline": "Fossil fuels, El Niño and clean energy",
-  "period": "Dec 3–9",
-  "made": "2026-12-09T16:50:03+00:00",
+  "headline": "Fossil fuels, clean energy and flooding",
+  "period": "Dec 5–11",
+  "made": "2026-12-11T00:14:17+00:00",
   "bullets": [
    {
-    "text": "E very three months the government releases the quarterly greenhouse gas emissions data.",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/business/grogonomics/2026/dec/10/labor-greenhouse-gas-emissions-report-climate-global-heating-coal-australia",
+    "text": "New Zealand must draw up a new plan to cut national greenhouse gas emissions after its latest version was ruled unlawful by the High Court, in a decision that could influence the formation of the next government.",
+    "source": "Climate Home News",
+    "url": "https://www.climatechangenews.com/2026/12/10/high-court-rules-new-zealands-climate-plan-is-too-weak/",
     "theme": "fossil fuels"
    },
    {
-    "text": "A pesar de una temporada tranquila, había impactos severos en el Golfo de México y el Caribe enfrentó un periodo de sequía causado por El Niño.",
+    "text": "The Northern Cheyenne tribe in Montana is using a solar and battery system on their remote ranch.",
     "source": "Yale Climate Connections",
-    "url": "https://yaleclimateconnections.org/2026/12/la-temporada-de-huracanes-de-2026-en-el-atlantico-ha-terminado/",
-    "theme": "El Niño"
-   },
-   {
-    "text": "The IEA’s World Energy Outlook 2026 (WEO) highlights the “profound uncertainty\" created by the Hormuz crisis.",
-    "source": "Carbon Brief",
-    "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+    "url": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/",
     "theme": "clean energy"
    },
    {
-    "text": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
-    "source": "NASA",
-    "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+    "text": "A pulse of warm water in the Pacific, along with El Niño and king tides, could produce floods, erosion and storm surges",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/10/california-kelvin-wave-el-nino-tides",
     "theme": "flooding"
-   },
-   {
-    "text": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be flooded or permanently inundated by the century’s end, even if stringent emissions cuts are delivered.",
-    "source": "Carbon Brief",
-    "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
-    "theme": "sea-level rise"
    },
    {
     "text": "As regulators, advocates and the region’s grid operator fight over technical details, rising data center costs continue to be passed on to consumers.",
     "source": "Inside Climate News",
     "url": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills/",
     "theme": "AI’s power demand"
+   },
+   {
+    "text": "New Yorkers and others on the US east coast have in recent days been basking in sunny warm weather, out in T-shirts and shirts, sitting on coffee terraces and slurping ice-cream … in December.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast",
+    "theme": "El Niño"
+   },
+   {
+    "text": "The UK has suffered its worst harvest since records began, analysis shows, with the summer’s record heat and drought to blame.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
+    "theme": "record warmth"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts/",
+   "title": "Southern California Will Make 90 Percent of Water Cuts State Needs to Meet Colorado River Plan",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-10T22:44:27+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Politics",
+    "Arizona",
+    "California",
+    "Colorado River",
+    "Colorado River Basin",
+    "Nevada",
+    "water rights",
+    "water shortages"
+   ],
+   "description": "The cuts announced Wednesday will help stabilize water supplies for two years; the federal government moved to dismiss part of a Nevada lawsuit over management of the river after that.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/ARV02570-2-1024x683.jpg",
+   "paragraphs": [
+    "LAS VEGAS—The Metropolitan Water District of Southern California announced Wednesday it will shoulder more than 90 percent of California’s cuts in water allocations from the Colorado River over the next two years.",
+    "The announcement at the annual Colorado River Users Association Conference in Las Vegas represented the final major piece of the puzzle needed for Arizona, California and Nevada, which make up the Lower Colorado River Basin, to reduce the amount of water they use from the river in line with what the states initially proposed this May. The Lower Basin states’ proposed cuts are now part of the federal government’s plan to manage the Colorado River for the next two years.",
+    "But while Wednesday’s announcement from California helped flesh out what the next two years of water allocations from the river will look like, the two other Lower Basin states saw the Justice Department move to dismiss part of their lawsuit challenging the federal government’s plan for the river beyond 2028.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "In August, Nevada sued the federal government over its plan to manage the river, and Arizona later intervened in the case. Although the two states still plan to follow the first two years of the federal government’s plan cutting the Lower Basin’s water allocations, they argue the Department of Interior’s cuts after 2028 violate federal laws and the agreements that govern how the river is apportioned, also known as the “Law of the River.” On Wednesday, the Department of Justice filed a partial motion to dismiss the two states’ Law of the River claims.",
+    "Decades of overconsumption and climate-fueled drought have depleted the Colorado River to historic and dangerous lows, imperiling some of the country’s most famous landscapes, largest cities and most productive agricultural land. The river supplies 40 million people, 30 tribes, seven states and Mexico with water.",
+    "The Metropolitan Water District of Southern California will leave 818,000 acre-feet of water in the Colorado River over the next two years. The contribution equals what the agency receives from the river on an annual basis. Tuesday’s agreement will likely be finalized in about a month, MET officials said."
+   ],
+   "lede": "The cuts announced Wednesday will help stabilize water supplies for two years; the federal government moved to dismiss part of a Nevada lawsuit over management of the river after that."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/10/new-sokal-hoax-drops-a-criminology-journal-publishes-knot-criminology/",
+   "title": "New (Alleged) Sokal Hoax Drops. A Criminology Journal Publishes “Knot Criminology”",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-10T22:00:00+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Bad science",
+    "Peer review",
+    "Sokal hoax",
+    "Springer Nature"
+   ],
+   "note": "Skeptic blog",
+   "description": "Critical Criminology has published a paper arguing that ghost, fat, green and space criminology are all knots. It cites Sokal's 1996 hoax as a serious source, offers no data, and went through peer review.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/2026-12-10-knot-criminology-feature.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "The Springer journal Critical Criminology published “ Knot Criminology: Towards a Topological Turn” on December 7, by Ian T. Adams of the University of South Carolina and Matt Logan of Texas State University. The paper says that ghost criminology, fat criminology, green criminology and space criminology are, on close inspection, all knots. I found it through a post by Kath Murray on December 8 that reads “Can’t believe that Reviewer 2 fell for it.” She was quoting Professor Alice Sullivan, who wrote:",
+    "That is a reference to Alan Sokal’s 1996 paper in Social Text, which he later explained was a parody he had submitted to see whether the journal would print it, and to the 2018 Grievance Studies affair, in which Helen Pluckrose, Peter Boghossian and James Lindsay got a string of fake papers into gender and cultural studies journals. Whether this one is a hoax is not settled. Adams, replying to a critic on X on December 8, wrote:",
+    "Finally, I reject the notion of a “hoax.” Knot Criminology approximates the same level of prediction that award winning “Ghost Criminology,” but has the additional benefit of being rooted in maritime tradition and mathematical knot theory, both of which are an advancement on Ghost Criminology and “hauntology.” If it’s good enough to win article of the year at the British Journal of Criminology, it’s good enough for Knot Criminology, no?",
+    "He has also posted a “Knot of the day” that finds a knot in another journal article. The paper’s own reference list includes Sokal’s 1996 article, cited in the text as an example of “bridging of quantum physics and the implications of a postmodern liberatory science.” There is an archived copy of the journal page in case the original goes missing.",
+    "Knot Criminology responds with a portable framework that places criminology’s proliferating critical turns into relation by treating crime as a knot—one continuous loop whose crossings bind structural forces, cultural narratives, and embodied lives. […] We reimagine the Gordian knot as an Andean quipu, and show how coordinated re-spacing of crossings creates slack and reorients desistance work.",
+    "The method is to pair each of the four criminologies with a rope knot. Ghost criminology gets the trefoil, the simplest knot there is, because it has three crossings and ghost criminology has three themes:",
+    "Ghost Criminology identifies three spectral strands whose convergences produce precisely such entanglements: (1) apparitions and the (in)visible, (2) the necrotic and (in)corporeal, and (3) dead or haunted spaces. […] Within Knot Criminology these three provisional motifs intersect in the trefoil, the simplest non-trivial knot, whose minimal diagram has three crossings.",
+    "A trefoil is a one-component knot whose minimal diagram has three crossings; those crossings do not mathematically require three distinct causal forces. Here we use them as an illustrative convention for placing three provisional motifs into relation. Other motifs or mappings could be substituted; the analytic question is what the chosen configuration makes visible and what it leaves out."
+   ],
+   "lede": "Critical Criminology has published a paper arguing that ghost, fat, green and space criminology are all knots. It cites Sokal's 1996 hoax as a serious source, offers no data, and went through peer review."
+  },
+  {
+   "url": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/",
+   "title": "Rock Patterns on Moon Reveal Hidden History, NASA Scientists Find",
+   "source": "NASA",
+   "desk": "science",
+   "published": "2026-12-10T21:11:31+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Artemis",
+    "Earth's Moon",
+    "Goddard Space Flight Center",
+    "Lunar Reconnaissance Orbiter (LRO)",
+    "Missions",
+    "NASA Centers & Facilities",
+    "NASA Directorates",
+    "Planetary Geosciences & Geophysics"
+   ],
+   "description": "The pattern of rock distribution across the Moon could reveal clues about a region’s geologic history.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/M170605553LR_thumb.png?w=1000&h=1000&fit=clip",
+   "paragraphs": [
+    "Boulders of various sizes, up to about 65 feet wide, are scattered across the Moon’s surface. These boulders were ejected from the site of an impact in an ancient lava flow. The image was captured in 2013 by NASA’s Lunar Reconnaissance Orbiter’s Narrow-Angle Camera and covers an area about a third of a mile across. NASA/GSFC/Arizona State University",
+    "NASA scientists studied how rocks are distributed across the Moon’s nearside lava plains to figure out what that pattern could reveal about a region’s geologic history. Using estimates of how rocky the surface is, based on surface temperature measurements from NASA’s LRO ( Lunar Reconnaissance Orbiter ), and referencing existing maps that estimate surface ages by counting craters in LRO images, a new study found that rock abundance gradually decreases as surface age increases. This is because the longer rocks sit on the Moon, the more time there is for them to be shattered into dust, called regolith, by asteroids, meteoroids, and other objects colliding with the Moon. Another option is that a thicker blanket of regolith in these areas may cushion impacts causing fewer rocks to spew from deep below the subsurface. Notably, scientists reported in Geophysical Research Letters on Dec. 7, that rock abundances decline significantly on surfaces that are about 3.5 billion years old or older. This could be a clue that a period of solar system history marked by heavy asteroid bombardment may have tapered off around this time, allowing more rocks to accumulate once the stream of collisions subsided. The study also found that rocky areas tend to be clustered around small impact craters, groups of secondary craters (made by debris thrown from a large impact), and tectonic faults. For future Artemis crews, the Moon’s rocks could be more than obstacles underfoot. Samples from clusters of rocks could help scientists piece together how impacts reshaped the lunar surface and what that record reveals about the Moon’s early history."
+   ],
+   "lede": "The pattern of rock distribution across the Moon could reveal clues about a region’s geologic history."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BQmxXbklCazBFNUFhalpVY3NBUExLX1cyRmxDQWpHelNJNDg1REp3cFRINEZhWlB3OUc2R25wd2hzelpsSHZvRmplM1dtVkFVbk5zMlJnYkY?oc=5",
+   "title": "Will 2027 be the UK's hottest year on record?",
+   "source": "BBC",
+   "desk": "reporting",
+   "published": "2026-12-10T18:53:33+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPazg2b1VLOFJZZ2RUcXN2NFhtaGpiSUJMaTQ5T1VpemlTT0hfMEgtTFJINGNNTDVCWENtYUVNN1pVSk9XSGtWcUozZlI0bzZaVmVfNWZUWkxsTEdhRUpvMXZLRzBMWVFsdTY2d3VWNjJLcUhxYmRWWTB6dzFJMTdQVG95Q1hJMkNTdGJ1RW82ZHJtQmtYdjA0eVZqVERBVm5MSHJnRk81cE01bnJIVjkwQTB5ODUtd0Rm?oc=5",
+   "title": "Bristol Myers strikes more than $1.8 billion Halia deal in blood disorder push",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-10T18:49:11+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/12/rising-seas-could-cause-a-mass-exodus-from-new-jerseys-coast/",
+   "title": "Rising seas could cause a mass exodus from New Jersey’s coast",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-12-10T18:37:11+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Eye on the Storm",
+    "Feature Article",
+    "Weather Extremes",
+    "flood",
+    "Jeff Masters",
+    "New Jersey",
+    "United States"
+   ],
+   "description": "Two coastal counties could lose a third of their population by 2055 as flooding, insurance costs, and declining property values take their toll.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/12/usace-beach-nourish-nj.jpg",
+   "paragraphs": [
+    "The Thanksgiving nor’easter that drenched portions of the East Coast is just a preview: Flooding is set to become an almost daily problem along portions of the New Jersey coast, driving down property values and causing some counties to lose a third of their population by 2055, according to a projection from the First Street Foundation.",
+    "New Jersey’s predicament is just one example of the wrenching challenges faced by coastal communities as they grapple with accelerating sea level rise, driven in part by human-caused climate change. In the coming decades, the costs of beach renourishment programs and sea walls will likely rise out of reach for many communities. The state’s pioneering buyout program has helped residents retreat from the shore – but it’s serving only a tiny fraction of the number who will likely need to move.",
+    "Under NASA’s intermediate-high scenario for sea level rise, within 30 years, the number of coastal flood days in Atlantic City, New Jersey, will approach 300 days per year – nearly every day.",
+    "Chronic flooding disrupts people’s routines, livelihoods, and homes even if their own properties aren’t directly affected. In fact, the population isolated by chronic flooding can be more than twice as large as the number of people actually inundated. For example, a two-foot rise in sea level would inundate about 48,000 people in New Jersey – but isolate about 115,000, according to a 2023 paper (and companion website) in the journal Nature Climate Change.",
+    "And long before a region becomes permanently inundated by rising waters, coastal property is likely to suffer a significant loss of value and partial abandonment as roads, power plants, water facilities, schools, and fire stations are affected. Even properties on high ground can be devalued if served by a main road or infrastructure that floods.",
+    "In New Jersey, infrastructure at risk of flooding at least twice yearly by 2050 includes 23 wastewater treatment plants, 48 EPA Superfund or other toxic waste sites, and many fire stations, police stations, schools, post offices, electrical substations, and public housing facilities, according to the Union of Concerned Scientists.",
+    "A 2025 study by climate risk modeling firm First Street Foundation found that one-quarter of U.S. census tracts fall into its “climate abandonment” category: high-risk areas experiencing population decline and insurance premium spikes that could lead to a sustained exodus of residents by 2055. Two of the firm’s top three U.S. counties at risk of climate abandonment were in central coastal New Jersey: Ocean and Monmouth counties, which have a potential net population loss of about 33% by 2055.",
+    "First Street’s flood model is proprietary and has been criticized as a black box that outside experts can’t fully analyze. Nevertheless, any drop in population approaching 33% by just 30 years from now would be a radical change: Ocean County was the fastest-growing county in New Jersey between 2016 and 2025, with a 14% gain in population. Monmouth County grew by 4% during that period."
+   ],
+   "lede": "Two coastal counties could lose a third of their population by 2055 as flooding, insurance costs, and declining property values take their toll."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/10/mastering-artificial-intelligence/",
+   "title": "Mastering Artificial Intelligence",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-10T18:04:00+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Artificial Intelligence",
+    "AI",
+    "ChatGPT",
+    "Grok",
+    "Just Facts",
+    "Just Facts Academy",
+    "Large Language Models",
+    "LLMs"
+   ],
+   "note": "Skeptic blog",
+   "description": "AIs are merely tools, not oracles, so you need to treat them with the same skepticism as any other source. Remember these systems are built by corporate empires, not angels.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/just-facts-how-to-use-ai-like-a-jedi.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "The AI revolution is here. The future has arrived. Artificial intelligence is empowering humanity like never before.",
+    "Students use it for homework. Entrepreneurs create agents and start companies. And parents are asking it, “Is it good if my daughter calls me a ‘chud’?”",
+    "In this Just Facts Academy lesson, let’s discuss the type of AI most people use, how it can twist, invent, or ignore facts, and how to wield it like a Jedi.",
+    "Some of the most popular AI systems are chatbots like ChatGPT, Google Gemini, Claude, and Grok. These systems are technically known as “large language models,” or LLMs. [1]",
+    "As explained by one of the world’s largest semiconductor chip manufacturers, [2] LLMs are “typically trained on datasets large enough to include nearly everything that has been written on the internet over a large span of time.” [3]",
+    "As most of us know, LLMs process rocket-loads of data and provide very human-sounding answers.",
+    "AI can write code at warp speed, tell you how to cook a Wookie, and rewrite the latest Taylor Swift song as a rap by Mickey Mouse.",
+    "LLMs can do a lot – fast. However, it’s important to understand that although they “can recognize and interpret human language,” they don’t “truly understand” language “the way humans do.” [4]",
+    "Furthermore, like other computer systems, “the quality of their output depends on the quality of their input — that is, the information used to train them.” [5]",
+    "To use this powerful tool like a genius, it’s important to be fully aware of these four glitches in the matrix."
+   ],
+   "lede": "AIs are merely tools, not oracles, so you need to treat them with the same skepticism as any other source. Remember these systems are built by corporate empires, not angels."
+  },
+  {
+   "url": "https://www.climatechangenews.com/2026/12/10/high-court-rules-new-zealands-climate-plan-is-too-weak/",
+   "title": "High court rules New Zealand’s climate plan is too weak",
+   "source": "Climate Home News",
+   "desk": "politics",
+   "published": "2026-12-10T17:51:20+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Justice",
+    "News",
+    "Politics",
+    "Climate litigation",
+    "New Zealand"
+   ],
+   "description": "The government is considering its response to a judgement that its emissions reduction plan puts at risk the country's legally binding carbon budget",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.climatechangenews.com/wp-content/files/2026/12/NZ-sheep-and-cows.jpg",
+   "paragraphs": [
+    "New Zealand must draw up a new plan to cut national greenhouse gas emissions after its latest version was ruled unlawful by the High Court, in a decision that could influence the formation of the next government.",
+    "This week, the court found that policies and strategies in the country’s second emissions reduction plan (ERP2) do not provide enough confidence that the country will meet its legally binding budget for greenhouse gas emissions which runs to the end of this decade."
+   ],
+   "lede": "New Zealand must draw up a new plan to cut national greenhouse gas emissions after its latest version was ruled unlawful by the High Court, in a decision that could influence the formation of the next government."
+  },
+  {
+   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/10/ben-jennings-forecast-extreme-heat-2027-cartoon",
+   "title": "Ben Jennings on the forecast for extreme heat in 2027",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-10T17:36:42+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Extreme weather",
+    "Film",
+    "Climate crisis",
+    "World news",
+    "UK news"
+   ],
+   "image": "https://i.guim.co.uk/img/media/42350cdac9c5335c5cf8ad6b854427f20543bd5b/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=01934e8f23899cfb5cd2f2a9e3d008ab",
+   "ftries": 1,
+   "fetched": true,
+   "description": "The Met Office expects global temperatures next year to average 1.7C above preindustrial levels",
+   "lede": "The Met Office expects global temperatures next year to average 1.7C above preindustrial levels"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5",
+   "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-10T16:15:48+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWnVuSHg2czF2RGdSaUFheXdFUjR1d0FPSGVUcG5jeTBpSExJWE5pUFg5N0pKWHlHR21nS1luNTR6aHN5NG5QM3RiSHp6M0taanNsZ0VfbmZwMFVVNUdFdFh4anVYQVhJZU5hcjdreWNKVkp1Q3U5SHdscUI5U2hkRkxrQWthdm1VbkNUbUNIZk0?oc=5",
+   "title": "Chinese officials are taking a swing at golf",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-10T14:07:35+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUGpjVC1iaXh3R25odmYwXzl6NmRPblJhMFlUcFZqMmsxck4xZE9iM3ZXS21pY0tEM1VFMWNTMjJ0V0NrS2ZBVmpDblZfbEpuVjZyX2RFc3pheFBqX1dWdVRrb1VkTHZrdEZGRVp6VTkyNHZVUzFPZlNYanZMRWdsYlNhNzM5Z3pjMXV4bzdxeGhSM3EwclNnYnBWeG14T2FGcW9xZ3VpMF9aZjAxM3dNWlFUUU0?oc=5",
+   "title": "With the race for 2028 wide open, Gavin Newsom prepares his case",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-10T14:07:35+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRnRrWmJpcmp0ZXVMRHRMeWtod2RPOExIOHdRUHh4MDNPbjFNbGl1Wnh6OE9GeTNva2N1dndndUtLSUd5UXlOTks5N3h5RWZOdV9vX0QyNzRqWDJ6T3JmdzBVbnNZdHl3dTVuZUcxcnZ0eE8yQ01ZTzhIQkhhbk0zU1JKTTBFWXpOeEFjZHNtQmplcjV1b0lhaDFjdkhvcVJKWFln?oc=5",
+   "title": "Can a deal with Donald Trump save Canada’s carmakers?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-10T14:07:35+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSG9hZERNUHJqbmhIbk5VVll5bGI1enRMejhiakNwem1fR21EQkZ3UVNydlZNWEZ3VGFObjc0d05YY0tsb21aaW5oSlhYN2hpOTJ5QXJMdWF0NFhOMVcyS3RRN3FoaFNFOTl5NU1ubXBTczJ6WWw0ZC02bEZVR0xzQ3lGbjFqYkh1YVh5QmVWeFQ2OENoSnNTR3FyUGRVTklxQ0RPczZHbDVsM0pVR3pIUFg3ejVLUm14TkFRb2hNdUJ5LTQ?oc=5",
+   "title": "AI has weakened the cryptography underpinning the digital economy",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-10T14:07:35+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOekIwcmthUGZQcnBUc0xVZWhVb3prTVhHYXNtal90RERhdmVrdjFNM3pybm1UTDE5b0NhUHFqZEtxeUhkeGtOOXVDYi1HWlFaaGRaLUk5ZG9lNmdaSE9vcGttZklRd0FYM1FVUVBGeTc5QjdHZWtzMEtnc1IyczlpeFpnYndiLVNPVlJTeUxDd1RfeHQ3XzhSazkxUnR5bDlT?oc=5",
+   "title": "A haven for dissenting Russians is turning against them",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-10T14:07:35+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOei1IRWo2dTJDRXZrLUdQVUZGSmR0eGx6LXlUZGVxS1lrQUVEY1RkNHAtWk5ZZmtPYkdOWnBoVUU1TWdMM282MzA3NFhQOERydFpkX0RQUlEwcHV5bC1xdDlkc2J2S3NMQmdlUGpqemFfcjlGY2pNdXVBeGFYcktYR2VjQVB1Wk5ZdmtXakxJYm9FSnJSUmdkSEt3?oc=5",
+   "title": "The best films of 2026, as picked by The Economist",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-10T14:07:35+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUXkzVFNkTDI1d09yMWFxOWFkdjFkaGlpTzV6Vm9NOGE5MXVfWUJYa1c3UUp4aWI3OFYxOXVPVEZCNHJpSG1LdTdBMjdRUldxaVJaSFF6Y0hhRmpxRGdOdjllTGFsQy1EUVF2Rnh4WFJTY2hVRjdPdzg0S24tdHZSNEl2ZExxNFB5c1RtS1p6cTMxbkhTbzJPTHBhMDlSUQ?oc=5",
+   "title": "What to do about the increasing risk of war in space",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-10T14:07:34+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/10/wrong-new-york-times-crossing-an-arbitrary-climate-line-didnt-bring-disaster-and-2026-had-the-quietest-atlantic-hurricane-season-in-a-century/",
+   "title": "Wrong, New York Times, Crossing an Arbitrary Climate Line Didn’t Bring Disaster, and 2026 Had the Quietest Atlantic Hurricane Season in a Century",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-10T14:06:00+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Alarmism",
+    "Bad science journalism",
+    "hurricanes",
+    "Atlantic hurricane season",
+    "El Niño",
+    "New York Times"
+   ],
+   "note": "Skeptic blog",
+   "description": "The NYT says we’ve crossed an ominous line. The Atlantic hurricane season apparently didn’t get the memo.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/nyt-ominous-line-featured-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "In its December 1 article, “ Global Warming Has Crossed an Ominous Line. For a Few Days, at Least ,” The New York Times (NYT) reports that global average temperatures exceeded 2°C above estimated pre-industrial levels for nearly two weeks, indicating climate danger. The NYT’s framing is highly misleading. Actual observations of severe weather, including the remarkably quiet 2026 Atlantic hurricane season, fail to support what the NYT is implying, that crossing this threshold is triggering an escalation in supposed climate related disasters.",
+    "It is important to note that the 2°C threshold of climate triggering danger was established through international political negotiations, not because science actually suggests that the Earth’s climate undergoes a sudden catastrophic transformation when an arbitrary temperature line is crossed.",
+    "NYT quotes climate scientist Andrew King, at the University of Melbourne in Australia, saying “It’s really exceptional and concerning.”",
+    "“It’s a sign of where we’re heading and how fast we’re changing the climate system,” King continued.",
+    "While NYT’s story and climate scientist it quotes warns of an ominous future, something rather inconvenient happened while the climate alarm bells were ringing.",
+    "The Atlantic Ocean just experienced its quietest hurricane season in the modern satellite era, and indeed, in more than 100 years.",
+    "According to the National Oceanic and Atmospheric Administration (NOAA) official 2026 hurricane season summary, the Atlantic produced just 10 named storms, compared with the long-term average of 14. More remarkably, only one became a hurricane, compared with the average of seven. That lone hurricane, Isaias, reached Category 3 intensity before making landfall in Florida as a Category 2 storm.",
+    "NOAA’s National Hurricane Center data show that accumulated cyclone energy, a measure combining storm strength and duration, was an astonishing 83 percent below normal.",
+    "So much for the notion that every new global temperature record has been accompanied by increasingly violent Atlantic hurricanes.",
+    "As climate researcher Paul Homewood points out in his article, Quietest Atlantic Hurricane Season for a Century, the last season with as few as one recorded hurricane was 1925. Even that comparison comes with an important qualification: before satellites, many storms far from land went undetected. Today’s comprehensive monitoring makes the 2026 result especially noteworthy."
+   ],
+   "lede": "The NYT says we’ve crossed an ominous line. The Atlantic hurricane season apparently didn’t get the memo."
+  },
+  {
+   "url": "https://www.theguardian.com/us-news/2026/dec/10/california-kelvin-wave-el-nino-tides",
+   "title": "New Kelvin wave could bring more devastation to battered California coast",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-10T14:00:30+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "California",
+    "Environment",
+    "Oceans",
+    "Climate crisis",
+    "West Coast",
+    "Coastlines"
+   ],
+   "description": "A pulse of warm water in the Pacific could combine with El Niño and king tides to produce floods, erosion and storm surges",
+   "image": "https://i.guim.co.uk/img/media/21de464f93d52e0849f89903e2654d235e1cae07/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=10828a27dcd47183a690b3a27f9f1f4c",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "A pulse of warm water in the Pacific, along with El Niño and king tides, could produce floods, erosion and storm surges",
+    "A nother Kelvin wave is creeping along the North American coast, bringing more dangers to the shores of California as the state braces for increased threats from floods, coastal erosion and storm surges.",
+    "The massive sub-surface and slow-moving pulse of warm water moving north from the equator is expected to reach California next week. The “coastally trapped Kelvin wave” follows several that have already hammered beachside communities and marine ecosystems this season. But this one could pack an even bigger punch, experts warned, thanks to some unfortunate timing.",
+    "“When there are very high tides or storm surges, their effects can be amplified,” said Mike Jacox, a research oceanographer with the National Marine Fisheries Service, noting that, on their own, Kelvin waves are not always hazardous.",
+    "Naturally occurring highest tides of the season are just weeks away, expected on 22–25 December. Meanwhile, California is squarely in its rainiest season. Combined, these phenomena could have created flood risks in a normal year. But conditions are climbing off the charts.",
+    "Excess warmth in the ocean, caused by the human-caused climate crisis, has already set a high baseline, with up to a foot of sea level rise along California coasts recorded over the last century. Add in the impacts from a “super” El Niño that has been brewing in the Pacific – and is on track to become one of the most severe ever recorded – and a separate and devastating marine heatwave, and the stage was set for enormous tides that smashed longstanding records repeatedly over recent weeks.",
+    "El Niño has the power to supercharge storms in parts of the state and the chance of stormy weather is increasing. When rising waters coincide with rain and high tides, the effects compound – powering both the sea and storms to swallow beaches, chew through cliffsides and submerge streets, homes and businesses.",
+    "Enter the incoming Kelvin wave, which could add up to 6in more as it swells the sea with excess warmth.",
+    "“High tides are bringing us close to flooding in so many places,” said Josh Willis, a climate scientist with Nasa’s Jet Propulsion Laboratory, which is managed by the California Institute of Technology (Caltech). “The Kelvin wave adds a couple of inches [to sea levels] – and every inch matters. If we get a storm on top of all this,” Willis added, “the coastlines will really get hammered.”",
+    "Already, the effects along the US west coast have been pronounced. Six tide stations in California saw the highest water levels ever recorded – half breaking records set just the month before."
+   ],
+   "lede": "A pulse of warm water in the Pacific, along with El Niño and king tides, could produce floods, erosion and storm surges"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV0NuNkNWeF81YllYRE52cFJ0T05CMFJadllCMjE1ZnJQWktCeEgwRWV0VWdNMEJ4eTZyd01UOVZ4MUtvUGJadzJoV2lwMXRJZjNyUXVpUmp2ekUxakx6ZHdtQXhqeklSeGJMWjl3NUE1UWdGSksxSG1PMDRiR1ZyTWlISjdTbXA1TERKcDRHNFc1Qk11dUY0djVGZTN1blFqc1F3Z1RRUFUzczZUM2hoUlZR?oc=5",
+   "title": "Historic El Niño to Peak Within Two Months, US Forecasters Say",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-10T14:00:00+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/10122026/inside-clean-energy-bipartisan-american-affordability-and-jobs-act/",
+   "title": "What to Expect, From Good to Dreadful, Under the New Permitting Law",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-10T14:00:00+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Clean Energy",
+    "Fossil Fuels",
+    "Politics",
+    "Bipartisan American Affordability and Jobs Act",
+    "bipartisanship",
+    "Congress",
+    "Energy",
+    "Inside Clean Energy"
+   ],
+   "description": "The Bipartisan American Affordability and Jobs Act aims to cut red tape. The consequences for energy and the environment could be far-reaching.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2308123502-1024x683.jpg",
+   "paragraphs": [
+    "Things will move quickly, with the Trump administration already citing the law in a court case involving a Washington, D.C., golf course, and slowly, with some provisions needing years to have meaningful effects.",
+    "The Bipartisan American Affordability and Jobs Act, or BAAJA, speeds up federal permitting for development and limits the ability of opponents to stop projects through lawsuits.",
+    "I asked environmental law scholars what to expect in the near future. They warned that the early results could be ugly. Harmful projects could be fast-tracked to approval while shielding the Trump administration’s allies from accountability under future presidents.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "The legislation’s benefits, such as policy support for transmission lines, will take longer to materialize. This will prove challenging for Democrats who voted for the bill and have said it will be a net positive for the climate and clean energy in the long run. They may be right, but they should buckle up for years of criticism.",
+    "“It’s indisputable that there are going to be more projects permitted more quickly,” said Matthew Littleton, co-founder of Envolve Law and a former U.S. Department of Justice lawyer who oversaw environmental cases during the Biden administration. “Sometimes those projects are going to be ones that upset the public, and those are going to be the focus of attention.”",
+    "While much of the debate in Congress was about energy projects and data centers, the law covers reviews of just about any development, including housing subdivisions and nursing homes, among others, he said."
+   ],
+   "lede": "The Bipartisan American Affordability and Jobs Act aims to cut red tape. The consequences for energy and the environment could be far-reaching."
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
+   "title": "UK suffers worst ever harvest after record heat and drought devastate crops",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-10T13:53:57+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Extreme weather",
+    "Farming",
+    "Drought",
+    "Extreme heat",
+    "Environment",
+    "UK news",
+    "Climate crisis"
+   ],
+   "description": "Extreme heat killed plants and made some farms economically unviable, with total losses of up to £322m according to the ECIU",
+   "image": "https://i.guim.co.uk/img/media/a91b19bbcb32b3c9f0d0ea719fedd044ec1d0f7b/329_0_3288_2631/master/3288.jpg?width=140&quality=85&auto=format&fit=max&s=915db1673b952ea02afe61d040444624",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "The UK has suffered its worst harvest since records began, analysis shows, with the summer’s record heat and drought to blame.",
+    "Four of the five worst harvests on record have taken place since 2020, according to analysis of government figures by the Energy and Climate Intelligence Unit (ECIU).",
+    "As the UK endured extreme heat and record drought this summer, farmers reported devastation, with the heat killing plants, driving up prices and making some farms economically unviable.",
+    "The combination of extreme heat and prolonged drought has reduced the UK’s overall harvest volume, with the harvest potential for wheat, barley, oat and oilseed falling by between 1.3m and 1.9m tonnes. Compared with the 10-year average of 20.9m tonnes, this is a 6.4% decrease. Alongside lower oat and barley growing areas, this made 2026 the worst harvest on record for the UK, according to the ECIU. The loss expected to be worth between £218m and £322m.",
+    "Oat yields were notably low at 4.4 tonnes per hectare, with oats suffering in the dry April and extreme heat in May, June and July.",
+    "Although wheat yields showed a marginal improvement on last year at 7.3 tonnes per hectare, it was still well below the 10-year average of 7.9 tonnes per hectare.",
+    "Tim Scott, a tenant farmer in Cambridgeshire, said this year’s harvest was “simply disastrous” for him. “On 400 acres [162 hectares], I made a loss of £28,000 for the privilege of farming for grain coming in. The worry for all of us is what happens if next summer is like this year and the year after,” he said.",
+    "With 2027 predicted to be even hotter than 2026, Tom Lancaster, the head of land, food and farming at the ECIU, said the low yields were a sign of things to come, with the UK’s climate already becoming less suitable for staple crops such as wheat and barley.",
+    "“Britain’s farmers are facing a new era of weather extremes, and the damage to our harvests is becoming impossible to ignore. Climate change isn’t some distant threat to our food supply. It’s already taking a toll on Britain’s farms and farmers, costing them hundreds of millions of pounds in lost production just as fossil fuel price spikes squeeze their margins,” Lancaster said."
+   ],
+   "lede": "The UK has suffered its worst harvest since records began, analysis shows, with the summer’s record heat and drought to blame."
+  },
+  {
+   "url": "https://www.theguardian.com/society/2026/dec/10/guardian-readers-raise-over-100000-for-charity-appeal-in-less-than-a-week",
+   "title": "Guardian readers raise over £100,000 for charity appeal in less than a week",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-10T12:40:10+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Climate crisis",
+    "Environment",
+    "Society",
+    "UK news"
+   ],
+   "description": "Donations will fund emergency responses to climate-related disasters and recovery and resilience projects",
+   "image": "https://i.guim.co.uk/img/media/5176bc0726800f3495f1080e235173e68891e846/475_0_4529_3623/master/4529.jpg?width=140&quality=85&auto=format&fit=max&s=356a17b2b9ae6870c61ab57185777791",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Guardian readers have raised more than £100,000 in less than a week for the climate emergency appeal, supporting charities around the world that work with poorer communities devastated by severe floods, drought and fires.",
+    "The 2026 annual charity appeal has partnered with three charities: Care International UK, the Global Greengrants Fund UK and the Gumbi Education Fund.",
+    "Donations will fund emergency responses to climate-related disasters, such as the Nepal floods, and longer-term projects across the globe that help local communities recover after extreme weather events and build resilience for the future.",
+    "The appeal’s annual telethon day, featuring some of the Guardian best-known journalists, takes place on Saturday. Those taking calls include the editor-in-chief, Katharine Viner, along with John Crace, Polly Toynbee, Jonathan Freedland, Luke Harding, Amelia Gentleman, Simon Hattenstone, Sirin Kale, Hugh Muir, Merope Mills and Jonathan Liew.",
+    "Thuy-Binh Nguyen, a climate adaptation specialist at Care International UK, thanked Guardian readers for their generosity. “Climate adaptation isn’t abstract, it’s drought-tolerant seeds, early warning systems, and homes built to withstand the next flood,” she said.",
+    "“You support will save lives, help communities protect their livelihoods and better prepare them for climate shocks.”",
+    "Introducing the appeal earlier this month, Viner wrote: “Terrifying glacial collapse in Nepal. Famine stalking villages across the central band of Africa. Fire ravaging the Amazon rainforests. Floods destroying coastlines and mountain valleys, from Bangladesh to the South Pacific. Lives lost, livelihoods ruined, nature spoiled. These warnings could not be clearer.",
+    "“Our 2026 appeal aims to help the people most in need, whether that is providing a swift emergency response in the form of food, shelter and medicine, supporting volunteer firefighters in tropical rainforests, or helping farmers develop drought-resistant agriculture.”",
+    "Dr Nisha Owen, the executive director of the Global Greengrants Fund UK, said: “We are so grateful to Guardian readers for their generosity. At a time when communities and ecosystems around the world are facing unprecedented - and escalating - threats from extreme weather, this support is a major investment in the local leadership that is needed for a more resilient future.”"
+   ],
+   "lede": "Guardian readers have raised more than £100,000 in less than a week for the climate emergency appeal, supporting charities around the world that work with poorer communities devastated by severe floods, drought and fires."
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/",
+   "title": "Tribal groups are bringing bison back. Solar energy is powering their work",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-12-10T11:59:00+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Audio",
+    "Energy",
+    "Solutions",
+    "Species & Ecosystems",
+    "Montana",
+    "United States"
+   ],
+   "description": "The Northern Cheyenne tribe in Montana is using a solar and battery system on their remote ranch.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/121026_bison_1600.jpg?fit=1600%2C900&ssl=1",
+   "paragraphs": [
+    "Bison long provided a vital source of food, clothing, shelter, and tools to tribes across the Northern Plains. But in the 1800s, bison – commonly called buffalo – were hunted nearly to extinction in a deliberate campaign supported by the U.S. government.",
+    "Two Bears: “They’re starting to build the herds. They’re starting to process the meat. They’re starting to use a lot of the tools that the buffalo brings.”",
+    "And Cody Two Bears of the Standing Rock Sioux Tribe says solar power is helping make those efforts possible.",
+    "He’s the founder of Indigenized Energy. Last year, the nonprofit helped the Northern Cheyenne Tribe in Montana install a solar and battery system at their remote ranch.",
+    "Two Bears: “Their buffalo program had no utility lines running to their facility, so what we did was we brought the power to them.”",
+    "And this year, Indigenized Energy partnered with Wozu, a nonprofit on the Standing Rock Reservation, to help power their buffalo program.",
+    "Two Bears: “What we’re seeing is a glimpse of what could be next for our people, what is possible and feasible for our people to help us flourish.”"
+   ],
+   "lede": "The Northern Cheyenne tribe in Montana is using a solar and battery system on their remote ranch."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2hfWmxqc3FUVTB0NnozSjZQaTlGMFRJWW1GSjMybTBXOTVXcmhPUmlQTThtekZSejBWSlluZEtiR0RtTGtRY3V5WGxSOVVGSUdTSlBZTU1TWXdRNWlxbHRrRjF5bDRfSXkyRWZUYjI3TmtnN1lrMDFMNk9ad1VGSjlfQzJ1U0NIZ0JhYTRPc3dLYWdyNkdzdDl5aGh0NF9KRkowa1dNaGo0aE9PeU9JYw?oc=5",
+   "title": "Russia is responding to a souring economy with greater repression",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-10T11:25:22+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzU0Ezb0c2dEVGRVRkeE4xdjZqMW5XVzNLZGM5SE5KMlBEWVZEaVZFa3otOGRGWlRxdG5MVFZmaWNvRzNxZkFuTmw5bHdiS2lyMDE0Nk9zNWhSQ1k?oc=5",
+   "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+   "source": "BBC",
+   "desk": "reporting",
+   "published": "2026-12-10T11:22:42+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZTNkWnhWeGUwcXY3a20xRHJqUkh6UnJnSmlxRi1Hem5MUENQOGQtNkFFSzU0QUZxXzFxb0pObmlORkYxVklVTUNNY2k1XzAyTGdoeDYwY1FINmZ4djRlZThlTEstWncyRVNMbDR5S2ROV21pUXJ1ZjlqdGp6ZGVqWDdDWXNqNjU3amYwMUNScW03LVQ4YVVod3M0QXIwVmlOZVdkcEFhVC0taG0wWndGY3dMaEFNcHZfTVZpMHhFcmF6cGhnU1Rnc2Zn?oc=5",
+   "title": "Abu Dhabi Fund Set for Windfall From IPO of Huawei’s $12 Billion AI Server Spinoff",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-10T10:54:27+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/10122026/pennsylvania-democrats-100-day-solar-strategy/",
+   "title": "Emboldened by Election Gains, Pennsylvania Democrats Launch 100-Day Solar Strategy",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-10T10:00:00+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Clean Energy",
+    "Politics",
+    "democrats",
+    "energy transition",
+    "Pennsylvania",
+    "renewable energy",
+    "Solar",
+    "Solar Energy"
+   ],
+   "description": "They’re teeing up a raft of bills promoting clean energy. But with a razor-thin Senate margin, can they deliver?",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1240280626-1024x681.jpg",
+   "paragraphs": [
+    "“The school district could save millions of dollars,” Fiedler said, noting that six other district schools have also received funding. “Instead of that money going to utility bills, it could go to programs you all care about: Having more teachers, more enrichment, more after-school activities.”",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "With energy costs rising, Pennsylvania politicians, including Gov. Josh Shapiro, are at loggerheads with PJM Interconnection, the powerful 13-state electric grid operator, over their belief that PJM isn’t doing enough to address affordability and reliability concerns, or clear out years-long delays in approving new energy generation. Programs like Solar for Schools nibble at the margins of the problem, as the arrays they install don’t require PJM approval to begin operating.",
+    "Fiedler and her colleagues are now optimistic they can achieve more. Buoyed by November’s election results that saw Democrats take full control of state government for the first time in three decades, last month the party’s energy leadership partnered with the nonprofit PennFuture to release a 100-day “ legislative blueprint” on energy issues in Pennsylvania.",
+    "A section focusing on “reining in” data centers received top billing. Legislators like Fiedler and state Rep. Danielle Friel Otten, a Democrat from the Philadelphia suburbs, are just as excited about a second package of policies they say comprise a sound strategy to start reforming energy policy in the state.",
+    "At the core of the plan is a focus on boosting “distributed energy resources,” or DERs. The suite of technologies includes rooftop solar panels like those promoted by Solar for Schools, along with batteries distributed across the electric grid to help store the energy created. Also included are technological measures like “virtual power plants,” essentially software applications that can coordinate thousands of distributed energy assets in order to relieve grid stress and minimize the need for future fossil fuel buildout.",
+    "Polls have consistently shown that the cost of living is top-of-mind for the state’s voters, and Fiedler said she views these technologies as a way to deliver after the election."
+   ],
+   "lede": "They’re teeing up a raft of bills promoting clean energy. But with a razor-thin Senate margin, can they deliver?"
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/10/hollywood-stars-secretly-funding-radical-foreign-climate-protesters-wreaking-havoc-across-europe/",
+   "title": "Hollywood Stars Secretly Funding Radical Foreign Climate Protesters Wreaking Havoc Across Europe",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-10T10:00:00+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Climate Politics",
+    "Climate Propaganda",
+    "Climate ugliness",
+    "Barbra Streisand",
+    "Climate Emergency Fund",
+    "Hollywood",
+    "Jane Fonda"
+   ],
+   "note": "Skeptic blog",
+   "description": "The Climate Emergency Fund (CEF), a Los Angeles-based group supported by a long list of entertainment luminaries, accidentally shared its secret list of 19 foreign activist organisations to which it funneled a collective $964,200 in 2025.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2024/06/climate-emergency-extinction-rebellion-xr.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "A Hollywood-backed fund has been quietly bankrolling radical environmental groups across Europe. The Washington Free Beacon has the story:",
+    "Strong, the breakout star of Succession; McKay; Joy; Rory Kennedy (the daughter of Robert F. Kennedy and sister of Health Secretary Robert F. Kennedy Jr.); Packham and Dreyfous all serve on the CEF’s board of directors, as of 2025.",
+    "Another CEF grant recipient is a Canadian foundation listed only by its government corporate registration number. That registration number is linked to Laura Sullivan, the founder of the group Last Generation Canada. Last Generation Canada – whose activists have splashed pink paint on a painting by the renowned Canadian artist Tom Thompson in Ottawa’s National Gallery, disrupted traffic on Ottawa’s Highway 417 and glued their hands to the road near Montreal’s airport while advocating for bans on the use of oil – most recently helped crash an investment summit hosted by Canadian prime minister Mark Carney. …",
+    "story tip “ 2027 ‘virtually certain’ to be world’s hottest on record, says Met Office“ the years covered as the baseline are the 51 years between 1850 and 1900 for some reason that isn’t really explained,",
+    "Massive Cover-up Launched by U.K. Met Office to Hide its 103 Non-Existent Temperature Measuring Stations",
+    "The Met Office is Unable to Name the Sites Providing ‘Estimated’ Temperature Data For its 103 Non-Existent Stations ﻿ Met Office Deletes Data From Non-existent Weather Stations",
+    "Unfortunately whether people like it or not, there are significant numbers of people who use the BBC as their go to source.",
+    "Since I still have to run my furnace 9 months of the year- I hope they’re right and it gets warmer! 🙂",
+    "I remember when a record was black, made of vinyl and sometimes broke when dropped on a hard floor. Now, those still existing are just antiques.",
+    "How many plane trips to wonderful places or just using them as basic transportation have these “stars” collectively taken. Send them to the moon. Dark side."
+   ],
+   "lede": "The Climate Emergency Fund (CEF), a Los Angeles-based group supported by a long list of entertainment luminaries, accidentally shared its secret list of 19 foreign activist organisations to which it funneled a…"
+  },
+  {
+   "url": "https://insideclimatenews.org/news/10122026/peatland-drainage-global-warming/",
+   "title": "Peatland Drainage Has Been a Major Contributor to Climate Change Since 1800",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-10T09:55:00+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Science",
+    "Agriculture",
+    "Climate Change",
+    "global warming",
+    "Peat",
+    "Peatlands",
+    "wetland",
+    "wetlands"
+   ],
+   "description": "A new study shows it may account for around 3 percent of all global warming over time.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2226044106-1024x683.jpg",
+   "paragraphs": [
+    "Thomas Biebighauser was in the seventh grade when he fell in love with wetlands. Soon after, he became obsessed with how they’re drained.",
+    "Biking through the Minnesotan countryside in the 1960s, he would see sodden, waterlogged landscapes, home to endangered birds, mammals and amphibians, disappearing to make way for farmland.",
+    "“Growing up in Minnesota, everywhere you went in the ‘60s and ‘70s, wetlands were being drained,” said Biebighauser, a retired wildlife biologist with a 34-year career in the U.S. Forest Service who now builds and restores wetlands.",
+    "Wetland drainage goes far beyond Biebighauser’s early observations. Since 1800, at least one-fifth of wetlands have been drained globally. Less conservative estimates put the number of drained wetlands worldwide at well over half.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "How are wetlands drained? According to Biebighauser, the process most often involves installing drainpipe—cyllindrical tubes made of materials like plastic, clay or wood—deep inside ditches. It can also involve diverting a stream from the middle of a field to the base of a hill. Drained wetlands are then filled in, often with several feet of soil. Beibighauser believes he owns every book ever written about wetland drainage, and has written three books about wetland restoration. “People have learned,” said Biebighauser, “don’t ask Tom about drainage, because he’ll go into a lot of detail.”",
+    "As those wetlands are destroyed, so are peatlands—a subset that is characterized by layers of densely-packed, preserved dead plants. Peatlands make up just 3 percent of the planet, but store more carbon per unit of area than any other ecosystem in the world."
+   ],
+   "lede": "A new study shows it may account for around 3 percent of all global warming over time."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZmdacnpneG1KUVVCRzVJak92TnVNcnJTMzUxbVBPbUZFZ2lEZVJwTDdReF80ajl0aDlPdk1lWnpoTkJQd0x2N1Z6azNkUUxFVlh0ODZwT0U2V2tQVjN0TUZ5QV9kNDhpc05fb0Y0QTg5NWFuY2xfTTZjbE5qQml5Y29UTDBwVTdBMmkxVE9tdzRlZG53Wnc5Z1RndWNGcGt5SjJNc1Vjczh3QkRJMUpYM2gxdjgzcnBUWV9sLTFPN29fUUlHMEE?oc=5",
+   "title": "Nestle says employee, consumer data accessed in cybersecurity incident",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-10T09:20:51+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report",
+   "title": "Microplastics and ‘forever chemicals’ increasingly detected in food, says UN report",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-10T08:00:22+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cats": [
+    "Food safety",
+    "Pfas",
+    "Environment",
+    "Pollution",
+    "Plastics",
+    "United Nations",
+    "Food",
+    "Climate crisis"
+   ],
+   "description": "Pollutants enter food chain through soil and water before being absorbed by crops and consumed by livestock",
+   "image": "https://i.guim.co.uk/img/media/073a26f4d240114dfb88b67c7f39e78caf0335a3/437_0_6574_5260/master/6574.jpg?width=140&quality=85&auto=format&fit=max&s=57c3870234012c69670a701d501316e1",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Tiny plastic fragments, “forever chemicals” and traces of the metals used in phones and batteries are being increasingly detected in food, according to a UN report.",
+    "The pollutants are entering the food chain through contaminated soil and water, where they are absorbed by crops, consumed by livestock, and accumulated in fish and shellfish that end up on the dinner table, according to the report by the Food and Agriculture Organization (FAO).",
+    "The microplastics, nanoplastics, rare earth minerals and per- and polyfluoroalkyl substances (Pfas), known as forever chemicals because they do not break down in the environment, being found in food could become a key threat to food safety. Vittorio Fattori, food safety officer at FAO, said that while some contaminants have been present for years, “what is changing is where we find them, our ability to measure them, and the way we can understand human exposure pathways”.",
+    "While detecting synthetic substances in food was not categorically proven to be a risk to humans, Fattori said, it was crucial to build more resilient food systems confronting new and emerging contaminants.",
+    "“Unsafe food can affect millions of people worldwide and can cause illness and deaths that are often preventable,” he added. “It’s important that we anticipate what the food safety risk of tomorrow may be, what challenges lie ahead, and how they can be addressed.”",
+    "Some forever chemicals can build up in the body over time and have been linked to cancer. The health risks from the levels of microplastics found in food remain unclear, and scientists are still working out what happens when people are exposed to low levels of several contaminants over many years.",
+    "Alongside identifying drivers influencing food systems such as extreme weather and geopolitical instability, the FAO said eight trends were likely to shape food safety in the coming years, from climate changing what crops can grow to digital technologies such as AI reshaping how food systems are analysed.",
+    "The agency said the increasing use of technology and AI could help authorities spot warning signs and become more efficient, but also brought technical, ethical and economic challenges, driving a structural change in food safety.",
+    "The report also looked at how people decide what to eat. The FAO said the growing demand for healthy food means boundaries between foods, supplements and pharmaceutical products are narrowing, creating an complex regulatory landscape, while AI-generated diet advice and social media trends can change which foods and supplements people consume, raising questions about safety and misinformation."
+   ],
+   "lede": "Tiny plastic fragments, “forever chemicals” and traces of the metals used in phones and batteries are being increasingly detected in food, according to a UN report."
+  },
   {
    "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
    "title": "UN land report: Five key takeaways for climate, food, nature and people",
@@ -143,12 +851,35 @@
    "lede": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUWFMRWdqNjhkYlU0REVpQVRnb3ljcEczcjdkTFNWVkI0NE5GNGdlSExCbkxzM2tWc19WS1pqQXBOS3o5MDlFLWpHaEtmalhvZWoxQ3dPYzg5OFdfMmk3d2M5NTQ5aFVsYk0xNEJqOEQwcUFRMU03MHJWbFZndndCOUREcWM0Sk53czBCMW1GX19Hc2k4UnZ6S2RVN21yakN4eTdkX3FabV8zVnRrWXFmV2Nn?oc=5",
+   "title": "Sydney Faces Severe Heat Wave That Risks Straining Power Grid",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-10T04:27:00+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaldfVWhELWRGbE8zZHdwT0tfMTl0ZHhFVWRPTC1icWNFQjEzSW52WmJld0t2VGZ1NXFJTE55Z2dtb0xhQzVUaTI2WkFldExNZzE0X1RXQ196UjhETl9qSWtnOEtycjhoR0dVZ0NtSzJJRVdPZkZORTA3WDhJYXZIT0cxREhwVVdpZkRUNWFPNlJybmttM1ZMVThleWhhSFZBeEtKM1BIN1VMdU5iM0VjM0d4TG1GRmVfSXRySGdUdkhhNlFHOVFUV2dSbw?oc=5",
    "title": "This year could be the hottest yet as November warming exceeds 2 degrees, EU climate service finds",
    "source": "Reuters",
    "desk": "reporting",
    "published": "2026-12-10T03:49:12+00:00",
    "seen": "2026-12-10T06:53:43+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1BBQmg1bnZjREQ0TlV0NGZQMnEzOGNvVGhablc3ZnJTR2NCYVpYTkNYUjFTZV9JQmZvc3NRYlcxWlhUTjVmLUhDLUl5XzJyTkhXSFhWaW01VVBmOXN1bVNBMGE5ZUpiOXVON2lhSWt2U3FMS3RSX2oyVDdUVGtoTXRhaFJib2E3cE9VcWtKR2RidnRqNXMw?oc=5",
+   "title": "Global warming breaches 2C for first time in monthly record",
+   "source": "POLITICO.eu",
+   "desk": "reporting",
+   "published": "2026-12-10T03:01:00+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -297,6 +1028,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU1Vra2xnZEtNTHF4b3BkeVlWel8tVGtrNVk3WFY3NGpneDh4eDJZd3FBelFIZ3ZLRGNqQU5QdnZ2bV8zYlRjVXpVX3VqSEZhZ2VMV3MyM2pwUmtWSHFUbmRhRTZlMEw2bzRXaDFZUEpkYW5KWWJLU05Ib2wxMFh0bldtaHEzM0lUUDNfSjJZUjEzSE03RWNaZC1CVzl2anNpVzh3VnlfbWR0eFlQbHJPODFJdmZ0OXZHdXdLd1drdm4?oc=5",
+   "title": "The Battery Technology Unlocking an Era of Electric Trucking",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-09T23:00:28+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.nytimes.com/2026/12/09/opinion/andreas-malm-sweden-france.html",
    "title": "Swedish Academic Andreas Malm Was Expelled From France. Why?",
    "source": "The New York Times",
@@ -315,7 +1057,7 @@
    ],
    "byline": "David Wallace-Wells",
    "description": "The academic and activist Andreas Malm was expelled by France, the latest in a string of actions seemingly intended to silence him.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The academic and activist Andreas Malm was expelled by France, the latest in a string of actions seemingly intended to silence him."
   },
   {
@@ -522,6 +1264,17 @@
     "Claude did point out that recent Aussie megaprojects such as Snowy 2.0 and Kurri Kurri (a large gas pipeline) show Australian projects frequently overrun estimates, but this risk could be mitigated by negotiating a turnkey fixed price contract with a team of expert foreign builders, as Bangladesh did with China for the Daudkandi project 2016. Importing an entire project workforce would be a rough break for Aussie workers, but it would protect the broader Aussie economy from spiralling energy costs."
    ],
    "lede": "CSIRO also suggests renewables will only cover 70-80% of requirements by 2050."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObkFuWDdxMUlkQVFUYm1IeVVDRnJsSEFBWkJqTTFyb3I0TGNqWkZvbWpIZzVYbDl5aXI1UWpoT01mT2NUR2NxUmh5YnJ2b1U5NW94VmVfbzQ4eGMteEtidmd1VWtCaXluRDZIV0dKdUZCLWxYUy1WSHFpTUc3b3RETWpjMS1ZQVVUdE5xLURIM1lydFZOLUxZSmkzSEd4c3lXV0daTEZHRXFJSjZxZm1SVW9QNA?oc=5",
+   "title": "Stellantis in Talks to Take On Marelli Assets to Secure Supply",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-09T17:44:21+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://yaleclimateconnections.org/2026/12/earth-just-set-a-gobsmacking-new-heat-record/",
@@ -737,6 +1490,17 @@
     "The cost claim has its own fine print. In a cost breakdown for a 4.5-kilometer well in a Geothermal Resources Council paper, drill bits account for 4 per cent of the well cost, while casing and cementing together make up 22 per cent. A laser removes the need to pull worn bits, but the well still has to be cased and cemented. WUWT’s Dave Middleton looked at Quaise’s deep-drilling plans in If Wishes Were Horses, We’d All Get Ponies for Christmas: Geothermal Edition in 2023."
    ],
    "lede": "Israeli startup TerraWave says a laser alone drilled one metre of basalt and aims to cut geothermal drilling costs 20 times. A look at the claims, the earlier laser-drilling record and the distance still to go."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJbmlfUFh5YWZiT09XWkNySmxIMW53bkVCTmRodHRPSGQzV042UXVfdnhjUUVqN2ZSNXFXNlhhVnFGQUI0TnlMaWFvbW82dFBRWFZ6Qm1vS2F6dDF4YWM3WElHUThzSF9nRHBnd2NsblFwTlIyTzJXdFlVVDJVTnJickQ5Q3dTcmZidnE2LTNTcTRVVkZEa3RrcUNOVkdIYWw4MXI1TWNBWjU?oc=5",
+   "title": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-09T13:45:25+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRlNfamNNazQ5ZTJfYUFUX1E4bkhxTkVSM1lpZ3NGN3ZYT2xsRnFGZGlXUWRPVEk0eENVMkNvRGtjNHFtSzFjaEFuc2RnU2NzWGhMTHdlUy15WmhMc3NMRmJ5Nnd4NGNtLVkwVHViU3o2cER0dGtqelF2QzcyczRPTmZuTmZLUlMxSDgyMzM2aWhNTk9zTFBkT21RT1h3cXhoWnRBcA?oc=5",
@@ -1536,6 +2300,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORWFnRHpIaUt2QWJnamtfdHpfZFg4ZW5hTmVWdWEyVm5nZE00NHphRmNZcFN1NF9rS2NBZGJsUV9NOXIyZlc0UDRXZDhjcS1vZk9YT3VIenFoSVk5M0lGdGZpUXZRNUtRcUc1WmVncXZkeUQ0NndzQTNDTmVyZDVDa29jdXNZcXRObHc2b3R0eUdOMXFKVExBNQ?oc=5",
+   "title": "UN water summit makes waves on water security",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-08T14:00:00+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/08/climate-change-is-making-you-fat-says-a-study-that-doesnt-claim-climate-change-makes-you-fat/",
    "title": "Climate Change Is Making You Fat, Says a Study That Doesn’t Claim Climate Change Makes You Fat",
    "source": "Watts Up With That",
@@ -1994,6 +2770,18 @@
    "desk": "reporting",
    "published": "2026-12-08T08:59:33+00:00",
    "seen": "2026-12-09T02:39:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbW1JZjhtS01tZ2xxT1BWcmJTWGFKaU53el9nNGMxNDNCakxySmlZOXo1ODJvT3JiVi1lS3FRMjVhSkRXVjVWaGpZRHFMdG5ocW5vSjZWSVBsZWJMUkdZRzl3OVVFVGpwZVpTYTl0U0VQWG9TNExwLTBLOFROb1FPTVNHVG9kUlJ6S3VpWUZwdXpvSHlMTkRGQ29pX2VKaWExQkY1TFh6VWFnWEdvTFZNNGZMNU9wN0hRcXVxMGNVTF9ONS1nYzNDYzFSeXdqNTJ5YmFSRDNNb2huWVZkUzRnLVRQV2k?oc=5",
+   "title": "China's fertiliser firms threaten copper smelters' turf with waste-to-acid push",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-08T08:08:06+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -3195,6 +3983,17 @@
     "Over time, as the oil dried up, hundreds of thousands of wells were abandoned and orphaned because they no longer produced fossil fuels."
    ],
    "lede": "This week, Inside Climate goes back to the birth of America’s oil industry and looks at what it’s left behind—in the form of leaking gas and abandoned mines."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGl2WVVITkktTjRIX01lVnlxcVd6QmRPcUdXZmU1aFR2OHl0YXR3d09nbGtKS2dQQUhISHdhR3Vkdl9jaGVfRldHTmN5NWdDU2dyWWhsWmpKcjVha1paN2oxN0t2NnRLLU1CQW43QmRDVHl6a05xMzZZcHl1YlVqMEgyNklqb3Z0LV9EN3RROVBfN1BsUjRfN1dTRGpOM2RmWXQ3bFNkeS12UzRIOGhiV0hYOA?oc=5",
+   "title": "Failures in Global Climate Diplomacy Are Sparking a UN Rethink",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-07T10:21:30+00:00",
+   "seen": "2026-12-11T00:14:17+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPczA4UjNxZmJ3eE41Wl90Q3JEUS1qLWtpb05scXcwMW90RHVabG84dS12UmQzeS11eHdBWTF1QkVfTkk3RUl1NF9icm4ycVpwcWNMSzVJMG15OFViQl9BY0E1aTdjQUw5RVJWN1RXeHlNbkw4aG1xZ2tVQ3ZQTHVyRndGTmFkZWtTX3R3?oc=5",
@@ -8352,730 +9151,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOWR5VFF6NlRxcDhpZkpXWUhHRkxwZThhZW5CZjlSMFFaSWZDbGIyQ3B3YUtPSGpBNVNIUHJQNEpUNHhpdjdLLUxRdFh5ZDkwb0VxbnIycjVwcGUwSjF2ZUNsVkxnOGdiUDJ1bFFYQ0xhZzdXNHZBS2cyczRyUGl1UTJqNWtWb2RrdEZJNTNnYjNEZTZ0c2c?oc=5",
-   "title": "Warren Buffett was America’s greatest investor",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-01T23:59:38+00:00",
-   "seen": "2026-12-05T14:24:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXF4U3FEZURfb2N3aFczZ21qemlXbk9idXk5Qnh6dTdkbTM3Y295RVNTT2FuYTUzWWVweVB1bVFXdHJ4bnhYUEMxd1BOTERSYzRqc201Zi0zdGxLSVpJZzdXdjNIVEdEVXdqbHJvYXBHMTA1RWlpeUprUTE2LWlxVDJLNXVobkdRVlFqdTc5QUx0OEIzdnYzTEFYNktpUl95SHc3c0t4Y0JJYTg0R20xR05QNA?oc=5",
-   "title": "Exxon Is Planning to Push Oil Production Up 10% to 50-Year High",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-01T23:49:36+00:00",
-   "seen": "2026-12-05T04:24:36+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/01122026/bipartisan-permitting-bill-moves-through-congress/",
-   "title": "Permitting Bill Clears Congress Amid Deep Divisions",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-01T23:43:12+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cats": [
-    "Clean Energy",
-    "Fossil Fuels",
-    "Politics",
-    "bill",
-    "bills",
-    "Bipartisan American Affordability and Jobs Act",
-    "bipartisanship",
-    "Congress"
-   ],
-   "description": "Clean energy and fossil fuel advocates find common ground in the bipartisan bill, even as many environmental groups warn of disaster.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2307079926.jpg",
-   "paragraphs": [
-    "Congress cleared the way Tuesday for a monumental build-out of energy infrastructure, with the U.S. House passing bipartisan legislation that makes it easier for projects to obtain federal permits.",
-    "The legislation, passed 249-176, makes what supporters called a “generational” change to the law, removing hurdles that were holding back project development amid fast-growing energy demand and rising costs for consumers. The passage ensures that the 119th Congress, one of the least productive on record, delivers a major achievement just a month before Republicans surrender control.",
-    "But there is deep disagreement about the bill among Democrats and environmental and climate groups, with many warning that the measure slashes environmental protections and will do more harm than good. These opponents argued that the legislation will accelerate a building boom for natural gas power plants and weaken Native American tribes’ ability to control development on their land, among other concerns.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "The bill “will be remembered as the most sweeping rollback of environmental protections in modern history,” said U.S. Rep. Jared Huffman (D-Calif.) on the House floor.",
-    "But the prevailing view, based on statements of supporters, was that the bill would speed up the construction of energy infrastructure and help connect a huge backlog of renewable energy projects to the grid. The results “will unleash a new era of clean power across the country,” said Jason Grumet, CEO of the American Clean Power Association, in a statement.",
-    "In a post to Truth Social, Trump said, “‘Permitting Reform’ is a Big Deal, and so good for our Country. Investment will pour in and, literally, millions of High Level Jobs will be created. Many are saying that this is the Most Significant Bipartisan Victory in decades!”"
-   ],
-   "lede": "Clean energy and fossil fuel advocates find common ground in the bipartisan bill, even as many environmental groups warn of disaster."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/01/guardian-contributor-proposes-increasing-fossil-fuel-tax-to-bring-down-pump-prices/",
-   "title": "Guardian Contributor Proposes Increasing Fossil Fuel Tax to Bring Down Pump Prices",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-01T22:00:00+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cats": [
-    "Climate Economics",
-    "Oil and Gas",
-    "Opinion"
-   ],
-   "note": "Skeptic blog",
-   "description": "The bad guys in George Orwell's 1984 believed \"War is peace. Freedom is slavery. Ignorance is strength.\" Should we also add \"Taxes Reduce Prices\"?",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://wattsupwiththat.com/wp-content/uploads/2026/10/hs-northsea-platform.jpg",
-   "paragraphs": [
-    "The bad guys in George Orwell’s 1984 believed “War is peace. Freedom is slavery. Ignorance is strength.” Should we also add “Taxes Reduce Prices”?",
-    "An excess profit tax on fossil fuels would ease pain at the pump and limit rank profiteering as oil companies rake in cash",
-    "Fortunately, there is a proven policy solution whose passage would demonstrate that newly elected members intend to keep their campaign promise to lower energy costs: an excess profits tax on fossil fuels.",
-    "The idea is simple: pass a tax on major oil and gas companies based not on their sales, which could be passed down to the consumer, but rather on their excess profits – measured, for example, as profits above those reported in a given year, or above a specified return on capital – and use those revenues to provide concrete, material relief to the American public.",
-    "This isn’t a groundbreaking idea. It’s been implemented in other countries – for example, in response to fossil fuel profiteering at the start of the war in Ukraine, the UK instituted a windfall tax on oil and gas companies that has raised billions of pounds every year since 2022.",
-    "… one of the biggest structural obstacles to our clean energy transition has been the reality that oil and gas investments have a higher return on investment than renewables … …",
-    "If we want to change this structural dynamic, we need to exert a measure of public control over the ROI of fossil fuels. …",
-    "Aaron Regunberg is director Public Citizen’s Climate Accountability Project and a contributing editor at the New Republic.",
-    "Lets see if I’ve got this right. In the midst of shortages which have driven up prices, Aaron’s proposal is punitive taxes on any increase in profit from say investing in new capacity, in the belief this will slash pump prices.",
-    "Looking at the UK, which Aaron cites as an example of a nation which did introduce punitive taxes, the drop in UK investment compared to Norway, which extracts oil from the same geological basin, has been significant."
-   ],
-   "lede": "The bad guys in George Orwell's 1984 believed \"War is peace. Should we also add \"Taxes Reduce Prices\"?"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3A2eTJrd1E0eWtFTl82YjYzWFZkVE9FZ01uZ3BmMkVZX1loRVFGNFBqZHRaSHhBMnA5dTg1aW8xeS03bTZQR0FYTUZXZGpGUmxNYWZjdk5nWXpKc01CQjZPRVZLd3E3QXQya19teDhfOGxQY1lnMUVZc0RjbG5HV05oN3hDdXdnMG1idElnQi04Y2tOX0JGNlRPb0NWNndlamNTeGhBWG1qemszVnNPaQ?oc=5",
-   "title": "Landmark Energy Permit Bill Clears Key House Procedural Vote",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-01T21:57:02+00:00",
-   "seen": "2026-12-04T14:54:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2d1UWd1bFVSSGdOX1hwcGJoX0tkNjVpUDBXRHh3UTRPdUoyYjZuZVM2V3hMbWpVTFpMOXJwMnFoRENDNkVFREtWQ1NLcTZ2MWJjR043R2Z4Q3BzTGdtaVpBdXFjZjFiSERmYmV6Y1RWSHU2aE5NdExRRlh3N2ljZjIyT1gydDA4MEIwdHNfQ0IyWXM0eDY5Sjd1S0tBdzljQTJzWmMwbFBJaWZoY040?oc=5",
-   "title": "Nucléaire: Emmanuel Macron confirme la construction de huit nouveaux réacteurs",
-   "source": "www.politico.eu",
-   "desk": "reporting",
-   "published": "2026-12-01T21:30:00+00:00",
-   "seen": "2026-12-04T22:31:40+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVVEMWZpbzRQQXhzUzJoRWFyaHh5QTBZc2pjdFlfYk9uYmI5dnl3TWVzeURJVkZ5SFAwWGNZcGpodjVsNUt3RDNSbFlmcWhLcFFPakRBZFZ5emYzLUJEcV9Sc01uOWFYcmJvUHNTNnotTHNYX0U5ZGlIQXNUY0J5c3czdDBfQnF4NjJoREZxbVdhZEthWUtNdlFHUU5OM21DNGRyUnZ5ODdzUlBMYklVcXJuTXI?oc=5",
-   "title": "El Niño Drives Late-Year Wildfire Surge in the Brazilian Amazon",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-01T20:40:49+00:00",
-   "seen": "2026-12-04T14:54:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/01/physicists-doubling-co2-has-a-smaller-impact-on-ocean-acidification-than-existing-internal-variability/",
-   "title": "Physicists: Doubling CO2 Has A Smaller Impact On Ocean ‘Acidification’ Than Existing Internal Variability",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-01T20:40:00+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cats": [
-    "Ocean acidification",
-    "Oceans",
-    "W.A. van Wijngaarden",
-    "William Happer"
-   ],
-   "note": "Skeptic blog",
-   "description": "The authors conclude that any credible future increases in atmospheric CO2 will lead to pH changes too small to negatively affect marine life.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://wattsupwiththat.com/wp-content/uploads/2026/11/parrotfish-coral-reef-guam-1024x512-1.webp",
-   "paragraphs": [
-    "A new study authored by four Ph.D physicists argues rising atmospheric CO2 will not harm aquatic organisms because natural waters are strongly buffered by alkalinity and dissolved CO2.",
-    "Calculations using physical chemistry indicate doubling atmospheric CO2 from 430 to 860 ppm – which will take nearly two centuries at current rates of increase – would theoretically lower the pH of 25°C seawater from 8.18 to 7.93.",
-    "This pH shift is actually smaller than what occurs naturally in day-to-day fluxes across biologically-active ecosystems (like coral reefs) due to photosynthesis and respiration, or the change in currently existing pH levels across various ocean depths and latitudes. Characterizing such a minor and naturally-occurring pH drop as “acidification” is misleading because a 0.25 decrease leaves the oceans almost as basic as they are today.",
-    "Furthermore, it is unreasonable to claim that aquatic organisms can not adapt to a 0.25 pH unit change over the course of 175 years even though they can and do experience far greater (e.g., more than ±0.3 pH unit) changes within days, or simply by movement to different ocean locations or depths.",
-    "The authors conclude that any credible future increases in atmospheric CO2 will lead to pH changes too small to negatively affect marine life. Because carbon is a primary building block of life and can act as a limiting nutrient, higher atmospheric CO2 is likely a net benefit to aquatic ecosystems.",
-    "LOOK OUT!!! Here comes SCIENCE! ﻿ The pH scale is log so every whole number is a power/factor of ten.",
-    "By definition pH is the negative exponent of the hydrogen ion concentration. For instance, pH 9 is 10^-9 or 1 part per billion, 0.000000001.",
-    "Ocean “acidification” of pH 8.2 to pH 8.1 is a decrease in alkalinity equal to 1 ppb of H ions. I’m fairly certain the ocean flora and fauna don’t even notice.",
-    "Isn’t the ocean well buffered as well, with carbonate and bicarbonate ions playing a role?",
-    "A refreshing read given all the propaganda and politics infesting our ever maddening world."
-   ],
-   "lede": "The authors conclude that any credible future increases in atmospheric CO2 will lead to pH changes too small to negatively affect marine life."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNzdUVklMU2V3RXlDT0pIQXdQZHdhVDZ3cG1wRlY0SHhnVVdfZFdJX0NEZ0J3RUxQN1FrUW1acjFxbzRTMGVFLW1jWWJ4TExUekR4YXQ5QmVCdm9ZclM3QVN3YmVUVFdEN1NZSjFnTndQdDlnd05UMEN3bThqX2pNRGdFZw?oc=5",
-   "title": "Why Rosebank is a lose-lose for Andy Burnham",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-12-01T20:00:00+00:00",
-   "seen": "2026-12-04T22:31:40+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZHBValNtdGpMMUlOdXc0OXVzQmRlYlBFRnFoOHlPM25DMC1GN0VoeW5DMTYwUExVWTJRNXRNMHFJdk5ZMVhHSzR3eXp6YlFWRkQxdlkyUHliTFVEdm9TNzkxNkRWcEd2ckgxeFNiaW14UnNsV0dRMkp5ZFc0RjViVzJVTm5VZmpDSVpPLXRzNlZzcU1uU0lQanhHY3JHRWZ6UDRIZGN0dG9ETVRON2RBYXhTbw?oc=5",
-   "title": "China fears being caught in the crossfire of American politics",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-01T19:56:34+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWE5fM1JDVjlMV3BTVHRFRkxkTGZURnFOLUlya3VGd09PUko4M1JUVk5OTnBNZjJpZkdGaFBGc29ldU4wNHR1YVdLcGJkaUZLQkg2cjZWZEkyQ2xFbzQ3d3hqOEhROFVqLTFQOWVLQ09WUm9LbzZMOGpUU3lOai1mbkdBVV9xcFgxVlhEYTFFc3JzeEhad2l6ZENQMk1jUU1BZmtBSWxZZTJVZw?oc=5",
-   "title": "Youngsters are AI-proofing their future careers",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-01T19:47:54+00:00",
-   "seen": "2026-12-06T03:58:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUVjYzBKZWR5S3JIeFFIb2kyRzBaMF9XR25LRG9YU3ZXNEVmM0paT2M5dHZGMWlCWk5uRnBEaENnTy1LcnNWYUdsTWFBSHdPY3BZUElQZlVGbkNZVTBjb09pREM1T01Cc1FBSFdvTGpGS2pWcE5mQTl2a29mazFaSnA2SzdZZjRMS1B0dHhTNjNQQzBFNmhMM2p5aUczNHF4dF9NWnp5Ykw2Slllb1RJ?oc=5",
-   "title": "Artificial intelligence is coming for cryptography",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-01T19:24:38+00:00",
-   "seen": "2026-12-04T14:54:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRnZyWkF3NU51cHJBeEdNaHdjRzFyT2pmN25fUTZsa1RtU1RfSUtfY1J3bUh6aFRMTDFtWXc2QVZ0bUQzYm1sRGoxNkRQSWlGWnBHQzlpNXVUWXI5c2FmV1Ntc3Jyc19uSUhPRnNzLWc2YXNpMEUyZ0tzUzlpdHpaZ0J3WXFwUW5rNmVhYmVXZm5tSHEwY1lodDlyX3daU24zdDY0Rg?oc=5",
-   "title": "Are AI models putting cryptography at risk?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-01T19:24:38+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDljTjh0ZDA5WVMyRUZGSWxsbFFNMlVKSnlYdWk0R0NRS3ZTV3hjenQ2NVVicEQ1Q0NRajZmUHN5aERWcW5nSEU3cE1Wd1ZTTGNKMFcwMFBkSUJhaUJvN2tjRXJkMXpIc3d3NEdaQzJDbnY3ZkVDR0lpMjNCdC1hN0d2OGtvV0dCcXRvZXlwb2VMRjhldHhnblJZbw?oc=5",
-   "title": "Sarkozy’s office raided in probe over FIFA World Cup in Qatar",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-12-01T18:43:00+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaWRIU2pFVmw0SzZ4T0YyQkJFdEpjTW1YYkpENUpKUzhyanY0Tm00QWpOM1lWUW1uNjJGcGNLZ1NTQ0MzYUJKekRZQTVRdUtCWnhtVGxicTBMQkdTS3hyeUZJYWxtbWc2WVZaQTNheDFkN1pDMUgtd0ZnNEJ5bTFCTTd5VEYyR3ZMZHdFejhKaDdCWV9GVUdrQ1B4NFhZcHl4NFdpVG1xZkRDbFlMUjd5S3paazc4cmR6dGFUTnlB?oc=5",
-   "title": "Surging right-wing Lisnard leapfrogs far left’s Mélenchon in new French presidential poll",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-12-01T18:33:00+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/this-could-be-the-wettest-day-in-modern-la-history/",
-   "title": "This could be the wettest day in modern L.A. history",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-01T18:10:27+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cats": [
-    "Eye on the Storm",
-    "Feature Article",
-    "Weather Extremes",
-    "Bob Henson",
-    "Jeff Masters"
-   ],
-   "description": "Widespread, potentially extreme flash flooding posed a serious threat on Tuesday across the L.A. metro area.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/12/dec1-california-ominous-sky.jpg",
-   "paragraphs": [
-    "Preparations moved into high gear on Monday ahead of what could be one of the most powerful 24-hour storm systems in Los Angeles history. Multi-day atmospheric river events can bring their own grim havoc, but for a top-end Southern California winter storm centered on a single calendar day, Tuesday’s setup checks virtually all the key boxes. Among the factors making this such a dire situation:",
-    "The National Weather Service’s Weather Prediction Center (WPC) placed the entire L.A. basin – more than 13 million people – in an unusual “High Risk” area for excessive rain (level 4/4) leading to flash flooding. Such high-risk days account for an outsized share of the total U.S. impact from flash flooding. A 2023 study analyzing data from 2010–2020 found that 39% of all flood-related fatalities and 83% of all flood-related property damage occurred in or near a WPC High Risk area. WPC warned: “This is expected to be a major event, with persistent high rainfall rates leading to the possibility of catastrophic flash flood impacts, with debris flows and urban flash flooding likely.”",
-    "Rainfall rates and totals will be lower across the interior deserts and valleys just north and east of L.A., including parts of Kern, San Bernardino, and Inyo Counties. Yet in these typically arid places, the event may be even more unusual, perhaps producing 2- to 4-inch daily rainfall totals that one would expect only once every 100 years (a 1% chance in a given year), WPC warned.",
-    "One of the biggest localized concerns is the burn scars from the Eaton and Palisades Fires, which raged across the northern foothills of the L.A. basin in January 2025. These blazes – the second and third most destructive in world history – ripped across more than 37,000 acres, destroying more than 16,000 homes and other structures. The burn scars left by such infernos can be dangerous for years afterward during flash floods, as rain flows more quickly atop the denuded landscape and can carry debris downstream.",
-    "Individual property owners have handled most of the cleanup from the Eaton and Palisade Fires, and much apparently remains to be done. The news site CalMatters quoted Mark Pestrella, director of Los Angeles County Public Works and chief engineer of the Los Angeles County Flood Control District: “We have quite a load still sitting on homes, being controlled by erosion control measures and extra efforts by flood control and city forces… This storm event is enough for us to see bowling ball-sized and/or mud flows just from an individual property.”",
-    "The intense rainfall rates and quick-hitting nature of this storm will likely keep most of the rainfall focused between midnight Monday night and midnight Tuesday night. This timing could produce some of the largest calendar-day rain totals ever recorded in the Los Angeles basin. Compact, intense cells will lead to big variations across small areas, but in general, the 2- to 6-inch range expected across most of the L.A. urban area – with 6- to 12-inch totals possible in the coastal foothills – could easily propel Tuesday into the top-ten lists shown below, and it would not be a shock to see one or more all-time records unseated."
-   ],
-   "lede": "Widespread, potentially extreme flash flooding posed a serious threat on Tuesday across the L.A. metro area."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/01/lakes-streams-rain-and-temperature/",
-   "title": "Lakes, Streams, Rain, and Temperature",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-01T18:00:00+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cats": [
-    "Rainfall"
-   ],
-   "note": "Skeptic blog",
-   "description": "Guest Post by Willis Eschenbach (@WEschenbach on X) Well, the alarmists who publish over at Science magazine are at it again. I came across an X post from",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://wattsupwiththat.com/wp-content/uploads/2026/11/rainy-lake.webp",
-   "paragraphs": [
-    "Extreme global heat in 2023 and 2024 triggered an unprecedented decline in the planet’s surface freshwater resources, with river flows and lake and reservoir storage falling sharply, even in humid regions. The findings in Science underscore a critical vulnerability of global hydrology and water security.",
-    "Figure 1. Original caption from the study: Interannual variability of global water availability and air temperature. Annual time series 5 (1991–2025) of A, air temperature anomaly (°C, red) and precipitation percentage anomaly (%, dark blue); and B, percentage anomaly of streamflow (%, blue) and surface water active storage (%, teal). Note that surface water storage refers to active storage, defined as the volume above the minimum observed water level. Anomalies are calculated relative to the 1991–2020 multiannual-mean baseline for global land (excluding Greenland and Antarctica). Shaded areas denote the uncertainties expressed by ±1 standard deviation. Note the sharp increase in temperature and simultaneous decline in hydrological variables in 2023. SOURCE",
-    "(A minor point. The caption says that B shows “percentage anomaly” while the graph itself says it is a volume anomaly … but I digress …)",
-    "In any case, that graphic certainly gives the appearance that recent temperature changes are driving variations in surface water (lakes) and streamflow.",
-    "Now, as you can see in Figure 1 above, the surface water storage and the streamflow track very closely. So for clarity I will use the sum of the two in my analysis below.",
-    "The underlying article is yclept Abrupt surface water decline during 2023–2024 record warming. As usual, the article is paywalled. However, here are the Editors’ Summary and the Abstract (emphasis mine).",
-    "Although climate warming is expected to accelerate the hydrological cycle, its impact on terrestrial hydrology is not yet clear. Zhang et al. used a large database of streamflow observations to reveal a global-scale decline of streamflow and surface water storage during 2023–2024, a period of record warmth. Their findings showed that extreme warming can induce abrupt water losses even in humid regions. The global water cycle also does not always respond linearly to temperature change. These shifts can disrupt terrestrial carbon cycles and endanger global biodiversity, and extreme warming can override precipitation increases. —Jesse Smith",
-    "Global warming is expected to accelerate the hydrological cycle, yet its impact on terrestrial water availability is uncertain. Using assimilated streamflow observations from 150 major basins and satellite data for over 1.2 million water bodies, we show a global-scale synchronized decline of streamflow and surface water storage during the 2023–2024 record-warm period, the largest reduction since 1991. South America accounted for 70.4 ± 4.2% of the global streamflow decline. This abrupt depletion was driven by compound ocean–atmosphere forcing, in which concurrent El Niño and tropical North Atlantic warming triggered large-scale atmospheric subsidence, moisture divergence, and amplified drought. These findings reveal that extreme warming can induce abrupt water losses even in humid regions, underscoring a critical vulnerability of global hydrology and water security."
-   ],
-   "lede": "Extreme global heat in 2023 and 2024 triggered an unprecedented decline in the planet’s surface freshwater resources, with river flows and lake and reservoir storage falling sharply, even in humid regions."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa1l5YVZlbUdrV285OGxQS182MzB6M3pfWk5PV09XaXpUb1dNcTR0TFNIQU1JcFN3bmhkUkdQMk1NMm5yTUs0eG1ULWUyQVRHZjhpdFlPZUl3ZFZydXNPU3MtWnRNbTZ6SlRXM2pDb0FSTmZLaGQ3ZHg4ZnVzcTBCdjRLa0tZUjFJWXd2QlZ2V2xyX1Ywd2RmaFhObVMwb2hEd1Y2SzdVTGs?oc=5",
-   "title": "America’s new chip controls will hit China’s AI industry hard",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-01T17:56:52+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.climatechangenews.com/2026/12/01/failed-cop31-deal-governments-antalya-oceans-what-happened/",
-   "title": "After failed COP31 deal, governments seek to revive progress on oceans",
-   "source": "Climate Home News",
-   "desk": "politics",
-   "published": "2026-12-01T17:41:01+00:00",
-   "seen": "2026-12-03T05:05:06+00:00",
-   "cats": [
-    "News",
-    "Oceans",
-    "cop31"
-   ],
-   "description": "Negotiators tell Climate Home News they will pick up strong measures on oceans which were lost when the Antalya climate summit ended without a cover decision",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.climatechangenews.com/wp-content/files/2026/12/Block_Island_offshore_wind_farm_P6290638m.jpg",
-   "paragraphs": [
-    "The failed Antalya Pact left what had been trailed as a \"historic\" deal for oceans in limbo. Governments are now seeking to piece it back together and deliver a roadmap for ocean measures to feature prominently at a key review of global climate policies in 2028.",
-    "With a strong push from co-presidencies Türkiye and Australia, COP31 was set to deliver a major package on oceans, which would have called on countries to add \"blue\" policies to their national climate plans and started a process for ocean measures to feature in the next Global Stocktake in 2028."
-   ],
-   "lede": "The failed Antalya Pact left what had been trailed as a \"historic\" deal for oceans in limbo.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZTM4a0ZXQXBYS2pna19xMTBGbXhxTnI2SmlBSjZ0N2gtZ0hSSkpUcTFuT2pWT3d3S0tsSDY1UzFSdFdvQ0lVdjMweEVNR2pmZ2lWMS1tQm82MmtlQUh3Q095dEJjZVhhTjI0c3QwZVhfMGxpMndiUi1ibHFBaVlZaHNsaXRtMUczb01vUXp4YjR1Yy1Iak1BVDh6OW5EOG13Sk9qMQ?oc=5",
-   "title": "How El Niño Is Ramping Up the Rain Over Los Angeles",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-01T17:36:14+00:00",
-   "seen": "2026-12-05T04:24:36+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://science.nasa.gov/blogs/notes-from-the-field/2026/12/01/something-old-something-new-something-borrowed-something-hyperspectral/",
-   "title": "Something Old, Something New, Something Borrowed, Something Hyperspectral",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-12-01T17:00:42+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cats": [
-    "Oceans",
-    "PACE (Plankton, Aerosol, Cloud, Ocean Ecosystem)",
-    "Water Blooms"
-   ],
-   "description": "The NASA PACE Validation Science Team partnered with long-running monitoring programs in the North Pacific",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://assets.science.nasa.gov/content/dam/science/esd/blogs/2026/wharf_photo.jpeg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-   "paragraphs": [
-    "In the spring of 2025 and fall of 2026, members of the NASA PACE Validation Science Team (PVST), from Oregon State University’s Department of Botany and Plant Pathology and Department of Microbiology, partnered with two long-running monitoring programs in the North Pacific Ocean: Fisheries’ and Oceans Canada’s Line P and La Perouse sampling programs. The efforts of the PVST, focused on particles and biological rates, rely heavily on “borrowing” space and time aboard research vessels that have existing expeditions and allow us to piggyback. To this end, the Line P and La Perouse programs have been instrumental to our work in the North Pacific.",
-    "Nicholas Baetge (left), Jason Graff (middle), and Tara Conrad (right) stand near the bow of the Canadian Coast Guard Ship John P. Tully after a successful Line P sampling transect in spring 2025. Christina Kong",
-    "Line P’s most western sampling point is at weather station PAPA, a historic and still-active oceanic observation site established in the northeast Pacific Ocean at 50°N, 145°W in 1949 and known as Station P. Line P has existed as an ocean sampling program since 1959.",
-    "The La Perouse Program, focused on higher trophic levels like zooplankton, has been sampling Vancouver Island’s western shelf and surrounding waters since 1979.",
-    "Together, the programs provide a wide dynamic range in ocean properties and ecosystems. Line P reaches far into clear, blue open-ocean waters, while La Perouse provides the contrasting particle- and plankton-rich waters of the coastal shelf. They make an ideal pair of expeditions for PACE validation efforts.",
-    "Map of the Line P (blue) and La Perouse (red) ship tracks departing from Vancouver Island, British Columbia, for the April and May 2025 efforts. Jason Graff",
-    "The OSU field team consisted of researchers Jason Graff and Nicholas Baetge (now at the Bermuda Institute of Ocean Sciences), with OSU’s Toby Westberry, Kim Halsey, and graduate student Tara Conrad joining the expeditions in 2026. The OSU team also collaborates with Philippe Tortell and his Ph.D. student Christina Kong, from the University of British Columbia in Vancouver.",
-    "In addition to borrowing time and space on the Canadian Coast Guard Ship John P. Tully, OSU and UBC collaborators borrowed instruments from each other and combined efforts to collect continuous underway hyperspectral and multispectral optical data related to plankton and particles, and to conduct incubations to measure rates of phytoplankton primary productivity.",
-    "Each expedition has been highly successful, with targeted measurements collected at PACE overpass times and daily incubations to measure rates of primary production. Despite the frequently cloudy skies we sail beneath when working in this region of the ocean, our efforts in 2025 resulted in many satellite matchups useful for validation efforts of the PACE Ocean Color Instrument. We are hopeful that the recently completed September 2026 efforts will provide a similarly high number of data matchups. Frequent breaks in the clouds can provide the conditions for PACE to “see” the ocean and afforded us some fun and beautiful moments at sea."
-   ],
-   "lede": "In the spring of 2025 and fall of 2026, members of the NASA PACE Validation Science Team (PVST), from Oregon State University’s Department of Botany and Plant Pathology and Department of Microbiology, partnered with two…"
-  },
-  {
-   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-   "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-12-01T17:00:05+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cats": [
-    "Skywatching Tips",
-    "Geminids",
-    "Jupiter",
-    "Meteor Showers",
-    "Skywatching",
-    "The Solar System"
-   ],
-   "description": "Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://assets.science.nasa.gov/content/dam/science/psd/solar-system/skywatching/2026/december/Geminids_Composite_Kevin%20Key%20via%20Flickr_CC%20BY-NC-SA.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-   "paragraphs": [
-    "A spacecraft bound for Jupiter swings by Earth, one of the year's best meteor showers lights up the night, and a supermoon closes out the year.",
-    "On December 3rd, NASA's Europa Clipper makes a return visit to Earth on its journey to Jupiter's icy moon, Europa. It's using Earth's gravity to change its course and gain the speed it needs for the long trip to Jupiter.",
-    "Europa Clipper is scheduled to arrive at Jupiter in 2030. Check out NASA's Eyes on the Solar System to preview this event or follow along in real time.",
-    "Next up, one of the best meteor showers of the year. The Geminids peak overnight between December 13th and 14th, with bright meteors possible across the sky. The meteors appear to radiate from the constellation Gemini, but you don't have to look straight at Gemini to see them. Just find a wide view of the sky.",
-    "Most meteor showers come from comet debris. The Geminids are different. Their tiny bits of debris come from an asteroid-like object. This year, the crescent Moon sets early in the evening, leaving darker skies and ideal conditions for spotting Geminids meteors. For the best view, get away from city lights, give your eyes around a half an hour to adjust to the dark, and look up.",
-    "On December 21st, the winter solstice arrives. For the Northern Hemisphere, it's the shortest day and longest night of the year. In the Southern Hemisphere, it's the opposite. December's longer nights are a great time to spot the Winter Triangle, made up of three bright stars: Sirius, Betelgeuse, and Procyon.",
-    "Start by finding Orion's Belt. Follow the three stars down toward the horizon to find Sirius, the brightest star in the night sky. Then look for reddish Betelgeuse in Orion's shoulder and nearby Procyon to complete the triangle.",
-    "December has one more skywatching treat, a supermoon. The Moon reaches full phase on December 23rd. A supermoon happens when a full Moon occurs near the closest part of its orbit around Earth. It can look a little bigger and brighter than the average full Moon, though the difference is subtle.",
-    "You can stay up to date on all of NASA's missions exploring the solar system and beyond at NASA Science."
-   ],
-   "lede": "Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGhzeEVDYTVXRXNzR0xCYnVhckdLSE5VSS0zdXBvY3dYbTJhZFR4djFXMFhveU1ZRTJ3RUNTMVJnTGxBazlXV1ZMNzZaS2NkaVY2OXFtSGpHV1BGcHY1NVluaHdpbHRXOWNMbGZSc0dLM1ljOUxyWUhWdW9XeGw1SDRCOHpxQ0R2aUdtMXF5WEVjQlNkYTJJS2hYZXppWVEzWWhnTlQ3Y244S0lQS3FwVVRmWmpCZw?oc=5",
-   "title": "Turkey Says It’s Ready to Give Up Russian Missiles for F-35 Jets",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-01T16:59:44+00:00",
-   "seen": "2026-12-05T14:24:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN1R5amVWNzVoVEctMWNZTENtRE9Yc1R1Q2tmdVVSNldrVkRaU1ZNLTg5RU9KYTJjR2J1VFpXd3RYbFV4SGRwYzRoNk1lYU9lYmJPS2RoT2hTZ1o0dThQaHBFNDlxaGNkLVF5NTJwV3gzeDgtbDFJLU9fTmk2NDBpQVFrOG1WVU9FVkJXbmFRNHp3am5aNHhMT2MyclpfenVT?oc=5",
-   "title": "Germany charges 2 over alleged Russian plot to kill drone supplier to Ukraine",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-12-01T16:07:00+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFlSMGdoOE9NRm55OERFbFVrNzhiRldtT0VnLXNMc2tqY2hWdHROamJOVXdaZzJrbTBKZWpKNWVLZlQ2ZVNTR3lVckx2cy1mT0pTZUs1V1BKcjRhWGxCX2dSRHpWR2xXamdUSnNJTUQxRVlPZHZIeG83cmh2QU1Sbm5NdUtSU01zOVBmY2JjU2FkTGJYdnJ0d0otZHJucnNFUU1XMnZfRVZXbF9xeU4wb3FaOA?oc=5",
-   "title": "African Development Bank Plans $250 Million for Green Transport",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-01T16:06:23+00:00",
-   "seen": "2026-12-05T04:24:36+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUVZXVUVvWDZQcEZHNVpGamVVRVJzVjZFU0JVUkhISC1McEtFdUJ3ZnpIbmNSTEdkdFZ4YWdEWDJyQjF0Q3F4M1FPbFFncVNCdFlWNVNRWkN4VEhRUlFLNFB3VzZWR2tKTjBmWmRtekxaUjRac2J0R1p0aHJFd0RaX1V2VkVkbjNwdDI3UkxfV2hwSDg5SEhN?oc=5",
-   "title": "And The Economist’s word of the year for 2026 is...",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-01T15:21:34+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOC0tZENETlBXWDg2WGR1anQ0MmpWZXgxdmZ5SmZWOGNyNkZNY3pZUmptLW52QVpuUTAxUEtUNXJoWXA2N2tudnlPX0U1SlpNU1h0UXI5Ui1JbGZrbVpVRTU2SFBoNE5NQXpPNEtGc3l4c0tnUjdnMTE0Y0VwNWRKbTFNVmd0aHhyeE1XeEhBT0Y?oc=5",
-   "title": "El Nino toll hits India and South Africa",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-01T14:59:00+00:00",
-   "seen": "2026-12-05T14:24:48+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://climatediplobrief.substack.com/p/climate-diplomacy-brief-december",
-   "title": "Climate Diplomacy Brief: December 2026",
-   "source": "Climate Diplomacy Brief",
-   "desk": "politics",
-   "published": "2026-12-01T14:25:07+00:00",
-   "seen": "2026-12-05T04:24:36+00:00",
-   "byline": "Ed King",
-   "description": "Race to be UN boss heats up, IMO climate talks resume, battle over IPCC budget set to rage",
-   "image": "https://substackcdn.com/image/fetch/$s_!LIRL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0a4270e-f30b-4379-8afe-a8925585e260_1200x800.jpeg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "UN boss It’s deadlock in the race to be the next UN chief. Guterres steps down on 31 Dec. A 30 Nov straw poll saw Costa Rica’s Rebeca Grynspan retain the lead with 11 votes. Three veto-wielding P5 back her. Two oppose (Russia & US). The UAE’s Lana Nusseibeh tops the Polymarket index after winning 8 votes in favour/5 against. One P5 opposed her candidacy - likely the UK, with France & China possibly signalling ‘neutrality’. Fences = splinters.",
-    "Climate/war Grynspan remains the pick of those opposed to the series of ruinous wars involving the UAE in recent years. Abu Dhabi’s fingers are all over running conflicts in Sudan, Somalia, Libya and Yemen. Nusseibeh was the UAE’s chief diplomat to the UN 2013-2024. On climate, she has towed the UAE line on fossil fuels (largely not mentioning them). More votes are expected imminently. Will the UK stay its course under Trump/Putin pressure?",
-    "Impact The 38th floor at UN HQ must be a tough place given the state of the world, but on climate it has power. Guterres took convincing but ultimately made climate the core of his global pitch. Greta Thunberg’s 2019 UNGA address, his Time Magazine front page knee deep off Tuvalu, quit coal speech in 2020 and ‘ code red ’ warning in 2021 were all signs of a man on a mission. At times he seemed alone, and his voice was all the more poignant for it.",
-    "UN hat-trick Imperial collapse. Arid deserts. Colonial extraction. An aged and erratic emperor. ​​Timothée Chalamet in leather. That’s enough of Dune 3. The trilogy you’re here for started with COP31 (meek ending, average cast, poor directors, bad trams), kicked on with the UN shipping and climate talks (eccentric cast, awful dialogue, Panamanian double-agent) and ends with the 1-3 Dec IPCC AR7 and budget talks (old men in beards).",
-    "IMO: Punting “We’re going to need some magic”, is the take of veteran IMO shipping & climate observer Tristan Smith as UN talks on a net-zero framework for shipping resume in London. Either the 120 countries taking part agree on a plan to cut shipping pollution or the world faces “a patchwork of expensive and burdensome regional regulation”, Smith says. Shipping is a big deal: 2-3% of global GHG, carrying 80% of global trade.",
-    "IMO: Pirates The US, Saudi Arabia, Russia and other petro states reckon it’s all too hard. Panama has joined their club (odd, given its COP31 antics ). Japan, Brazil, Canada, the European Commission, Ireland, Norway and China are among those exploring a safe port. Still, the IMO can adopt regulations through a two-thirds vote in favour, giving countries fed up with the COP consensus-based decision making a unique opportunity to make progress.",
-    "IPCC: Political The flop COP31 did launch the GST2, which countries use to ratchet up ambition. The COVID-19 pandemic accidentally aligned the first GST with the previous (AR6) IPCC assessment cycle. UNFCCC parties got to make the most out of (relatively) fresh IPCC conclusions, and now some appear determined to never let that happen again, despite 1.5C overshoot ringing alarm bells."
-   ],
-   "lede": "UN boss It’s deadlock in the race to be the next UN chief. Guterres steps down on 31 Dec. A 30 Nov straw poll saw Costa Rica’s Rebeca Grynspan retain the lead with 11 votes.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnRkNfTGUweVBpaXYyQ2oyb0hsaVVPeWMtdm9heV9xbE9Oc01RZGctSm1EZGVwUGRsUlRiWGRwbmJ6SlRXNmw3YncyN29Vd096OWdoSDkwQWU1VUpBTnF2UXBKZmtYTHhsUGxWQnZvRG9HLUNnamt1UHVSd2MzQQ?oc=5",
-   "title": "December 2026",
-   "source": "Climate Diplomacy Brief",
-   "desk": "politics",
-   "published": "2026-12-01T14:25:07+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "byline": "Ed King",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVJIMl95X3hjUDdPM2FqWlh1b2lBZ3Z3eEpUeTlDMlo2UHlvbENLa01LNVlid2x3RmVWT3JjVE96RExCaTV4RktsN3FnQXhkOE9MQVhBZ0dfdjB3T2YzRnNhLXhHbEhCd0lQUTctQko2S0ZvYV9JTkVRVTlVQVNxS05lVFlQUXpLS3c?oc=5",
-   "title": "Cyprus is ready to join Schengen area, European Commission to announce",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-12-01T14:09:00+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/01/the-uns-collapsing-specter-of-apocalyptic-climate-change/",
-   "title": "The UN’s Collapsing Specter of Apocalyptic Climate Change",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-01T14:07:00+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cats": [
-    "Alarmism",
-    "Climate Politics",
-    "Energy",
-    "Angela Wheeler",
-    "Antalya",
-    "Co2 coalition",
-    "COP31"
-   ],
-   "note": "Skeptic blog",
-   "description": "Antalya’s failure clarifies that large parts of the world will not subordinate energy security and human welfare to an activist timetable. There simply is no scientific basis to perpetuate the specter of a climate emergency.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/necati-savas-cop31-energy-ministerial.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "The United Nations’ promotion of its apocalyptic vision of climate change ground to an embarrassing halt – or at least a pause – in Antalya, Turkey, this weekend. For the first time since the U.N.’s 2009 summit in Copenhagen, negotiators left without a final agreement, having failed to reach agreement on language continuing the campaign to end the use of carbon dioxide-emitting fossil fuels.",
-    "Refusing to abide by this key tenet of climate dogma were oil-producing nations, led by Saudi Arabia and including Russia. The European Union and a bloc of smaller states walked away rather than acknowledge that the premise of fossil fuels causing a global catastrophe has been a falsehood all along.",
-    "Coal, oil, and natural gas remain the foundation of modern civilization, delivering economical and reliable energy that intermittent wind and solar cannot match. Fossil fuels are the reason for the global eradication of extreme poverty, the increase in life expectancy, and soaring crop yields. Nitrogen fertilizers derived from natural gas support roughly half the world’s population. Telling developing countries that they must forgo these fuels in the name of a theoretical and negligible atmospheric cooling is a demand that they remain poor for no good reason.",
-    "That U.N. aim always has been to gain political power, not to advance a scientifically based imperative. Since the 18 th century, atmospheric CO₂ has risen from 280 parts per million to 420 ppm. The planet has warmed modestly, a natural recovery from the Little Ice Age. Satellite data clearly show global greening, as higher CO₂ increases photosynthesis and improves water-use efficiency, benefiting plants, including ones that feed us. Long-term records contradict climate activists’ repeated claims of runaway increases in hurricanes, droughts, and floods, while climate models have regularly overstated warming and predictions of extreme temperatures are shown to be implausible.",
-    "The main temperature threat is the absence of warmth, a fact confirmed in mortality records showing cold-related deaths far exceeding deaths from heat. Modern warming is in fact a lifesaver, just as past warm periods were associated with thriving civilizations of the Minoans, Romans, and others.",
-    "The Antalya deadlock exposes the procedural absurdity of the process. The unanimity required in achieving agreement is regarded by activists as an “Achilles’ heel” when it is simply the normal operation of a system that cannot force the world to pretend that energy density and reliability – hydrocarbons’ key advantage – do not matter.",
-    "While diplomats haggled over wording in Turkey, the leaders of the United States, China, and Russia – three of the four largest users of fossil fuels – met elsewhere and agreed to increase petroleum production. That is the actual energy policy of the real world.",
-    "Governments are already under pressure from high fuel costs driven by conflict, disruptions in the Strait of Hormuz, and refining constraints. Citizens notice when electricity and transport become expensive and unreliable. They notice when fertilizer prices spike and food costs follow. Conference-center communiqués that treat coal, oil, and gas as moral stains rather than practical necessities are little more than products of a sideshow."
-   ],
-   "lede": "Antalya’s failure clarifies that large parts of the world will not subordinate energy security and human welfare to an activist timetable. There simply is no scientific basis to perpetuate the specter of a climate emergency.",
-   "cop": true
-  },
-  {
-   "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
-   "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
-   "source": "Carbon Brief",
-   "desk": "politics",
-   "published": "2026-12-01T13:12:09+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cats": [
-    "Uncategorized",
-    "Attribution",
-    "attribution study",
-    "climate change attribution",
-    "El Niño",
-    "El Nino",
-    "ENSO",
-    "extreme event attribution"
-   ],
-   "description": "The “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate change.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3G70833-1-1.jpg",
-   "paragraphs": [
-    "This is according to new research, published in Environmental Research Letters, that uses the science of “ extreme event attribution” to determine the impact of climate change on the event.",
-    "Using models to forecast how the climate pattern will unfold in the coming months, the authors determine that the “exceptional” 2026-27 El Niño will peak at a record-breaking 3.23C.",
-    "The study uses a measure of strength that removes the background effect of warming on the world’s oceans, allowing the authors to isolate how the other effects of climate change – such as changes in atmospheric and oceanic circulation – are affecting the ongoing El Niño.",
-    "The study shows that “there is a clear human fingerprint on this event”, the lead author tells Carbon Brief.",
-    "The forecasted event was made 6.5 times more likely and 0.61C “stronger” due to human-caused climate change, according to the study.",
-    "An expert who was not involved in the research says the results should be taken with “more than a pinch of salt”, warning that there is a “well-known” discrepancy between historical observations of El Niño and the simulations of the event produced by models.",
-    "El Niño is the warm phase of a recurring climate pattern in the tropical Pacific called the El Niño-Southern Oscillation (ENSO).",
-    "The ongoing “ super El Niño” has already broken a number of records and fuelled wildfires in Indonesia and “ super typhoons” in the west Pacific. The event is also expected to contribute to record – or near-record – global temperatures in 2026 and 2027.",
-    "Scientists have historically tracked the strength of an El Niño by monitoring temperatures in a section of the central Pacific called the Niño3.4. Traditionally, this deviation is measured using the Oceanic Niño index (ONI), which tracks how far conditions in Niño3.4 depart from normal on a three-month running average."
-   ],
-   "lede": "The “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate change."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUXRwWjdOcUNyb3ZTTXUzeFhBbWNYeHZ6QjlKVmhLSHF0cFozQmFIQ0paQ0N0cFgxN2xnNjFySXRLN1I4TVlNbXhuQW5oUmx3X09JV1k1V2RUWThVZlpSN1Nycktta19tR0tJRmdTaGNUT2duektCUms2M1l3MnJ2cldITHNCeklVaDhxWDV3a0tGUHptV3JneEFWLVRPdUhpZUpR?oc=5",
-   "title": "As multiple sex abuse cases hit Amish country, women urge leaders to protect victims",
-   "source": "Associated Press",
-   "desk": "reporting",
-   "published": "2026-12-01T13:09:00+00:00",
-   "seen": "2026-12-06T03:58:05+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
-   "title": "Global heating makes current El Niño six times more likely and more intense, study finds",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-01T13:01:01+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cats": [
-    "El Niño southern oscillation",
-    "Climate crisis",
-    "Environment",
-    "Natural disasters",
-    "Bushfires",
-    "Drought",
-    "Flooding"
-   ],
-   "description": "Techniques from emerging field of climate attribution science determine that ‘we’re changing something very intrinsic to the climate system’, says researcher",
-   "image": "https://i.guim.co.uk/img/media/9b41601c6db99b5de8792f19c3705013686f78d4/966_0_5490_4392/master/5490.jpg?width=140&quality=85&auto=format&fit=max&s=3d5f3c23200922ca64365b486138b181",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "The climate crisis has made the current El Niño six times more likely to have occurred and significantly more intense than in a preindustrial climate, new research suggests.",
-    "The study, published in the journal Environmental Research Letters, is among the first to attribute the strength of an individual El Niño event to human-caused global heating due to greenhouse gas emissions.",
-    "The 2026-27 El Niño, which has not yet peaked in intensity, is forecast to be the strongest on record.",
-    "Scientists used techniques from the emerging field of climate attribution science, which to date has primarily focused on identifying what role the climate crisis has played in the likelihood of extreme weather events, such as heatwaves and bushfires.",
-    "Study co-author Dr Mandy Freund, of the University of Melbourne, said the research provided “evidence that we’re changing something very intrinsic to the climate system”.",
-    "“El Niño events have been around for millions of years, and now they’re intensifying because of us. If we don’t cut emissions, we will see more of them in the future and even stronger ones potentially,” she said.",
-    "El Niño is the warm phase of the El Niño-Southern Oscillation (Enso), one of the key drivers affecting global climate. During an El Niño, sea surface temperatures in a region of the equatorial Pacific known as Niño 3.4 become warmer than average, resulting in a shift in atmospheric circulation.",
-    "The researchers used a metric known as the Relative Oceanic Niño Index, which is used operationally by forecasting agencies and removes the influence of background ocean warming, to account “for the actual amplitude that comes from the El Niño event itself”, Freund said.",
-    "Accounting for uncertainty in the climate models – including if the current El Niño turns out to be weaker than forecast – “we had a range between three to 18 times more likely due to climate change”, Freund said."
-   ],
-   "lede": "The climate crisis has made the current El Niño six times more likely to have occurred and significantly more intense than in a preindustrial climate, new research suggests."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1dXRVNQX0plWGZtOFljUTBrWk05ZklsZjlwVEU4OE41T0lxYkVsYXBBYzBrMkVFbkdhRHJNdmVtcm5OTF9samdKNl9IbHIycnJjME8yVnNkcDhDd0NsZG5YLV9iS29UdzZydE50U0xQYVVBeEN5UzJWVFNmT3prenlWakYyNWVNV0VLdFV0a3dQTFVwWGIwNmRZeVJZU2pjXy1iUFNkRTJlOFRkRXB5NkZ3QjNoZw?oc=5",
-   "title": "Ford will end car production in Germany as ailing auto industry suffers fresh blow",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-12-01T12:27:00+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON3pIUWQ5RVFWVDV2WVc4RDBqckJXVktIeUxoZnAzMGdraDlwakZySkIyNk1aLWt2UjdkSHV6eXNBTEhSR2ZoM2FvZnhjejA4MGk2SFZJMTBjbWJXb0JTQ3Y1V2dER0pPWWlENDNnTlNtZXhQT2xLY1NDVFpmS1Yya2d3WUd3dFZVTEpCcFF1bWhzYzA1ejZWT3NjWWRCbmJqZ0gzRGZ2MU5EUzVBcGc?oc=5",
-   "title": "Los Angeles to Evacuate Hundreds From Life-Threatening Storm",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-01T12:07:06+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaExBdm9IODFVV0llMThMcmtHN21fMGtzSjQ4Y0hlbWxxVDVVUThwbi1qM3hQb0xqOHZTcmVZT256MW1QbVFqWDhyZXF5NEJ4Y1lhRGlaenB1ZGdNUWhkUFZXckwwc282cUNHUTRxbnFzTjNLSVpTc0NsclJRMUtQYnRoV3YxZEpGNWltYmszWlo3LU8zSTNIYldSckszSDBMZk1rYXVhZFBOb093OE8zOXFSNHgzZw?oc=5",
-   "title": "Equinor Backs Startup That Captures Carbon Dioxide From Seawater",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-01T12:00:07+00:00",
-   "seen": "2026-12-04T22:31:40+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmVaeGFwVF80S0pfRHhkOVhaSXZuN3pyaW5ZR0dCbC1KVDE1Z2JwTDhiRnBLU3lrY2RVWkNoTHJoZnpUZmhqcTZKQ1ozTXpLeVdpR3RzMzhyZkN0Wkk2bHFUOGZtMlB5WUwxOUJGYlhQWWtwWURpX1B2Y2xRU09leGdWOA?oc=5",
-   "title": "US Takes Rare Step of Warning Companies on China Business Climate",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-01T12:00:01+00:00",
-   "seen": "2026-12-03T05:05:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/pinturas-oniricas-capturan-el-dolor-de-un-mundo-que-se-calienta/",
-   "title": "Pinturas oníricas capturan el dolor de un mundo que se calienta",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-01T12:00:00+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cats": [
-    "El arte",
-    "En español",
-    "Guatemala",
-    "Yessenia Funes"
-   ],
-   "description": "La artista Ludi Leiva reúne temas de naturaleza, inmigración y pérdida.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/11/1126_Ludi_1600.webp?fit=1600%2C921&ssl=1",
-   "paragraphs": [
-    "Hubo un tiempo en la carrera de Ludi Leiva en que todo lo que dibujaba eran personas. Su primera exposición individual en Londres presenta un número sorprendente de ellas: cero. En su lugar, el foco está en la naturaleza: enredaderas, lagos y soles vibrantes.",
-    "“El duelo climático es un gran motor de todo eso”, dijo Leiva. La artista, radicada en Estocolmo, afirmó que ya no puede admirar un paisaje sin sentir también una punzada de melancolía ante la posibilidad de que los seres humanos pronto lo alteren. “Hay una palabra en sueco, vemod”, dijo Leiva. “Es esa sensación de duelo anticipado en la que, mientras disfrutas algo en el momento, ya estás lamentando su pérdida porque sabes que es efímero”.",
-    "Leiva conoce bien esa sensación fugaz. Durante los últimos 12 años, ha pasado de Canadá a América Latina, de Nueva York a Europa, pero es en la naturaleza donde a menudo encuentra su sentido de pertenencia. “In This Light”, su exposición debut, captura esa experiencia particular de sentirse en casa entre ramas y cursos de agua desconocidos. La muestra también transmite un mensaje urgente: el mundo natural que te rodea quizá no siempre tenga el mismo aspecto —ya sea por el cambio climático o por tu propia migración—, así que aprecia su maravilla mientras esté allí.",
-    "Las pinturas de Leiva incorporan una diversidad de paisajes y superponen montañas modestas sobre otras colosales. Como pinta a partir de la memoria, Leiva utiliza un disolvente para suavizar la pintura y crear un resplandor etéreo en sus obras.",
-    "De izquierda a derecha: “Moonrise in the Archipelago” y “Al atardecer”, retratos de la artista por Gustav Hjelmgren.",
-    "Mientras Suecia pierde glaciares a causa del cambio climático y se adentra en un nacionalismo de extrema derecha, la exploración de la ecología y la diáspora en su exposición resulta especialmente pertinente. A pesar de estar casada con un ciudadano sueco, la solicitud de ciudadanía sueca de Leiva fue rechazada recientemente tras cambios en las normas migratorias del país.",
-    "“Es un momento extraño para ser inmigrante aquí”, dijo. “Mi obra plantea las preguntas: ‘¿A quién pertenece el paisaje sueco?’ y ‘¿quién pertenece a este lugar?'”.",
-    "La artista, de 36 años, creció en Vancouver, pero pasó muchos veranos de su infancia en Guatemala, donde nació su madre. Sus abuelos paternos formaban parte de un grupo de artistas y académicos eslovacos que huyeron de su país después de manifestarse contra el régimen comunista.",
-    "“Siempre me encantó dibujar y pintar”, dijo. “Era mi vía de expresión creativa desde niña, desde que pude sostener un pincel”.",
-    "Leiva obtuvo la ciudadanía estadounidense por naturalización en 2009, mientras vivía en el estado de Washington, donde se dedicó al periodismo hasta que retomó el arte a mediados de sus veinte años."
-   ],
-   "lede": "La artista Ludi Leiva reúne temas de naturaleza, inmigración y pérdida."
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/last-summers-wildfires-dealt-a-major-financial-blow-to-minnesota-businesses/",
-   "title": "Last summer’s wildfires dealt a major financial blow to Minnesota businesses",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-01T11:59:00+00:00",
-   "seen": "2026-12-02T04:32:12+00:00",
-   "cats": [
-    "Audio",
-    "Jobs & Economy",
-    "Weather Extremes",
-    "Why we care",
-    "Wildfires",
-    "Ely",
-    "Minnesota",
-    "United States"
-   ],
-   "description": "Some small businesses near Ely lost a major portion of their annual revenue.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/120126_closedstore_1600.jpg?fit=1600%2C900&ssl=1",
-   "paragraphs": [
-    "In summer, tourists visit the Big Lake Wilderness Lodge near Ely, Minnesota, to hike, paddle, and enjoy the sights and sounds of the wilderness.",
-    "But last July, at the peak of the tourism season, wildfires tore across the region, and smoke filled the air.",
-    "Huber: “We did end up getting evacuated, and basically shut down for a little bit over a month.”",
-    "Owner Cheryl Huber says luckily, the flames did not reach her resort. But even after the air cleared, many tourists canceled their reservations.",
-    "Huber: “We’re all going to be suffering, and I can tell you that, to make our bills in the winter.”",
-    "To help, the United Way of Northeastern Minnesota launched a dedicated Ely Wildfire Recovery Fund.",
-    "According to the United Way, small business applicants reported losing an average of 40% of their annual revenue because of the fires.",
-    "Huber says she’s grateful because the United Way fund helped cover the cost of her insurance for the year.",
-    "But she’s unsure if she’ll be able to pay her premiums next year, and she worries about the possibility of future fires.",
-    "Huber: “You pray that nothing else is going to happen because if it does, literally, you’re probably going to be done with your business for good.”"
-   ],
-   "lede": "Some small businesses near Ely lost a major portion of their annual revenue."
   }
  ],
  "dropped": [

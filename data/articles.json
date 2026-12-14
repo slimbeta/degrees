@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:31:29+00:00",
+ "updated": "2026-12-14T05:06:32+00:00",
  "briefing": {
   "headline": "Fossil fuels, flooding and clean energy",
   "period": "Dec 7–13",
@@ -45,6 +45,320 @@
  },
  "articles": [
   {
+   "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+   "title": "Record Heat in California’s Coastal Waters",
+   "source": "NASA",
+   "desk": "science",
+   "published": "2026-12-14T05:01:00+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cats": [
+    "Earth Observatory",
+    "El Niño - Southern Oscillation",
+    "Ocean Temperature"
+   ],
+   "description": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209_th.jpg?w=1024&h=682&fit=clip",
+   "paragraphs": [
+    "The waters off the coast of California are running hot. The effects of a strengthening El Niño, stacked on top of an existing marine heat wave and long-term ocean warming, pushed sea surface temperatures into record-breaking territory in autumn 2026. What’s more, the thermal expansion of water has led to significant temporary rises in sea level along the coast, and the prolonged stretch of unusual ocean heat is disrupting fisheries and marine ecosystems.",
+    "This map shows sea surface temperature anomalies on December 9, 2026, when many areas were more than 9 degrees Fahrenheit (5 degrees Celsius) warmer than average (darkest red). The map is based on data from the Multiscale Ultrahigh Resolution Sea Surface Temperature ( MUR SST) project, a Jet Propulsion Laboratory effort that blends measurements of sea surface temperatures from multiple NASA, NOAA, and international satellites, as well as ship and buoy observations.",
+    "Since December 2025, scientists have been monitoring a marine heat wave —defined as a period of five or more days when sea surface temperatures are warmer than 90% of previous observations for the time of year— off Southern California’s coast. In spring 2026, before the arrival of El Niño, the event was setting sea surface temperature records. “This event was unusual on its own—we don’t often see heat waves of this magnitude off Southern California at that time of year,” said Andrew Leising, a research oceanographer at NOAA’s Southwest Fisheries Science Center. “This pre-existing heat wave made the heating effects of El Niño that much greater when it did arrive locally.”",
+    "With El Niño’s onset and strengthening since June, the area of unusually warm surface waters expanded northward and intensified. During an El Niño, trade winds over the equatorial Pacific weaken, which causes warm surface waters that are normally piled up to the west to “slosh” back toward the east. The sloshing occurs in pulses, during which a thickened warm surface layer propagates eastward —a phenomenon known as a Kelvin wave. This thickened top layer can heat up further from contact with the atmosphere and because it suppresses the upwelling of cool waters from below.",
+    "“The Kelvin wave pulses this year have been very strong, causing record-breaking warming not only at the surface but throughout the water column,” Leising said. “To me, the depth of the heating is the most remarkable aspect of this El Niño-driven heat wave.”",
+    "Analysis of satellite observations and data collected at monitoring stations along the California coast illustrates the scale and intensity of the marine heat throughout 2026. Sites off Southern California saw record-high sea surface temperatures on more than 100 days, as of early December, with more northerly locations seeing dozens of new daily highs. Temperatures were up to 7ºF (4ºC) above average on many days, and sometimes more.",
+    "The ocean heat is having various effects on coastal zones. Thermal expansion of ocean water is producing temporary rises in sea level, exacerbating risks of coastal flooding and erosion, especially when combined with high tides or storm surge. And the unusually warm water has the potential to fuel severe weather, as was the case with the storm that drenched Southern California on December 1."
+   ],
+   "lede": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
+   "title": "China's Xi says EU's trade diversification push should not mean excluding China",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-14T04:25:02+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUZsU0ZfM0ViWkNOVDhKUmw5Um5MODU5TEU0em9wV0pzZ3BvQzlzMkp4aC1YTU00Rl9ueElNSU90NDFlb1hNYU5iWFBuSmVSQkNRelkxNUF0aUpLSTRudmxIaUFnNGpkV2pMNDdvQndGbUhhX0xCdFpRQ2lueEJfVkUwdnFsSHVNUFpRSFpUSlU1LWktX05NaQ?oc=5",
+   "title": "UK's Burnham vows to call out Putin over Ukraine at G20",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-14T04:21:45+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaG13ajBWUERvenh5ZnVSZmRTY1BVRWR2dzBYeXFOakM0cTJEc0lSTHpnQy1oc1Y5UVRhMXJ3emYzdG1wV2VuY3pTaVhzc1hXdloxd1BidHh0TlBrWl83b3kycEFyV04xUllvMTY1enJkRVJUU3pJYmZEZzNWazd4VG5HcDd5ajVSMHpjeG1kZjR3dXktc3JqX00xcTI3N3JmM04td3M2MS0zVlRzR3p0ZjJXeW01RVlpUnVzOTNuVW5fSG9ZSDN0M2dlbGU0UQ?oc=5",
+   "title": "GE Aerospace to revise engine seal design for Boeing 777X, The Air Current reports",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-14T02:39:30+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
+   "title": "Xi Holds Talks With EU Chiefs as Brussels Toughens Trade Stance",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-14T02:29:00+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/13/2025-study-cloud-albedo-driven-shortwave-radiation-propels-global-warming-not-co2/",
+   "title": "2025 Study: Cloud Albedo-Driven Shortwave Radiation Propels Global Warming, Not CO2",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-14T01:55:00+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cats": [
+    "Albedo",
+    "Climate sensitivity",
+    "Clouds",
+    "Radiation",
+    "CERES",
+    "cloud albedo",
+    "Science Advances"
+   ],
+   "note": "Skeptic blog",
+   "description": "In other words, the last two decades of global warming has not been driven by trends in longwave forcing associated with greenhouse gases, but by the enhancement of solar radiation, which itself was predominantly (92%) driven by changes in clouds and surface albedo.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/02/Clouds_with_sunrise.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "The factors contributing to the RTOA that, in turn, determine the EEI are regarded as the drivers of global warming. From 2003 to 2023, the linear trend of RTOA was 0.51 ± 0.16 W/m²/decade.",
+    "The increase in RTOA over the 21st century has been dominated by the increase in shortwave radiation at the top of atmosphere (SWTOA) with a pronounced positive SW-driven warming trend of 0.85 ± 0.14 W/m²/decade. The enhanced absorption of solar radiation by the Earth system has been offset by a negative trend in longwave forcing at the top of atmosphere (LWTOA) amounting to −0.33 ± 0.12 W/m²/decade.",
+    "In other words, the last two decades of global warming has not been driven by trends in longwave forcing associated with greenhouse gases, but by the enhancement of solar radiation, which itself was predominantly (92%) driven by changes in clouds and surface albedo.",
+    "“In terms of the global mean, clouds account for 67% (0.57 ± 0.15 W m −2 decade −1) of the total positive trend in SWTOA (0.85 ± 0.14 W m −2 decade −1 ), surface albedo explains 25% (0.21 ± 0.04 W m −2 decade −1 ), water vapor contributes 7% (0.06 ± 0.01 W m −2 decade −1 ), ARI [aerosol radiation interactions] contribute 3% (0.03 ± 0.02 W m −2 decade −1 ), and the remaining −2% (−0.02 ± 0.02 W m −2 decade −1) is attributed to others [trace greenhouse gases like CO2 and CH4 and solar irradiance].”",
+    "As the authors of this study note, satellite observations (CERES) reveal the total net contribution to the RTOA for CO2 and solar irradiance combined was just -0.02 ± 0.02 W/m²/decade from 2003 to 2023. In other words, their climate impact was effectively zero.",
+    "Another negligible component 21st century climate forcing – and the primary subject addressed in the paper – has been the radiative contribution of anthropogenic aerosols. According to observations, “the contribution of aerosol direct effects was negligible (0.01 ± 0.04 W m −2 decade −1 )” over the last two decades, as the effects of reducing aerosol emissions in the Northern Hemisphere were negated by natural aerosol emissions (volcanism, wildfires) in the Southern Hemisphere. This conclusion contrasts with the prevailing narrative that human emissions drive global-scale trends in aerosol interactions with radiation and clouds.",
+    "As some here often say, it’s the sun, stupid. BMX, and Nails etc., will of course say the reduced albedo is a result of CO2 because that’s what the ”attribution pseudoscientists” say. Lol.",
+    "Is it that because of the fixed points of the change of state of H2O, these in turn determine the upper and lower limits for the cloud albedo-driven shortwave radiation?",
+    "Discussion of the topic is IRRELEVANT The water that becomes ice at 0℃ and then cools to between -40℃ to -70℃ and is the stuff doing the reflecting is doing it by shedding energy by “black body radiation”, the way all solid matter cools. Nothing esoteric, nothing super-sciency. The energy emitted at 0℃ comes from the latent heat of condensation (large) and then just cold ice to really cold ice. As soon as it is ice, it is performing REFLECTION Reflecting is a different process from radiating – look it up in advanced texts of thermodynamics and optics. One reason why I wish the knowledgeable sources here would stop using ‘albedo’ ‘forcing’ and ‘anomaly’ while communicating to this broader non-expert readership. There are perfectly good and understandable ways of addressing these using plain English."
+   ],
+   "lede": "In other words, the last two decades of global warming has not been driven by trends in longwave forcing associated with greenhouse gases, but by the enhancement of solar radiation, which itself was predominantly (92%)…"
+  },
+  {
+   "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+   "title": "How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+   "source": "Carbon Brief",
+   "desk": "politics",
+   "published": "2026-12-14T01:01:00+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cats": [
+    "Uncategorized",
+    "China",
+    "China CO2 emissions",
+    "China coal consumption",
+    "Coal",
+    "coal-to-chemical"
+   ],
+   "description": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/2RRPT2P.jpg",
+   "paragraphs": [
+    "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor was lower output from the “coal-to-chemicals” industry.",
+    "Coal consumption for the production of chemicals has contracted year-on-year in China for three months straight, from late August to November 2026, for the first time since at least 2020.",
+    "The sector, which has been a key source of growth in China’s CO2 emissions, has been slowing since the start of the Hormuz crisis.",
+    "After recording annual growth of 13% for the preceding three years, the outright contraction in recent months marks a sharp turnaround.",
+    "This contraction, along with lower emissions in the power sector, transportation, cement and steel, helped drive the largest fall in China’s quarterly CO2 since Covid.",
+    "Falling coal-chemicals output in the face of an oil-and-gas shock is surprising, as the raison d’être of the industry is to be an insurance policy against oil-supply disruptions.",
+    "The sector was, therefore, expected to be a major beneficiary of the Hormuz crisis, according to both Chinese and international commentary.",
+    "Instead, it has been hit by high coal prices that are tied strongly to gas and oil prices, with a resulting hit to demand, as well as coal-mining disruption and policies that favour coal power.",
+    "However, local governments and state-owned enterprises are still planning to accelerate the expansion of the industry, with the central government sending supportive signals.",
+    "These ambitions could be limited by economic viability, as the global oil market is expected to move to a supply surplus, as well as by China’s new carbon peaking policies."
+   ],
+   "lede": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor was lower output from the “coal-to-chemicals” industry."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZlFnLVhwQmR5QmlTNWRqWGdvbXVWMTlpeWozTmRudVlKOW91SzNPQ1AxWWM2MTY0cVFxMlNqRGRNb0VqVGFJUGNoT29OeVA5ZTlfRGpZSkVVLW40ZTBCa1BfcE9aNGxyMHdwUlFtNE9FUkZiYk45Sk9ReDh1SHFSU2E1VTMxcnYzS2JhU2Q0V0tGTkRTUDFpNzI1SzNDUi1ncDJmX3ZaeUxFYURFLUE?oc=5",
+   "title": "Armed clashes disrupt MSF operations at Congo displacement camp",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-13T22:58:59+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2pHM3M0bnRNTkhMZ1MwVjFFb0FocjBsa0lSUU5HUDZUOTZybkYtczk4bG9XRXNjSjIyMVZ5OFFCR3hMbFYxUVRXTHNQaUU5RTkyUzlCRlBkYjhoeUVuZHhqaVlPaVpIWTdrU2pibzBKUWVEWTBhcjJoUFRkM2piOXhvWGRGZHNmY1U4SnNsOEZMRk03WmlZTXRmRjM5dHJ1T3lOSC1XQ2EwSFJxUjBqZ1l3SXQ?oc=5",
+   "title": "Burnham Will Confront Putin at G20 and Risk Trump Showdown",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-13T22:25:02+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/13/worried-sick-plos-climate-survey-of-310-people-finds-the-best-predictor-of-climate-anxiety-is-anxiety/",
+   "title": "Worried Sick. PLOS Climate Survey of 310 People Finds the Best Predictor of Climate Anxiety Is Anxiety",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-13T22:04:00+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cats": [
+    "Alarmism",
+    "Bad science",
+    "Surveys",
+    "Climate Anxiety",
+    "climate psychology",
+    "eco-anxiety",
+    "PLOS Climate",
+    "Statistics"
+   ],
+   "note": "Skeptic blog",
+   "description": "A PLOS Climate survey reports that the strongest predictor of climate anxiety is general anxiety. The first four questions on the two scales are nearly the same.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/2026-12-13-climate-anxiety-feature.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "A paper in PLOS Climate, published December 11, reports that the strongest predictor of climate anxiety is general anxiety. Miroslav Vujičić of the University of Novi Sad and 14 co-authors got there by surveying 310 people online and running their answers through two statistical programs. The first draws arrows between boxes of survey answers and assigns each arrow a strength. The second sorts people by how much they belong to sets like “high anxiety” and hunts for combinations of answers that correlate. Every one of those answers is a mood checked off on a scale from “not at all” to “nearly every day,” and the programs treat the ticks as though they were instrument readings.",
+    "PLS-SEM results showed that generalized anxiety was the strongest factor associated with climate change anxiety (beta = 0.63), while pro-environmental behaviour (beta = 0.20) and lived climate change impacts (beta = 0.12) were also positively associated with higher anxiety. The fsQCA results refined this picture by identifying an “engaged but unbuffered” pathway in which pro-environmental orientation and pro-environmental behaviour co-occurred with heightened generalized anxiety and low mindfulness. This pathway is treated as the central conceptual contribution of the study: behavioural engagement with climate issues may be psychologically costly when it is combined with broader anxiety vulnerability and limited regulatory resources.",
+    "A beta of 0.63 sits on a scale where zero means no link at all and one means two sets of answers rise and fall in lockstep, so it is a big number. The two decimals give it the look of a lab result, though both numbers underneath it are moods people rated from 0 to 3. It is also guaranteed by how the survey was built. General anxiety was measured with the GAD-7, a seven-question checklist that includes “Feeling nervous, anxious, or on edge,” “Not being able to stop or control worrying” and “Worrying too much about different things.” Climate anxiety was measured with the Hogg Climate Anxiety Scale, whose first four questions are “Feeling nervous, anxious or on edge,” “Not being able to stop or control worrying,” “Worrying too much” and “Feeling afraid,” answered with climate change in mind. People were asked nearly the same four questions twice, the second time with the word climate in front, and the authors report that the answers are related. It is like discovering that people who say they are hungry for dinner also say they are hungry for pizza.",
+    "In Table 4 the two scores correlate at 0.68, and 0.68 times 0.68 is about 0.46, so general anxiety alone accounts for roughly 46 per cent of the differences in climate anxiety. The authors’ full model, with eight other measures piled on, explains 50 per cent. The other eight together add about four points. The precision is impressive for numbers that began as ticks next to “several days” and “more than half the days.”",
+    "At the same time, the study does not reduce CCA to general anxiety in a climate-shaped container."
+   ],
+   "lede": "A PLOS Climate survey reports that the strongest predictor of climate anxiety is general anxiety. The first four questions on the two scales are nearly the same."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFIxV1JCRm5LREJTT25ia3pGTll6R01HbGRwVTZQdVpaMHFiS3V4RlVieGlfM1hNbDhTYkJWOUNKa0JDY05mN1lmZnJIa0oyWjlGNGZKTEN6Q3l2REpRNElPVGhZVzcyajlIbVRiSW9WZ0xXc3FyNE1TWlNra1o2LWdDM01iSk1ub3dtODBOeHVORTBkRzJGeWpZVXRla1c5VWVMSlZWX2JYZS1KWEE?oc=5",
+   "title": "AI, Oil, Debt and War: Eight Risks for the Global Economy in 2027",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-13T22:00:17+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1JwNmNNRFI0UFdFTlFWXzFGOHFEOVJVQi1nZ0Q1N1pZeFZGdTI2TGMyRGpXUnBjbF9YMml2ZWlNY2Y1VDNXZXBTRDl3bUMyLV9ORXU4ZDlPSjVTNnFnYy1uSkJ6bzJyWTVLYzJXeVdycHNWOURqSlBBaHFTbGI5UlJaT1piaUl3ME1Pb0NNTHg4VDAtLTllaEZPZ09VN1lPblVvbw?oc=5",
+   "title": "David Lisnard’s surge is upending France’s presidential race",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-13T21:28:34+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSkdfRERaQVh0LWxlX0tYMWVJN05GS0NTOVZVZnRhSW15dmhNeHZ3VS03eHItVmFsb3ZwdmdsbGs4M19JWXA1bTBRZHpQSGViQ2lnNXpwZGRacTdxZldHQ3M5S2lWamE1U0hDOVhRU3NtNHVRWlVkV3pENzZReEpWUnpVb1d6N3hMdDAzUDM0SHBDLUg0a0h2TDk2ZzJLcmIySHlpSXRwNzFtWXhzeVQ1VU1uWWQzeUtGYXdFVmgxbTY0QTBESVE?oc=5",
+   "title": "Trump Wanted a G20 Spectacle, But Hope for Big Deals Is Fading",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-13T20:00:00+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/13/climate-change-from-offshore-wind-some-issues/",
+   "title": "“Climate Change” from Offshore Wind: Some Issues",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-13T18:07:00+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cats": [
+    "Environment",
+    "Intermittent Wind and Solar",
+    "wind power",
+    "Offshore Wind",
+    "Robert Bradley Jr."
+   ],
+   "note": "Skeptic blog",
+   "description": "Lonneke Goddijn-Murphy is conducting research that could be a major challenge to the anti-fossil-fuel narrative.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/burbo-bank-offshore-wind-farm-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "“The deployment of tens of thousands of offshore wind turbines represents a giant experiment in the marine environment, with the potential to produce unintended and far reaching consequences for marine and coastal ecosystems…. This raises an uncomfortable question: if future observations reveal the next environmental disaster, how are we going to fix it?” (below)",
+    "In a recent substack post, Climate Impacts of Large Offshore Wind Farms, physicist/oceanographer Lonneke Goddijn-Murphy, “with a passion for the sea,” presents the “latest research” on the issue of offshore wind turbines and climate change.",
+    "“Offshore wind energy is being promoted as a net-zero technology and a powerful ally to combat climate change by industry, government 1, and environmental activists ,” she begins. “Net-zero means balancing the carbon dioxide (CO₂) released into the atmosphere by human activities, Here, I explore the reverse: how offshore wind farms can themselves change the climate, drawing on the latest scientific research.” Continuing (figures excluded):",
+    "Wind turbines generate electricity by extracting kinetic energy from moving air to convert a part of it in electric energy while another part is dissipated as turbulent kinetic energy. As a result, wind speeds within and downwind of wind farms are reduced, while atmospheric turbulence increases in the wind wake. Large-scale offshore wind farm expansion can reduce surface wind speeds by up to 2–3 m s⁻¹ and persist for over 100 km. The distance over which these wind turbine wakes extend depends on atmospheric stability.",
+    "In summary, large offshore wind farms can reduce wind speeds, dry the air, and warm the sea surface within their wakes. These changes, in turn, could reduce the transfer of atmospheric CO₂ into the underlying Ocean. An important feature of the climate effects of offshore wind farms is the close coupling between the atmosphere and the Ocean: changing one part of the system can trigger responses elsewhere.",
+    "Because offshore wind farms have not yet been deployed at the large spatial scales planned for 2050, estimates of their potential impacts rely on model simulations of future deployment scenarios. As with all modelling studies, these estimates are subject to uncertainties, which may result in either larger or smaller effects than predicted.",
+    "The deployment of tens of thousands of offshore wind turbines represents a giant experiment in the marine environment, with the potential to produce unintended and far reaching consequences for marine and coastal ecosystems. The problem is, we don’t really know what will happen. This raises an uncomfortable question: if future observations reveal the next environmental disaster, how are we going to fix it?",
+    "Lonneke Goddijn-Murphy is conducting research that could be a major challenge to the anti-fossil-fuel narrative. Deep Ecologists are suspicious of massing machinery for any cause, but will mainstream ecologists add their concern? Will offshore wind, already a terrible economic proposition, get a pass? Here’s hoping that a lot more scientists ask the hard questions about offshore wind, an area being pioneered by Dr. Goddijn-Murphy."
+   ],
+   "lede": "Lonneke Goddijn-Murphy is conducting research that could be a major challenge to the anti-fossil-fuel narrative."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTN3SFV5ZUpjcERQdjUxbUNvc1gtWDZZTDIzN1U3WlFsNmRYZEhmMG9hdDlDZXZKWmJLd1dJTDBPaXdqNmI2OU1NRmFMLVNKYlplOXFHeHVOU3cwYVlvRXpCaEI3ZkI0bDFJSWRybTZ4Z25jTWRXeEpOdXV2WUZRbUhhTl90eUVPVVVEQWFqZzZYRFY1cG9BTUFVU2lYYTJaaXRSTF9hSmZNaUE?oc=5",
+   "title": "When will AI start improving itself recursively?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-13T15:50:43+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeWtCTDBFQmxmTXdTTUtCdzdGRC1zQ1BtWW5NLV9GSmRuRGtKTWk5VHRNMS1vU0FIdGZCVGtxSjBtOFpaOXMzSks4MXhLUGx5YktrV0VXUDZobjE2ZGxqSUZ2d0MyTHFKckVfMlpqUU96X2d1cDFUMTczRk9VSmhSeGxLbDI3dU85TmxEMjJfN05fQmlUR0FFN211NDBFeWJYcnpHMlk4elZlRkRxMHpseU02UlFNazFabEJQOWRrWHJRRllQbHl5eQ?oc=5",
+   "title": "Armani could seal by year-end deal for initial 15% stake sale, sources say",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-13T14:06:09+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/13/uw-madison-collegian-weighs-in-on-nuclear-safeguards-reform/",
+   "title": "UW-Madison Collegian Weighs In on Nuclear Safeguards Reform",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-13T14:02:00+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cats": [
+    "Energy",
+    "nuclear power",
+    "Regulation",
+    "CFACT",
+    "Nuclear Regulatory Commission",
+    "University of Wisconsin–Madison"
+   ],
+   "note": "Skeptic blog",
+   "description": "Focusing ACRS functions on statutory obligations and high-value independent review supports timely nuclear deployment while maintaining strong safety oversight for the common good.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/cfact-collegian-nrc-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Joseph Marsland, a nuclear engineering undergraduate at the University of Wisconsin-Madison and CFACT Collegian, recently submitted a public comment on the U.S. Nuclear Regulatory Commission’s (NRC) proposed rule reforming the Advisory Committee on Reactor Safeguards (ACRS).",
+    "His comment supports realigning ACRS duties more closely with their statutory baseline. This would cut duplicative steps in nuclear licensing that can raise costs and slow the deployment of reliable, affordable energy. At the same time, it would keep independent technical review focused on genuine high-value safety issues. That approach advances CFACT’s commitment to practical energy solutions that serve the public good without unnecessary regulatory layers.",
+    "“I am submitting this comment as a nuclear engineering undergraduate student and CFACT representative regarding the U.S. NRC’s proposed rule reforming the Advisory Committee on Reactor Safeguards (ACRS) (Docket ID NRC-2025-0974, RIN 3150-AL43, 91 FR 73703). Advancing reliable, affordable energy for the public good calls for cutting duplicative steps in nuclear licensing while keeping independent technical review focused where it delivers genuine safety value.",
+    "“Realigning ACRS staffing and duties closer to its statutory baseline under Sections 29 and 182b of the Atomic Energy Act (42 U.S.C. 2039 and 2232) and Executive Order 14300 is a constructive step toward removing redundant layers of review. Routing routine items or matters already thoroughly evaluated by NRC staff through extra committee review can lengthen licensing timelines and raise costs without adding corresponding safety benefits.",
+    "“At the same time, some argue that narrowing ACRS scope could limit broader or integrated safety oversight, especially for complex or multi-technology designs. Rather than treating streamlined review and thorough safety oversight as mutually exclusive, the NRC should publish clear, objective criteria across 10 CFR Parts 50, 52, and 53 defining when a separate ACRS review is triggered versus when staff evaluation and statutory requirements suffice.",
+    "“Clear standards on triggers, such as distinguishing routine or previously settled issues from genuinely novel reactor designs, unfamiliar methods, or high-consequence risks, help prevent ambiguity and unintended delays in licensing schedules. Under the direct final rule framework (91 FR 73703–73704) and the NRC’s request for feedback on plain-language clarity, spelling out concrete criteria and practical effects gives the rule clearer operational certainty rather than leaving boundaries open to guesswork.",
+    "“In conclusion, focusing ACRS functions on statutory obligations and high-value independent review supports timely nuclear deployment while maintaining strong safety oversight for the common good. I encourage the NRC to publish clear criteria for when separate ACRS review is warranted and ensure the final text is clear and unambiguous in application.”",
+    "Good for Joseph to have his head in the game and to speak up. I was an official country representative to the 2005 IAEA Symposium in Vienna, in 2005 (my name is on p. 333 of the Proceedings). I took the opportunity to talk to health and safety experts there (while not involved in the supply side activities), both to develop a company radiation safety program and to understand aspect of selling the idea of a reactor complex in your neighborhood. The engineers all said the safety issues are clear, you need a design that cannot go critical, even under total operating energy failure. Think about that, the fuel rods need to self-extract in the event of power failure and absence of cooling water. The same engineers also said the idea was not popular because the most economic (profitable) design was as large as possible and as simple as possible. I imagine there is now progress toward safe, but still functional, designs."
+   ],
+   "lede": "Focusing ACRS functions on statutory obligations and high-value independent review supports timely nuclear deployment while maintaining strong safety oversight for the common good."
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
    "title": "Death toll from Serbian blasts rises to 13, government seeks cause",
    "source": "Reuters",
@@ -64,6 +378,28 @@
    "published": "2026-12-13T12:33:45+00:00",
    "seen": "2026-12-13T13:31:29+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFJhdVA5WERVY3M3SVpjVzQyWU8wQnl5UFl2QzVwUmhKQTB0Vk9yenJSa2JFSzNEX1BFYmNJVGpKMFRYdnJBcnlRMndyQXNlYkpZcWN4SjM2TUV6ZFRNeTdQYnNxejB6cWZHTjI3S05ZdXJ3TXB6NFBUWHJseG5fUndtblVoVURJTVpDRHh1NHNwc2NjSFlTUEV4c2dpTUNBY0E?oc=5",
+   "title": "India is embarrassing itself with its approach to Pakistan",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-13T12:32:05+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZlU0dDZJTVZzWDRibXBwZmcyYVhIVjdjdlFrNnN2NFl4VlJmdFN4WXk2aWpfcWxkN1JXX0sxUUlDc2RmNXRROThiX0FmM1UwY2NSTlluMDA5LTQ4dUdOd05GbmdoNE95cFFseUlsNUVZdUZjYXpMNk9nR3FiX0FGRDk5U3Ryd0NFNzhjYmsxQ1M2YW5DR1lmeGVPZlo4OEZLUGZHTnc2RGNadzlQVFZXQ0FVSQ?oc=5",
+   "title": "European banks lack continental scale. Can they bulk up?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-13T11:27:47+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -448,12 +784,35 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN3czNGtxcU1wNVZPNnNCeTgzZlFhSVQwaWtQSmdBT1RSUUVUNTZkSmZVdU1jOEN5emFnMzgwbWRPdWplT3h4WUtMUFRVOXdMemJKM1BJSDB5bVh4UUVBNlVlNS05SXIyM3BnbnlleG5ZLXJRMkFXNjl6TGNaZWpXcGhEaEkxd0FrT244dTYtM0syNmxYX3RBaF94WkRVMGFaRlVMT0h6U0JMemRs?oc=5",
+   "title": "Andy Burnham’s drive to end rough sleeping is off to a bad start",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-12T16:33:46+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSDBob2N3QlJmTEhTYmZnMGxmRXpDRE12VlJIWG41U3ZYQjhiYi1GRU4yWEtFVnNPNjlYU19fRDkwSFVZTXBneWx2bjZSU29RUElVaVVZdVNCMmJsd3p6eTc2b2pqVHBjRlMxZ1hKcDNRN01PQXlINHdtUWN3aDc1Wkw0d2RYU2ExWnpuMGg3SGFEbVlVWFljRkFmVmhYS21BNjVF?oc=5",
    "title": "Andy Burnham promised to end rough sleeping by Christmas",
    "source": "The Economist",
    "desk": "opinion",
    "published": "2026-12-12T16:33:46+00:00",
    "seen": "2026-12-13T13:31:29+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+   "title": "Trump to host Xi for dinner at end of G20 summit",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-12T16:23:57+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -538,12 +897,34 @@
    "lede": "Communicating advances in methods between diverse research communities might be one of AI’s highest uses."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHVzblZPd2ZkblY0ZmxqUzg4UjdYcG8yLXpFYXdja1E5UjFXdVJkZlh4LTVjUTBqUTIwMThRWkRSUHFCdkhKZUoxWUp4a0pmSFNUUW1hTS1xM29KZDZTRkxHNHd4QkNNek1iZEhpSlJpQll6ZVBQaVd0UHFNTnpnUjREV05TVFRYT2p5MkZIVEhrWUt6UVhBWVlMNEVhWU1JMk93cDVoVVpRckF1YnBucw?oc=5",
+   "title": "EVs Are No Longer Driving Battery Innovation. Here’s What Is",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-12T13:00:01+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZDBRb2gxblhLa25yNU5jTEFrcVVsU3BvYTBmQnk1WnVneEEyRndaZW94ZHFPUmpuUFFsa1E1SFd2cmpiNnY1bzY1a1dSRjVLMlFseFhZNHlNMmNUZ2pOalU5WndFdWRUZ2RXVk9hLVpXcWpNa1NNZFpMRkNTdlFGVzZNbTV5dWNUUmo0NVR4N1BBUEJTMFY3Y19DR1lEaGxKTjU3cnhwMA?oc=5",
    "title": "Plot Twist newsletter: The best museums you’ve never heard of",
    "source": "The Economist",
    "desk": "opinion",
    "published": "2026-12-12T11:49:15+00:00",
    "seen": "2026-12-13T13:31:29+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdU1KeGNvTHlFNmhqUmNPOS1ZUWlJSHMweWdEc1JUS0I5OE1mVjBiU1VxYVJYcjkySXFDX2hoSnNkOThrWGhIdmFHUlc5Q3RzQl9aU005QTlJRUtKM2hzS1JkcXppelMycHpvZDd2SHMxODFBQVptWXlMYWxKU1JMZFRRVUJ2dEtHYWN4X2tXRDlzNll3a1VJQkdiM2M0aTQ?oc=5",
+   "title": "Checks and Balance newsletter: Medicare for Some",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-12T11:41:38+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -693,6 +1074,17 @@
     "Yet activists also speak of the solidarity of other women as a source of strength. “The climate movement is led by women,” said Robin Wells, the director of the Fossil Free London group. “When I first joined the movement over 10 years ago, I went to a camp called End Coal Now, in Wales, and it was women who greeted me, women who led the briefing, women who marched us together into the coalmine. I have felt safe to step forward and campaign as a woman – as safe as I can feel in a world on fire!”"
    ],
    "lede": "Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want women to be weak, to be…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtckJLek1nanJ5TENuSC1YQTltNUpsaFJFYWNQMXZLVzNaN0dIeVRodHhnTWxyVk1HNURVel9LNUhKUXVmUUFyOEhYUlBjREtBMTZVaVhYdGdMV2RwR3JIVllUQ3dPek4zaktqOXRMSHNtVHRUQUVteDRrZ2k?oc=5",
+   "title": "Backstage in Amish Country",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-12T09:00:00+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
@@ -1467,6 +1859,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV1dadi0yUDdpSWhhTklxeDR6T2JONHlIQ0h0dXdDYS1tZ05ISnBfWHI3ZjJ2ZVVyejEyQUZVUU1renQyTkI5YkVxVGpFN09oTkYxWWR6V0EzSmlFQTF4c2lLZW1xWVpvWGdkQVBVc1JsUzh2Y3k0eTQ1N0RtWm1wMW9lNjJQY2FSN2hEbG9PTERFbmlZTDcwM3lsTENHejJmRGh6UWJQZWUybUMtdWt0U0lXTVM?oc=5",
+   "title": "EU Nations Set to Clash Over Fractious Carbon Reform Deal",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-11T10:13:56+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/11/the-case-for-pumped-storage-does-not-stack-up/",
    "title": "The Case for Pumped Storage Does Not Stack Up",
    "source": "Watts Up With That",
@@ -1806,6 +2209,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR0pQemZPUnZPYl9nVUJJbktHb1VINWoyYWVQNTE0NG5oeVpTeWcwSlhyUHJnZVdZSllWaFZ1bEZCbWp0ckhxYnpWVkFWYjlMZkRReUJwYUQ3Mzh2bnhCWTZYWEtzWkptZGdzQ1BNcERmTkxtVDY0LXhiZ2xaX2tWUW41Qk1DZDhNNmppTzRNRWV5Nml5RUpyeFJQRTd2elVnNVdSTUJrRjByS05BYVpsRDI1UElFYjRPZnlrY2VTZ1M5ai1lSHE4dXRramI?oc=5",
+   "title": "Mercedes labour pact clears final hurdle after managers accept bonus cuts",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-10T19:49:07+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BQmxXbklCazBFNUFhalpVY3NBUExLX1cyRmxDQWpHelNJNDg1REp3cFRINEZhWlB3OUc2R25wd2hzelpsSHZvRmplM1dtVkFVbk5zMlJnYkY?oc=5",
    "title": "Will 2027 be the UK's hottest year on record?",
    "source": "BBC",
@@ -1993,6 +2408,17 @@
    "desk": "opinion",
    "published": "2026-12-10T14:51:03+00:00",
    "seen": "2026-12-11T15:18:31+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUlpzQS04alJoN0RQVm4wOXhzcG82a0Jud3hETFhNQW0tNi13ZTNTaUYtNkJ0MVoyS29IZ3RrZl9nOUxmY2w0N3VpZE1idVI3R3lUbXliaHJLUTZQVVphYnZMbHlPS3lJNmtpZ3RURlo4VmVya3lKdXJncTFaaDBtUWN5VlRmOEVYSURaSzVrU1czbjNKOEE?oc=5",
+   "title": "Is Qatar’s soft power going soft?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-10T14:07:35+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2392,6 +2818,28 @@
     "Dr Nisha Owen, the executive director of the Global Greengrants Fund UK, said: “We are so grateful to Guardian readers for their generosity. At a time when communities and ecosystems around the world are facing unprecedented - and escalating - threats from extreme weather, this support is a major investment in the local leadership that is needed for a more resilient future.”"
    ],
    "lede": "Guardian readers have raised more than £100,000 in less than a week for the climate emergency appeal, supporting charities around the world that work with poorer communities devastated by severe floods, drought and fires."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPejBMSjJBZGVkMWF2NVRGYnRLeUJaSGtIUks4aW4xMzNIbXdEZTU3MGx0SHNWSXRxUktqTFNuaHVERzQ3ZEw2OWRmcDZzem0wazkwcnFSakZxOF82amdTSTZ5c21uajdLN3podHBCd2lHXy1mckFqczNmcGE0eWxPcUlkTGRLN1JaQzJmUTNyeWQzZ25BcnFoUkJhdk9FUy1KSndMTTdScXh5VUVWUThndA?oc=5",
+   "title": "Public Support for Climate Policy Is Up Despite Greenhushing",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-10T12:26:23+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd0c4SWxoajVkbnV4TkpxWWJNbURXN1pLdm9FMGZyZHlwWUQwX1hvSkJjZ2g2Uk9kbnlmalFnaUdWS1E0V3dxekRMY1FnSFJFVkJHOW83eG1EWDZEOC0wMDVxekJfNjZJMUxNaXU2UmdqMDM0YWp4U2dXNVFfUFpvbkVzZ3ZseXEyWGtjMVRnRHFRWkhpVzNPZ1YwQTFyNmNFZEtoR3JHeWhEMzZsTW5Z?oc=5",
+   "title": "Battery Swapping Is Helping China’s Big Rigs Go Electric",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-10T12:00:02+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/",
@@ -3002,6 +3450,18 @@
    ],
    "lede": "Mr Gongloff, Bloomberg’s opinion leader who studied “magazine journalism”, sees a glass “half full” at the conclusion of the failed COP31 in Antalya. Instead, it’s a glassful of not much sense at all.",
    "cop": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMTFtRTUyeFljNzVKOXZ1eW9aYkRhUWlaQk9DTXBaSTg1Y3lGSVVPMnRWaVlxQ3RQNnItWkVpNVdOOFVkUjBnWW1DWlRKSzk3YjFRZUVPblVkejYzbl9mQmFZbUloQnQ3T1ZxT20tRW5UdG5CMHNTVm02ZjhTZHQyZFplZXZWZEd2NUV2WGJyLW9zbkRkNkl0V0d0ZTN2dVg2cDR4cXJGSC1nbnpXY3hHYXpwNDRkMGs0RFM5X0l1dThNdW5RQWRjM19n?oc=5",
+   "title": "Trump-Epstein themed Christmas display appears in New York’s Times Square",
+   "source": "Associated Press",
+   "desk": "reporting",
+   "published": "2026-12-09T20:31:00+00:00",
+   "seen": "2026-12-14T05:06:32+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWpxczktb180Q0dHWWNjR1lDV3Q5aWtfcEZfVlp6dEQ5QkFJR29BS2FldnpmU3BSeE90bHExSHQ4YThVVGVUeEhydVc3dnpWSXFHT29xeVYwYWE1bUFTeGFyV0dmOGRYUlR0d2dfVXZpZXRDZ2RGanhfb3BWdm5fWFVNRlZZLVZpdHFUYkVPbmRzVzEtSkpjLUhrcmU4aS0xTTFuTlZpOEItLVo3VmprMA?oc=5",
@@ -8571,531 +9031,6 @@
    "desk": "reporting",
    "published": "2026-12-03T23:00:25+00:00",
    "seen": "2026-12-06T03:58:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTJkejhFU3I0ZGY5RE9hck41OGFiNVlLYVp3ejYzRmxkSk0xY3lBdjF5TGZxSmdRTnRlbi13R2RnQzl3RUZaWU9POExYeDhWc1AtS1FoeVdHRGtsaDhZRFIyNlRLbUhJSzFVWEx3M0FjWUhDT2doOVRMUy1aRHpiYWkyeHV4VjBBRVFqNlptSGVNdGxYa24zelo4allCSWg5Q2w2R0R2anJZZEVOZEE2N0VkX1FpMGJvRk13MkVBY0Q?oc=5",
-   "title": "Carney Drops 2030 Emissions Target in New Canada Climate Plan",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-03T22:30:44+00:00",
-   "seen": "2026-12-04T05:58:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX0E5T2JQeDVoNDRsVmY1ZDNYaTZRU1BCbUVlcVlBSmUtTVJRMEx6LWVKQTQxcExxa1J2c2VjeTc3WHNhS1E4eEtKbjRqOUVLWkxKcDNOc0ZmLXhWSngwMXYzZ1k5bndGbmdJa2VRWGNoM0plcmphb3pwRHVacm1SVHFSZmllanF5UktZRXBSS3kxMThyTnJIQW9MVmhKV3hrbmRHb2JqMWlGUk1wNktEWFJfOFhUdGh5R0lpWHV5MDByR3Z2VjVJUVZ1VG11UQ?oc=5",
-   "title": "Private Equity Buys Canada’s Best-Performing Utility Company",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-03T22:26:16+00:00",
-   "seen": "2026-12-06T13:33:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/03122026/congress-plastic-bills-promote-greenwashing/",
-   "title": "New Bills Could Entrench ‘False Solutions’ to Plastic Pollution",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-03T22:24:57+00:00",
-   "seen": "2026-12-04T05:58:42+00:00",
-   "cats": [
-    "Fossil Fuels",
-    "Politics",
-    "advanced recycling",
-    "Bipartisan American Affordability and Jobs Act",
-    "chemical recycling",
-    "Congress",
-    "plastic",
-    "plastic recycling"
-   ],
-   "description": "The plastics industry is urging Congress to pass two bills that environmental activists say help corporate polluters deceive consumers about recycling.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1860796675-1024x681.jpg",
-   "paragraphs": [
-    "Congress may soon consider legislation that would lock in unsustainable rates of plastic production by promoting false claims about recycling, environmental advocates warn.",
-    "Legislators could act on two “terrible anti-environmental bills,” said former regional Environmental Protection Agency administrator Judith Enck at a briefing Wednesday, after passing what she called “the worst anti-environmental bill in recent memory.”",
-    "Enck, president of the nonprofit Beyond Plastics, was referring to the Bipartisan American Affordability and Jobs Act, a permitting bill that backers said would lower energy costs. If signed by President Donald Trump, Enck said, BAAJA will step on tribal sovereignty and “take a sledgehammer to bedrock environmental statutes.”",
-    "The plastics and fossil fuels industries are jumping on the affordability bandwagon with ads urging Congress to pass recycling legislation they say “offers a practical way to help keep costs down for American families while decreasing plastic waste.”",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "The ads, part of a digital campaign to promote “a bipartisan solution to reduce plastic waste,” are sponsored by The Recycling Leadership Council, an industry trade group led by the Consumer Brands Association that includes the Plastics Industry Association, building and product manufacturers and the American Chemistry Council, which represents ExxonMobil, Shell and other multi-hundred-billion dollar chemical and plastics producers. The ads target more than two dozen members of Congress, urging them to support the Recycled Materials Attribution Act or thanking them for signing on.",
-    "Both the RMAA and the Packaging and Claims Knowledge, or PACK, Act advanced through the House Energy and Commerce Committee in September. Enck and her allies fear that the recycling council’s self-described “ six-figure ad buy” could push both chambers of Congress to act on the bills during the final days of the lame duck session or attach them to the upcoming appropriations bills."
-   ],
-   "lede": "The plastics industry is urging Congress to pass two bills that environmental activists say help corporate polluters deceive consumers about recycling."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMUpNQnlsaTNuRzlhSjRqay0xZUlCdnRkZWFHYzBOVktmeENheGJrZXl1TWdPekQ5M3U1WllKajBOVzZEQkExTTZiU2lGUDNUV1h0REk2MjU2RnZjZ1RPNHZVWkloTFZGU3pQQnFYOEhab2VRNDdPSWVPLTRiM1JkVFdYam83SERodjNKM2NhNVZldHAwMUlV?oc=5",
-   "title": "World in Brief: Senators lay into Jensen Huang; tech firms issue an encryption warning",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-03T22:04:29+00:00",
-   "seen": "2026-12-04T14:54:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/03/new-biography-of-physicist-william-happer-defends-intellectual-independence/",
-   "title": "New Biography of Physicist William Happer Defends Intellectual Independence",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-03T22:00:00+00:00",
-   "seen": "2026-12-04T05:58:42+00:00",
-   "cats": [
-    "Book Review",
-    "Climate Politics",
-    "Co2 coalition",
-    "Steve Koonin",
-    "William Happer"
-   ],
-   "note": "Skeptic blog",
-   "description": "At a time when disagreement is often treated as heresy, William Happer’s story is a powerful defense of intellectual independence and a reminder that science is never truly settled.",
-   "ftries": 2,
-   "lede": "At a time when disagreement is often treated as heresy, William Happer’s story is a powerful defense of intellectual independence and a reminder that science is never truly settled.",
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/standing-up-for-science-william-happer.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Standing Up for Science: The Life, Discoveries and Legacy of William Happer provides a compelling look at one of America’s most accomplished scientists, exploring a career that spans groundbreaking advances in physics, national security, medical imaging, and climate policy.",
-    "The newly published biography by Canadian author Will Wilkinson traces the remarkable life of Dr. William Happer, whose journey began on the eve of World War II in 1939 British India, where he was born to a Scottish father serving as a doctor in the Indian army and an American medical missionary. Shaped by global conflict, displacement, and an insatiable curiosity about the natural world, Happer became a distinguished physicist, educator, government advisor, and public intellectual.",
-    "Drawing on extensive interviews and historical research, Standing Up for Science follows Happer from early academic work in atomic physics through influential roles at Columbia and Princeton universities. The book highlights his pioneering research on spin-polarized atoms and optical physics that led to technological innovations.",
-    "His achievements include advances in adaptive optics and laser guide star technology, which improved astronomical observation and enhanced missile defense capabilities. He also developed hyperpolarized gas imaging techniques that were breakthroughs in medical imaging of the respiratory system.",
-    "Beyond the laboratory, the book reviews Dr. Happer’s service as at the U.S. Department of Energy in the administration of President George H. W. Bush, where he oversaw major research programs at the intersection of science, government, and public policy.",
-    "A central theme is Dr. Happer’s willingness to challenge prevailing assumptions in service of rigor in applying the scientific method. Widely respected for his contributions to physics, he became a controversial figure in debates surrounding climate science. The book examines his skepticism of computer models, which have been found to be flawed in their predictions of extreme global warming, and his co-founding of the CO₂ Coalition, a Fairfax, Virginia-based organization that educates the public on the role carbon dioxide plays in sustaining life on Earth.",
-    "Still active as a researcher and public speaker, Dr. Happer regularly disputes climate activists’ demonization of CO 2 as a pollutant, presenting the gas as an irreplaceable plant food whose photosynthetic benefits make it possible to feed the planet’s 8 billion people.",
-    "Ultimately, Standing Up for Science examines the challenges that a highly politicized environment poses for the scientific process. More than a biography, the book is an exploration of what constitutes proper inquiry through science: skepticism, measurement, open debate, and the courage to question popular assumptions.",
-    "Dr. Happer has employed them all in congressional hearings, academic debate, public advocacy, and while under media scrutiny. The questions raised about scientific dissent, evidence-based reasoning, and the role of expert consensus in shaping public policy are as timely now as in the days of Galileo, Newton, and Curie."
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSE9DR1BQckJkVGVMbVVVejRLbVNzamNwQ0U1S1BGRzNDZ3huckYwZkExZUE3UEpRSExwandqVW5WSnU2MG9LQ2k1TDBxZmVhOGlNT001Y2E3WG9tV2RIS0hMOWx4MXMyTTA2YVh2YlprMjVzZHRzSC1xckNSTlF3NU5hMnhMNnY4UXNCaGRIUm5NajBjSW9vcWpLcVNxZ1ZGdm8xa1NLTTA0d1BGbVFNMDRHTkI4SFhreTkwdUtIalotQWZjaFdtUmlhUQ?oc=5",
-   "title": "Carney’s Bill to Fast-Track Major Projects Passes House Despite Climate Backlash",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-03T21:52:04+00:00",
-   "seen": "2026-12-05T22:19:46+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHBWNlBIYlpDR05HdFRMQVl3bE4zbndLdnJaLTIySmpZNk9Ma2xFNUNBc2JfYVpaeGl0c1l4NWlOSzVoS0lFc3BiTnFxLUx6UVc5S2xpaVRDcWZVb0JmN29vei1LdFU1Qno2MzJqWFNFZUwxcE16Z1U1OWItcjNDWl95RFhaeDVIMnZLV25fSUthVDV5R0lheGRybV94Q0RSZlhSWHM4Y2NnTGo2YlM3cHVsQ3o?oc=5",
-   "title": "UN climate body sets out reforms after collapse of COP31 talks",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-03T21:43:11+00:00",
-   "seen": "2026-12-04T14:54:06+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlF2N3JrTnhDZUNHenVMUjQ3OVFneXdnYzduYjladzVDVm5vLV9Md1VPSDJCNEJfRXNFVG1xanUxSEItenZwb1hLeUdLNWlONDNlcEFDVDJHa1FaOGJ4d2lmTnhac2xBeVNNbUtGd0tOM1d3NkFTekxnaTFDaDVJRV9keDZSN2RHZ2doZ0NwVGQxT0ZIMUI2YXlwcWE2UUZFeXIyNDN4RUoyU1llbTNzQy1oMk91VThqWkE5ZkltU3RBU2VM?oc=5",
-   "title": "How Australia’s Mortgage Machine Could Be Making Its Economy Even Worse",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-03T21:39:49+00:00",
-   "seen": "2026-12-06T21:54:28+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/",
-   "title": "UN Climate Chief Says Global Talks Need a Reset",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-03T21:31:55+00:00",
-   "seen": "2026-12-04T05:58:42+00:00",
-   "cats": [
-    "Justice & Health",
-    "Climate Change",
-    "COP",
-    "COP31",
-    "Simon Stiell",
-    "U.N.",
-    "U.N. Framework Convention on Climate Change",
-    "UNFCCC"
-   ],
-   "description": "Independent experts call for prioritizing human rights and adopting new voting rules at annual climate conferences.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2304538405.jpg",
-   "paragraphs": [
-    "As global warming accelerates and impacts intensify, calls to reform the United Nations framework for climate negotiations are growing louder.",
-    "In separate statements published Thursday, Simon Stiell, executive secretary of the United Nations Framework Convention on Climate Change, and three independent United Nations human rights experts warned that the process could fail without significant changes.",
-    "Stiell wrote that this year’s Conference of the Parties talks in Turkey, COP31, showed that progress is “nowhere near fast enough.” The negotiations ended without agreement on any meaningful new steps to curb emissions from burning fossil fuels, which is overheating the planet.",
-    "As climate impacts become more severe and widespread, “the next phase of global climate cooperation demands a stronger, more strategic and more impactful multilateral process,” he added.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "Stiell heads the UNFCCC secretariat, which is the administrative backbone of the global climate effort. In the past, he has emphasized that the negotiation framework is controlled by the member states, but this week he proposed that the organization could take a more assertive role.",
-    "Instead of just administering the negotiations, the UNFCCC could help shape priorities, ensure continuity between the annual Conference of the Parties, or COP, presidencies, and maintain diplomatic momentum throughout the year. Stiell said countries need stronger systems for reporting greenhouse gas emissions, measuring progress on adapting to climate impacts and tracking their climate finance pledges."
-   ],
-   "lede": "Independent experts call for prioritizing human rights and adopting new voting rules at annual climate conferences.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQWctZFQ1TllWRVFoVEpHUVBVQlUzb2FFSS1GcG1YM2loVC10U2c0VEV6TnUxR1IzSmNjanJkUkJzbkIzckcxbFlWWUo4bml6M0tDaTNLWXFXWUhSZUJ4Z0dkNW0yVHo2bm80bFp4TXI2M3JPT0xSUjR1THVZejFKTzY4TE5VQTlEQUNaSHhBZ2ptSkFYM0lpNEktWHNZRldGNDNNYWcwQ1RqYUNMdXJsSA?oc=5",
-   "title": "Cyber Outage Plagues Texas Pollution Watchdog for Second Day",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-03T21:20:33+00:00",
-   "seen": "2026-12-06T21:54:28+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/charlotte-north-carolina-has-ambitious-plans-to-reduce-car-dependency/",
-   "title": "Charlotte, North Carolina, has ambitious plans to reduce car dependency",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-03T20:48:16+00:00",
-   "seen": "2026-12-04T05:58:42+00:00",
-   "cats": [
-    "Feature Article",
-    "Interview",
-    "Solutions",
-    "Transportation",
-    "Charlotte",
-    "government",
-    "local",
-    "North Carolina"
-   ],
-   "description": "One local advocate says many residents are looking for options beyond cars.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/12/202612-charlotte-cars-climate-change.jpg",
-   "paragraphs": [
-    "In one of the nation’s fastest-growing cities, officials are creating options for residents to get around without cars.",
-    "Charlotte, North Carolina, has expanded by almost a quarter-million people in the past 15 years, drawing newcomers with its mild winters, relatively low cost of living, and strong job market.",
-    "This growth has brought economic and cultural opportunities to the city, but also worsening traffic jams, urban sprawl, and climate pollution. Passenger vehicles are a leading source of U.S. climate pollution.",
-    "In response, the city has developed ambitious plans to reduce car dependency. Yale Climate Connections spoke with Meg Fencil of Sustain Charlotte, a leading local advocate for equitable, environmentally friendly urban development.",
-    "Yale Climate Connections: Can you give a general overview of Charlotte’s transportation situation? How easy is it to get around without a car?",
-    "Meg Fencil: In most of the city, the population grew after cars were invented. So like many southern cities, we’re very sprawling. The vast majority of the city has a very suburban street network, and that’s created a lot of challenges today as we’re trying to make getting around without a car more accessible.",
-    "When people move to Charlotte, because it is such a large city in terms of population, they often expect that there will be really fantastic public transportation and a great bike network and that it’s going to be very walkable. There are pockets of Charlotte where that is true, but for the great majority of the city, it’s still very challenging to get everywhere you need to go without a car.",
-    "YCC: In a lot of the U.S., the neighborhoods where it’s easier to live without a car are more expensive. Is that true in Charlotte as well?",
-    "Fencil: Yes. The areas that are most walkable, bikeable, and accessible by public transit are our downtown area, which we call Uptown, and the areas along the Blue Line light rail. Both are expensive to live in. So we have a real challenge where the housing that’s most accessible without a car is also unaffordable for many people that most need it.",
-    "YCC: How do you think about the primary opportunities and challenges facing Charlotte in terms of sustainable transportation?"
-   ],
-   "lede": "One local advocate says many residents are looking for options beyond cars."
-  },
-  {
-   "url": "https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/",
-   "title": "Effects of the Strongest El Niño on Record Will Last Well Into 2027",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-03T20:46:30+00:00",
-   "seen": "2026-12-04T05:58:42+00:00",
-   "cats": [
-    "Science",
-    "Drought",
-    "El Niño",
-    "el nino",
-    "Food",
-    "Weather",
-    "World Meteorological Organization"
-   ],
-   "description": "New projections by the United Nations’ weather agency suggest the phenomenon will continue to push disastrous weather extremes across the globe.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2294970467-1024x683.jpg",
-   "paragraphs": [
-    "The World Meteorological Organization said Thursday that the record-breaking “super” El Niño, which has already stoked temperatures and natural disasters around the world, will continue well into next year, longer than previously projected.",
-    "The weather phenomenon has already ushered extreme drought to parts of South America, fanned wildfires across a huge swath of Indonesia’s peatlands and unleashed flooding and dangerously elevated seas from California to Peru. Its impacts will peak over the next month, but will likely continue well into May of 2027.",
-    "“There is nothing higher in WMO classifications than ‘very strong’ but it is quite clear that we are running out of superlatives for this event,” said WMO Secretary-General Celeste Saulo in a statement released Thursday.",
-    "Already 2026 is shaping up to be one of the hottest years on record, potentially surpassing temperature targets set in the 2015 Paris Agreement. On Tuesday, the European Union’s Copernicus Climate Change Service reported preliminary data showing that November was the first month since the end of the preindustrial era in 1900 with a global daily average 2 degrees Celsius above preindustrial levels.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "“November 2026 didn’t just break the record, it shattered it,” said climatologist Zeke Hausfather in an email to Inside Climate News, noting that the Copernicus data show November being 2.05 degrees Celsius above preindustrial levels, which beats the previous highest anomaly, set in December 2023, by more than one-quarter of a degree—the biggest jump in the record.",
-    "“With El Niño expected to last until at least March 2027, we may not have seen the worst of it yet, since global temperatures tend to lag the tropical Pacific by about three months,” Hausfather explained. “That makes 2027 a strong candidate for another record year.”"
-   ],
-   "lede": "New projections by the United Nations’ weather agency suggest the phenomenon will continue to push disastrous weather extremes across the globe."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRGotUld5NHVuV0psSG1YQmhFcGl1ZXF3bnpLUV85MENGVUI0VVJaRWctbVYzcVhIOUZMSVltcWlyLUdxd1lkOXV0eEIxaFpsMUpCdVhFN1duR2RGOTFJX3VzQUM5T09QRDVUTkR3TUN6TU4tT0RIZnRNcXI5WDlrYUNia3JFZ244cWhNNktiT0lHRzkwY0hRc2w4OTQ?oc=5",
-   "title": "Trump’s Saudi civilian nuclear deal faces a key Senate vote as some Republicans question safeguards",
-   "source": "Associated Press",
-   "desk": "reporting",
-   "published": "2026-12-03T20:43:00+00:00",
-   "seen": "2026-12-06T03:58:05+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ0pIb3hNVlpKZjFWSVM5VHdubHdPaF9LZHFWVXlrVnVlSW5wYjZjZGNlU2lMa1BRaUFDUkRoclBod2VXaXR3VmkwcENIZEhQNHlmTmlNUmQxTUZJTW15OHNxV0JTbzMtc0hZeEdOUUZHSlBjVi1welVSMUtJTy1Fa1QxUlhMcjNlWkN1cVJjbmtWN0xpcEdfM2tMUThGNGJLSm40YlExNUFuR0Fzb2F3QXl4VnE?oc=5",
-   "title": "Trump, Avowed Foe of Green Energy, Just Unleashed Much More of It",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-03T20:25:35+00:00",
-   "seen": "2026-12-04T05:58:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLV9YazVDY0lXNTB4STVFUmxSRWpqOGZmTWZ4LS1uaHZJc1RWZTdGQlpoWk1uMGxUa1F5clg1LWo3VVI5clNULU9YUUpZV2Z0eFhTQXdVQm5Wd3FJWUtpX3M0OG54cUhPX0VIQjFOcXJkUTNlSmdnQ3pjNjY4ZHdDMEhrWWdYQXdGS2Fsd3ZZMkdJZVBDWHJzZ04zX2toVW4yYWNabklqYXh1MDd5T00xMG45bw?oc=5",
-   "title": "Lula’s Team Readies Additional Fiscal Package Worth $12 Billion",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-03T20:10:01+00:00",
-   "seen": "2026-12-07T03:32:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXh5SkVzX3pBYzE4XzVIa1BqcU50MXVGT05ZTmJOXzRZMW5FMDJSLVhlcldMTHJOYzc3T3hWUXpVMUlfNXVsdXJPVXVQOS1DUjRoZURReV9QQXR6X2VVNmFKYVozXzBWcG9ZSU1qb3lXZU95RGN2SS1GbWxEU1BKQ0Q4c29xcTBBU0dRVjBPUjV6cElYZHpXWVFNcEkyY0hjLUUzRzJkM0RReWF4VS1ldEg1ZnJxVUFreXEwQg?oc=5",
-   "title": "Why Even Bitcoin Diehards Are Bailing on Crypto",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-03T19:43:11+00:00",
-   "seen": "2026-12-06T03:58:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSkVyQ1ZVLTdraFJ0WGduSTFQMnhsNElad1BjVkwybExaenJsRWkxQ2RZX0pGbUliY1E1eTFKamNkM2l3WWFPc2NTVFVwRTBPS1d5b0NiaGYzTkdwQk82ek9KVU92cDZOc19NZmhzb2pQNUdMLXczSTFFREZtYmIyOEozSUNFeGRhYWdzY012MzdjYzc0aXFXcFhyMVZLN0RsYm9uakVBRDBiU2lZ?oc=5",
-   "title": "Jensen Huang’s testimony raises tricky new questions for Nvidia",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-03T18:44:40+00:00",
-   "seen": "2026-12-05T04:24:36+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqN2NvMEU0UGJiLWN5cF93U1BlWFo1ek5nRlpYOUtMTkRScWJDQkpSdy1xMzlNUzdzTzFlc2xLeEl5QW5RUVBRTDUwdV9yOUZodmNKWmJzSzI?oc=5",
-   "title": "How is El Niño impacting global weather?",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-12-03T18:02:08+00:00",
-   "seen": "2026-12-05T04:24:36+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBTTNXSllselFNTFYwc1ozSVJXalRVb3BGMEdUTTJOaEowSTFNaF9lWEM3MkdRajJOQjMzSk1Ec0hSeVI0MWFzY19reVdMd0hVTlVJSHR5enZKUDNZSEpoakRPMjRSTEZMZzgyVWQ4QWdCbmVESWJYSVZyMmp4cVU?oc=5",
-   "title": "An interview with Bill Gates",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-03T18:00:00+00:00",
-   "seen": "2026-12-07T03:32:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/03/how-clouds-regulate-the-temperature/",
-   "title": "How Clouds Regulate The Temperature",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-03T18:00:00+00:00",
-   "seen": "2026-12-04T05:58:42+00:00",
-   "cats": [
-    "Climate News"
-   ],
-   "note": "Skeptic blog",
-   "description": "My monkey mind, easily distracted by shiny objects, wanders into strange corners of the climate universe. In this case, I started thinking about the",
-   "ftries": 2,
-   "lede": "My monkey mind, easily distracted by shiny objects, wanders into strange corners of the climate universe. In this case, I started thinking about the correlation of albedo and temperature.",
-   "fetched": true,
-   "image": "https://wattsupwiththat.com/wp-content/uploads/2026/12/clouds-main-phot.webp",
-   "paragraphs": [
-    "My monkey mind, easily distracted by shiny objects, wanders into strange corners of the climate universe. In this case, I started thinking about the correlation of albedo and temperature. I first looked at this a while ago.",
-    "For those who, perhaps wisely, don’t spend much of their lives mathematically considering the climaverse, a few words of explanation. “Albedo” is how much incoming sunlight is reflected by clouds and the planet’s surface.",
-    "“Correlation” measures how two time series change relative to each other. It ranges from -1.0 to +1.0. If one time series usually goes up when the other goes up, the correlation is positive. The more similar the changes are, the more positive the correlation.",
-    "Conversely, if one time series usually goes down when the other goes up, the correlation is negative. The greater the match, the more negative the correlation.",
-    "Returning to climate, when I first investigated this question, I naively thought that there would be a negative correlation between albedo and temperature. I expected that the warmer it got, the fewer clouds there would be and, as a result, the albedo would be lower.",
-    "To my surprise, I found that while there is a strong negative correlation over almost all of the temperate zone, especially the temperate-zone land, in large parts of the tropical ocean, the warmer it gets, the more clouds there are. Figure 1 shows that relationship.",
-    "Figure 1. Correlation between temperature and albedo, CERES data. Note that a positive correlation (albedo increases with temperature) exists over much of the tropical ocean.",
-    "I see this as a major part of the thermoregulatory system that has kept temperatures within about ±0.5% throughout the Holocene. Most solar power enters the climate system in the tropics. So regulating that power has a very large effect on the climate. Here’s how it works.",
-    "When the tropical ocean warms, more clouds form. Albedo increases, so less sunlight warms the surface.",
-    "Conversely, when the tropical ocean cools, fewer clouds form. Albedo decreases, so more sunlight warms the surface."
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CZDk4aVQwSjl4SmszcTVkaVhyYUk0OVRKRmlXVExXOHJNSzN1aTFReWFRTlEyWU1SbHowaHVzQ0pqYWVEYWVFQkpERmxyZ1otcEJ3OU1zVWFUV015Q3dRTW4zY3VyVml3VXlNTmVOZGkyUlhnNWtz?oc=5",
-   "title": "What to watch this week",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-03T17:37:23+00:00",
-   "seen": "2026-12-05T04:24:36+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/03/as-weather-gets-rocky-at-vineyards-winemakers-turn-to-geologists",
-   "title": "As weather gets rocky at vineyards, winemakers turn to geologists",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-03T17:00:20+00:00",
-   "seen": "2026-12-04T05:58:42+00:00",
-   "cats": [
-    "Wine",
-    "Soil",
-    "Geology",
-    "Climate crisis",
-    "Food",
-    "Environment"
-   ],
-   "description": "Grapevines have very long roots, so understanding the rock underneath and its capacity to hold water is invaluable during our climate crisis",
-   "image": "https://i.guim.co.uk/img/media/f9b1e39ffb622ee5e803bca0d6bf04a791dbe435/0_843_2000_1599/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=aaecd54a1fee5515c2e02576167c076f",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Download Feast, with more than 8,000 global recipes from Guardian chefs such as Yotam Ottolenghi and Meera Sodha",
-    "R ebekah Wineburg could always count on March’s slow, drizzly start to the Napa growing season, certain as the sunrise. The northern California valley, framed by the Vaca mountains to the east and the Mayacamas to the west, usually slides into spring with fog and cool temperatures. Under these conditions, the merlot, carménère and four other wine grape varieties planted on 160 rolling acres at the Quintessa estate, where Wineburg is winemaker, would bud at their accustomed pace.",
-    "Not this year. Instead, March 2026 was “so warm that the whole season just started early”, with vines erupting into budbreak weeks ahead of schedule, Wineburg said. As a result, the estate harvested cabernet sauvignon historically early, in August. “The plants don’t care about the calendar,” she added.",
-    "As the climate crisis upends growing seasons around the world – France’s Rhône valley got clobbered by hail last May and Spain’s Castilla-La Mancha region experienced damaging heatwaves – farmers are scrambling to lessen the shocks of weather-related curveballs.",
-    "And at some vineyards, viticulturists are looking for answers in their rocks – and they’re seeking out the highly specific expertise offered by geologists.",
-    "It may be gospel in agriculture that healthy soil is essential to healthy plants and resilient ecosystems. But Pedro Parra, a geologist and vineyard consultant who calls himself “the Terroir Guy”, says that when it comes to producing wine grapes, a grower needs to understand the relationship between soils and geology – a connection that doesn’t come up much (if at all) in raising food crops. In grape growing, as another geologist put it, “you need a geologist with you”.",
-    "Vineyards in France have been hiring geologists for years, to use science to prop up their claims of terroir – how environment and place give a wine its distinctive taste or character. The practice has been slowly catching on in California, where Brenna Quigley, a geoscientist who trained as a geologist, is using her rock knowhow to help some vineyards understand to how to adapt to an increasingly chaotic climate; this represents “a small but impactful mindset shift”, Quigley said.",
-    "Viticulture is an inherently complicated industry, where so many factors – the type of soil, how the underlying rock breaks down into it, which way a slope faces, the elevation of a vineyard block, how these things work in tandem – determine what makes a quality wine. When Quigley is hired as a consultant by vineyards like Quintessa, she might start off by consulting existing soil and geographical maps and walking the property with whoever’s knowledgable about its quirks. This is the jumping-off point to figuring out the adaptability of a vineyard’s landscape to climate impacts."
-   ],
-   "lede": "Download Feast, with more than 8,000 global recipes from Guardian chefs such as Yotam Ottolenghi and Meera Sodha"
-  },
-  {
-   "url": "https://www.climatechangenews.com/2026/12/03/un-climate-chief-seeks-bigger-role-in-steering-cop-presidencies-after-antalya-disarray/",
-   "title": "UN climate chief seeks bigger role in steering COP presidencies after Antalya disarray",
-   "source": "Climate Home News",
-   "desk": "politics",
-   "published": "2026-12-03T16:37:35+00:00",
-   "seen": "2026-12-04T05:58:42+00:00",
-   "cats": [
-    "News",
-    "Politics",
-    "cop31",
-    "UNFCCC"
-   ],
-   "description": "Simon Stiell wants UN climate officials' advice to shape COP hosts' negotiating strategies, as calls grow louder to overhaul how the annual summits are run",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.climatechangenews.com/wp-content/files/2026/12/GettyImages-2306348796-scaled.jpg",
-   "paragraphs": [
-    "UN climate officials will seek a stronger hand in shaping the negotiating strategies of COP presidencies, their chief said, after Türkiye and Australia’s handling of COP31 led to a failure to agree on an overarching political deal for the summit.",
-    "In a statement published on Thursday, UNFCCC Executive Secretary Simon Stiell announced new steps the UN body will take to help build “a stronger, more strategic and more impactful multilateral process”."
-   ],
-   "lede": "UN climate officials will seek a stronger hand in shaping the negotiating strategies of COP presidencies, their chief said, after Türkiye and Australia’s handling of COP31 led to a failure to agree on an overarching…",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMExOY2lkMmVWLS1qbHJqQ0pRX3dwc1dBM0ZNcUNGRGJlRm9uaTVnQmpVYjhkZG16NjNKTzdTRzB3cll4RDBvYlU4QUlsVVJSSlI3UHlwRXlQODk3VHZCdFA1ckxpMEppcVRaY1hfOTUwWWJfX2ZRX2dJaVFRMlBPUFg0RURyMlVhR19sWU9GX0JtNktaTXlGQVdrYVFhYjFteW8yS1VuVllkaUw0aUp3Y0xHSQ?oc=5",
-   "title": "BP Rejects German Proposal for Handing Back Costly Wind Leases",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-03T16:05:26+00:00",
-   "seen": "2026-12-04T22:31:40+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/03/extreme-weather-costs-eu-europe-2026-heat-drought-floods",
-   "title": "Extreme weather this summer cost EU €112bn, double last year’s total, experts say",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-03T16:00:19+00:00",
-   "seen": "2026-12-04T05:58:42+00:00",
-   "cats": [
-    "Extreme weather",
-    "European Union",
-    "Extreme heat",
-    "Drought",
-    "Flooding",
-    "Europe",
-    "European Central Bank",
-    "Climate crisis"
-   ],
-   "description": "Annual loss from heat, drought and floods – made worse by climate breakdown – is expected to rise as damage accumulates",
-   "image": "https://i.guim.co.uk/img/media/c4bd7da589268e26445f41e50ecc80b2a8dcc2a4/615_0_6119_4898/master/6119.jpg?width=140&quality=85&auto=format&fit=max&s=1ee8743c0bed32757163631527f25a82",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Extreme weather this summer cost the EU more than €112bn (£93bn), research co-authored with the European Central Bank has found, more than double the amount in 2025.",
-    "Heat, drought and floods hit the EU’s overall economic output by an estimated 0.66%, according to the study published on Thursday. Because the costs of extreme weather accumulate, the annual loss is projected to reach €304bn by 2030, or 1.8% of the EU’s gross value added (GVA).",
-    "The estimates for damages between June and August 2026 are far greater than those made for the same period last year, when the researchers pegged short-term costs at €43bn. They estimated that weather extremes this summer had also pushed up food prices by 0.3 to 0.8 percentage points.",
-    "“The impacts on regions extends far [beyond] just physical destruction,” said Miles Parker, a senior lead economist at the European Central Bank and co-author of the study. “It’s not just about crops lost; it’s not just about roads or bridges destroyed. The impact continues over several years and, in fact, it worsens.”",
-    "Heatwaves were the leading cause of economic harm in 2026, accounting for €163bn of the total losses expected by 2030, while droughts added a further €128bn. Floods, which hit only 21 of the 718 regions that the research considered to be affected by weather extremes this summer, were responsible for €13bn.",
-    "The researchers estimated this summer’s figures using the historical effects of hot, dry and wet weather on regional economic output at a granular level. They did not account for wildfires, which led this year to the third-worst fire season on record, or compound climate disasters such as simultaneous heatwaves and droughts, and said the results were therefore “likely conservative”.",
-    "Several countries – Croatia, Hungary, Slovenia, Italy, Malta, France and Spain – suffered short-term losses this summer that were greater than 1% of their national GVA in 2025, the study found. By 2030, these were forecast to rise as high as 6.2% in Croatia and 4.4% in Slovenia.",
-    "“What stands out about this summer’s extreme weather is how little of Europe escaped it,” said Dr Sehrish Usman, an economist at the University of Mannheim and lead author of the study. “Two-thirds of European regions were hit by extreme heat, droughts or flooding, compared to one-quarter the previous year. The losses are also distributed very unevenly: in the worst-affected economies of southern and south-eastern Europe, economic output is likely to be 4-6% lower by 2030 than it would have been without these extreme events.”",
-    "Fossil fuel pollution and the destruction of nature were responsible for two-thirds of the staggering death toll from extreme heat this summer, a study found in October, while separate research at the start of summer found climate breakdown had made soil dryness five times more likely in western Europe and 11 times more likely in eastern Europe."
-   ],
-   "lede": "Extreme weather this summer cost the EU more than €112bn (£93bn), research co-authored with the European Central Bank has found, more than double the amount in 2025."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHFxNkt1ZTRQZlhOLXdySWExdlJkTWFOUVBtekxnaDJWVHBkalB5U0MwRUh6Nlk0WThGcWhrX1hxRXFZSXNlS29mYmZOQmk4Y1BLZzhJejV2SURHZTJubmZXRjFJY3hmTFBHdmtNcmRkZVhJNVA2a253aEJHcnhyNFJNWDdIUy1BNUhGQm83V1VCWG9leEtPV2p1TDJEeGtUdkpwMDI0c0JFRXVVXzZ3bzFZSHg?oc=5",
-   "title": "Extreme Weather Seen Driving Up EU Food Prices in Coming Months",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-03T16:00:00+00:00",
-   "seen": "2026-12-04T05:58:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVXVqOGlhcEZwd1pmcWxYMVY0YUFGX1Q0S1R6V0hBT25ZdkhOR1UySExlVjRoVTU2TlQ4eEYxMWdwV2NIUFVHWFNkdHh6QmthUWxnN3VnOFBfRTRzcVVwWlJJNm1BTEU5R3pxeUFqbjVCczVyQTdreHBFalVCcURab0xqOHJvR0VLTmU1VkRORmxBMWozWU82ZHFlbW56eDkzNUhBandIRjZGN09XaWc?oc=5",
-   "title": "OpenAI Faces Human Rights Complaint Over Climate Emissions",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-03T15:44:22+00:00",
-   "seen": "2026-12-04T05:58:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uRXRXNDIwMmN2NDk5am1NcXN5emFuZzl2U0NQWmdUXzB6aXRDcFJiSE9LU29BYWxmcVlvdWNNRUFHdllDN2QyZmhWZUVFbTNHeURFT25jVHY?oc=5",
-   "title": "The project mapping out NI's coastlines for future generations",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-12-03T15:32:30+00:00",
-   "seen": "2026-12-04T22:31:40+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmRSLUVKOUtIbWhLQjRKWDhTRHpBVUpHV25DWmlaTDVMWFRoT0twWmtFeV84SlUzbFF6bXNSbGFUVVhZdmppUzQ2N2wyOVU3aFh5dkdCNUF4OVc1YVZIamhMbzU5ekNOclM2c3VGMkcwakRMUUJSTFNxZVBGLWtZQjEwSWJFUkI4LW5tY3Mxc2NfaVpnd2JzcTMxVGVFLXViZHpISlJLblg?oc=5",
-   "title": "Russia strikes Ukraine’s cities because of front-line failures",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-03T15:03:33+00:00",
-   "seen": "2026-12-06T13:33:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLVZMWGNzZUlZY1d0TDJhbmhha21rdjBGWVM0eGh1Z0F6X21feUlRWnBZN0RLUUdQU0tFZGlXSTRHT2JUaU53cjVUUE5NNFppYUFhcUpMM2VNYm1CV1Z4R3E3VW1BQUNNN1JyUkpXWVFHZVdlTVVqM3pWbjJpV1BoYUpNN3lOQ0RNdjNWV20zVzdGWGU1VTVTQVV2YkRqVXJsalZyQmhtUzQ4dw?oc=5",
-   "title": "Russia, failing on the front lines, hits Ukraine’s cities instead",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-03T15:03:33+00:00",
-   "seen": "2026-12-04T14:54:06+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true

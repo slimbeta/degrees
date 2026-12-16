@@ -1,21 +1,27 @@
 {
- "updated": "2026-12-16T08:04:35+00:00",
+ "updated": "2026-12-16T18:57:35+00:00",
  "briefing": {
-  "headline": "Fossil fuels, extreme heat and El Niño",
-  "period": "Dec 9–15",
-  "made": "2026-12-15T16:49:59+00:00",
+  "headline": "Fossil fuels, extreme heat and clean energy",
+  "period": "Dec 10–16",
+  "made": "2026-12-16T18:57:35+00:00",
   "bullets": [
    {
-    "text": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor was lower output from the “coal-to-chemicals” industry.",
-    "source": "Carbon Brief",
-    "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+    "text": "El plástico se fabrica con petróleo y gas, su producción calienta el planeta y sus partículas terminan en el cuerpo humano.",
+    "source": "Yale Climate Connections",
+    "url": "https://yaleclimateconnections.org/2026/12/el-legado-nocivo-que-los-microplasticos-estan-dejando/",
     "theme": "fossil fuels"
    },
    {
-    "text": "New research on a southwestern U.S. heatwave highlights the challenges of forecasting regional climate extremes in a warming world.",
-    "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/",
+    "text": "Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
     "theme": "extreme heat"
+   },
+   {
+    "text": "The bills seek to leverage the buying power of the federal government to generate demand and lower the costs of clean energy and electric vehicles.",
+    "source": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
+    "theme": "clean energy"
    },
    {
     "text": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
@@ -24,26 +30,346 @@
     "theme": "El Niño"
    },
    {
-    "text": "The KidWind Challenge gives young people hands-on experience designing and testing small wind turbines.",
+    "text": "Conservation programs pay landowners to convert flood-prone farmland back into forests and other natural vegetation.",
     "source": "Yale Climate Connections",
-    "url": "https://yaleclimateconnections.org/2026/12/how-a-student-wind-turbine-competition-inspired-a-future-engineer/",
-    "theme": "clean energy"
+    "url": "https://yaleclimateconnections.org/2026/12/tree-planting-offers-a-way-to-reduce-flooding-in-the-mississippi-delta/",
+    "theme": "flooding"
    },
    {
     "text": "The UK has suffered its worst harvest since records began, analysis shows, with the summer’s record heat and drought to blame.",
     "source": "The Guardian",
     "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
     "theme": "record warmth"
-   },
-   {
-    "text": "Conservation programs pay landowners to convert flood-prone farmland back into forests and other natural vegetation.",
-    "source": "Yale Climate Connections",
-    "url": "https://yaleclimateconnections.org/2026/12/tree-planting-offers-a-way-to-reduce-flooding-in-the-mississippi-delta/",
-    "theme": "flooding"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://wattsupwiththat.com/2026/12/16/earths-built-in-cruise-control/",
+   "title": "Earth’s Built-In Cruise Control",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-16T18:00:00+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cats": [
+    "Climate News"
+   ],
+   "note": "Skeptic blog",
+   "description": "Guest Post by Willis Eschenbach (@WEschenbach on X, my own blog is here) Nine years ago I wrote a post styled \"Where The Temperature Rules The Sun\".",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/clouds-rule-the-sun.webp?fit=719%2C532&quality=75&ssl=1",
+   "paragraphs": [
+    "In it, I showed areas of the planet where temperature controls downwelling solar radiation at the surface. I thought I’d take another look at that, with nine more years of data and a slight change.",
+    "Figure 1 shows, not the downwelling solar at the surface that I used in my previous post, but the net solar absorbed at the surface. Net solar absorbed is the downwelling solar at the surface less the solar reflected by the surface. Net solar absorbed is the power driving the great climate engine that circulates the atmosphere and oceans.",
+    "Figure 1. Correlation of the net surface solar absorption (downwelling minus reflected) and surface temperature. Note the small white box in the middle of the Pacific Ocean. I’ll return to that in a bit.",
+    "A few things of note in Figure 1. First, in almost all temperate land areas the correlation between absorbed sunshine and temperature is very strong. So it’s easy to see why I had always assumed that temperature and absorbed sunshine were closely related.",
+    "But in the tropics, and in particular the tropical ocean, there are large areas where as temperature goes up, absorbed solar goes down. This was a surprise to me.",
+    "To expand the analysis, I used a method I developed after writing the earlier post. This is to create a scatterplot of individual surface gridcells, comparing surface temperature to surface-absorbed solar radiation as shown below.",
+    "Figure 2. Scatterplot of gridcell-by-gridcell average ocean surface absorption of solar radiation versus ocean surface temperature.",
+    "As you can see, when the temperature is below about 26°C, temperature moves in parallel with solar absorption as we’d expect.",
+    "But in the gridcells where the temperatures get over about 26°C, it changes. As temperatures rise, the amount of solar power absorbed at the surface decreases.",
+    "Let me take a slight digression here and discuss the idea of a “governor”. In the world of machinery, a governor is a method of controlling a system to keep it stable. One of the earliest was the flyball governor, invented by James Watt. After inventing the steam engine, he needed a way to keep it running at the same speed regardless of changes in load."
+   ],
+   "lede": "Guest Post by Willis Eschenbach (@WEschenbach on X, my own blog is here) Nine years ago I wrote a post styled \"Where The Temperature Rules The Sun\"."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmJPM0FNZnZWY0stVFpDdmVvX0M0N0NZVEE3NTM3bkExWFpmUVNOU0lvcFdIX05Wcm9jLVVYZVhaXzdCU244dUJxUkxSZGwtaXdLRG83dTdVcURVREhPdHNLNkhFMVJFaWZwWHh4VlJfSXVWOG9KcXFqcm90UW0tT3FfNEl6TEEwRGZlTV9JRTQxQTdkQ1QxbnNHWUZiODFFNUtkTUs4aXlNc01a?oc=5",
+   "title": "Britain, inventor of the licence fee, abandons it to fund the BBC",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-16T17:38:02+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUVJQlFMX0E4MGZudnB5UV9WRXY5Yk5YSEF4UFVNOE9CaFVJS3RxU0NOOEVBcGFLbnNuenRlTXNsUFJOMGF1elpXaDc1NjJBRjY4eWVZXzVfSk5RMzAzVmo1b3IwTkhGdndPYjhkU2tYdGtfdDBrU2N6Q3dYZVVGb0NvaHFpSEN1ODZ3ZzJkU0ZaVTVBWHpfQ0RjQmdVd3dTMzJnNWQ4ME1VX256ckZSRERNQ05hUDFaWlk3UE5PUTZxSk1NeW1BdTJoNHdPZlFLTVVkMA?oc=5",
+   "title": "Erdogan says Turkey talking to Indonesia and Russia about offloading defence systems",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-16T17:30:51+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+   "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+   "source": "NASA",
+   "desk": "science",
+   "published": "2026-12-16T16:00:54+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cats": [
+    "OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification, and Security – Apophis Explorer)",
+    "Asteroids",
+    "Earth-like Exoplanets",
+    "Exoplanet Science",
+    "Exoplanets",
+    "Goddard Space Flight Center",
+    "Planetary Science Division",
+    "Science Mission Directorate"
+   ],
+   "description": "This new data will help refine models used by scientists as practice for interpreting results from future missions like NASA’s Habitable Worlds Observatory",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=1024&h=768&fit=clip",
+   "paragraphs": [
+    "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. 16, 2026 in Nature.",
+    "“This research was really about looking at Earth as if you had never seen it before, you didn’t know what was there,” said Amy Simon, OSIRIS-APEX project scientist at NASA’s Goddard Space Flight Center in Greenbelt, Maryland. “As the spacecraft approached the planet, Earth only filled a percent of our field of view, so I was surprised we got such a clear signal.” That signal, collected by its visible and infrared spectrometer and confirmed by its cameras, included the glint of sunlight reflected by Earth’s oceans — which would be a key indicator of habitability if detected on an exoplanet.”",
+    "The data was collected starting from about 10 million miles away as OSIRIS-APEX flew toward Earth for a gravity assist to its mission target, the near-Earth asteroid Apophis. With the planet between the Sun and the spacecraft, just a crescent Earth was illuminated. This is the ideal illumination angle to detect ocean glints from a distance, like how waves best mirror the Sun during sunset.",
+    "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video",
+    "This new data will help refine models used by scientists as practice for interpreting results from future missions like NASA’s Habitable Worlds Observatory concept, which would be the first space telescope capable of studying the atmospheres of rocky, Earth-like exoplanets, or planets outside our solar system, in the habitable zones of Sun-like stars. The Habitable Worlds Observatory would see exoplanets at many angles, including those similar to the askance view OSIRIS-APEX had of Earth in this experiment. NASA currently is laying the groundwork for such a mission – defining the science goals, identifying the architectures to make that science possible, and advancing the necessary technologies.",
+    "“It’s been particularly exciting to work on Earth as an exoplanet in preparation for actually getting to observe Earth-like targets with the Habitable Worlds Observatory,” said Tyler Robinson, a planetary scientist at the University of Arizona in Tucson, and a co-author on the paper. Robinson calls the notion “Pale Blue Dot science,” a reference to the famous, distant image Voyager 1 took of Earth on Valentine’s Day 1990.",
+    "Similar to the Pale Blue Dot view, Habitable Worlds Observatory observations would be pinpricks of reflected light to analyze, not detailed views of planets’ surfaces. But by analyzing the spectrum of light reflected into OSIRIS-APEX’s instruments by Earth and comparing the results to real-time, high-resolution imagery of the planet from closer up — which is not an option for faraway worlds — scientists can tease out what planetary features that exoplanet pinprick could correspond to, like tiny glimpses of oceans peeking through cloud cover."
+   ],
+   "lede": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/16/new-yorks-vaunted-energy-transition-fading-away/",
+   "title": "New York’s Vaunted Energy Transition, Fading Away",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-16T14:00:00+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cats": [
+    "Climate Politics",
+    "Intermittent Wind and Solar",
+    "Net-Zero",
+    "CLCPA",
+    "New York",
+    "New York Climate Act"
+   ],
+   "note": "Skeptic blog",
+   "description": "In the six years from 2019 to 2025, we made it all the way from 29% to 30%.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/nyc-skyline-dusk-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "New York fancies itself as the nation’s and the world’s “climate leader” — the sovereign entity whose politicians and their advisers are so much more intelligent and sophisticated than those elsewhere, such that they can call on their special genius to show the little people out there how this “energy transition” thing can easily be done. New York’s role as the world’s “climate leader” gained official status in 2019 with enactment of the Climate Leadership and Community Protection Act (CLCPA). And now, with that solemn enactment in place, may everyone else follow us into the glorious energy future!",
+    "It has long been obvious to anyone who can think or do addition that the mandated emissions reductions of the CLCPA would not and could not be achieved. But the interesting question has always been, when the CLCPA fails, what will that look like? For example, would the legislature repeal the Act? Would some companies or groups of people outright defy the mandates? Would there be major blackouts or some other crisis to force rollbacks?",
+    "Bit by bit, the process has started to come into view. The first serious deadlines under the Act fall in 2030. To meet the deadlines, there are substantial lead times. We are now close enough to 2030 to see: is this happening, or isn’t it?",
+    "The answer is that it has become completely obvious that the deadlines will not be met and that no real progress is being made toward meeting them. So the reaction of the politicians and advocates is to close their eyes and pretend that nothing is amiss. We’re just going to ignore this as if it doesn’t exist. With only three years to go, it’s getting completely ludicrous.",
+    "The first major deadline of the CLCPA is this: 70% of electricity must come from what they call “renewables” by 2030. In 2019, when the CLCPA was enacted, the percent of New York State’s electricity that came from so-called “renewables” (as defined) was 29%.",
+    "I say “as defined” because New York uses a different definition of “renewables” than the definition use by many other jurisdictions. The key issue is the extent to which hydro-electric generation counts as “renewable.” Many environmentalists oppose damming of rivers to generate electricity, and therefore they want hydro excluded from the definition of “renewables.” In California, as an example, so-called “small hydro” (30 MW or less) counts as “renewable,” but “large hydro” (more than 30 MW) does not count. Other states that restrict counting large hydro projects as “renewable” include Washington, Michigan, Missouri, Iowa and Connecticut.",
+    "But in New York we have Niagara Falls, by far the largest hydro-electric project in the country. On its own, the power plant at Niagara Falls produces between 15 and 20% of the electricity for the entire State of New York. When you see that 29% of New York State’s electricity generation in 2019 came from “renewables,” more than half of that came just from Niagara Falls. Obviously, nobody is going to exclude that huge contribution in determining whether the CLCPA mandate of 70% of electricity from “renewables” by 2030 has been met."
+   ],
+   "lede": "In the six years from 2019 to 2025, we made it all the way from 29% to 30%."
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/12/global-warming-can-increase-the-intensity-of-snowstorms/",
+   "title": "Global warming can increase the intensity of snowstorms",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-12-16T11:59:00+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cats": [
+    "Audio",
+    "Climate Explained",
+    "Snow & Ice",
+    "Weather Extremes",
+    "Why we care"
+   ],
+   "description": "A warmer atmosphere can hold more moisture, which can lead to more snow.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/121626_snow_1600.jpg?fit=1600%2C900&ssl=1",
+   "paragraphs": [
+    "As winter approaches, many children eagerly await a chance to go sledding or have a snowball fight.",
+    "With global warming, their opportunities to do so may become fewer and further between, but they should not get rid of their toboggans and mittens just yet.",
+    "And Mathew Barlow, professor of climate science at the University of Massachusetts, Lowell, says just because we’re getting less snow on average does not mean there won’t be any major storms.",
+    "In fact, global warming could lead to even more very heavy snows because warmer air holds more moisture.",
+    "As that moisture condenses from a gas into rain or snow, it also releases energy that can fuel an even stronger storm.",
+    "Barlow: “So in a warmer climate, we’re increasing the possible upper limit on storm strength. And so we’re making it easier for storms to have really intense precipitation. Now often, in a warmer climate, that’s going to mean heavier rainfall. But in those times when it is pretty cold, that’s going to mean heavier snowfall.”"
+   ],
+   "lede": "A warmer atmosphere can hold more moisture, which can lead to more snow."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSEluZ0owaXNEOFM1VFpLZ0NPcFR1Z3JSeXJtY2lKaVpYVDhJQXRiUl9mOWtZTDRXeU5PbkxpT09wQ3Zza19RRDhyaUZROFpqOG1hSnBCeUpUOU00bXZ2RXRMMjRsM3dDLTZldnhoaTItMFdCYmhRYlBybTlKeFZOR1BIdnVjOVZBZEVITW56aHBrUEJPU1ZF?oc=5",
+   "title": "The world in brief: Trump suggests Zelensky should go; Russia and Ukraine swap prisoners",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-16T11:09:11+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdWI4TXpDQktKX3BJMmpNeHAxNGxSVWg3aFBNZUsybnVicVF2Z0xWRDNFY0dPSUpwTzJwMDRMd0JkN0lkQXJLNXlGdGMyZzRfblVzWXJpMTNIdDVkemQ5N1k1QUl4RXR4Y1VfRlZFcXZzdHVzSG9yelI4TjJEX3Y1cDFDNkxoekdOVjlsV1pGN0pYWGl2Ui1QamozeExqREFTa1BUNWwzemM?oc=5",
+   "title": "Lula the Antagonist Leads the Resistance at Trump’s G20",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T10:59:06+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORTBWYlpaRnowT2FyVlQxWjQyOW15N1FhVTlqc19fNVAxckllc0VjLUhVQlM2TVBnRlAxYzIxY3R5YTBNVWdqQjc4dU9ETVNkaHdrV3FMSXhKUWVCcTlLOHJJcWh1WG1zV0NHMWFMVzBwc2V5bFBFYlNGcGpQZFByMnFHV3QxalZ5eUNoS3RZQQ?oc=5",
+   "title": "The great stall: China’s growth challenges",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-16T10:56:54+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
+   "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-16T10:00:00+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cats": [
+    "Clean Energy",
+    "Politics",
+    "Build Green Act",
+    "Buy Green Act",
+    "Congress",
+    "Electric Vehicles",
+    "Elizabeth Warren",
+    "energy transition"
+   ],
+   "description": "The bills seek to leverage the buying power of the federal government to generate demand and lower the costs of clean energy and electric vehicles.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2296771949-1024x683.jpg",
+   "paragraphs": [
+    "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal investment in clean energy.",
+    "Because the proposals seek a 180-degree reversal of President Donald Trump’s policies, the chances are high that they would draw a veto if Congress passes them. But by putting the legislation forward now, Warren and her fellow sponsors are making clear that they are prepared to make an issue over the federal government’s now-dormant role in boosting the clean economy through direct purchases.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "“Our nation’s biggest spender, the U.S. government, should be using its power to kick-start demand for American-made renewables across our economy,” said Warren, who will serve as chair of the Senate Democratic Steering Committee, which leads policy development, research and external outreach for the caucus. She said the measures will use “the power of the purse to create good jobs at home and help the United States shift to clean and sustainable energy.”",
+    "Rep. Jared Huffman (D-Calif.), who will chair the House Natural Resources Committee, is introducing the Buy Green Bill in the House. “With our bill to invest in American-made clean energy products, we are not only driving the transition to renewable and emission-free energy but also creating opportunities for innovation and good-paying jobs here at home,” he said.",
+    "Proposals like the Buy Green and Build Green bills seek to have the federal government lead the clean energy transition, not only by its example but by leveraging its clout as the nation’s single largest landowner, energy consumer and employer.",
+    "“By electrifying transit systems, upgrading our rail system, and investing in sustainable technology, millions of Americans will have access to cleaner and faster services,” said Rep. Robert Garcia (D-Calif.), who is introducing the Build Green bill in the House, in a statement."
+   ],
+   "lede": "The bills seek to leverage the buying power of the federal government to generate demand and lower the costs of clean energy and electric vehicles."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/16/great-britains-fear-based-energy-policy-is-self-destructing/",
+   "title": "Great Britain’s Fear-Based Energy Policy Is Self-Destructing",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-16T10:00:00+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cats": [
+    "Climate Politics",
+    "Energy",
+    "Co2 coalition",
+    "Ed Miliband",
+    "United Kingdom",
+    "Vijay Jayaraj"
+   ],
+   "note": "Skeptic blog",
+   "description": "Britain has built an energy system around a hypothetical future death toll while ignoring a real one recorded every winter by its own health agency.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/liushuquan-thames-541456-pixabay.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Last winter, cold weather took the lives of an estimated 2,544 people in England, according to the U.K. Health Security Agency’s first cold mortality report. The deadliest toll fell on adults aged 85 and over, many of them residents of nursing homes and people living alone.",
+    "A six-day freeze in early January accounted for 1,630 of those deaths. These Britons did not die from a hotter planet but rather in a country that has made warmth unaffordable in the name of a fabricated climate emergency.",
+    "Whitehall treats rising temperatures as the great mortal danger of our age. Yet, the largest study on temperature and death says the opposite. Analyzing over 74 million deaths across 13 countries, including the U.K., a Lancet study attributed 7% of all deaths to cold and just 4% to heat.",
+    "A government that obsesses over a theoretical heatwave in 2100 while pensioners freeze in 2026 places more value on highly suspect computer projections than on the people it is supposed to protect. That misplaced fear carries a price, and the poorest pay it. In 2024, Britain had the highest industrial electricity prices of any covered by the International Energy Agency with available data. Households had the second-highest domestic electricity price in the G7. One analysis linked 3,200 excess winter deaths to the inability of people to sufficiently heat their homes.",
+    "Now the excuse has changed. When members of parliament pressed Energy Secretary Ed Miliband about rising bills this year, he pinned the blame on the Iran war. But Britain’s prices led Europe before a single missile flew; its power system began shrinking two decades earlier.",
+    "British electricity generation per person peaked at about 6,700 kilowatt-hours in 2003 and has since fallen by 37% to a level lower than in 1968, according to Our World in Data. The world’s output per person grew by more than half over the same years. Britain closed its last coal plant, Ratcliffe-on-Soar, in 2024, making the country more reliant on imports.",
+    "The grid operator expects domestic production of natural gas to decline to less than 20% of the current output by 2035, leaving import dependence above 90% at winter peaks, precisely when the elderly are most at risk. Britain produced less than half the demand for gas in 2025. The government is reportedly weighing support for increasing the capacity to import liquefied natural gas, even as it restricts new North Sea exploration. London will pay to ship by tanker gas it refuses to pipe in from the Scottish coast.",
+    "Moreover, the safety margin of the electricity supply keeps thinning. The grid operator expects a winter cushion of less than 9% of peak demand. Net imports of electricity rose from 1% of demand in 2010 to 9% in 2025, and use of industrial electricity fell by a quarter since 2005.",
+    "Britain did not save that power. It bought some from France and Norway and sent the factories that used the rest overseas. In 2026-27, British steelmakers will pay 49% more for electricity than French rivals and 15% more than German ones. U.K. industry pays about four times what American firms pay."
+   ],
+   "lede": "Britain has built an energy system around a hypothetical future death toll while ignoring a real one recorded every winter by its own health agency."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/",
+   "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn’t Know.",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-16T09:55:00+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cats": [
+    "Justice & Health",
+    "Alabama",
+    "Dam",
+    "Dams",
+    "flood insurance",
+    "flooding",
+    "floods",
+    "homeowners insurance"
+   ],
+   "description": "Dam failure could trigger more than $100 million in damages, with many residents potentially uninsured for the losses.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/MattScalici_12-14-2026_002-1024x682.jpg",
+   "paragraphs": [
+    "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read part one and part two of the series.",
+    "Matt Scalici spent much of his teenage years wandering the hills and watersheds around the Little and Big Cahaba rivers. In May 2020, when he spotted a house on the Little Cahaba River available for rent, he jumped at the chance.",
+    "Scalici’s charming home of six years was once a mill that serviced the surrounding farms when it was built in the 1920s. Inside, he has fashioned the old grist stone into a dining table.",
+    "When summer leaves block views of the road, Scalici said, you could believe his house was in the mountains of North Carolina. It is easy to forget it is a few short minutes from The Summit shopping center or a mile downstream from a high-hazard dam.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "In January, Central Alabama Water, the public water utility that owns the 116-year-old Lake Purdy Dam, halted a four-year project to stabilize the dam after just one year, which concerned Scalici. In 2020, before the project began, engineers from three organizations rated scenarios for dam failure as having moderate to high likelihoods.",
+    "Due to rainfall alone, the narrow mill island between the river and the sluice feeding the grist wheel has flooded more than once, pushing the waterline nearly to Scalici’s threshold."
+   ],
+   "lede": "Dam failure could trigger more than $100 million in damages, with many residents potentially uninsured for the losses."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/",
+   "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-16T09:50:00+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cats": [
+    "Justice & Health",
+    "fishing",
+    "illegal fishing",
+    "overfishing",
+    "Pacific Ocean",
+    "seafood",
+    "seafood industry",
+    "tuna"
+   ],
+   "description": "New satellite analysis has debunked the industry’s justification for avoiding port—and the scrutiny that comes with it. But major fishing powers are still blocking a ban.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2226281143-1024x683.jpg",
+   "paragraphs": [
+    "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections. A world away from the large, rusted open-ocean fishing boats they were discussing, they were surrounded instead by calm, turquoise waters, palm trees and an on-site spa.",
+    "As delegates from more than two dozen nations converged in Port Vila, the annual Western and Central Pacific Fisheries Commission summit was in full swing. Spanning a fifth of the Earth’s surface, the commission manages the world’s largest skipjack and yellowfin fishery, which supplies more than half of the world’s tuna.",
+    "While delegates’ agreement on new harvest strategies made headlines around the world, the true driver behind much of tuna overfishing didn’t make a wave: high-seas transshipment, a mechanism in industrial fishing where catch and supplies are transferred between fishing boats and refrigerated cargo ships hundreds of miles from land, saving the fishing boats from needing to regularly return to shore.",
+    "For fishers trapped at sea on vessels that rarely return to port, that convenience comes at an immense cost. For Muhammad Syafi’i, part of the crew on a distant-water, Chinese-flagged fishing boat, transshipment was the lynchpin that kept him trapped at sea and unable to escape abuse for over a year.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "A federal human-trafficking lawsuit he and three other workers filed last year against a U.S. company purchasing that tuna details claims of horrific abuse. On the Lu Rong Yuan Yu 211, a licensed tuna longliner, Syafi’i could only sleep three hours per night and relied on eating expired bait fish to survive, according to the lawsuit.",
+    "When hot cooking oil splashed over Syafi’i’s stomach, groin and legs in the galley, his skin blistered and burned. Wet clothing stuck to his skin as he screamed in agony, enduring the worst pain of his life."
+   ],
+   "lede": "New satellite analysis has debunked the industry’s justification for avoiding port—and the scrutiny that comes with it. But major fishing powers are still blocking a ban."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVdQbGt3cndqOHd5TUctQWtPSS1vRlRSaVM0WDk3bE5ORHAydE9PRGIydGFIbmVJampHS3FOWjlyRER2Nk55TkRTZkZZZFB3YlFsU3hTZzNnYWttQXZIazBGcVVyWkV3ckxTWFMwM3UzX09xQVlLR0VaelRzanBPYzNtWUxIeTg0LWpDUm1ZeEpkZ1l0NFJUcWM0RHhJUnJhTzRXaVVlWnpqeFlaZU5rb3V6c2x0QzF5WkxzR0o4ZnNzcUFxZ3pkNEdFS2M1QQ?oc=5",
+   "title": "North Korea fires short-range ballistic missiles off its west coast, Seoul says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-16T09:19:30+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
    "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
@@ -51,6 +377,30 @@
    "desk": "reporting",
    "published": "2026-12-16T07:44:19+00:00",
    "seen": "2026-12-16T08:04:35+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZWFGWXluanRqTHQ5YkRlNHJEajNIZ1pxNklCZm1CMHRaZHdoQ0lMRW1pU2VJLXA4UEJ5Z1JiNTFDblRUazFyQ1N3b3FLcEZQcFJuQUQteEJ5ZldKRi1hVTMyMHhtZ2VLQjg3MUwzbUNzRGRFREthV3pLRnozZmwxR3c3bkVZRHdKOC1nMDdvcXpVcGQ0a0VRZzBXdHBKVjF3RHJPWVloNEdpVlk?oc=5",
+   "title": "BHP and Rio Tinto will be surprise diesel ditchers",
+   "source": "Breakingviews",
+   "desk": "reporting",
+   "published": "2026-12-16T07:02:18+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFdMU2RGTmdOb0U0VE5teEJ6bFhOQ1VOY0ZES2R5bFlFcXZnS0ZUblhUd1MtNzdiOVloMHpUd2VJOWVTNXZnOXJQbDhYZGlWV21yYWc2WXF0aUdEX1phTzdhc2c0ZXl5UkVNZ1VDSGk5cWN4OTVXX3BTT0c1alAwMFlOQ0VaU0xpSnltbE04UmNFXzRhZVlnMHhBbDdNMlRDQjJ3bGlTM0JUN3BTaVVpYTFTOTE1X3FfMmt0U1VnT3dXeUI0?oc=5",
+   "title": "How will judges reach a decision in Philippine VP Duterte's impeachment trial?",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-16T06:25:31+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -157,6 +507,18 @@
    "lede": "Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
+   "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-16T03:32:02+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/15/the-grid-is-too-green-and-getting-worse/",
    "title": "The Grid is too “green” and getting worse",
    "source": "Watts Up With That",
@@ -191,6 +553,18 @@
    "lede": "In short switching from coal to wind and solar might triple the cost of that electricity, which is a significant amount in some cases."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNczdnLU1KVU01R2dSWlhxdE44Z3NhLWZUN2F2Q01BOU1lQUdZQVpyNDBLa0tKNjR0NEEwNGJPT2o2SXo2RkZIbnNfQzdwUWRaWjdYSkwxVlpPVzB6V1RYVFlPdEZfM3BQUXI0TThjdGwzWm5CRndBRE5KbnFaeElCWFEyYjZuaVZlLVNESFFoVkhnS3B6eEVYa2drRlRKTXh5ZW5ldjU5Sk9hSWtaWXhNTlhQVmtoNHJENnlN?oc=5",
+   "title": "North Korea's Kim opens factory and shopping mall near Chinese border",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-16T00:57:03+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0pTc2JiLXpwN3VJakMwOUEtN2ZRR0VPUEZGN2VmUnA0aFhZLVJ5NmtQRnlsU3FuUnlCU3gwaUdvWEpFdWlfSzgxWWJUbFFYVU9ZVU9kdnltY1p0MUdTRUNENHVMSnIzdTRnc3NNUlZWSnhtUF9tSU1MdWk0ZUx6cmlYZEpKVUpFZkhocW1HeTJUdkFfcUl3RGU2VFRZZTF6Qlg1NXlIbDlzTW1aNVJ2Q0lkOA?oc=5",
    "title": "Lavrov says Russia found common ground with US, but European views uncertain",
    "source": "Reuters",
@@ -198,6 +572,17 @@
    "published": "2026-12-16T00:48:04+00:00",
    "seen": "2026-12-16T08:04:35+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkpFRHN0eFMyYlg0ZWFvZHo2eUhsMXRudVJramZDOUJpcVZkd2RSMndFTTNsellHTGxRYTV0SlR0azFjZUx6SWtsdlBrSkNPeEhVUjdIYk9RSTBfeEpwVHl1RmwxaGg2a1FQV2NsenNxbktrYWN2b0lZY3hmS0N0UWZHSW5Oc01GbHNtdHhKMlEwRkNhQ3dn?oc=5",
+   "title": "World in Brief: G20 summit concludes; a middle-powers partnership forms",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-15T23:17:45+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -460,6 +845,18 @@
    "lede": "The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rWFhpWDdMQ1B3VFNSSVJUdmV1T0ZZeXpVS0JXaUtYNklOd1NZTF93ODJjSFBPRDdfazd5Nld5ck9lMzF2QzFWZg?oc=5",
+   "title": "BBC Earth | Environment, Climate Change, AI, Food, Health, Social, & Technology",
+   "source": "BBC",
+   "desk": "reporting",
+   "published": "2026-12-15T17:13:11+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
    "title": "Q&A: Why China is joining ‘Corsia’",
    "source": "Carbon Brief",
@@ -500,6 +897,28 @@
    "desk": "opinion",
    "published": "2026-12-15T16:31:19+00:00",
    "seen": "2026-12-16T08:04:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY29RNy1oenNNeXRzekJFWmtTN2Q3S3pQcDVCdnZZUTJBY19wMmVzelFybjRyZEhuNkdYTDVQVXc1NGVncl93bUd2LVpJOXNnMl9SajI0NW5EV0cwRTUwZEFTMVF2LWxUZ0FnLVlDVTZtS3NNdUFhZXFJNVREUHYyTzA4clhhcDFKTXRsbzZrQ1NIQUFGVHByOE1yaGJJODJEXy1pODlDR0FWcno1SDdIZFlWbC1xZVh0TF9ycHdmT08zX083YUE?oc=5",
+   "title": "Analysing Africa newsletter: Is there an African country of the year?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-15T16:28:16+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKc0pTY1hyOHVVeWlsZVM0LVRwNUgtRUFPcTdjbTIxSmdhM0U4YzlGMnJHSGp4cUdXMnZzbUFEYk1iQ253RmluemhDcjlMSUZVTHV6MmZ0bE0yV003Q2JjNHVLa25YejNRTGtDdlZYejZuWG10MDY3b19WbEsxYzA?oc=5",
+   "title": "China’s latest nostalgia boom",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-15T16:23:36+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -680,6 +1099,17 @@
    "lede": "The public in free countries have had enough of “green” energies and exaggeration of a negative future."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUTQwVnZrS3plVHVuc2NmWVQ1Qk1ISkJwZE5SZlZPVXgzNkRySlNLZHJkWk54NnE2dEYtZ3dTeHR1NC12U2R3YnIzNWFwTnpRVXdwRHZqbUViWEpRTGRkb2NkNElLaXhCZ1h1Q2NnU29PQS04S1BORENYZHd4Vl9wai16QnhNb1B3bUlwQTc3a1NxSkpVbmNDM1hHaTB0ZWM?oc=5",
+   "title": "Texas Data Center Boom Faces a Reality Check",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-15T13:30:32+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/15122026/we-can-pull-off-climate-solutions/",
    "title": "We Can Pull Off Climate Solutions",
    "source": "Inside Climate News",
@@ -737,6 +1167,17 @@
     "Freeman: “Primary care doctors, nurses, or even in some countries, traditional healers have an important role in caring for people with skin disease.”"
    ],
    "lede": "A global survey highlights growing concerns about skin conditions linked to extreme weather and infectious diseases."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGpwYzdVbzB2SWs0a0Q4YS1tTDFqejhPbnZvcUZPbElXMzJCR0NwdFhmVG9idVE3Um5IVzZBT2U2S19wS3dRQ3VKRnBpdEhuWHpqTWloX0tYdW40NWdoWFozMnNaLWt3aldPMW5GdXk4SFFoUmN2TTg4YWo3cS1FdXVBQmc2TVQwdlliY2hvcHZfa2NVZkhWSlRmOWtXblFxM3JxM2ZBSjVhUTZnY3h6MUF6N3l3X0E?oc=5",
+   "title": "Plug-In Home Solar Is Set to Take Off in 2027 Across US",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-15T11:00:10+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0Njdm93a0diT29rQTlIVXQ4Ujk3RjdHVFU5Z2pwM3I0eFQ0OWdnQkJJaW1OOEE1Q3VfMEdLV2VYbkhIeEliUHVpdVR1V05DX1hxZC1CdGxLcE8xX3FHSmFJQ3VHZzlMTHZvN2JHMnBTd1NPamJUdFF0cWxocE9aaDl2cVJCOE5Cd2ExNDJ6MVlyQUQxS0xzR2RGampfYjZX?oc=5",
@@ -962,6 +1403,17 @@
    "desk": "opinion",
    "published": "2026-12-15T04:23:32+00:00",
    "seen": "2026-12-15T16:49:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN21VZnZzNUVNYkd4T0lBQlp6MTEwel95SGVGOUlOYXFvaVBGOG45MFhURXVCaDlMS215ZHViSFRWMlQ4ZUhJalNveGJXeXhicHBLWmZBaU1kY2NKaUQ4M3J4akhJN1BrcHI1aGpXYU9XelNtSkw2UDFFS214T3c1V2FPT1lHdW1NRjlRMnRnZWVPSkpsY2JhUEMzT2RCMUgxZjJtYm8yQmt6SklabFVwTVItdXc?oc=5",
+   "title": "China Coal Output Still Lagging Behind Last Year on Safety Push",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-15T04:01:00+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1419,6 +1871,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRmVWd3F5U0k5cW5LbnVMdlZVaUJPYVBEN3V0cmo3NjAwZnFrQmFzZjJxX1h1QThJZnAySk9tbmsyQWRoaXlwZk53Wkozb1l1RGtIUjUxRWJZV2NGOHdzVGxpbVM3dTNreTdGOWdBZ3lZaDBGT0xIOWp4LWVWY1FLU0dHN3pQZWFWVUtkX1R5bGlfT1VFdEFMZU1wcTMyZFZCd2FpQnZqUUM1Wmsz?oc=5",
+   "title": "Why Muhammad bin Salman is keeping his head down",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-14T18:53:40+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1o3cFEtLTh4TVJMclAxSzJjcTA1MXpYZUh0aVJJTVNTWjBfYWJrRFJKY0FaS3FtSnRXOWptQTFNYk0wb0tEY0RJQ0FKMkg2MEUwMVA4bGlNVXRnSFNMY3lfY2ZHX2ZkQVpPOUdubzI0SXVsNWNZek9UWm9mZDZUMVVKVlVsbEhkbGZfdTVZQVY4Z3lRWGRpbnNxQkRRejJxSHdCSEVDN3Q?oc=5",
    "title": "Why Muhammad Bin Salman is nowhere to be seen",
    "source": "The Economist",
@@ -1764,6 +2227,29 @@
    "desk": "reporting",
    "published": "2026-12-14T11:06:00+00:00",
    "seen": "2026-12-16T08:04:35+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYmlvVURQQmxVb1J3dnRSd3NzWGV2bnZ4b2J5RnVTTS04TzdnUGJFMms0UmF1R2szTGhnRFBoSWVQLXY2eTM1M0ZTLS1CU1VGSkNBSkxvcW1oZmlsN0xWYmdOQS1NOVhsbjlOSjl4V195ZmdPMU1sODBHMVc3bktjUjIzeFNfUC03MVFoLTZfT0ZPdkdLMktaMWFlVzFSb2lMTUZXVk1YWVhVeE9iVndBQ0Zn?oc=5",
+   "title": "BP Investors Set Out Wish Lists Before Oil Major’s Strategy Day",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-14T10:57:45+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd3pGQkxkZVpzUVVhbEkzeUE4Y1poTXNYSFhNWEcyZ0EzVkQtMmI0YWQyN0ZIOUZUank1SXptUmM4Nlc0a2E1YUU1SHBiYXM3UldsRU90M0tOdUs2UmgwM0tEZkdJcnFValpnSm1MTEx3VlRibFVRTlZaTlVMSEVRWDJKOW9paV9YVmVMZ0s3aFFaN3E2b3NTX0ZnekYwdTByd1dtSWRSUnpKcGxMcHltQzhodjBmQkxVa1hINDRzbDVQUnpBcTJJOGN3?oc=5",
+   "title": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-14T10:02:32+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -3519,6 +4005,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUnJ4UzRjc0RXRnpBX0pqcExfVkgyQzQ1ZzZKMlZ6aElDejd5QmNIRkc5SzBMMXhFTXBBSHBEZ29sb0lTaTdvMkEyZzhLcmUyNVVqUDhWM05abFdzWVFpUGppdWlydDZ1UU9QUGpFWEtPQTVGY1FKcFZCbVJ5WXJFNkd1dkJmdFVRY2tJVEN6WUlIVG5ud3JSb2ZveDc1ZTU2UEdEamlkdS1pU0FuODdBaTA1aWxyWkVLcURF?oc=5",
+   "title": "A Key Assessment of Health Risks From US Pollution Has Gone Quiet",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-11T15:46:39+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN2Q0NlFPeTU0d3NiZGpWbnRFbm51OU51alcyQjNTZXZhbDZGMEF6WlhNdzRMTkd5ZmlYb0E0WmxXa1pZZmRUMl9RWm4zWFJqQWpSOF9Gc2Mza1Z6ZzdmSlJ1STMyaFNCSTc5UWtmTHZyZExRSlZPb0RaV3o4NU0yUzVTQWpBU2RORGgwYlZpVW1BWXdwdFBXRXNsQm9xNjhtTEV2bklhanktNUd3X3kwSzB1cmhuRGItYWoteW9JZWMzNGd0U0ZwYnkyVVV1d2d2b0x6MjQ5RmhGQQ?oc=5",
    "title": "MMG may sell up to a third of Anglo's Brazilian nickel business, source says",
    "source": "Reuters",
@@ -3723,6 +4220,17 @@
    "desk": "reporting",
    "published": "2026-12-11T12:15:00+00:00",
    "seen": "2026-12-13T13:31:29+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSi01WEs2Ym1UbDlLbjNlb1RKeXJLdEc1RHpUeG9od3MwQ0RRTmVMSmpxYmtPdGFZTzRleEZNYjVFXzZ4UjFkUzhIekhJNHVQcWtpZklfSDJCNUFHMnJ5QmlaeE5BX3VFOXZBMmYzWFFna3VvOGRNSkg4M0l5Rk1tajhmeUxlbjBaOUFvSXRqdGxHYVlQOGZEeE1hR0ZsWFhXSDBCMFlKajd3Sk1fQVE0?oc=5",
+   "title": "What’s in Your Suitcase? UK Cracks Down on Sausage Smuggling",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-11T12:00:01+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7294,6 +7802,17 @@
    "lede": "Andy Burnham is expected to unveil his much-anticipated 10-year plan this month. The prime minister has promised it will “lay a path for this country to go forward”."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Wa2FQWEl6Q01iTWhxV2M3c1VoTzFnSDR3VEhRTWU3cU5YOUlEckYyTWVORVFGRi1fOUJCZFVSUVR6cmROcjl0MlZnVWxSQmxReGZSTHJDM05pSnF2eFl4Z2o0TUpMUmlUYTJiNg?oc=5",
+   "title": "How unpopular is Donald Trump?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-08T08:00:00+00:00",
+   "seen": "2026-12-16T18:57:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlJ5S0RmRC11bnpZM3FVRm9jQ20yS1FDOXV2eTA5cXBudHgzLVkyMm9UeXRzc1JLN0lRRVVPN1ItbV8yQzB3UEs5eC1qX1JvTkRUZ2M0dzNOb0R5TVhhVjF4eFBWbWczOUNkYkRGT2kya1lQcUI4dGlVZFNzeWhYUFlGMkR1Y2FBWVY1bjBsMW9WejloZmYw?oc=5",
    "title": "The World in Brief: Musk’s mega-merger plans fall apart; transcripts from Huang hearings released",
    "source": "The Economist",
@@ -8648,501 +9167,6 @@
     "“Each year we introduce a new Quality Street range with formats, sizes, weights and recommended retail prices based on a range of factors including the cost of manufacturing, ingredients and transport and the preferences of our customers and consumers.”"
    ],
    "lede": "The Christmas tradition of diving into a box of Quality Street or Celebrations costs as much as double what it did only a few years ago, research shows, as tub sizes have shrunk dramatically and manufacturers face…"
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/06/senate-passes-bill-to-crack-down-on-dangerous-lithium-ion-batteries/",
-   "title": "Senate Passes Bill to Crack Down on Dangerous Lithium-Ion Batteries",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-07T06:00:00+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cats": [
-    "Electric Vehicles",
-    "Green tech",
-    "Regulation",
-    "China",
-    "Lithium Batteries",
-    "Lithium Fire"
-   ],
-   "note": "Skeptic blog",
-   "description": "Requiring safer e-bike batteries is a welcome step, but “green” should never have been treated as a substitute for sound engineering and basic fire safety.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/lithium-ion-battery-warning-label-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "The bill would direct the Consumer Product Safety Commission to set mandatory safety standards for batteries for e-bikes and other devices, putting imports from China under greater scrutiny.",
-    "Legal Insurrection has spent years documenting the fire hazards that accompany some of the technologies marketed as our cleaner, greener future.",
-    "For example, New York City experienced alarming e-bike and e-scooter battery fires, which were occurring roughly four times a week.",
-    "In 2023, I noted that “ Green Energy Is on Fire…Literally,” when I reviewed fires involving solar panels and electric-vehicle batteries. While they are different technologies, with different failure scenarios, it served as a solid reminder that an environmental sales pitch is not a substitute for engineering safeguards.",
-    "They have kept coming. In 2024, San Diego firefighters struggled to extinguish a lithium-ion battery fire in a warehouse, which took weeks to suppress. The residents of the nearby neighborhood, already dealing with wildfire hazards, were deeply concerned about the developments and the safety of having this type of warehouse so close to their homes.",
-    "In the rush to push “green energy”, the basics of lithium chemistry were lost. The lithium components in these batteries are water-reactive, yet water is often the only firefighting option available in large enough quantities to fight a blaze. The materials burn at very high temperatures and are prone to reigniting.",
-    "Now, Washington is moving to address one specific part of the problem. Specifically, leading the charge are Democrats, who foisted their “Green New Deal” on the nation and push lithium-ion battery-fueled systems.",
-    "On November 19, the Senate passed the Setting Consumer Standards for Lithium-Ion Batteries Act by unanimous consent, following House passage last year.",
-    "Sens. Kirsten Gillibrand and Chuck Schumer announced the Senate action and urged the president to sign the legislation. Presidential presentment and signature were not independently established in the records reviewed for this report; passage is not being described here as enactment.",
-    "The verified House-passed text would direct the Consumer Product Safety Commission to adopt specified industry standards for batteries used in light electric vehicles and electrical systems for e-bikes and personal e-mobility devices as mandatory consumer product safety standards within 180 days of enactment. Its scope is limited to consumer products."
-   ],
-   "lede": "Requiring safer e-bike batteries is a welcome step, but “green” should never have been treated as a substitute for sound engineering and basic fire safety."
-  },
-  {
-   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/07/some-days-are-harder-than-others-a-day-in-the-life-of-a-civil-disobedience-penguin",
-   "title": "Some days are harder than others: a day in the life of a civil disobedience penguin",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-07T05:50:56+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cats": [
-    "Climate crisis",
-    "Fossil fuels",
-    "New South Wales",
-    "Mining",
-    "Coal",
-    "Energy"
-   ],
-   "description": "Life is tough for a seabird that cares – sometimes you just can’t get out of bed",
-   "image": "https://i.guim.co.uk/img/media/9d605bbdc33b59ccb013068b80be927fb9a6f7ba/0_92_655_524/master/655.jpg?width=140&quality=85&auto=format&fit=max&s=ecc585c8dd97e62e67e198e2ff4d005f",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints"
-   ],
-   "lede": "Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints"
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/07/country-diary-i-fear-for-the-future-of-britains-silver-birches",
-   "title": "Country diary: I fear for the future of Britain’s silver birches",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-07T05:30:15+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cats": [
-    "Trees and forests",
-    "Environment",
-    "Rural affairs",
-    "UK news",
-    "Climate crisis",
-    "Summer"
-   ],
-   "description": "Frome, Somerset: Our one in the garden is young, yet it is suffering after the harsh summer. What future does this species have?",
-   "image": "https://i.guim.co.uk/img/media/edd08e8eaf8863969ece5b8be1c563e00196626d/239_0_1666_1333/master/1666.jpg?width=140&quality=85&auto=format&fit=max&s=8070c912a4f06f496972efc52d6db79f",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "A utumn showers fell all through a dry fortnight last month, as a young tree shed its leaves to lay bare its old wounds. Our garden silver birch wears its winter look on a now more prominent trunk, showing black diamond scars of battles never fought, clefts from blows never struck. Silver in name only, the black and white markings down its slender stem have a luminous brilliance in the fog and gloom of a dulled season.",
-    "That aged appearance in its dormant months stirs our longing for the vitality of a birch spring. We hold the vision of fecundity close; imagining the shaking out of catkins, the unfurling of green April.",
-    "And here is no ancient veteran. The birch’s lifespan is as short as ours, so it wastes no time. Scientists believe it was the first tree to sprout after the ice age thawed, and its reputation as a pioneer is well deserved; it throws up a teenage forest by the time it hits puberty. I have planted silver birch seedlings at two of my homes and lived there long enough to see their tips top the chimney pots. The roots are shallow and often surprisingly thick – one was a python, snaking just under the lawn, raising an ominous hump.",
-    "Ancient belief systems, it is said, held up the birch as a symbol of renewal and fertility. Today offers only red flags. A shallow-rooted tree, unable to tap deeper reserves of water, it will be vulnerable to future summers of intense heat and drought. On Cambridge’s hottest ever day in 2022, I lectured students while spying out of the corner of my eye leaves pouring down from a stricken tree. This August, three young birches in our local park were in full foliage, every leaf pale brown and shrivelled. Our summers have become their winter.",
-    "As the silviculturist Gabriel Hemery points out, every single year of emergency shutdown, every season of photosynthetic energy depleted, takes a cumulative toll. We can look up at any graceful birch and wonder – how much longer does it have? Must we prepare to mourn a casualty of climate change?"
-   ],
-   "lede": "Frome, Somerset: Our one in the garden is young, yet it is suffering after the harsh summer. What future does this species have?"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR2s5ejZOSlU5bmw3a2UtWG10dXRZeTBjUi05TFhRdXFFdGh2aXc3VVZielpURWNDZmNwVThybFczTDlDZlhLcFJKdGpjT1U0TFJzOWFCTHctdW8xempLTVRlMVB2WVlsNVFBQklSZE5QcFc5M2xxbUd2ekRTSGEwLW9DU1JYWXMyakFTaDlWUjJJSW92VFQ0?oc=5",
-   "title": "Who is the best woman to lead the UN?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-07T05:13:47+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMDRCMkpKTW1SX2EyTjVYbWRkT2hXQXJBLXltNlBsT3R4cnZnTUhWSjl2cWxSRzhOUVp5Q1JCU2NhemVlMnZNZEdOMWx5aU0xajlsSXIyT25uWlp0QnFrWjZuaWlWQ0huRmRxZkNZUDBqV2lFaXNpRGY2TjR5Y2UtTS1QYllyWTExZGJMOVpoVGdnbGcwNHRFMld4Sm8xUFV4RE9qVG56TjdYYXlLZDRMMmJ6SWZWc1A3LUxNNFhxVHBnVTRPcjhLcjUzNA?oc=5",
-   "title": "Anger at Merz and the CDU Leaves Germany Sliding Toward Far Right",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-07T05:00:00+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
-   "title": "US stocks begin 23-hour trading in new era for Wall Street",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-07T02:42:15+00:00",
-   "seen": "2026-12-07T03:32:08+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3Z4VlByMkJZbDBIQzBDNURoZW9fY1lxRlJ2QWl1N2dfempmSVQtWFVpbUpGNzlNeW1Lekdwd1dHTDU2eWZwWFZjX051b3haOUpTYm9WdUpBT0thRFJ6SC1LemdubVdUT3k3Qm5iY09HOURQb0FwY3EtWEF0SFlidGVTM01NUGNHZkc2SXJXMEczaTdaa3FMWU1fUndnRXM?oc=5",
-   "title": "EXCLUSIVE: Carney plans to attend Modi rally in Toronto, sources say",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-07T02:18:54+00:00",
-   "seen": "2026-12-07T03:32:08+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTnBEUGRvZXBrWXhfWVZpc1hLNVhnV1hOMXNSQktwbjA4NXduWW9tWHRCNWpvODYwOXdIV2NQY25Td19PaURaSEJ0WUlxc004VllWTktELWVreGZ1dVNiMkpmNm9EU21XVkRrT2xLbF9WSVpFN1Zxb3RkYjgtOC1vYV9md1c5d19oc2lrTHV4aHJtQktzYjl6ZVg2QWpCSDBfLV9Ud0c2a1ZIaURVZ0hQVg?oc=5",
-   "title": "Philippines Bets on Renewables to Counter El Niño Hydro Loss",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-07T02:14:00+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/06/godzilla-el-nino-could-devastate-britain-says-the-mainstream-media/",
-   "title": "Godzilla El Niño Could Devastate Britain, Says the Mainstream Media",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-07T02:00:00+00:00",
-   "seen": "2026-12-07T03:32:08+00:00",
-   "cats": [
-    "Bad science journalism",
-    "Climate Propaganda",
-    "El Nino Basics",
-    "extreme weather",
-    "El Niño",
-    "Godzilla El Nino 2026",
-    "UK Met Office",
-    "UK Telegraph"
-   ],
-   "note": "Skeptic blog",
-   "description": "Sadly for his credibility, the autumn as a whole has been drier than normal, as was November. Current Met Office long-range forecasts also suggest a mainly dry December.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/2026-12-02-el-nino-attribution-feature.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "It seems like every week brings us another load of Jackanory from the Telegraph. This is another one to add to the list. Apparently the current El Niño, a naturally recurring event which comes along every few years, “has the potential to affect the entire way we live our lives in Britain”. Read on:",
-    "Floodwaters surged into homes, roofs were torn from buildings and herds of cattle wandered through water up to their bellies. November is meant to be dry in South Florida but, last week, the peninsula was battered by nearly a foot of rain in 24 hours.",
-    "Over on America’s west coast, it was a similar story. San Francisco, home of some of the world’s richest tech companies, was hit by record-breaking rainfall, dislodging manhole covers and sending sewage into the streets. More storms and high tides are set to ravage the city in the coming days.",
-    "We Britons have an enduring affinity for our American cousins. But this time, we are being told to watch developments stateside more closely than usual because what is happening to weather systems “over there” could have serious consequences for us here.",
-    "Meteorologists have attributed the devastating storms to the phenomenon known as El Niño, and the damage El Niño does in the Americas, Australasia and Southeast Asia tends to be replicated, in some form or another, in Britain a matter of weeks later.",
-    "To make matters worse, this year’s event has been declared the most powerful in living memory, leading some to dub it the “Godzilla El Niño”. Speaking in August, Prof Adam Scaife, head of long-range forecasting at the Met Office, said he had “never seen an El Niño signal this intense in our forecasts”.",
-    "Such was the concern about the implications for Britain that, earlier this year, the Government Office for Science published a “rapid science advice note” to provide civil servants with a summary of expert views on the situation. Published on September 17th, it warned of an increased chance of Britain experiencing wetter, stormier conditions in 2026 and then a sudden drop in temperatures in the new year.",
-    "Sadly, floods are a fact of life in Florida, due to its tropical climate and its flat, low-lying terrain. While November is traditionally a dry month there, that does not mean that storms can never occur at this time of year.",
-    "Daily rain during the recent floods peaked at around 10 inches in the Cocoa Beach area. Such rainfall is not unprecedented in South Florida:",
-    "It’s a similar story over in San Francisco, which, according to the Telegraph, was hit by record-breaking rainfall. It was not. It seems they just made that up."
-   ],
-   "lede": "Sadly for his credibility, the autumn as a whole has been drier than normal, as was November. Current Met Office long-range forecasts also suggest a mainly dry December."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
-   "title": "Australia's Woolworths says customer data sample published online after cyber attack",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-07T01:47:43+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNmpzajRudUJjWTNnMkZIdEEtRTZFczdMU1Fmd2tqUFNndE9xUk1ORFdKM1NBSERXUkxKSVY5U0k3M0dQcnBXUWtmaVZlZGtnZC1RTncydDJieEVQdEMtbWJIZTVUMnhjZzFlcDZfMDFpNVl1WFlIdTV0eVRvODdZUV9iWGNYbXlRemtsVnhPcEhzYUR0UkMtWnI5bHpOdjlERTQtRmVNb3JNU1JldGhMdGJGNA?oc=5",
-   "title": "China Expands Offshore Wind Power Capacity Beyond 50 Gigawatts",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-07T01:25:00+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
-   "title": "Dollar stands tall as traders turn to the Fed",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-07T01:06:28+00:00",
-   "seen": "2026-12-07T03:32:08+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
-   "title": "Standard Chartered restores digital banking services in some countries after outage",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-07T01:02:43+00:00",
-   "seen": "2026-12-07T03:32:08+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/06/quietest-atlantic-hurricane-season-for-a-century/",
-   "title": "Quietest Atlantic Hurricane Season for a Century",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-06T22:06:00+00:00",
-   "seen": "2026-12-07T03:32:08+00:00",
-   "cats": [
-    "Alarmism",
-    "extreme weather",
-    "hurricanes",
-    "Atlantic hurricane season",
-    "El Niño",
-    "NOAA"
-   ],
-   "note": "Skeptic blog",
-   "description": "There is no evidence that Atlantic hurricanes are becoming more common or more intense, as is often claimed in the media.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/noaa-2026-north-atlantic-hurricane-season-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Isaias was the only hurricane of the year. The last time there were as few as one was 1925, when arguably more hurricanes occurred but were never spotted in the pre-satellite era.",
-    "There were only 10 named storms in total this year, but the National Oceanic and Atmospheric Administration, NOAA, is so desperate to bump the numbers up that it even gives names now to ordinary winter storms such as Josephine, which meandered around the Atlantic hundreds of miles off the New England coast for a couple of days in October.",
-    "El Niños tend to lead to quiet hurricane seasons in the Atlantic because of increased wind shear, just as La Niñas lead to busy seasons.",
-    "But it is embarrassing for alarmists to admit how much effect natural weather variability has on hurricanes. They much prefer to blame every bit of bad weather on global warming.",
-    "It is long-term trends which matter, of course, not the odd year or two. As I always write at this time of year, it is difficult comparing current hurricane data with years past, because the techniques we have for observing them have changed out of all proportion.",
-    "We now have the ability both to spot and measure every hurricane and tropical storm anywhere in the Atlantic Ocean. We have full coverage from satellites and hurricane hunter aircraft with a plethora of equipment able to fly into the eye of the strongest hurricanes. On land we have doppler radar.",
-    "Before the 1970s, we had none of these technologies. Even the hurricane hunter aircraft, originally deployed in the 1940s, were not robust enough to fly into the centre of Cat 5s for hours at a time, nor had they the range to reach mid-ocean hurricanes.",
-    "Before then, we were essentially limited to ship and land observation, which was inevitably hit and miss.",
-    "This year, five of the 10 storms took place in the middle of the ocean, miles from anywhere. In 1925, the five storms recorded were all close to land.",
-    "Even landfalling hurricanes in the past could only be properly measured if the storm centre passed over a location with the necessary equipment. Hurricane scientists at NOAA’s Hurricane Research Divisions have, however, done some sterling work over the years in re-analysing these older, pre-satellite hurricanes, effectively reconstructing them."
-   ],
-   "lede": "There is no evidence that Atlantic hurricanes are becoming more common or more intense, as is often claimed in the media."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3lCaXFneG9SQjhhM092RVZNM2czX2QyaGNUMFhmeW03R19SdEFmbnh4TGNjdTRYQ0Z4MklSMTBzUVFNZTB1bTFqUDVoUm9WOVFkSzlZWjRLRlRaNWdfYkhLYnVSMTYwRTBzOEJpWV8wM1BEeU1PUlFuNGR2ck9uNjRSN2VSR3JZdktWV3dVZ0l1ZEwzUHBQakJFSmxkVFhYcTM5RG9PV1RpU1dCblYtcTBQODk?oc=5",
-   "title": "Clean-Tech Bets Backfire as Investors Navigate AI ‘Recalibration’",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-06T19:18:29+00:00",
-   "seen": "2026-12-06T21:54:28+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw?oc=5",
-   "title": "US-registered government plane leaves Moscow after brief stop, flight data show",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-06T19:17:22+00:00",
-   "seen": "2026-12-07T03:32:08+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWViZTRleENZNWZ1Q0NDZUtEUDkwRzV1dktZanQyLVlSS0VWR3ZqdzJ4OFVrczc1UEk2NldFbDhvWnBKRnd6eTFSZEZENkJyVWo4MG51anBPSktNeEFJeFpBeGRQLUhhUTJ0TEJhQWlUYzhiaWpGU3dZWnFTQ0hPdWM2SFktTHMzRkVfOVQxa3h3TWUydVFQT2hR?oc=5",
-   "title": "Why a President Marine Le Pen could cripple the EU",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-06T18:39:06+00:00",
-   "seen": "2026-12-06T21:54:28+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNelc1ZEg1LUtyTU5oWkhTVkZmaEVMcnVFSkNOa3l1UnE0cnRNSEhRRVJNY213SW1lelh0MlA5LTNPMlpmc2d0YlJHdjB1VFQtc2ptS19BT0R0V29TbGtIZEF1dnhXc3V2RFdmUVhFT0xkRlNmOWxfT3BKcUNfUThHOHBQRFNmZldHUHR2MUViMjFDNUs1SlV4UGFSMjV6djZ3Sm50Wnp3NG1JS0E?oc=5",
-   "title": "Verstappen passes Piastri on penultimate lap to seal Abu Dhabi thriller",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-06T18:26:02+00:00",
-   "seen": "2026-12-06T21:54:28+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjBiYmhOSElMS2tsVjhCekt5UHh2NExtWmpPR1V2N3VkNTBRaVI4LUY3OTdVejY2WTRiZG1va2QtazNrcklHQUhDOF9JcmRreWQyUjM5aUJwQzZ6cTZPc3diZXNxOTRuUGU2dGJxSm4tejRmUm9zZlliUG9lYVNhcHJnNGpzY3NrN1pJa3FtOWdCLUwxc2xWTlN2TWNzOUFBS2FENzZPcEFqdw?oc=5",
-   "title": "The stock market has become impossible to value",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-06T18:19:02+00:00",
-   "seen": "2026-12-06T21:54:28+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRUFjaTFubk5aQlY1Sm52YXVIR3BzY3paRVNXUmJyeUhReUpMT1JhZ1JicDRXbnVxOUJ1cDVrQ09URlNVTGtva0J5bkF5QWQ0RzU2Y0paWE9tMDdoNk9YR1padFRyOE1FRHNYbGg4R2FNZlZTN2M5d09JVEtoT1BpTEVEN1B1ZkFfQUdmT3ZaNjlGbGlqRGRBbThIbUNmN3pFNkE?oc=5",
-   "title": "China’s oil giants are winning big from the Gulf crisis",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-06T18:17:17+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOckFIQ0xPcVJuZi12OUQ3MUo4WEctSGpZRWFYbzk0VXh3OWVpd2I1ZHBHVDBEMWlxcGN1aDY1RzJYTkRscXpmSnEtcmkzRm1vaU9QSHZTZWJ4QkNGa3M0dVZ6TmUyOXZlZlhkbEh4SVVzbmVNYkhvbV9ibFZZVEpHOWNqMnk4dnFlTHdFTWw4aHB5Mi05dG9NY0JYWTR5QWYwNUE?oc=5",
-   "title": "China’s mighty oil majors have had a rollercoaster year",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-06T18:17:17+00:00",
-   "seen": "2026-12-06T21:54:28+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUhfblpfZF8tSVVaYjBlNzgtNndKN3ctakNGRTJ6VkxmUGFHMW1XMGMzTDZ6TzRScFlNV2hsd1M5UXhzMVBjODg2Umc0NUN4U0RidUFONEI0WWZtMW0xNFlDTXJ4VnpKek0wVlBTMDl6dVg4RkFOV1RxV0NrejlhdWVqa2dPa2F5ZHo0WEJURmFfSktPTFNwNlFIci1lTTJNWDJ0V29uQVVFZTFTeE5VWTdXcWtXUlpq?oc=5",
-   "title": "Authentic Brands lines up banks for New York IPO, Sky News reports",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-06T18:14:55+00:00",
-   "seen": "2026-12-06T21:54:28+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/06/king-charles-releases-his-dumfries-house-principles-for-artificial-intelligence/",
-   "title": "King Charles Releases his “Dumfries House Principles” for Artificial Intelligence",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-06T18:00:00+00:00",
-   "seen": "2026-12-06T21:54:28+00:00",
-   "cats": [
-    "Artificial Intelligence",
-    "Opinion"
-   ],
-   "note": "Skeptic blog",
-   "description": "\"... 3. AI must serve human beings and the environment ...\", \"... 8. The benefits of AI and its burdens should be shared fairly ...\"",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/King-Charles-and-Lady-Camilla.webp?fit=800%2C400&quality=75&ssl=1",
-   "paragraphs": [
-    "“… 3. AI must serve human beings and the environment …”, “… 8. The benefits of AI and its burdens should be shared fairly …”",
-    "Big tech firms such as Nvidia, Google and Microsoft have agreed to 10 principles for guiding artificial intelligence (AI) development after meeting King Charles III.",
-    "The Dumfries House Principles were drawn up with the participation of big tech companies, alongside government and academic figures.",
-    "The guidelines the firms agreed to include a commitment to protect the environment and to ensure AI serves humans.",
-    "The King warned the world had “little time to lose” in ensuring the safety and security of humanity from AI, saying responsible use of the technology had become “even more acute”.",
-    "Principle 7 has been broken ever since Turkey figured out how to use AI to defeat Russian drone jammers in 2021, by building killer drones which don’t need a control signal. Ukraine has also enthusiastically embraced AI controlled drones to defeat Russian anti-drone technology. So I’m guessing AI controlled weapons where the AI makes the kill decision are here to stay.",
-    "As for sharing the benefits of AI fairly, if I ever make a major AI breakthrough, that profit is staying in my account. If I share any of it, it will be my choice who to share it with.",
-    "Some of the principles aren’t too bad, I mean principle 1 is self evident, and 9 and 10 would be nice to haves, but are not exactly guaranteed.",
-    "I’ll rate this 5 out of 10. I mean its not as offensive as some of the things King Charles has said over the years, but it doesn’t really add much to the AI debate.",
-    "So, a silly old man with sticking-out ears, who strongly promoted the WEF’s “Great Reset,” and travelled from Gloucestershire to Cambridge and back by helicopter to give a lecture about reducing carbon dioxide emissions, expects anyone to have any respect for him? That the big tech boys want to use him to increase their profits is just par for the course."
-   ],
-   "lede": "AI must serve human beings and the environment ...\", \"... The benefits of AI and its burdens should be shared fairly ...\""
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU2tUTXBRd1ZMUjZjc2xSU0tIWDh0VWcxMFk2UG1VdXVfSFB1OC1jWThpVHllaVJqMzlvbGQ5cWJqUzB3WFp5V3IzMlRtaFhqMmwwMlhBUW1pbldlN3ZjdVhnb0hsNGZlbl93UGJkR0lRNzZsX1p5UzNKLWYyU0NoMVNheUp2VFFfTkphOERaZFV2enZqaG9mUHUzWWhLRkE?oc=5",
-   "title": "California children must soon fulfill new rules before riding in a car without a booster seat",
-   "source": "Associated Press",
-   "desk": "reporting",
-   "published": "2026-12-06T15:38:00+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3JiQUlnUXFwQ2lIeVFRY3B1cWZTeGJsOXBYby1iNGVSVHU4QWJiTlE2dTZ1cmh3RnFGWTVZUlozUUg0eTFVdkUtZS1RM0dYekljZ0Rzdk1JeThzLVN1STJ5bGJRdzVnOHA1ZlRVUU1VWGE5b1djNjlzajdjd1JINTB0XzBXakNyUnRNWlJqdU1DWTFvUVBXVHljNWVxdkd0b29iSUNTUC1zZm00STdJ?oc=5",
-   "title": "Americans, anxious about costs, are spending as if they aren’t",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-06T15:02:31+00:00",
-   "seen": "2026-12-06T21:54:28+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/06/the-wider-system-costs-of-renewable-energy/",
-   "title": "The Wider System Costs of Renewable Energy",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-06T13:57:00+00:00",
-   "seen": "2026-12-06T21:54:28+00:00",
-   "cats": [
-    "Climate Economics",
-    "Energy",
-    "Intermittent Wind and Solar",
-    "Claire Coutinho",
-    "Ed Miliband",
-    "NESO",
-    "OBR"
-   ],
-   "note": "Skeptic blog",
-   "description": "NESO have also advised that achieving Clean Power 2030 would increase balancing and grid costs by £25/MWh. assuming annual demand of 300 TWh, that equates to an additional annual cost of £7.5 billion. In other words, a total cost of £15.3 billion.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/burbo-bank-offshore-wind-farm-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "When in office, Claire Coutinho launched an investigation into the wider, system costs of rolling out renewable electricity.",
-    "But why does it even need a long, drawn out process? The basic numbers are already established.",
-    "This year, the OBR have forecast Capacity Market costs of £2.8 billion, to pay for standby capacity. In addition, NESO project system balancing costs of £5.0 billion, making a total of £7.8 billion.",
-    "NESO have also advised that achieving Clean Power 2030 would increase balancing and grid costs by £25/MWh. assuming annual demand of 300 TWh, that equates to an additional annual cost of £7.5 billion.",
-    "My table of Environmental Levies has been updated since I published it after the Budget, to include NESO’s latest Balancing Costs Report.",
-    "It’s isn’t clear, to me, what table 4 is telling me in the context of what precedes. It seems to sit there on its own without explanation. Where do standby and balancing costs get put in table 4? Where is table 4 from? Do the numbers align?",
-    "Despite obscuration by the green lobby, it makes clear that “Renewable” electricity generation costs more than it saves.",
-    "Yes, but it just sounds good because it’s supposedly saving civilization, the planet and everything in between.",
-    "There is the question of why the system balancing costs drop in 2031 and 2032 while none of the other categories appear to change all that much? I’d guess the balancing costs would continue to increase as more green energy sources come on line.",
-    "According to the National Audit Office electricity generating sites in Britain rose from 179 in 2000 to 1317 in 2025 and balancing costs were £2.7bn in 2024/25. I agree it seems strange that the balancing costs decline considerably after 2029/30."
-   ],
-   "lede": "NESO have also advised that achieving Clean Power 2030 would increase balancing and grid costs by £25/MWh. assuming annual demand of 300 TWh, that equates to an additional annual cost of £7.5 billion."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUU5KYnh3NXphQmhxQWVQMUEzaG9ENHZfSXVDNnUtcXBqR0dQRmVVNkpYNjNzZ2RiNkdNVkN3ZElvYU5CN20tRHp4ZzlzLUpiQk9aQmFLRGZOQmt0dHNRQmMyLXhsRzdLcmkzdUlBUkxfemtreVVSWGwxekVXbldYamhsNE5MRjNOdVUzMzFzZ1dIeTJvT0hRcGltUXV0Z3phTHBYNWZGaHM3SDhDbXFaN0RCSlFpemFBa1dwUnExdzBnVmF2cFc4NFB0SQ?oc=5",
-   "title": "In Birmingham, a New Civil Rights Memorial Only Happens at Night",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-06T13:49:12+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR1UxN01uaElFbjFCTXpYSDNmTVFQcFlHcjVibXlmTDFaWlU0VWxIbDIyTFhrVDBYZG43bXE3TmZyWG5jcFRvZXpvTkhUMzF6YkJyd0lza0tKbFRDdlZTcFZHYVRaRWRMVzFYNnpocmFSaWx4UnlmQXppRFpGbkdMazNzdHhMY0w3MDRiRjhXaw?oc=5",
-   "title": "India’s lawmakers have just made things worse",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-06T12:18:53+00:00",
-   "seen": "2026-12-06T21:54:28+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjdMNE52bHVmVFB3cUV2N3UxUmVtQmtRZkZhbDhLN3JSbnkzeThqdkhrQkNKcFdqdGk3a3ZSSU5ZLXhRZVhidXR1Q216YnFmek5jX0JscmpVYndQVExaYkw5anJ2STRvSlIwNUFRTHp2M1h3VDZuZ1NrSUxrT3BLNk5jWHUzcHNCUUQ4dk5OR2EzSS1MVGJ2b3FWZHpsTW4zd2xLZGUtODg1QnlNUEZUd2Z0R05LdVBsSFRUeHdMS28?oc=5",
-   "title": "South Africa's Transnet declares force majeure after cybersecurity incident",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-06T12:09:03+00:00",
-   "seen": "2026-12-06T21:54:28+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMUk5RTRSOWI0SWJKbDE3QWlqbkExUnhMaHlSZ0ZpdE11b2FZWk5BS2t5YWxURE9idE1jMzgyMzJWVkl1QmJVdEFfY0FqemdOSE84dUh0X20yM1dxSUJmY2JSYTJyaE1lOFpyTG5iLWZ3eFNTbmx1cmdUYkZLX24wTUQ3M3V2SVpUU2hwU2hvenFJRkk5U1ZxN3lDM2FTdGp3d0J4elpvM01fOVZ0MVE?oc=5",
-   "title": "Abu Dhabi Wants to Become a Magnet for the World’s Capital",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-06T11:30:00+00:00",
-   "seen": "2026-12-07T03:32:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObmtSZjJBeWxxYlRxLWVOZFVwTkxnQ0RaM2dhSVIzT0M4dTlKR3NVRFd6OFY0eVM5RENCaXRvRWt2NG5WbzBUTm5yTklnYzNMRTBndzl5NVhBZFBEZFNJbGQ4Q2U2cGQ3aldSbERlcUJvLUJiNGVkU3o5RVZGY2dzQ0lYQ211UGlsMU5yczF0Znh3OEJMdWxB?oc=5",
-   "title": "World in Brief: Israel kills Hamas’s military chief; AI giants restrict access to cryptographic research",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-06T11:18:53+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:07:05+00:00",
+ "updated": "2026-12-17T19:45:24+00:00",
  "briefing": {
   "headline": "Fossil fuels, extreme heat and flooding",
   "period": "Dec 11–17",
@@ -45,6 +45,205 @@
  },
  "articles": [
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWJNTFpVTGdDR3V3MUdHT0F6UWFmUlJDcHJQMFVrbUVWbGhhWjBLWXpYMndmeldjQ0NRUUcxbG0tdDZhcXhKSHFrVXNheXZabUthdXcwTWFDUDdNRkxINXRCOUhsMWJWUHFaOVJKVWdQSXF0RXdVcWdBUUQ0VEFnRUJqbGtFMjBsVVJzZ0Z0V1hyclJGVHJyUW1oLVZ3YWNkYW91V3FFVGdBbjloeUlOTA?oc=5",
+   "title": "A Key Financial Metric in China Logs a Worrying Milestone",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T19:20:33+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/17/ben-jennings-andy-burnham-10-year-plan-cartoon",
+   "title": "Ben Jennings on Andy Burnham’s 10-year plan",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-17T18:01:21+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "cats": [
+    "Politics",
+    "Andy Burnham",
+    "Labour",
+    "UK news",
+    "Climate crisis",
+    "Environment"
+   ],
+   "image": "https://i.guim.co.uk/img/media/ec54a07e08b603d906518c180d32fa4f63c7a601/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c2587a231cad8ce84f0675538c8b6e97",
+   "ftries": 1,
+   "fetched": true,
+   "description": "The PM’s policy blueprint includes returning services to public control and abolishing the House of Lords – but says little on AI or the climate crisis",
+   "lede": "The PM’s policy blueprint includes returning services to public control and abolishing the House of Lords – but says little on AI or the climate crisis"
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/17/trump-energy-secretary-helps-the-aussie-pm-understand-energy-in-front-of-g20-leaders/",
+   "title": "G20 Comedy: Trump’s Energy Secretary Teaches Australia’s PM the Difference Between Energy and Electricity, in Front of World Leaders",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-17T18:00:00+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "cats": [
+    "Climate Politics",
+    "Opinion",
+    "Anthony Albanese",
+    "Chris Wright",
+    "G20",
+    "President Trump"
+   ],
+   "note": "Skeptic blog",
+   "description": "It is never too late for a national leader to learn basic science, engineering and economics.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2025/11/President-Trump-Prime-Mininster-Albanese.webp?fit=785%2C401&quality=75&ssl=1",
+   "paragraphs": [
+    "Anthony Albanese has been publicly called out in front of world leaders by Donald Trump’s energy chief over the Prime Minister’s latest renewables claim.",
+    "Anthony Albanese’s pitch to world leaders about Australia’s renewable energy transition has been challenged by US Energy Secretary Chris Wright, who accused the Prime Minister of confusing electricity generation with the country’s overall energy consumption.",
+    "Mr Albanese told the G20 plenary that Australia’s energy mix was sourced by “about 50 per cent renewables – backed with the firming capacity of gas”.",
+    "But Mr Wright used his closing remarks at the session to clarify what he described as a distinction between electricity generation and energy consumption.",
+    "What can I say? Its never too late to receive a basic science education, even if you are the Prime Minister of Australia, and the Albanese administration has flagged STEM as an education priority. I think we should applaud the Australian Prime Minister’s gracious acceptance of a basic science lesson as leading by example.",
+    "Basic science education. Sun heats the 0.0 m surface, 0.0 m surface heats the 1.5 m air. ISR * (1 – albedo) = ASR = OLR Q = 1/R A (Th – Tc) Q = OLR R = Conduction + Convection + Advection + Latent + Radiant T = K To move a fluid through a hydraulic resistance requires a pressure difference. To move current through an electrical resistance requires a pressure difference. To move heat through a thermal resistance requires a pressure difference. Physics be physics.",
+    "Three clear & simple points. 1. GHG water vapor, clouds, ice, snow create the 30% albedo which makes the Earth cooler not warmer. W/o GHE there is no water and Earth goes lunarific, a barren rock ball, 400 K lit side, 100 K dark refuting a warming GHE blanket. 2. “TFK_bams09” RGHE heat balance graphic and ubiquitous clones don’t balance plus violate LoT. 3. Kinetic heat transfer processes of contiguous atmospheric molecules render a surface black body and it’s “extra” upwelling GHE energy implausible. RGHE is bogus and CAGW a scam so alarmists must resort to fear mongering lies, lawsuits, censorship and violence.",
+    "The radiative greenhouse effect relies on one critical assumption: “Any thermal system with a temperature above absolute 0 K radiates as a black body.” Case in point, TFK_bams09 and clones: 396 W/m^2 at 16 C. This is the greenhouse effect loop that allegedly warms the terrestrial system and drives man’s CO2 global warming. Just one problem, a missing word. “Any ISOLATED system with a temperature above absolute 0 K radiates as a black body.” as demonstrated by experiment. Earth’s terrestrial surface is not an isolated system, it is an open system and the assumed 396 W/m^2 BB/333 W/m^2 “back”/63 W/m^2 duplicate loop does not apply & vanishes as does RGHE and all the CAGW stacked in top.",
+    "The duplicate 63 W/m^2 LWIR omitted from the graphics and “isolated” omitted from the black body definition now more than ever I consider deliberate & deceitful."
+   ],
+   "lede": "It is never too late for a national leader to learn basic science, engineering and economics."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVBCdFRCZ0xLbTl3ajMzaGxkcG5lbjFrZFAwYldjblp6QXppb0E2WkFEODlGMzRnZ3I2S0lLTWpiSkNrSXhlZ216QTNmalA3blZvMmNUblB5LVVFMzIyMW1oVEE2LU1ORy1FZ1N1bGtiUWJtRHhlRVF6TGc0M0hBZ2tnMkpfZ29qZkRPMW5qTUFqT3k4OWdSd012YmpKU25z?oc=5",
+   "title": "Billionaire Patrick Drahi to lose control of Optimum Communications in bankruptcy",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T17:58:26+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+   "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+   "source": "Carbon Brief",
+   "desk": "politics",
+   "published": "2026-12-17T17:56:27+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "cats": [
+    "Uncategorized",
+    "ccs",
+    "climate adaptation",
+    "energy bills",
+    "Transport"
+   ],
+   "description": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3GC1HM1.jpg",
+   "paragraphs": [
+    "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security” threat posed by climate change.",
+    "Burnham launched “ Hope for Britain” on 17 December, a 200-page plan including new measures to slash the cost of energy by reducing reliance on gas, cut public transport costs and boost “cheaper nature-based solutions”.",
+    "It also contains plans to scrap future carbon capture and storage projects in favour of “green, energy efficient council homes” – and reduce the ability of environmental regulators to scrutinise new infrastructure projects.",
+    "Despite recognition of the threats posed by climate change, the plan contains few new policies to reduce greenhouse gas emissions.",
+    "There are also “major gaps” in how the government intends to pay for its plan, say analysts.",
+    "Below, Carbon Brief outlines the key aspects of the plan focused on climate, energy, planning reforms, carbon capture and more.",
+    "Climate is mentioned more than 20 times throughout the plan, far less often than other terms such as energy, public control and security. (See: energy .)",
+    "The prime minister briefly referred to energy, criticising a lack of private investment in energy infrastructure and saying businesses “need to see energy costs fall”.",
+    "The 200-page plan predominately refers to climate change as an important issue for national security. It puts comparatively less emphasis on the need to cut emissions.",
+    "It says climate change and nature loss are “core to our and all countries’ national security”, adding:"
+   ],
+   "lede": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security” threat posed by climate change."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkxzUGM2YlNCWWRVRlBPeUdvNUhyQjVYSE1McDA5MjdOOGJDbWRZZGhjajlhbi1Lc3RQUTVWNjNGXzdBa1ZSbDVTU0pka2o5aWg0enRtMHJvR05YZEFtaEdrNGpFX0ZweDdzckd6Rkd1OG9fdEk4WEhEcFdvdEtiM1F6Q2VLRXN3TW9XV1I3RXBRWWxodFlCOFVpWUQ1VldFQWlpMUxTUzBwNmdrVDRF?oc=5",
+   "title": "KLM to phase out loyalty programme citing climate concerns",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T17:11:38+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbTFmVjVrVHV5S2E5dzdHUXBrTVdnZkdXaC1UOXRUOWNvNWZxdGFvZ2VmSmU3bDQ1NmVSZ2pGYmxLY0dBN0pqUGUyV0hfbmhEUGVybWRqZmNMcHYyc2l2SkZ6U3p1Sy1sRHFBZERWR3BIQ29rMEc0MWZWNUl3aXFJN1F6ZmhjWm5kQTZTS1VuaHdaQWVaUDF4M0JUSlJfMG1GeWg2dEdHTTB6Z2dFUm5oYk16Q1pwX0toUUlIZnlfX1BTZGFiTlR1Qg?oc=5",
+   "title": "Blackstone Bet Signals Major Shift for $105 Billion Pension",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T17:05:53+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6NFk1YWhTb082T0FlRWd0OWwtOE85OFRETm80X18ya0w3Uzk0NXA0SzZrMktObG8yaC1iLXRIWUMzN056bGVjQUV2VkZ0dWxpemxzQXZ5cTdldzQ?oc=5",
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "source": "BBC",
+   "desk": "reporting",
+   "published": "2026-12-17T16:38:34+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ua3pLb1RsNERydWc3dUs2cFVNN2pUYVZHTEVmYlo3alFjTUZiZzFiZzZubnR0VW1leDRKQnU4ekdNQnlhMmlFa1lkTjNSMkZNbnJmTnFycTYyaGVZTk53Vy16THlsTnNYSTFaNnlMWVRaZ0NPcVkyaHNuMElsUQ?oc=5",
+   "title": "The World Ahead 2027",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFlBUlNTdHFLenR2OHNMREtWV2pucGtBQV9fM0xrR1UtVkRDY25OVXNFQUNWT0JXVDBGUEVjOG9XTjduM2YtZC03WGV5MllTMlFETDcyY2VLNEhWUzNmMHRRdzA2MG9RVllsZGJFWEtzZV9ZYVBjUUhpeW5UUnR1VGV0dXRlUWM?oc=5",
+   "title": "The ultimate team-bonding disaster",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX1ppNFd1TVhLTC05alFpcHFLb0ZfeU9SRWZyYWNzOVVVWl9wX0hydXctUDRISEZ5NFF6WmxPTngzakdjU0JKbng4WjNMWXJmRlVGZkNZQjNGVTRMN3pOZi01STB3X19aVFlaNGthTEtNT2lHZmE0QmdLbHREeUdjeWk5UEYwclJoOGw2UVRJeG4yUDZEcTlwdThfVGRicmhVeXc?oc=5",
+   "title": "How Italian panettone became a British Christmas staple",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHJMbXc1SExsMDNIVnFYZFpmazdDSFZQR1BKSzJiVjk0ckFiYjBab2F4enhBa2lveUp3V3dZclM4dnY3bEs2OUxrSmk0eDY5UVVFa3FROTdWQmRSVHZQLWgySnNVYmJvMURrbGs5VGtYRjlGbFkzWVBDeTFSbkUzR01HZ2lhZFpVZ2xubWJETkJJYVhwVDNMWnVpM3laLXNjdDRVd21ydk16RTZmQmVn?oc=5",
+   "title": "Donald Trump’s schools scheme involves lots of cash, little thought",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3pRT05xcHlIX1ZJRzQtU0U5aU1HR08tU0Z5SHBSajduQ19RYlVqM25EazhXNjUxZmtiRmpnTmVBMHNSMmFldXhNQTg1ZzhraVdWcmlFeWVaWWlTdVNxbUtSRUNGaUZQWm5JNEc2NXZsMXUzMVdOclc4TnVpSktfZ3UwNVc3dw?oc=5",
+   "title": "Everyone’s a star in China’s Hollywood",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa09nN2NkVEFMc29vc0JTMlViQkRzdFo5dDFpa2JkeUNKM1BCb2NJek5oenVLY3dfbE9NOE1EcFRNREZNWU84a2VuNjhLWmtJRVpRcnN1azRodGZrMmdhb3VfYUM0LXhnUl9yMTJKOEY3cVk3QWFTNkljVEpwc2h4OTdIRlQzcFlIWlVFZXhaV3hxT185X1RhMmN1M0tIdFhhY0tOLW1kV2JESFIwS1J3?oc=5",
    "title": "Lutnick's close friendship with Trump raises stakes of Senate hearing",
    "source": "Reuters",
@@ -75,6 +274,17 @@
    "desk": "opinion",
    "published": "2026-12-17T14:09:54+00:00",
    "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjFvcWloOFF6V2tMZ25vNktnaDlpVGYtNGJfSVQ3cVVlUlNuWnJ6LWRoWnE3SUxjMjlnN25hY19RbHZSYUg0UHhUQlVjZVpaWTJKWlZFSHVES2FSUlBHaW1qRlYzSV9iX0x0d1RiempJYzVCNV9UdHVNbmlSMFJLUlZLNkZ5VHB6U2czdXlCV3ZoQjNEWElKVG1KcVJfcWI1b0FEa1VzZURMSWRUMmU1RVZsd1RmWlR2ZENER1ZRenNtdw?oc=5",
+   "title": "Typical AI Chat Uses a Fraction of a Teaspoon of Water, New Research Finds",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T14:00:24+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -181,6 +391,28 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODJ1aGhuVVNPNW4tdjFlNm0tMVdkdFNlWnpSOFhYT3dKU25lSjRDd1Rzb095bG0tLTJkRjAteDBQdGdtanBVdC1ia3hBQWJUR3VrX2JzSFIyejI0TlZqRlU0RmNhMnVQU1pnNGlIdTBkNjd2M3NWN0JwT09kNVlGUXk3UVlCSjRDWUFKV3psNmVKQQ?oc=5",
+   "title": "The Economist’s Country of the Year for 2026",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T12:30:51+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQXzdDczZnOW1yOW1IX0dXV1RnSU1rMkxQc2hsN3pMTFlTcFl0eGhyVDhybFpUZHItT1lPU3BvTmNSeDlEOFBTQUNJRENOZXNDbUVGMXl1MUpRUUwtMkhXcDFkeWN4Q3ZhN3hHOWFQd0ZWSUd1alpVS094V0I4MFlfN1Q3a0FjNVQyXy1oQjRjZFh2QQ?oc=5",
+   "title": "Andy Burnham’s ten-year plan is a damp squib",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T12:16:32+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://yaleclimateconnections.org/2026/12/a-california-citys-stubborn-stand-against-the-sea/",
    "title": "A California city’s stubborn stand against the sea",
    "source": "Yale Climate Connections",
@@ -243,6 +475,18 @@
     "But Neely says shades can buy time for priority corals while nations work to limit global warming and protect reefs."
    ],
    "lede": "A Florida Keys experiment suggests shade structures can help protect some corals from bleaching."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWVcyWWh1OEh5OU1OYkRMMHduYVRHMXprRF9nVnR2ZWx3NDBrZERvTXZEYkdGQmM0U0NUbXJZRmt0LWxFcmVpRkI5QzI4c2JTeW8zQ01oeU1LY2RpNldtcWUtbW5iX3NHWnhScGN2Y1hHMjVMSDFmNnpxQnpaMTIyaHJRdWQ4OEJTOGUzVERudVkwMVkwNHpMbmlZb3FmOGpxdl9GWUlRWGFVRXI3TXE1YzhKSkZEOGFGeEhnNXlkSQ?oc=5",
+   "title": "Radiant World founder makes rare public appearance amid legal battles",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T11:27:45+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYUlyakZuNGdUMmM0YkU5Z3BielM0YW5RMFUwUE0zaWthdVlZbFpCS1JZeVNPOXJFT3VyTUZlbjBwTVFKUFd6QmJMdFlsMG93NmJvcnY0UFc3a1g1ZVJOYVlkY3ZhVnFSeTkyYkp3WG5zZ1IyeU9ScElFN0dJWmtCWDk4V1g4M0FER3c?oc=5",
@@ -410,6 +654,29 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXpLZEluZ2NzblhZbV9kNk5PNTdtOTVmLWxLZjNZM1Q0TnZudFBady1OdGY5eG42d2FqcENIemUxcmhEQ0I1TkhKTFRKSmlEWnl6YmNsVFNOR0NocVRsQ3lBOERBaVRPLUJwOFBvTHZ0QlcxLXhaWjJES3dNVDFvUmYxQXV0dDh3Qi1GVmFLN1plM1Z4QW9iUUdVa2FJS01adFh0MlhuQm1xaElBdVZmUy0tcGdnWjE4Q0NKQnhWT2NISFFiUFFpbTlqOVlEVVJ0NG5YYWh3?oc=5",
+   "title": "Airlines, airports warn EU of border delays, missed flights over new entry system",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T06:23:23+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSWVOZjM4TVZfRHVTZ2NyQXBNR0ZncGI4V2dlSDV6U2lhZmh4YklLbVlFc1NTNjlESlRTV1R1QU52Zms4N2o3U3N3SWxBSGNzcThFOERUTEd3NWFrc2xOS0JFMUJVWnRFZEtmSXZGN1RzT094Zy1mT2xWWmJ1WWRHc0phcHAzNE5MQmZ4Sm9ObmpPd0gydS1JTGRDOWpUZTVJUlRsQlhldk9PcGtSYU1fOGgxUDQ5Q3cxRVE?oc=5",
+   "title": "Chinese Solar Panel Prices Double in Singapore, Distributor Says",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T06:01:00+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
    "title": "Iran War Pushed Global Coal Use to a Record High",
    "source": "The New York Times",
@@ -429,7 +696,7 @@
    "byline": "Lisa Friedman",
    "description": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X.jpg",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found."
   },
   {
@@ -537,6 +804,17 @@
     "At the time, RWE said it had “always operated its plants in compliance with applicable law”."
    ],
    "lede": "Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQk5vOXJieTN1ZVdVbEVzT09rUGxCUEgyVWJXdE5oeFBScWROejdrcFVROHlLREVDbkNLMnIyRTNnZXh6RFRaV0duYWpnWGN3VExXX1RPaFFJSkRTTGNPMThHZjE4bG1FU1BhNlB3dHViaG1HMHJ3SFFhRklRMGwxdkRIczhod0dKa0dSRkZnZTRoV2d6emEyUUFuYVB4OGUyT1lV?oc=5",
+   "title": "China’s Envision Has a Plan for Green Data Centers",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T05:00:00+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamEwbWhhdjlFcFZBbHV0cWVTQ3lobEtaR3E1M3lEQkVra3JHRWs1SDVDeWdtZXVVZ2R1bHpZUDFobE9LRlZ2Vy1tSUhNOWN6enAzWkktUXZOdHJGcE9qRFRxazFHRmtkTGR4MEd6bjJ4RGdCZDhUZ3d1bG1KWXM4cmRvYllocFFvbG9YMWRSTnpMY0hkbzBwN0RaMXlhY29KM1RLUHgxd3JyZGVaSmkzSEJn?oc=5",
@@ -648,6 +926,18 @@
    "lede": "Record-breaking rains in November and December have inundated communities across the state. More rain may be on the way."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3JTMWQ4dkxKU2RteEs2c3AxQ0Fkd1c2YjZkbHltbVdqWWgyamxIeDJJUjhXc2gtbEVhNFpER29MUU01RmJQNU1CelJYZWZWQXBycTQ5c3o3cE9NZUVucVFjVkF4b21IY3UxZy1kX3FKY0RfdTFKa3UyMnE3WkEtSkstanc5U2FNcXBON0FhV2s2YW9uY2ZmRmV1Q1BfOG42TTU5T1pubjI1Nmc4VlJwTEFkWjhNSjJCYmhn?oc=5",
+   "title": "Merck's combination cholesterol treatment succeeds in late-stage trial",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-16T23:51:36+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
    "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
    "source": "The Guardian",
@@ -753,6 +1043,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQkJLbjNUbW9lQ2pxS1dkMzdzNWs2TmxfSTJCYW1VTVJva2V4OEFMZGJGZ3dVXzliNmVZU2lfa2VoQ1Z2WWh6bWE1YkpiVnNNclRLSFZXZFNLRk1GLW9NMTdJdjJRTHZNSmJWR2NIVVZqZjFTQ3c2TUk0UTM1LUY3Yi1mSkZtdlU0Ui1UNXg2THY0b2doblkzTnZBUkxGSnAxLXlQSzVVbllaVEVkdG9Zc2stRjNZcDFNWm5NckJwbXlwMjQ?oc=5",
+   "title": "Congo suspends French-language broadcaster over report on Belgian probe involving president’s family",
+   "source": "Associated Press",
+   "desk": "reporting",
+   "published": "2026-12-16T20:27:00+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdEpHUEtQT000c3pZR3dJU0RMTzJtTTRuY05WN2ZuTXlSZVNSQVBIQmZ5TDA0aHhQZXVYSURDRUR6WUJId1hCdTdrSlJBbkxMYzJ0Uk9HeUktQ0ZUZG9kQXJQOV9PQzZIYzBqZVNTS0g3VWpOTThLSERRcFVfMHlSbXdvNzViVEJ0?oc=5",
    "title": "Should you be afraid of mirror life?",
    "source": "The Economist",
@@ -843,6 +1145,18 @@
    "desk": "reporting",
    "published": "2026-12-16T17:30:51+00:00",
    "seen": "2026-12-16T18:57:35+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVptdkE4T0dmd044aE9vRTNSemprRVk3MlpxWk10bzMtYW05MjlTM0IzMzRPem56aHpZVjVPWDBtbWY0bm1oOFlRU2lIdzh3MzdNNjNCTkNKUGI4VzhMbGRubldWXzhUT0h1MW5HSjhRdGpqUW9xUEhEb3dvdzBzZTZ3aW9HRWQ4R01HZ1ZfWWpkOGZ4R0NBc053Y2xVU2xsUExGU0RoWFY5c0lmcVFJ?oc=5",
+   "title": "Norway's parliament formally ousts head of Nobel Peace Prize body",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-16T17:00:09+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -1303,6 +1617,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMjJhdUhzcmlOOFJYejFlMUgtYmdDVG5nRTI1SVdjUFgzekd4Tmx6NVg4cFZJVllwTklwZW1NWTB4OUNzOGxHR0ZKWnVEOGdyMVloemlPRXAySk9LSk01cUtjcTdsVndYZzBkTWZsYzJMVEFsRXpQSGpPcTdHM1MyWHg2VmNrQk4tS0FIaUl5eHNWNmxieGdmNThDdVM5ZzJuTmdjQm96eUQxX1Y5NTJHeVJoVkw?oc=5",
+   "title": "Bankers Who Rode Asia Data Center Boom Brace for Sharp Slowdown",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T06:22:00+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA?oc=5",
    "title": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack",
    "source": "Reuters",
@@ -1421,6 +1746,17 @@
    "desk": "reporting",
    "published": "2026-12-16T05:00:00+00:00",
    "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUZvZVc3NVlYQUE1bEZrakh6dGJ2MjFFQWdxcXVHbFZ6WDh5dXhJUjdCc3JURDdVa2NHY1ZFblBRZG4yNXZmMHhxMVFqWldNZ2ZlUWtyU0p3alZfVVlzMGpSSFBWYkNyTXNIM3ZOT2I4ME85U1pQd0UxdEx3NlFVVmEyUzUzc3BMT3ZGQ2lZbFpiX0U5TFJsNHY2T3JRVHN2WHduYmxtbHhhelBKMHBfa2VWSDQ?oc=5",
+   "title": "Thailand Raises Household Solar Subsidies by 50% to Boost Uptake",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T04:28:00+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3250,6 +3586,17 @@
    "desk": "opinion",
    "published": "2026-12-14T13:50:15+00:00",
    "seen": "2026-12-15T16:49:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ295LXBCaDlWanpJUzdtTndEMHI0aENhWFg5RER6Rk1femNMc18xVm1sbmJWODZ0NDRqa3JfNGNsd0NJX09pSGMtZkpHZW5pSU90bVphRk85emRydU9ENmlzVElxS1kxOWthSm5MOEhTcm9WR3MtTDFiUjNqTlhJWjVDV09taVl2bVM1X3lObHJCa2xGX2JTLWs3V0lwUGZzLThDVzlPU1k2U2c?oc=5",
+   "title": "Russian Satellite Stalking Puts Weather Industry on Edge",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-14T13:30:54+00:00",
+   "seen": "2026-12-17T19:45:24+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -8450,460 +8797,6 @@
    "desk": "opinion",
    "published": "2026-12-08T17:28:02+00:00",
    "seen": "2026-12-09T16:50:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTmxKOEYxY3lhUkYwMzhTVnhaTEdEQlhsT1Y0VjFJeTVtZVdwT3EwSDAwb0RobzZoaUpEeHUxZC1jZDZMZHB2UFBfLUhOSVZzcXFDYkRIWUdpTkcxNzEtZ3h2ZjhMYXl5MWNSWGhUS21iaXByb2VtcnRZdVBFZDdfcXVDY1JkQUYzZk1EWkdBMVNwaDBTel90YmNYS3Q0VEltSVlYd0JaOFItQ0xoTTI5SjVuMjR6TjZZTkhBUE5fSE1wcE9IS3F5QkkxX21VQ19fTDNj?oc=5",
-   "title": "Analysing Africa newsletter: Has Abiy Ahmed staged a constitutional power-grab?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T17:04:50+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://science.nasa.gov/blogs/notes-from-the-field/2026/12/08/into-and-high-above-the-ever-changing-woods/",
-   "title": "Into (and High Above) the Ever-Changing Woods",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-12-08T15:56:22+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Climate Change",
-    "Ground Water",
-    "NISAR (NASA-ISRO Synthetic Aperture Radar)",
-    "Surface Water",
-    "SWOT (Surface Water and Ocean Topography)",
-    "Vegetation",
-    "Water Cycle"
-   ],
-   "description": "Researchers in Quebec’s Foret Montmorency work to supporting a NASA airborne campaign.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/blogs/2026/Wetland_drone_mapping.jpeg?w=1024&h=768&fit=clip",
-   "paragraphs": [
-    "by Dr. Gabriela Llanet Siles Department des Sciences Géomatique, Faculté de foresterie, de géographie et de géomatique, Université Laval, Québec",
-    "Research team members Alexandre Laplante and Jean-Michel Desgagné (clearly not disturbed by mosquitoes) pose on a rocky outcrop covered with moss. Université Laval/Gabriela Siles",
-    "Here we are in one of the world’s largest research and university teaching forests, the Forêt Montmorency (FM), located in Québec, Canada. This hilly, forest-dominated landscape hosts different types of ecosystems— from forest to aquatic habitats—that undergo important alterations due to climate change and human activities.",
-    "Location of the Montmorency experimental forest (yellow) and the Laurentides Wildlife Reserve (white) between Québec City and Saguenay. NASA JPL/ Marc Simard",
-    "My first experiences in field campaigns in boreal forests started in 2017 during the AirSWOT flights over Alberta. I had the chance to revisit these incredible adventures in 2026, in another boreal forest, this one in Québec. This expedition is part of my start-up professorship project, funded by Université Laval. The project focuses on measuring changes in different ecosystems using a combination of advanced earth observation technologies. Through our research, we aim to better understand changes in vegetation structure, surface connectivity between different ecosystems, and how that connectivity impacts water storage and plant structure.",
-    "Our work supports a NASA airborne campaign led by Marc Simard, a senior scientist at NASA’s Jet Propulsion Laboratory in Southern California. Simard develops new remote sensing technologies to monitor forests and hydrology in forest and wetland ecosystems.",
-    "Going from point A to point B sometimes requires strength, as Alexandre Laplante demonstrates. Université Laval/Gabriela Siles",
-    "The FM experimental forest is within the very large (7861 square kilometers) Laurentides wildlife reserve. Since 2009, Simard’s team has been doing research across the region, collecting field data to support the development of new measurement algorithms to determine forest canopy structure in 3D, using airborne radar. In 2009, NASA flew both UAVSAR (Uninhabited Aerial Vehicle Synthetic Aperture Radar), and the LVIS (Land, Vegetation, and Ice Sensor) lidar over a large portion of the reserve. We learned a lot from those data and published our analysis and results in several papers.",
-    "Now we had the opportunity to come back to the Laurentides Wildlife reserve to test new technology with two radar instruments, AirSWOT (Surface Water and Ocean Topography) mission, which NASA flew in August 2023, and UAVSAR again in July 2024. Simard said, “There is so much data available across that reserve that it makes it the ideal site to develop new remote sensing technologies.”",
-    "These new data will allow us to continue improving our remote sensing technologies and validate new observations from the NISAR (NASA-ISRO Synthetic Aperture Radar)."
-   ],
-   "lede": "Researchers in Quebec’s Foret Montmorency work to supporting a NASA airborne campaign."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM1I4NGFXOTQxSHlRSXlnZUNXVHFnMk5xSTh0S2ZUbW5PTDVlcWs3UTczUUY1QXZHTnd1RjFSV095MmZRWENTVl9xcGVHODcyQ3dHMWlfTTR3OHEwbnlOcF8zcXFzeWt1S3FBUjBoODVhdDNGZ1BTbXVNZm5aZ01VX01oaUx0VWd0UnRfZHpBSDRBN1N3LWFISFk1Z1JZNUVDUVJGbWJEWXVJb3JCRGVSMkdOTQ?oc=5",
-   "title": "COMMENTARY: In grow-or-die legal climate, even Cravath has eyes on expansion",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-08T15:45:34+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU0Zwd0xUT2dadEdIeTFiVGF3TzAxdkxCS0FwOTk2QndhbTUtTlhwVHQzN3lWRGFDU2FYRThXTHQxN0VkWjJqbHdhWUtYRWZVVHpvaE5DdXE4eHB6SC1PUng3bHkwV1ZRLVZLeHp4WnhoQWhKc2NEb0tBQjN4WkNHQmNvSHhyalB4RE1BU0YxNWc3dw?oc=5",
-   "title": "A modest proposal for an immodest president",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T15:43:56+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1lYanNndG1Mb09ESG9rNFljRy1QLUp2ZHZYRWpXbThGYzVjckZxNGlUWHFJSW1xd2hnMTFobi01OG1FY1l2WnBCMWFPWDVMVXMwelpLQ3NxOHVSTWhWVWxOVjJyOGotOEV4U0duUmZZTjl1dGJuWkZBX1RQd29fOEJtaHY5eFRtQm9vUVF1X0dwb3RMOWtVZVYyNzZGSGs3aDZiVmNGUGw4dkFqTmtoMk5LVQ?oc=5",
-   "title": "Carney Takes Tory Seat but Sheds Progressive Support in Quebec",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T15:28:36+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdnJJSi1CaklYOUF5WHphLVMxOXBnLVJJSnhKQ0FvUTdZZ1E5UGMzaVdNclpzMHpfNDJJbVpqb1V0WmVkOEZwcnV5d1lwWDVJTTB4Y0xqSXIydmpOT3RuT21RV3FQRnJKeXVaTkhKZWM0dW5TWEdyOXVOWDY3WENxdjRjVnd4b2dYM21OTnZlVjJRbzJBcThGVkZ0ZmxOZHBmVi1sVGIxQ1lOUjBFeHc?oc=5",
-   "title": "India is building the electronics stack from the ground up",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T14:23:39+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORWFnRHpIaUt2QWJnamtfdHpfZFg4ZW5hTmVWdWEyVm5nZE00NHphRmNZcFN1NF9rS2NBZGJsUV9NOXIyZlc0UDRXZDhjcS1vZk9YT3VIenFoSVk5M0lGdGZpUXZRNUtRcUc1WmVncXZkeUQ0NndzQTNDTmVyZDVDa29jdXNZcXRObHc2b3R0eUdOMXFKVExBNQ?oc=5",
-   "title": "UN water summit makes waves on water security",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-08T14:00:00+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/08/climate-change-is-making-you-fat-says-a-study-that-doesnt-claim-climate-change-makes-you-fat/",
-   "title": "Climate Change Is Making You Fat, Says a Study That Doesn’t Claim Climate Change Makes You Fat",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-08T14:00:00+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Alarmism",
-    "Bad science",
-    "Premium Content",
-    "BRFSS",
-    "obesity",
-    "PLOS Climate",
-    "rcp 8.5"
-   ],
-   "note": "Skeptic blog",
-   "description": "A PLOS Climate paper pulls a 0.17-point 'increase' in U.S. obesity out of noisy, self-reported phone answers, admits it has not proved a cause, then the press release walks the number out to 2050.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/2026-12-05-warming-obesity-feature-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Charles Rotter On December 2, PLOS Climate published a paper by Maria Teresa Trentinaglia, Paolo Nota and Alessandro Olper of the University of Milan. Global warming, we are now told, makes you fat. They looked at summer heat in U.S. counties from 2004 to 2019 and say a 1°C rise \"increases obesity prevalence by 0.5%.\" That 0.5 per cent is not half a point. It is 0.5 per cent of the existing obesity rate, not 0.5 percentage points added to it. The average county in the study was 30.6 per cent obe...",
-    "“For the 2050 claim they use RCP 8.5, an extreme worst-case path that assumes the world keeps burning coal as if nothing changed. Researchers warned in 2020 not to treat it as business as usual, and the people who design these scenarios have since dropped that high-end path and called those emission levels implausible.”",
-    "Fat chance that emissions under any scenario will have any perceptible influence on any trend of climate interest anyway.",
-    "“ assumes the world keeps burning coal as if nothing changed .” I think the idea was that the increase of coal use would follow the increase of the prior century. The nuance of “nothing” is important.",
-    "ClimaChange™ increasingly causes headlines about the certainty of human-induced ClimaChange™ to cite reports containing no such certainty, thus both proving and disproving its own existence simultaneously."
-   ],
-   "lede": "A PLOS Climate paper pulls a 0.17-point 'increase' in U.S. obesity out of noisy, self-reported phone answers, admits it has not proved a cause, then the press release walks the number out to 2050."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTURpSHd2OUVZQldUd0RaOTJUV21YWUg1NS1VWnNyd2I0QnE1XzVHeHRPVlY3ZE9BREMzX0lyZFgwZ3VVWkdxVUVfS0p6ZkFpV290TFJRQlFwamdsaHVQRTBwQVU3UV9BTkw4WVVvdFRRNERoem5vM0tRTFQ1WkpJVHVwNV81cmRKbWhDb1plMjkzZ0IzUUlnc3JzMm80X2pOOXpVQm5QY19PNGNQR1hjcA?oc=5",
-   "title": "German Far Right Takes Power in Eastern State for First Time",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T13:55:21+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
-   "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
-   "source": "Carbon Brief",
-   "desk": "politics",
-   "published": "2026-12-08T13:41:41+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Uncategorized",
-    "Amazon",
-    "Amazon rainforest",
-    "Carbon",
-    "carbon sink",
-    "forests",
-    "ocean",
-    "plants"
-   ],
-   "description": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called the “global carbon cycle”.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://interactive.carbonbrief.org/carbon-sinks-explainer/images/carbon-sinks-preview-card_1.jpg",
-   "paragraphs": [
-    "The extraction and burning of coal, fossil gas and oil – in combination with the large-scale clearing of forests for agriculture – have released billions of tonnes of long-held carbon.",
-    "Almost half of the carbon emitted by human activity stays in the atmosphere, causing global temperatures to rise.",
-    "The rest is soaked up by ocean and land “carbon sinks”, including soil, trees and other vegetation, which act as a crucial buffer against the continuing rise of carbon emissions.",
-    "Research shows that the world’s carbon sinks will continue to absorb and store carbon dioxide (CO2) over the coming decades and centuries.",
-    "However, the proportion of human-caused CO2 that sinks can absorb will change as the climate warms.",
-    "Meanwhile, many scientists are grappling to understand whether deforestation and climate change are causing key land carbon sinks, such as the Amazon rainforest, to turn into net carbon “sources” that – overall – release more CO2 than they absorb.",
-    "Every year, hundreds of experts work together to produce the global carbon budget report, which presents a complete picture of the global carbon cycle, including estimates of uncertainties in models and measurements.",
-    "In this explainer, Carbon Brief unpacks the state of science on the world’s carbon sinks and what climate change means for their future.",
-    "Carbon is a key component of all life on Earth. Humans are made up of around 12% carbon, burn carbon compounds for fuel and eat carbon-based foods."
-   ],
-   "lede": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called the “global carbon cycle”."
-  },
-  {
-   "url": "https://insideclimatenews.org/news/08122026/what-color-is-the-ocean/",
-   "title": "What Color Is the Ocean?",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-08T13:30:00+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Science",
-    "Today's Climate",
-    "Ocean",
-    "ocean warming"
-   ],
-   "description": "Pantone has just announced their newest color of the year for 2027. “Aqua Splash” is a bright blue-green that the company intends to be interpreted as refreshing and allows viewers to take a step away from the hustle and bustle of everyday life. The color was also chosen for its connection to nature by highlighting…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2284825776-1024x683.jpg",
-   "paragraphs": [
-    "Pantone has just announced their newest color of the year for 2027. “Aqua Splash” is a bright blue-green that the company intends to be interpreted as refreshing and allows viewers to take a step away from the hustle and bustle of everyday life. The color was also chosen for its connection to nature by highlighting a need to “protect aquatic ecosystems.”",
-    "The company has been choosing colors of the year since 1999. Last year, they chose the widely disputed color “Cloud Dancer,” a plain white that was meant to induce peace, but instead raised concerns of white nationalism.",
-    "Since Aqua Splash was announced, a plethora of opinion-havers have questioned whether this color actually means anything, and said aqua is only just a pretty color.",
-    "Pantone’s choice comes at an interesting time, when a super El Niño is wreaking havoc around the globe, triggering record-breaking flooding on coasts from California to Florida. Laurie Pressman, the Pantone Color Institute’s vice president, told Today that Aqua Splash was inspired by the Pantone color experts’ appreciation for water. But I have to agree with the New York Times Style Desk’s concerns that the Pantone team might just be worried that, because of ocean pollution, the seas will only be this color for so long.",
-    "This made me wonder the extent to which the Pantone team considered the oceans when choosing this color. What color is the ocean actually, and what does the color indicate about its health?",
-    "Colors from above: The ocean is not just one color. It’s a multitude of shades, and those hues are changing because of climate change. Research published earlier this year found that tropical ocean regions near the equator are now virescent—enhancing the green in the hybrid of green-blue that is aqua. While the researchers can’t yet say exactly how marine ecosystems are literally becoming greener, they are almost positive that anthropogenic climate change is the driver. And as I mentioned a few weeks ago, microplastics from the Great Pacific Garbage Patch could be neon-ifying the color of the surrounding ocean.",
-    "The full spectrum of colors of the ocean is hard to see with just the human eye, and orbiting satellites do a much better job. NASA’s Plankton, Aerosol, Cloud, ocean Ecosystem mission, known as PACE, is a satellite that studies ocean health by observing the color of the ocean from space.",
-    "NASA’s Jeremy Werdell, an oceanographer who works on the PACE project, told me that the satellite operates similar to human eyes in understanding what a color indicates, (clear blue ocean is, in fact, clear, and green water suggests algae and productivity) but the satellite can go beyond human limitations to differentiate the particles, phytoplankton and other miniscule items in the upper water column. He said the data from PACE is useful to fisheries and water quality managers. Seeing beneficial phytoplankton helps with food security while seeing harmful phytoplankton helps with informing beach closures and drinking water regulation."
-   ],
-   "lede": "Pantone has just announced their newest color of the year for 2027."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORF9jcXY0YUk3bGNUQi02ektpOUt4V2RZd2stSjFaV0dacVc0MkdSRTY2Y0F2SWlueUxZT29GX3pIRDBsTVJCeDVUejhhSTRUR29BbHRKYXpJbkpSbkt2SEpBRENtT1pzNFhBR0ZPTGg5OFl1NmE3TmIzQXYzTlpNS2JpUHNxS2dFcDhSdjBXRXBLNExUUDJYckkzbUZQRUdMZkFzWEppTzY1eklqMEo0SHZWUXhEMnlva3N0MQ?oc=5",
-   "title": "AI Firefighting Drones to Help Extinguish Wildfires in the US West",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T13:08:17+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU0xJblJRV1ZwTGJGN2V6eDZIWEhNODRWRS1YVU05VW9rWVFuc1FJVUcxem1tR2dPdUpmalVVOGkzdzVfM21mdy05LTIydFBCWWY4RWJjb0QtSENFRzhKRFBYNzhIY0JYNzFSNkcxM0VydHYxNWRxNUlXckdHaEl3ekI1UEtFZWcybi1MLUlidWxlUzh5VXFENHAwUjQ4bGNQNDVVaTZZbDBSc2E4bkFmZ1pkNWFmWDF5VmtyMXpibTBFZw?oc=5",
-   "title": "Bank of Canada to Hike as Inflation Fears Linger. Here’s Your Decision Guide",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T13:00:59+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHduWDMwbldtQUxERkNFWFJ6TXVKZ01hLThBZldVWmlsUlphQk5hemIxT05HQWNKYlo4WWtpTnk4cmZ0NHlFNV9NYTRIamhXanNYTjJvbEVCYUViNDV0d3NmZGtFUmZ6ZFR1NEpQR0ZUMFN3RGtkcFVxX1VPcWxieWJ2UndQRGNy?oc=5",
-   "title": "The price of Princess Diana’s revenge",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T12:53:17+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM3RNY0I4QlcxUmN3di1ldktFVTNlNzlWdktSZzZMcUZWZVJxaVd2aE04X21nVDNvTkszZk5OVjJrMXBTcTRJc01zOGhXbVJDM0NyQjAwYUl2S01mREVXS3R2a0VzYjF0ak83TmtxWGd4WHoyVmFBSWlPa0VjbjJQWDI4TWs4RjNnM2pvNFpzX19DdVVBZHRvUnJBb2tXY29FazNyUHlVZnBlRjFkMXZhVnN3cUJDYk1RbXZaQ05xdW03QQ?oc=5",
-   "title": "Abu Dhabi’s Global Gas Ambitions Undimmed as XRG Looks Again at Santos",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T12:28:49+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTRFdkVRZ0pPWjUza0tFeHVNQUtOM1IwNTZUN3lZVm1DWXE0M25XSTFDN1E0VWQ2WmJoWF82QjQ4Z2Y2YlBNUmpVR194MkZRZ3NfSHV0cnJubzhRQTNUYWN2X0Vna0t2UHg4NkRhZGRsWEhwbEcxZTF3NEp1SXIwd19JZ2QzY2tUUFZVbkgyR2xZMm04dV9fUGctMS04bnhGMDZyNUJRNkRTQWU1MVp1NGJCZ2w0cGZFVy01SjBUZHdkampCc2lMUA?oc=5",
-   "title": "Bayer Says Gene-Edited Seeds Likely to Hit Market in Next Decade",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T12:00:00+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/satellite-data-reveals-more-than-a-hundred-methane-leaks-in-new-mexico-oil-fields/",
-   "title": "Satellite data reveals more than a hundred methane leaks in New Mexico oil fields",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-08T11:59:00+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Audio",
-    "Energy",
-    "New Mexico",
-    "United States"
-   ],
-   "description": "Researchers identified 166 large methane-emission events at 121 oil and gas facilities in the Permian Basin. Many appeared to release far more pollution than companies reported to state regulators.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/120826_methane_1600.jpg?fit=1600%2C900&ssl=1",
-   "paragraphs": [
-    "Fossil fuel infrastructure such as oil wells, pipelines, gas compressor stations, and storage facilities can all release methane. It’s a powerful global warming gas that’s often emitted with other toxic chemicals that can harm people’s health.",
-    "But research suggests that many oil and gas companies dramatically underreport their contribution to the problem. The nonprofits Earthworks and the Gas Leaks Project used publicly available satellite data to pinpoint massive methane plumes emitted over a 16-month period in New Mexico’s Permian Basin.",
-    "These so-called super-emitter events can be caused by problems like leaks or mechanical failures or by maintenance and repair activities.",
-    "Bromaghim: “We were able to identify 166 super-emitter events and link them to 121 oil and gas facilities.”",
-    "Geoff Bromaghim of the Gas Leaks Project says the team then compared the satellite data with official company reports filed with state regulators.",
-    "So the report’s authors say satellite data can help operators spot and fix methane leaks faster, while holding them accountable for accurately reporting their real-world emissions."
-   ],
-   "lede": "Researchers identified 166 large methane-emission events at 121 oil and gas facilities in the Permian Basin. Many appeared to release far more pollution than companies reported to state regulators."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEhoRlZKYTRxREozUUphaE41dVJRamlnU09VaVR6b0xGZnRJU2Jmbmhfa3Blb1djVm1FSXhfQXZVYVZlX1JXMXZqRnkwaFExNDd3ekh1LWhyMHdhSHNubmtQTFhiQjFhSmhDVmlIeU80dFFGTUhrS3dmcDlOOGUyMDB6cmJLbmRQd0tCaThpSUdRZHlkSEVjR3A1TFVxdkp2XzV6SnlHa2JUSTdsekRSaFBzMGtiWGVwSEY4cQ?oc=5",
-   "title": "EU draft compromise for carbon market review drops aviation extension",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-08T11:54:22+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR0Jlam1acTVxbFozSFZfV19LRW9rTVNPN1pKRm9Lb0pmTGlYdk8yTGhNOXQ5cVZJVk5QN29jam9Ba2ZzZWV3RVZQZXZVQURxMEQ1akpwUGhBVnZGdWlSZ3ZseUh3ZGZzSjViQV9KRFFUTTFGc0R6bmZSQjVUcW1aSHFhVGE0eVlMSTJzNEhvRQ?oc=5",
-   "title": "How to tame your dragon: out-making China",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T11:10:27+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORTJ0ZGE4RnVUN3p5NjNtSUU5VENPem91a244RDVRRHVmRHIxcEtlQzlaY0FVZTZhdEhaTHQySmQ0RmtXWjlVb25UaFRlUzFTa3lsNUZyb2t6REM1SklEWXMzbERkWGhkLWRhQUpQUkR5dW91U1pQLUdiRG45OG8tRGtpMDBDMlNNZHFGaWt2cjdkUXgzTE9TNUhwM0tiaDNxSXdSS2NKOUtiQTVQMXIwdjNVaWRxUzA?oc=5",
-   "title": "The War Room newsletter: Encode the laws of war into killer robots",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T11:07:29+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast",
-   "title": "Baby, it’s warm outside: El Niño brings weird weather to the US east coast",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-08T11:00:46+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "El Niño southern oscillation",
-    "Environment",
-    "New York",
-    "US news",
-    "US weather",
-    "Climate crisis"
-   ],
-   "description": "Experts say the climate crisis is fueling an unexpectedly strong weather pattern – and there’s little chance of a white Christmas",
-   "image": "https://i.guim.co.uk/img/media/7131b2660a774ebf75217909c61360258662335f/1286_1770_2783_2226/master/2783.jpg?width=140&quality=85&auto=format&fit=max&s=8f6079a7ebfdcc9d6c36d87dc104611c",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "New Yorkers and others on the US east coast have in recent days been basking in sunny warm weather, out in T-shirts and shirts, sitting on coffee terraces and slurping ice-cream … in December.",
-    "El Niño-related weather patterns are causing unseasonably warm weather in New York and the wider east coast.",
-    "Temperatures in December have already been 10-15F above average, according to the National Weather Service (NWS). El Niño usually causes milder winters that are considerably wetter in the north-east and mid-Atlantic, with storms and nor’easters dumping rain but not snow on the region. There is little chance of a white Christmas for much of the east coast.",
-    "On Monday, people were enjoying the sunny weather in Central Park, where temperatures reached the mid-60s at their highest.",
-    "“I’m enjoying it today, but I think it’s unusual,” Zoë Kersey, 31, who was playing with her two-year-old toddler, said.",
-    "“It’s kind of it’s unfortunate. You’re trying to sort of count down the winters where you can expect to see snow,” Aino Messo, a tourist from Finland, said.",
-    "Experts say the climate crisis, which is warming the planet to unprecedented levels, is fueling an unexpectedly strong El Niño.",
-    "“The current El Niño is literally off our monitoring charts, the strongest since modern measurements began in 1950,” said Celeste Saulo, the secretary general of the World Meteorological Organization, last week",
-    "El Niño is a naturally occurring weather pattern in which warmer-than-average Pacific Ocean temperatures near the equator cause hot air to be released into the atmosphere. It influences precipitation, temperatures, fisheries, tides and other weather events across the globe, particularly in the winter. It happens every two to seven years. The name “El Niño”, which means “the Christmas child” is a reference to Jesus Christ, coined by South American fishers who noticed warm ocean temperatures near Christmas."
-   ],
-   "lede": "New Yorkers and others on the US east coast have in recent days been basking in sunny warm weather, out in T-shirts and shirts, sitting on coffee terraces and slurping ice-cream … in December."
-  },
-  {
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
-   "title": "The Baaja law is a preview of Democratic betrayals",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-08T11:00:45+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Democrats",
-    "US news",
-    "Republicans",
-    "US politics",
-    "Environment",
-    "Climate crisis",
-    "Donald Trump",
-    "Chuck Schumer"
-   ],
-   "description": "The Bipartisan American Affordablity and Jobs Act ensures neither affordability nor jobs. But it poses a colossal danger to the environment",
-   "image": "https://i.guim.co.uk/img/media/ad354ef2b649f733db137f6620fd820472cd2f5d/500_0_4473_3579/master/4473.jpg?width=140&quality=85&auto=format&fit=max&s=90eaa3fe3cb898220d3515afa02749a0",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "The 417-page Bipartisan American Affordability and Jobs Act, or Baaja, raced through both houses of Congress within the first weeks of the lame-duck session.",
-    "Almost every Republican voted for it. So did 61 Democrats, led by Chuck Schumer, a preview of the betrayals the blue-wave voters can expect when he becomes Senate majority leader in January.",
-    "Perhaps swayed by protest, the incoming Democratic House speaker, Hakeem Jeffries, announced he would vote against Baaja. But he only weakly suggested his caucus do the same, and 46 members did not.",
-    "Baaja’s colossal impact is obscured by wonkery. It concerns (yawn) permitting reform, incomprehensible to anyone without an advanced degree in administrative law. But the goal is as clear as the US’s water and air will not be once it’s implemented: to slash the “red tape” – that is, environmental regulation – that impedes development.",
-    "Signing the bill on 3 December, the real estate mogul-in-chief rapturously envisioned the landscape of the future. “You’ll see new highways, airports, seaports, spaceports, factories, bridges and skylines rising up all across this great land of ours,” he crowed. “And America will also build new pipelines, power plants, and refineries to secure American energy dominance.”",
-    "He did not mention datacenters, whose loathsomeness is the first thing this fractured nation has agreed on in decades – voters approved 46 of 47 ballot measures restricting them.",
-    "One sop to opponents: Baaja requires tech companies to pay their centers’ electric bills. Other than that, it’s all giveaways. Under “ project certainty” guarantees, judges cannot pause projects for legal review or stop them on public lands. Citizens can’t delay developers, but developers may sue the government (meaning taxpayers) for what they believe are excessive delays.",
-    "Native Americans are sidelined by Baaja, whose revisions to the National Historic Preservation Act diminish tribes’ input, threatening their sovereignty and sacred places. And if you’re a panther or a polar bear, an Endangered Species Act defanged by Baaja is bad news for you.",
-    "The law doesn’t specify what will get built. Both fossil fuel and green energy interests that supported it “are betting that if you make it easier to build stuff, their stuff is going to win out at the end of the day”, Hannah Safford of the Federation of American Scientists told NPR."
-   ],
-   "lede": "The 417-page Bipartisan American Affordability and Jobs Act, or Baaja, raced through both houses of Congress within the first weeks of the lame-duck session."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOFY0akZnZElleGY4V3pUOWYxUHctV2g3eVFGRUJJOGNTcnV2dTU0SmtrMEE5NkdFNGZheUdzeGcxbHZLVVJjWkpYbExsdi11YmVUVXI1RjM3LXpnWVB2QUJHUHZuWnEySC0ycWlYYlhuaGc4U3Y1eVNRZnRYOUtLN2dTUmVLSU9hQ01mZHowNXhqX090d0lndGhBcGdkMTJKczFlTXhQMnAybll0SEN6ZnpLOVJfZzdxQ3B4MFlhWEM?oc=5",
-   "title": "Nvidia’s Exit From Climate Group Fuels Worries About AI Emissions",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T11:00:23+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb0RoTHUydk1MWVR0YVl3eUt3Tjl3d3dOM010TjRUVjBpdmlXTkNuRkZiRHBLaXJrYkk3UGR3OEJVNjdpY3Mxc0pXMkM3S3RtNVpNejVWN0lKTGxaWDI1NC12R0hmb204aUYwMzR2akxZMDI2bGVMajdXdktTLTNQMG45OXI2N0xHb0g2VDRIVTk1WDFNMFllcVRGOHdienZtd21yY1J0RHFlMFZ3RU1Ec29PbUQ?oc=5",
-   "title": "Conservative Lisnard seen beating Le Pen if he reaches runoff, poll shows",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-08T10:52:59+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-   "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-08T10:24:55+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Canada",
-    "Byelections",
-    "Mark Carney",
-    "Climate crisis",
-    "Americas",
-    "World news"
-   ],
-   "description": "Prime minister strengthens grip on power by gaining two federal districts alongside surprise loss in Montreal",
-   "image": "https://i.guim.co.uk/img/media/d071f1d83a867ff032473b6ae6c7813af4574a27/800_0_6115_4891/master/6115.jpg?width=140&quality=85&auto=format&fit=max&s=d5640a94636886a07481cb9741ec8764",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Mark Carney has increased his control of Canada’s parliament after his Liberal party won two electoral districts in federal byelections, although a surprising loss in Montreal exposed growing unease over his climate policies.",
-    "Canadians voted in six federal byelections on Monday, broadly affirming that the Liberals remain Canada’s dominant party nearly two years after Carney replaced the deeply unpopular Justin Trudeau as prime minister.",
-    "The Liberals took one Quebec district previously held by the separatist Bloc Québécois party.",
-    "They also won an Ontario seat that had been held by the Conservatives for the past 18 years, a result that could trigger an attempt to oust the struggling Tory leader Pierre Poilievre, who just two years ago had appeared to be on course to be Canada’s next leader.",
-    "But the most significant result was a Liberal loss in a Montreal district previously held by Trudeau’s former environment minister, Steven Guilbeault, who has become a vocal critic of Carney’s approach to the climate crisis.",
-    "Guilbeault was an architect of Trudeau’s robust environmental agenda, but he quit Carney’s cabinet in late 2025, arguing that climate protections were being “dismantled”.",
-    "Guilbeault announced his resignation after Carney said he was backing construction of a new oil pipeline from Alberta to the Pacific coast, in the hope of exporting more bitumen to Asia.",
-    "Carney has also scrapped Trudeau’s carbon tax on individual households and last week affirmed that Canada would not meet the greenhouse gas emissions reductions set by Trudeau in 2015.",
-    "The Liberals lost Guilbeault’s seat of Laurier–Sainte-Marie, to the left-wing New Democrats, a stunning result confirmed early on Tuesday when the Liberal candidate, Guy Cormier, conceded."
-   ],
-   "lede": "Mark Carney has increased his control of Canada’s parliament after his Liberal party won two electoral districts in federal byelections, although a surprising loss in Montreal exposed growing unease over his climate policies."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd2RhTFBsV0hQcHdiY3BMcUpfQ1hhX1F2VFJYaXFGeHBoaExxUFZxY3l0cFdkYlRFQklrTjZlWkJGR1RDNXI1dm5FS0gxTWxEc002YWhvNHhBRkx0YWtlSGdTYXVVc0tLS2llSWd5bS1Rdk5PUXNpeDloLUMwSUVtLWxFdTF0LXA0UDA5bWZXUHBrNDNMVXphS0J3SEF0M3FpTGtRYXhTNXhDOGM?oc=5",
-   "title": "Think You Hate Chardonnay? Drink Again",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T10:15:14+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true

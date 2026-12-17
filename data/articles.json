@@ -1,33 +1,21 @@
 {
- "updated": "2026-12-17T07:19:37+00:00",
+ "updated": "2026-12-17T15:07:05+00:00",
  "briefing": {
-  "headline": "Fossil fuels, extreme heat and clean energy",
-  "period": "Dec 10–16",
-  "made": "2026-12-16T18:57:35+00:00",
+  "headline": "Fossil fuels, extreme heat and flooding",
+  "period": "Dec 11–17",
+  "made": "2026-12-17T15:07:05+00:00",
   "bullets": [
    {
-    "text": "El plástico se fabrica con petróleo y gas, su producción calienta el planeta y sus partículas terminan en el cuerpo humano.",
-    "source": "Yale Climate Connections",
-    "url": "https://yaleclimateconnections.org/2026/12/el-legado-nocivo-que-los-microplasticos-estan-dejando/",
+    "text": "The administration hopes to end a decade-long battle over emissions from oilfield infrastructure, but political upset in Texas raises fresh uncertainty.",
+    "source": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
     "theme": "fossil fuels"
    },
    {
-    "text": "Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world.",
+    "text": "The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis…",
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+    "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
     "theme": "extreme heat"
-   },
-   {
-    "text": "The bills seek to leverage the buying power of the federal government to generate demand and lower the costs of clean energy and electric vehicles.",
-    "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
-    "theme": "clean energy"
-   },
-   {
-    "text": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-    "source": "NASA",
-    "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-    "theme": "El Niño"
    },
    {
     "text": "Conservation programs pay landowners to convert flood-prone farmland back into forests and other natural vegetation.",
@@ -36,14 +24,391 @@
     "theme": "flooding"
    },
    {
-    "text": "The UK has suffered its worst harvest since records began, analysis shows, with the summer’s record heat and drought to blame.",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
+    "text": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including to the Great Barrier Reef, according to a new “first-of-its-kind” analysis.",
+    "source": "Carbon Brief",
+    "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+    "theme": "oceans"
+   },
+   {
+    "text": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
     "theme": "record warmth"
+   },
+   {
+    "text": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+    "theme": "El Niño"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa09nN2NkVEFMc29vc0JTMlViQkRzdFo5dDFpa2JkeUNKM1BCb2NJek5oenVLY3dfbE9NOE1EcFRNREZNWU84a2VuNjhLWmtJRVpRcnN1azRodGZrMmdhb3VfYUM0LXhnUl9yMTJKOEY3cVk3QWFTNkljVEpwc2h4OTdIRlQzcFlIWlVFZXhaV3hxT185X1RhMmN1M0tIdFhhY0tOLW1kV2JESFIwS1J3?oc=5",
+   "title": "Lutnick's close friendship with Trump raises stakes of Senate hearing",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T14:49:38+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xiNGpCVzFYZmZ4X1ZQZ012cjZpeXoxbVJqTWdPRHVTMlVaY0lkaG9tWGdQNXR2NUtfTzJXRmpoTTVoMEZNVTFaLXFZaDhNNS1yVVZjV044M2pUVUdOYkh4LW5aN1hXQWNlZmFKVGlIbDdpSE5kME54MEdpT3RtYlhqc1VpYzFVOUN0aWpzUkVxQjNJMGstZzFvcE9YRFVUUnVITjU5V09qZG1nOGFvNlZwQQ?oc=5",
+   "title": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T14:44:16+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNlV4MHZIRFhOQV9ReWk3eGVnV3pFQTUzYXFmVHZyT1IwYXo0Smc1Sm5xZEo4RGxlWW5QRGJwSVBFNzM3SjVtQnVCdUhUNEpSWnlmU2U0ZlVjSGpCM3hudDEzZThlSWppNHAyLTM2REY4WS1tc1llNXVsUFJCanJQZFZjSndlRkEzTkNyS0phblUyaEJ0M0Ew?oc=5",
+   "title": "The World in Brief: Sara Duterte barred from politics; Donald Trump vetoes Epstein files release",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T14:09:54+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/17122026/inside-clean-energy-rooftop-solar-tough-year/",
+   "title": "Closing the Book on a Tough Year for Rooftop Solar",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-17T14:00:00+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cats": [
+    "Clean Energy",
+    "Inside Clean Energy",
+    "rooftop solar",
+    "Solar",
+    "Solar Energy",
+    "solar power"
+   ],
+   "description": "From tax policy to tariffs, installers are hopeful that brighter days are ahead after struggling in 2026.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_8221-1024x683.jpg",
+   "paragraphs": [
+    "Tariffs, rising interest rates and a phaseout of tax credits have combined to make this year the worst of this decade for new generating capacity.",
+    "The companies that remain are looking forward to better business conditions in 2027, fueled in part by rising electricity prices that will improve solar energy’s value proposition.",
+    "“Luckily, we did not have to lay anyone off,” said Jake Trubiano, co-owner of Gold Path Solar in Dublin, Ohio.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "I interviewed him on a chilly afternoon as his crew installed solar panels at St. Patrick’s Episcopal Church in Dublin, a Columbus suburb. The four-year-old company has 16 full-time employees.",
+    "None of the major challenges facing the industry were a surprise, so companies had time to prepare. It helped that the second half of 2025 was unusually strong, with households rushing to get solar ahead of the tax credit phaseout tied to President Donald Trump’s One Big Beautiful Bill Act. This created a financial cushion going into 2026.",
+    "Since the law was signed in July 2025, Gold Path and many other solar companies have increasingly focused on projects for businesses and nonprofits. This is because the 30 percent federal tax credit is still available for these customers. Projects that began construction by July 4 need to be completed by 2030 to qualify for credits. If a project started after July 4, it needs to be completed by the end of 2027."
+   ],
+   "lede": "From tax policy to tariffs, installers are hopeful that brighter days are ahead after struggling in 2026."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/17/wrong-farmtario-farmers-have-always-faced-bad-weather-and-climate-change-isnt-causing-stress/",
+   "title": "Wrong, Farmtario, Farmers Have Always Faced Bad Weather, and Climate Change Isn’t Causing Stress",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-17T14:00:00+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cats": [
+    "Agriculture",
+    "Alarmism",
+    "Bad science journalism",
+    "Canada",
+    "Farmers",
+    "Ontario"
+   ],
+   "note": "Skeptic blog",
+   "description": "Bad weather isn’t new. Farming stress isn’t new. What’s new is the insistence that virtually every hardship on the farm must now come with a climate-change label.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/farmtario-ridiculous-featured-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "In its article, “ Ontario research highlights emotional, financial strain of extreme weather ,” Farmtario reports that research involving 37 Ontario farmers links weather-related agricultural losses to financial hardship, anxiety, depression, and burnout, while recommending additional government-supported mental health and emergency management resources. There is no evidence climate change is making the growing conditions farmers face worse. The article presents these concerns primarily through the lens of farmers’ personal opinions about climate change, without actually establishing that today’s farmers face greater weather-related psychological stress than previous generations. This makes the article ridiculous and false. Worse, it overlooks the remarkable agricultural productivity of recent years and the extensive government-backed financial protections available to modern farmers.",
+    "“Agriculture sits at the intersection of human health, animal health, and environmental health, placing farmers on the front lines of climate change, which has been described as the greatest threat to global public health,” the article quotes Rochelle Johnson, MSc, Ph.D., as saying. “We’re seeing increasing exposure to extreme weather events, including heat waves and wildfires.”",
+    "Let’s establish something that apparently needs repeating: farming has always been a risky business, and weather has always been one of its biggest risks. Droughts, floods, late frosts, early freezes, hailstorms, heat waves, and bitterly cold winters didn’t suddenly appear when politicians and activists discovered climate change.",
+    "Generations of farmers faced these challenges long before anyone had heard of carbon footprints, climate emergencies, or international climate agreements.",
+    "A farmer 100 years ago could lose an entire crop to drought, watch a hailstorm destroy months of work, or see livestock perish during a brutal winter. That farmer didn’t have satellite weather forecasts, sophisticated irrigation systems, modern crop genetics, or today’s government-supported insurance programs.",
+    "And yet, somehow, agriculture survived. The implication that weather-related stress is a distinctly modern consequence of climate change is simply false and merits skepticism that Farmtario fails to display.",
+    "The research highlighted in the article was conducted by Rochelle Johnson, a seventh-generation Ontario farmer who interviewed 37 farmers about their experiences with weather-related crises. The opinions of thirty-seven farmers don’t establish a climate trend.",
+    "Their experiences deserve to be heard. Losing crops, livestock, or a family farm can be emotionally devastating. Depression, anxiety, and suicidal thoughts among agricultural workers are serious matters. But interviewing 37 farmers about their experiences does not establish that climate change caused their distress. Nor does it demonstrate that today’s farmers face more weather-related hardship than farmers did 50 or 100 years ago.",
+    "Farmtario’s article lacks any historical comparison. More importantly, Farmtario missed the fact that data doesn’t show worsening extreme weather trends in Canada or elsewhere – it couldn’t demonstrates such trends because there are no such weather trends. The article also fails to cite any evidence that agricultural weather losses have increased after accounting for changes in farm size, land values, crop prices, technology, and insurance coverage? There is also no attempt to distinguish the effects of weather from those of interest rates, debt, regulatory requirements, equipment costs, commodity prices, and ordinary business uncertainty."
+   ],
+   "lede": "What’s new is the insistence that virtually every hardship on the farm must now come with a climate-change label."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5",
+   "title": "Dollar retreats, pound seesaws after BoE meeting",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T13:53:27+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
+   "title": "ECB readies hike after pound downed by BoE rate hold",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T13:11:40+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV3ZTb2xRQ3YzRGlMU0FEQVk4TDgzRUhZVWlaVUtzMkRfeEhMbnNnQ294OEZxcnlmWHZqN2U3d2pLNlJzRklmQjZ1NnBYUDZxeEJPbVBLNUhxVzVfdlkyYlJpLVIyRExxVkNGUWhST1Q2UFkwVEFjNmZLeHNwcW0yZVNrTEQ3Q0dwRjBjS3FORENIcm9WTTQtT1NkOWgwSFNrRF9WeUswd2V2bEU1MlVyUzlFblY?oc=5",
+   "title": "Why eating reindeer could help save the planet",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T12:42:18+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/12/a-california-citys-stubborn-stand-against-the-sea/",
+   "title": "A California city’s stubborn stand against the sea",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-12-17T12:00:00+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cats": [
+    "Adaptation",
+    "Eye on the Storm",
+    "Feature Article",
+    "Weather Extremes",
+    "Jeff Masters"
+   ],
+   "description": "Pacifica's cliffs are crumbling. But when officials raised the prospect of retreat, residents ousted the mayor.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/pacifica-2016.jpg?fit=1600%2C900&ssl=1",
+   "paragraphs": [
+    "The world’s most beautiful Taco Bell is under siege. Located in picturesque Pacifica, California, on the Pacific coast just south of San Francisco, the Taco Bell and its parent city have become a vivid example of vulnerable coastal communities in an era of rising seas.",
+    "This week, Pacifica is bracing for potentially damaging king tides — unusually high tides caused by the alignment of the sun and moon — that will peak Dec. 21-27. The wrath of these tides could add to destruction caused in recent years by human-caused sea level rise, El Niño, and storms.",
+    "In June, powerful waves damaged the popular Chit Chat Café on Pacifica’s pier, forcing its demolition.",
+    "The record-strong super El Niño raised sea levels by 11 inches in November in the San Francisco area, bringing water levels on par with what would be expected in a typical year five decades from now. During Thanksgiving week, enormous waves during that month’s king tides eroded crumbling cliff sides, chewed three holes into the city’s seawall, flooded nine streets, and destroyed part of the city’s pier. The pounding surf hollowed out a cliff below a clifftop mobile home development, forcing 14 homes to be abandoned — likely permanently.",
+    "In early December, the city scrambled to install about a million pounds of rock to repair seawall damage ahead of the December king tides. And another series of king tides, similar in height to the November and December ones, is expected January 19-25.",
+    "In other words, the ocean is winning. Yet in 2018, when city officials proposed a careful retreat from the shore, residents revolted.",
+    "“The city has become a story of unplanned retreat, and the public got stuck with the bill,” Los Angeles Times environmental reporter Rosanna Xia writes in her 2024 book, “ California Against the Sea: Visions for Our Vanishing Coastline .” (Editor’s note: If you purchase the book through this link, Yale Climate Connections receives a portion of the proceeds.)",
+    "If Pacifica is any indication, the U.S. is in for a painful experience with sea level rise adaptation. The authors of a 2021 paper in the journal Water observed that the word “retreat” has become synonymous with “failure” or “abandonment”; they suggested phrasing such as “community-led relocation” instead.",
+    "The standard tools for determining sea level rise vulnerability — inundation maps such as the one hosted by Climate Central — don’t show much of a threat to Pacifica. Most of the city’s 37,000 residents live in homes situated at least 20 feet (6 meters) above sea level, with many homes on cliff tops overlooking the ocean.",
+    "But if you live near the edge of an ocean cliff, you are not safe from sea level rise. Higher sea levels cause increased erosion, resulting in inland retreat of cliff faces. In the case of Pacifica, the geology is not kind. A 2016 article in the Los Angeles Times laid out the city’s vulnerabilities:"
+   ],
+   "lede": "Pacifica's cliffs are crumbling. But when officials raised the prospect of retreat, residents ousted the mayor."
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/12/could-artificial-shade-help-coral-reefs-survive-warming-oceans/",
+   "title": "Could artificial shade help coral reefs survive warming oceans?",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-12-17T11:59:00+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cats": [
+    "Adaptation",
+    "Audio",
+    "Oceans",
+    "Solutions",
+    "Species & Ecosystems",
+    "Florida",
+    "Heat",
+    "United States"
+   ],
+   "description": "A Florida Keys experiment suggests shade structures can help protect some corals from bleaching.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/121726_coral_1600.jpg?fit=1600%2C900&ssl=1",
+   "paragraphs": [
+    "Scientists have discovered that a little shade can help protect coral reefs during marine heat waves.",
+    "But Karen Neely of Nova Southeastern University in Florida says that when the water gets too hot, those algae leave and the coral becomes pale and sickly.",
+    "Neely: “If that stress persists, or is too extreme, then those corals will eventually perish from starvation.”",
+    "Strong sunlight worsens the damage. So recently, Neely and her colleagues built shade structures out of PVC pipe and cloth over corals in the Florida Keys.",
+    "They found that the shaded corals stayed darker than unprotected corals nearby and began getting some of their lost color back.",
+    "Neely: “Within two weeks they had regained their color, while the control corals continued to get paler and paler as the waters continued to heat up.”",
+    "But Neely says shades can buy time for priority corals while nations work to limit global warming and protect reefs."
+   ],
+   "lede": "A Florida Keys experiment suggests shade structures can help protect some corals from bleaching."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYUlyakZuNGdUMmM0YkU5Z3BielM0YW5RMFUwUE0zaWthdVlZbFpCS1JZeVNPOXJFT3VyTUZlbjBwTVFKUFd6QmJMdFlsMG93NmJvcnY0UFc3a1g1ZVJOYVlkY3ZhVnFSeTkyYkp3WG5zZ1IyeU9ScElFN0dJWmtCWDk4V1g4M0FER3c?oc=5",
+   "title": "Are we ready for a world without work?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T10:58:23+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUFFkb2REV3RDUU9OZ0pEWWpOUW1MZ2NfYnJwQmItVGM5aVdLVUFrQ21tekRnT2RCUzRLME02NkFnR0YzY0JaOGtRd3VveXkzQWZKbGV3VExBUFl0UFRxUzQ5dW1WQkRSVEpGdjdnYTFVV25ZOXlWbEFQMkdXekxiWnZmOUszcmtnNjVobk04a3ZGbmhvZi1xRUczdjhZek90bDVR?oc=5",
+   "title": "AI will redraw the boundaries of companies",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T10:26:02+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVRyV3dFSXVud3JIZGszaXdoVEVaNVYtcEYyTFJfOWZURGhGbFF4enFXX2hSdmowTUJKTndOMnZwQ3ZoQldaeE9uanRnM1p5cEJJZ2hYZFM0SXpWTXhVdDBlLVlBVnB5QlpVUUdsSG0yRmxpRmhkSHpSdzNKbnlDd2FBU19zZU5LM2RsZ3czVVM2Q1MtNk5DSnRlSDc0T1NNYzRrV3RnV3NGTno0RndBMzFjWQ?oc=5",
+   "title": "EU Leaders Greenlight All Membership Negotiations With Ukraine",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T10:23:12+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+   "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-17T10:00:00+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cats": [
+    "Fossil Fuels",
+    "greenhouse gas",
+    "greenhouse gas emissions",
+    "Methane",
+    "Texas",
+    "Trump Administration"
+   ],
+   "description": "The administration hopes to end a decade-long battle over emissions from oilfield infrastructure, but political upset in Texas raises fresh uncertainty.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/4O6A0217.jpg",
+   "paragraphs": [
+    "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written the right way, they’d be good for business. Yet, at the federal level, no such rules have taken effect.",
+    "Methane, an invisible gas, remains effectively unregulated, casually and routinely released by the ton from oilfield infrastructure even as the world continues to barrel past temperature records.",
+    "The U.S. government has failed for a decade to deliver a durable methane policy, derailed repeatedly by the flip-flopping priorities of changing presidential administrations. Now, the Trump Administration aims to finally cement long-sought standards.",
+    "“Industry really wants them to get this done,” said Julia Kane, a researcher with the nonprofit Fieldnotes and author of a recent report on oil companies’ campaign on methane rules.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "If successful, the proposal posted in October by the Environmental Protection Agency could end the industry’s 10-year roller coaster ride on federal efforts to make rules for methane emissions from oilfield infrastructure.",
+    "“The oil and gas industry wants a very weak rule,” said Kane. “It looks like EPA is going to deliver.”"
+   ],
+   "lede": "The administration hopes to end a decade-long battle over emissions from oilfield infrastructure, but political upset in Texas raises fresh uncertainty."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/17/the-bank-of-englands-latest-climate-intervention-shows-it-has-been-taken-over-by-ideologues/",
+   "title": "The Bank of England’s Latest Climate Intervention Shows it Has Been Taken Over by Ideologues",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-17T09:58:00+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cats": [
+    "Climate Economics",
+    "Climate Politics",
+    "Regulation",
+    "Mark Carney",
+    "Roger Pielke Jr.",
+    "United Kingdom"
+   ],
+   "note": "Skeptic blog",
+   "description": "Central banks, far from managing risk, are instead heightening it.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/bank-of-england-threadneedle-street-eluveitie-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Last week the Bank of England published an article on its website under the title: ‘It’s getting hot in here: climate-related risks to financial stability.’ After reciting the usual litany of rising temperatures, shifting rainfall and higher sea levels, it warns that heatwaves, floods, droughts and fires are becoming more likely and more severe. These, the bank says, threaten the financial system through “physical” risks (the direct damage of extreme weather) and “transition” risks. The last refers to the cost of moving to a lower-emissions economy. The bank’s Financial Policy Committee (FPC), the article reminds us, is responsible for identifying such risks and building the system’s resilience to them.",
+    "Start with the job the Bank is actually paid to do. Consumer prices were up 3.6% in the 12 months to October, well above the 2% target, and the bank was forced to raise the Bank Rate to 4% in early November. Inflation over most of the past five years has been above target. Having failed to hold the line on prices, the bank is now venturing into areas in which it has no competence whatsoever.",
+    "The same institution now invites us to trust its scenario analysis of what the sea, the earth and the air will look like in 2050. As I argued in these pages when the ECB and the Bank doubled down on climate regulation this summer, central banks that cannot master their own narrow remit now take on a planetary one.",
+    "The FPC notes its secondary objective is “to support the Government’s economic policy, including the transition to Net Zero”, provided this is consistent with its primary objective of financial stability. The proviso does not however constrain the bank from overreach. Its Governor, Andrew Bailey, has long treated climate as part of the bank’s brief. In a 2021 speech, he called climate change “the ultimate systemic risk” and “an obvious, and indeed urgent” example of the structural shifts the bank has to weigh alongside its older priorities.",
+    "Bailey has said he is “fully committed” to continuing the work started by his predecessor Mark Carney. “I reject any suggestion that we are not continuing to take climate change seriously,” he told journalists. Carney, who left the bank in March 2020, was vocal on the need to move the economy towards ESG and carbon neutrality. The bank began examining climate risk to the financial sector on his watch, and Carney went on to advise the Prime Minister on climate change and to serve as a UN envoy on the issue.",
+    "The FPC’s three headline findings are that climate change creates financial and operational risks for individual firms, that rising physical risks of climate change may erode the availability and affordability of insurance, and that the resulting economic damage could add to sovereign debt pressures. Read closely, the FPC’s own record is far less alarming than the headline. At its September meeting the Committee judged that there was limited evidence that additional macroprudential climate risks would, in isolation, threaten the resilience of the financial system over the next three to five years. Nor, on the article’s own account, is the insurance gap likely to cause large losses by itself; at most it amplifies a downturn. So the bank concedes that the evidence for a near-term systemic threat is limited – and then proposes to supervise it anyway. This looks like a nominally independent financial regulator subordinated to the climate predilections of its political overlords."
+   ],
+   "lede": "Central banks, far from managing risk, are instead heightening it."
+  },
+  {
+   "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
+   "title": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-17T09:51:20+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cats": [
+    "Politics",
+    "Andy Burnham",
+    "Public transport",
+    "UK cost of living crisis",
+    "Transport",
+    "UK news",
+    "Business",
+    "Climate crisis"
+   ],
+   "description": "Rail fare caps, more council housing and possible takeover of failing water firms also promised in 10-year-plan",
+   "image": "https://i.guim.co.uk/img/media/75b11cc35834cfa229943300dadec773fad8cc2a/1199_504_3770_3016/master/3770.jpg?width=140&quality=85&auto=format&fit=max&s=b10a3745c6d00ead4a527aae05cbaad2",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Andy Burnham has promised to bring all buses in England under public control, price caps on train journeys in Britain, a £20bn “council housebuilding revolution” and the prospect of water companies being nationalised as part of an overhaul which he compares to the establishment of the postwar state.",
+    "Burnham’s long-awaited 10-year plan, officially published as the Plan for Britain, would be “a chance to restore people’s belief that tomorrow can be better”, said the prime minister, as he urged the public to “get behind” a reset of the British state.",
+    "Early plans include a decision to raid the government’s green budget for carbon capture to spend instead on building council houses, with a promise to invest £60bn in “green, energy-efficient council housing”.",
+    "Ministers also said failing water and utilities in England could be brought under public control if they have “persistently” failed the public or environment. Companies will be given the opportunity to improve performance over a period of time, thought to be a decade, or they will be brought under mutual ownership.",
+    "The government can already take failing water companies into public control, but has held back from taking full control of Thames Water because of its significant debt load, the cost to the taxpayer, legal hurdles and pushback from creditors.",
+    "“Water companies will no longer be able to pile up debt and pay out to shareholders while customers pick up the bill,” Burnham said. “And companies that keep failing will be held to account. They will be moved into mutual, not-for-profit or public ownership, and run for the people who pay the bills.”",
+    "Creditors for the struggling Thames Water are trying to negotiate a deal with the government for them to take over the company in exchange for writing off some of its £20bn in debt. However, it is understood that negotiations over Thames’s shorter-term future will continue separately.",
+    "The promised £60bn council housing delivery fund includes £40bn already allocated to the social and affordable homes programme – which will fund a mixture of tenures, including shared ownership schemes. The £20bn boost for council housing will be taken from the budget for carbon capture, usage and storage technology (CCS).",
+    "The prime minister “wants to use this funding for green, energy-efficient council homes that will save the taxpayer billions from housing benefits and contribute to our climate targets”, said the government."
+   ],
+   "lede": "Andy Burnham has promised to bring all buses in England under public control, price caps on train journeys in Britain, a £20bn “council housebuilding revolution” and the prospect of water companies being nationalised as…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NaGhqUmdZOFVndGItczAtUXI1bHRTNzFfMWwwaWtCcnRYOXdaS1pZWlFUcll1SmdjYzdvZ0FjREU1bEFIM0xDS0V6ZTczb2pqN2xwQlA2THA?oc=5",
+   "title": "2026 will be UK's hottest year on record",
+   "source": "BBC",
+   "desk": "reporting",
+   "published": "2026-12-17T07:12:25+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWE9Oc0N2Qk9UTmRkNjFrU3lCR1BKN2NKaFJyVEtVZm54NThEWmtlLWYzakI5R0l6bnNPWHBoM2VJWkFJbTc2Q09vZzdrQ3VKSEJ3eFZfTnZwS3lLdS1TZ0NWU01jcldEdVB1c3NYNlhTWnVIdXJiTVBsYUQ1c01nZTY3VGctYkl5NHlyaXpYYVNzSzByVHJ2U2laMkVYZFREUDZMbkdTdTRtS2dRbWg2RFFn?oc=5",
+   "title": "China Could Ease Grid Strain by Shifting AI Tasks, Report Says",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T07:00:00+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbHVWaGdRZnlPdUZYMXR4R3N1YzJTRG02bnhlWnNIUTVOUXhLbE9mVGY0TFMwdHdwTFg0MHhLRVJ4SE9WcEVyeVJ6YmJ4Y3FqRHI2ZTVwTTJJMFlkUlJxZXF5ZzFYTjlDbUNPZVptX0JMY2pQUGE0cV9id0RFMTIwRVpUaUZRRUhjS19ndTU0VGNRQ2xsLXJVckxhTEYyb254Zjl3azlXVlFlOS1JUGpleGViR3FZVDJNZTVOMw?oc=5",
+   "title": "South Africa's MTN finds Iranian associate got unauthorised US tech",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T06:33:30+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
    "title": "Iran War Pushed Global Coal Use to a Record High",
@@ -64,7 +429,7 @@
    "byline": "Lisa Friedman",
    "description": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X.jpg",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found."
   },
   {
@@ -128,6 +493,18 @@
    "lede": "A new study exposes this bias and indicates the warming from 2000 to 2025 has actually prevented more cold deaths than it has taken due to excess heat, with warming netting a cumulative 222,000 European lives saved over…"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY1ktUGNkdWRlVGx2TDhUTllILURmc3hIa1BHYTZjSVFhNERsSzIzcGlsTi1kMXBMY3lFNVRzcTRUX18tU0I1RWRTUDdaNWVUSU13MmU0VUx1R0g4dkwxd1kxdzBmb1UwR1dEbjZGQTJYQ0RJREFZY1RveGN5WXlGTDBHLV85NTgwRW5sc21KZ204RndpdDFjRjhnT3hET2tzSTFjcFR2djlsVU5nMDlFd0hwcUEyd2lDdV9hQlRvNmpYV1dpZEE?oc=5",
+   "title": "Japan to consider selling Y40 trln in new debt next year, sources say",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T05:33:06+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
    "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
    "source": "The Guardian",
@@ -160,6 +537,17 @@
     "At the time, RWE said it had “always operated its plants in compliance with applicable law”."
    ],
    "lede": "Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamEwbWhhdjlFcFZBbHV0cWVTQ3lobEtaR3E1M3lEQkVra3JHRWs1SDVDeWdtZXVVZ2R1bHpZUDFobE9LRlZ2Vy1tSUhNOWN6enAzWkktUXZOdHJGcE9qRFRxazFHRmtkTGR4MEd6bjJ4RGdCZDhUZ3d1bG1KWXM4cmRvYllocFFvbG9YMWRSTnpMY0hkbzBwN0RaMXlhY29KM1RLUHgxd3JyZGVaSmkzSEJn?oc=5",
+   "title": "Norway’s Stoltenberg Says Control of Arctic Is Vital for NATO",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T05:00:00+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://wattsupwiththat.com/2026/12/16/the-truth-about-super-el-nino-that-climate-alarmists-wont-tell-you/",
@@ -483,6 +871,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb25VV0Vkb3B3WkpWdmJvNXFsd2FEVERTdmZfVDByaDhVVjRjWTJsTmZBT05QdXppMi1YbkhOQzZoTTJ2WlpJRzhHM3BKVEg3NHU2M0xhcWZVUDRFbWVNZkVaV3hLZkZ3eW5TUUlxNXJfN3kxQm53cWpNS195SzI0OXF0QjZ6Ujc2RElURTlNcGpGaHVLcGZxNmZ4QzNLU1JVcGZnMTk4aHhGTXdya1E?oc=5",
+   "title": "BepiColombo will uncover the mysteries of Mercury",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-16T16:25:19+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
    "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
    "source": "NASA",
@@ -612,6 +1011,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0lJN3pYZzR1OFpVQzV1MDVGNFBFNXdXYWk1dWhKSTNZOFFRRmpaalBBLU9KM3NRT1Rhc0pLSWFjZEJPalIwWnNTY2E4TzJ4bW5mQS1rS0w1QUhud3k0YmdhdXlpVHp6a3dHMEpqTjJFVHE5T3oxMmEwVHdwcmNoMkxSVV9lYnhRZ3dyNmNDeGNWOG5qWldVc3M4VUQ4M1dSanZyY1lQWEtZSHVYeXBBdUZtNmswcjA?oc=5",
+   "title": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T12:02:50+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://yaleclimateconnections.org/2026/12/global-warming-can-increase-the-intensity-of-snowstorms/",
    "title": "Global warming can increase the intensity of snowstorms",
    "source": "Yale Climate Connections",
@@ -638,6 +1048,17 @@
     "Barlow: “So in a warmer climate, we’re increasing the possible upper limit on storm strength. And so we’re making it easier for storms to have really intense precipitation. Now often, in a warmer climate, that’s going to mean heavier rainfall. But in those times when it is pretty cold, that’s going to mean heavier snowfall.”"
    ],
    "lede": "A warmer atmosphere can hold more moisture, which can lead to more snow."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0RTVVRUZWI1bExUZ2U4am4tSGxudE9LbklJUkR5RjhsYi1NVWwtZDROY3VLSHQ2enY4UWo1eEptVnpGeHFxZFVYZ0JZZ1B6RGJQYU5ucnhlRkFmNFVOYmpuNm5VUTFSY1VBaThIdkJ4XzI2a0Z0QjdURlZiUHBVNjdoLXZ1RV9HUm5hVTlIVmYwZjRYV2lyMDJKSUk5aVJCYkN3SnkwYmZmMlpseHlhWUxTUUM5dw?oc=5",
+   "title": "UK Grid Company Bans Executive Bonuses After Whistleblower Probe",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T11:51:01+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeG1WVURVZjYxakZ4SGdhQV9MS082RTl1d3FsT3NIX0pMY3FtdndRRnJGTUJBUWNUY2ctRnJWTl80SHFjdWtSMW5OMTluczVZUlpLa1g3SUozWkRkV0RlRFJNTTZxS2RFN0dOaGhkMkZxM3B4NmhydG9RTG84bDJ1S2FRRHVXV2xxRkJrblNYWmcySFgyQ0dUZ2ZhbHdpVlNiOERaWjZ0QU42dXI4VlNLZ3UwaU95MU9f?oc=5",
@@ -1400,6 +1821,17 @@
    "lede": "The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0xxQ3NJZDVuYm5JRXk1UFJzejN3anVnOXNndm5OSjlPalNQOHFyNDF5OWVJWFM4ZjBjN2VEWEtaRTlkUlVHWndEd0RUbnJsYUtjUGVtNU5JQzZ3a3NBeXpaMmhRTXFHSDViWlpOQkhwdFdseURZbWk1REpKT3NTM2pJeFQ3a2tBRm0zZGpqWTVCUC1TM3c?oc=5",
+   "title": "Blighty newsletter: Fancy a pint of Carnnn Cern?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-15T17:24:25+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rWFhpWDdMQ1B3VFNSSVJUdmV1T0ZZeXpVS0JXaUtYNklOd1NZTF93ODJjSFBPRDdfazd5Nld5ck9lMzF2QzFWZg?oc=5",
    "title": "BBC Earth | Environment, Climate Change, AI, Food, Health, Social, & Technology",
    "source": "BBC",
@@ -1407,6 +1839,17 @@
    "published": "2026-12-15T17:13:11+00:00",
    "seen": "2026-12-16T18:57:35+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT1R3UmtoWFowZFZxWGNhSUh1MmRFeXBfeXFKLWpmaDVwUFc5ZDA1eFd0cy1RSjBHclptZjhuSGI2U2JmRTlCSXUzM1YtNGpTYWlrZ1V6dmZQVVotM2UyRHZBa3hPSmk1Q1dKUGYyMVh5b0JRWVloRFM3MjFHX3VOR3ExY05SQW5WVVNrS0c2aS05aTFRLVNtMGwzY0ZhVWtWelNneTFYZWpsUklLWnBjdmVn?oc=5",
+   "title": "Morgan Stanley, Goldman Data Center Debt Fees Top Energy Deals",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-15T17:11:03+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1619,6 +2062,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMlVLSzZsaTFvVm9rZEk5SUhMb2s0WW00Nlp6U0hOV0dZRXNTYVk4Vmprc0JVb2VZTG5iTVMyNnpmMTQ3dWNhU2dRSDVLN2VjdG5FUlp2MzNINkF5OTJEaElzUjJDVXJaUXYyX0dPVTE5TDE1T3pEbk1EZ05jLTJnal81S2pKeHo5?oc=5",
+   "title": "Leaders discuss AI threats at G20",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-15T14:00:00+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
    "title": "Scotland to oppose Burnham’s plans to cut UK electric vehicle targets",
    "source": "The Guardian",
@@ -1737,6 +2192,17 @@
    "desk": "reporting",
    "published": "2026-12-15T13:25:31+00:00",
    "seen": "2026-12-17T07:19:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1RxdkdUNW5tSVp3aGNJRVRqNWJ4NHBrRUFENFA1dXp6SnVjcEpPQjRLdmtNa2tmVHhYdHJiNng5VFhZZEVHU0FxaXZDb0djcEFDZVFHTS1FeEFGS2J2OVU1U3VZUGlMOTZKYkFVYW5yLW9ISGVWOU4zZjN3VkI3RloyQnAtTU5qdnM2Sm1Gak5sYjNITWppRERZckRVMW1WU29lZXVoZw?oc=5",
+   "title": "Lagarde’s Early Exit Clouds the ECB’s Rate Outlook",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-15T12:00:01+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -4674,6 +5140,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZkZCeVZtVUlCZHd1aXM4Q28xSkNDWGVQM3kydTluSGJZU1RtMUN5U2JFWUNUazEtSDVfZ1Z4NFRFMnZsVFZJN1lFRUNYSmQ1SDhkMnJXVzRoOXlPVkduVFQycVoyVmVGYnlCMFAzNklmM09ZUGwzSlkzX21QNloxRm54QmFwdDRyLVB1TFMzU1BkeXhlT1VUVzZwSEdfQkE0SlRHdXhXSEgzbG1tYy1kSzh2WVV1UQ?oc=5",
+   "title": "Vail Resorts Battles a Hedge Fund and Disgruntled Skiing Fans",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-11T18:08:37+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX05Cc3BVb2lzaTBGM1BHbW5UVVBiUURqT0dhNkNMbTVsM1RGSlU2Y01tTTJ3R2dFSXhpM3NyRDMxbEpHVVFidDQ2emdMRjVKSTUxVUdEenZ0ZWNIeVU1OG1CTVlvUGxDX2xya095Sl9HM0piR0RNcjl1OWkzQkdtOVluWGEzQTctcWFfV0xoLTNobGVpTWFFN0J0eHFqbUl0TlRPS1c2U0hrLUV3Q2c?oc=5",
    "title": "Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox",
    "source": "Bloomberg Green",
@@ -5668,6 +6145,17 @@
    "desk": "opinion",
    "published": "2026-12-10T14:51:03+00:00",
    "seen": "2026-12-11T15:18:31+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWpOaWc5a2sxdUhuV0RfV1ZwR1RvX0ctRnBWUThuemZHZ2RxTE00N1g5eEZONkZJVDhMOHcxd2xWLVRobDdSeXMwbHFTMUFHYUtETkhxcDc2OElwQ290aktLNWJoS0E5MExOWnhCWE90eTdFREt0ZHhLc0JxbG9GSnV4NkVNT1ZVT1pYNFlZTFZBckIweXVnR2xwNGltaXFV?oc=5",
+   "title": "Why does Congress need to “protect” college sports?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-10T14:07:35+00:00",
+   "seen": "2026-12-17T15:07:05+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -8416,563 +8904,6 @@
    "desk": "reporting",
    "published": "2026-12-08T10:15:14+00:00",
    "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/08/the-cop31-collapse-its-the-fault-of-the-climate-obstructors/",
-   "title": "The COP31 Collapse: “It’s the Fault of the ‘Climate Obstructors’”",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-08T10:07:00+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Alarmism",
-    "Climate Politics",
-    "Commentary",
-    "Oil and Gas",
-    "Antalya",
-    "António Guterres",
-    "COP31",
-    "United Nations"
-   ],
-   "note": "Skeptic blog",
-   "description": "For the good of human flourishing, let the “obstructors” prevail!",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/cop31-antalya-failure-protests-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Christian Downie of the Australian National University, co-editor of the book Climate Obstruction: A Global Assessment, explained to David Marr on Australia’s ABC Radio National last Thursday why the planet is not being saved. His and his fellow authors’ thesis is that the “social transformation” which includes the “energy transition” needed to avert “dangerous climate change” was never going to be easy. But the obstructors, namely the petro-states, fossil fuel companies, utilities, agribusiness, PR firms and the “political far Right” have made it “exponentially more difficult”.",
-    "Every battle narrative has its heroes and villains. It’s no different in the battle to ‘save the planet’, a battle, we are told, determined by the ‘science’ of climate change. This was most colourfully expressed by Kevin Rudd, Australia’s Prime Minister, at the failed Copenhagen summit in 2009 when, as David Marr reported, he said: “Those Chinese fuckers are trying to rat-fuck us.”",
-    "At the COP26 climate summit in Glasgow in 2021, true to form, the oil and gas industries were castigated as the villains of the piece (coal long being beyond the pale). Just before the summit, Royal Dutch Shell’s CEO stated that the company would be absent from the climate talks after being told it would not be welcome. The climate icon Greta Thunberg, whose tirades had repeatedly gone viral on social media (before she pivoted to the Palestinian cause), tweeted that she was not comfortable with “some of the world’s biggest villains influencing and dictating the fate of the world”.",
-    "Prior to the Glasgow summit, the US House Oversight Committee chair Carolyn Maloney (then D-NY congresswoman) accused ExxonMobil of “lying” about climate change since the 1970s “like the tobacco executives were (about smoking and the link to cancer)”. The Biden administration had demonised the US oil and gas sector since it took office in its regulatory war against hydrocarbons at every turn. In the eyes of the administration, the oil giant had for years raised doubts about climate change, as in 1997 when its then-CEO Lee Raymond said “the case for so called global warming is far from airtight”. Ed Miliband, the UK’s Foreign Secretary, the intellectual yet idiot, had claimed when he was energy secretary that: “We are at the mercy of petrostates and dictators.”",
-    "The green ideologues of the Biden administration or of the EU and UK would doubtless find the work of Steven Koonin, undersecretary for science at the US Department of Energy in the Obama administration, just as objectionable as villains such as ExxonMobil. In his authoritative survey of the scientific literature, the highly credentialed scientist finds that climate science is far from “settled” and data on human-caused global warming decidedly uncertain.",
-    "Two years later, at COP28 in Dubai, the message from Western leaders demonising fossil fuels hadn’t changed. The conference was hosted under the chief of the UAE’s national oil company, and Western NGOs were flabbergasted that an oil man should preside over a climate conference. What had changed, however, were the pointed responses from government representatives outside the climate-evangelical Western group of countries intent on rapidly weaning the world off fossil fuels. The showdown between climate-obsessed Western developed countries and fossil-fuel-hungry developing countries, looming over several years of international climate negotiations, came to a head at COP28."
-   ],
-   "lede": "For the good of human flourishing, let the “obstructors” prevail!",
-   "cop": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/08122026/central-alabama-water-halted-lake-purdy-dam-repairs/",
-   "title": "Alabama’s Largest Water Utility Halted Major Dam Repairs. Engineers Say Serious Risks Remain.",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-08T10:00:00+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Justice & Health",
-    "Alabama",
-    "Central Alabama Water",
-    "Dams",
-    "Lake Purdy Dam",
-    "The Dam Next Door"
-   ],
-   "description": "Central Alabama Water halted work on an $86 million project to stabilize Lake Purdy Dam despite warnings of a potential catastrophic failure.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/DJI_20261118162342_0017_D_2-1024x683.jpg",
-   "paragraphs": [
-    "The Dam Next Door: Second in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read the first story here.",
-    "The managers took him to Lake Purdy Dam, a 445-foot-wide, 73-foot-tall concrete structure that’s located about 10 miles southeast of Birmingham and isn’t accessible to the public.",
-    "“It was not attended to as it should have been,” Ward said of the dam, which holds back as much as 5.6 billion gallons of water. “There were just little springs here and there coming from it. Water leaks through the limestone and the concrete. The dam should have been repaired many years ago.”",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "Even with such a high price tag, Ward and other board members decided the stabilization project was necessary, as a group of 15 engineers from three organizations who examined potential ways the dam could fail had concluded years earlier. The engineers judged several of the failure scenarios to have moderate to high likelihoods.",
-    "“Rehabilitation of Lake Purdy dam is required to mitigate these risks,” a report they produced in 2020 states.",
-    "The dam’s failure would threaten nearly a thousand lives, hundreds of homes and buildings and the drinking water supply of tens of thousands of people, according to engineering documents WBHM, BirminghamWatch and Inside Climate News have obtained and reviewed. The U.S. Army Corps of Engineers classifies Lake Purdy Dam as a high-hazard dam due to the catastrophic effects a breach would cause."
-   ],
-   "lede": "Central Alabama Water halted work on an $86 million project to stabilize Lake Purdy Dam despite warnings of a potential catastrophic failure."
-  },
-  {
-   "url": "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/",
-   "title": "A Leading Gas Exporter Eyes a New Market: Data Centers",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-08T09:55:00+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Fossil Fuels",
-    "Data Centers",
-    "Gas Turbines",
-    "Liquefied Natural Gas",
-    "LNG",
-    "Louisiana",
-    "Venture Global"
-   ],
-   "description": "Venture Global is on track to become the nation’s largest LNG exporter. Its plans to power data centers would increase harmful air pollution at its Louisiana operations.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2271000660-1024x682.jpg",
-   "paragraphs": [
-    "As the nation’s output of natural gas reaches record highs, one company wants to consume an increasing share of the fuel.",
-    "Venture Global has charted an ambitious course for growth, with plans to become the nation’s largest exporter of liquefied natural gas, or LNG. Its second export terminal just began commercial operations. Its third is under construction. Expansion plans for both are underway.",
-    "Now, the company plans to build dozens of additional gas-fired turbines at those sites to power data centers, too.",
-    "Since June, Venture Global has filed seven air pollution permits with Louisiana regulators for these projects, including the pipelines and compressor stations they would require. All together the company’s new operations would emit nearly 50 million tons of additional climate pollution annually, along with thousands of tons of other pollutants, including cancer-causing chemicals and lead.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "All of these projects would burn natural gas. In the case of the LNG terminals, they would burn the fuel simply to liquefy more gas and ship it overseas.",
-    "“The gas grab they are doing is stunning,” said Elizabeth Livingston de Calderon, a senior attorney at Earthjustice, an environmental law firm that is representing an advocacy group in a lawsuit regarding Venture Global’s operations."
-   ],
-   "lede": "Venture Global is on track to become the nation’s largest LNG exporter. Its plans to power data centers would increase harmful air pollution at its Louisiana operations."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWF9kNko5Q2lMR2FUb1VHQ1RPdlhNWU56Y2pvY3QwX3AwVWp0LWluNjNLTk1QeTk4U1o3WUlvMmJEYzNTNkVUWE9RV3A0SDZEeXcxYWdITXJPSGVyT1ZPd0ZwZmdZRjBfaUY4SVFVYVYxQTNDSC1rTjYxR1JWOHU2RlJ1dWgyRUlWX21aLTc4NHd4cjM2VE8ydHBZNktSQVRSZ1JrYTk4cEJTVmlpNEVVZnI4LVd0MDZmelZSeQ?oc=5",
-   "title": "Japan targets 20 GW of new AI data centre capacity by 2035 under growth plan",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-08T09:48:46+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPXzRuZ1B3c2dULXBvcHh5NGQzdlVfZGRDMlUydV9keVQzTlFIV1I5N2x6SDEwekJYc3pQSkJqVE1CNmJadDQyWTI1ZXVYTmJWME11cjduWnFLdXZBb1RaMFVrQWV4cXJGSGk0MmFGeDlXT3F4OE1WMlhyeVFnZTl0OEQteEROeWMwTE9BRDFQVTdFeTZfb292bWhsVUkxOWktcTh6SC1qeWxUUXpxeFJxUDNfTGI2UQ?oc=5",
-   "title": "German Far-Right Fails in First Vote to Secure State Premiership",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T09:29:07+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LZEY3a0g2T2pxUDVrbUZJU1UxbGozaF80a3FUNlRhMjFFdDQyUUFfd3FrWmU4TEhHWFRWS2FnaGtnWU4wU0Z5aDlpZ2NzbVhZdGVFT0RoU1QtZXhlekUzakRyZ1BLQUlrdnFNWnZyTGpDa05CSlFsYmxTWQ?oc=5",
-   "title": "How to curb killer robots",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T09:15:22+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXpPRXRIWkdWM1RoM1hBenJFckpCUGNIMDFRakhxOVZrbm9SbXY4Vm5nRk1xWENfa2NneFJnOUQxQjVBQTZVbTRMM3VaZUdlSVExSHZkSUgtWHM5UUhkczhjTG5sdGFEQlN6OUdIUHBCRmp3ZzN3akQ0dWh1WC1wTWV1VXAtRnNqQ3pRbHhEWFNTRnVuQk5WcTNnVV96ajhSTjZhc1JqSVhGcUdpcEhhZVk0Zk1NNzd3X2hkSU9CdGhFUQ?oc=5",
-   "title": "Bangladesh garment factories fire, suspend workers after wage protests",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-08T08:59:33+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbW1JZjhtS01tZ2xxT1BWcmJTWGFKaU53el9nNGMxNDNCakxySmlZOXo1ODJvT3JiVi1lS3FRMjVhSkRXVjVWaGpZRHFMdG5ocW5vSjZWSVBsZWJMUkdZRzl3OVVFVGpwZVpTYTl0U0VQWG9TNExwLTBLOFROb1FPTVNHVG9kUlJ6S3VpWUZwdXpvSHlMTkRGQ29pX2VKaWExQkY1TFh6VWFnWEdvTFZNNGZMNU9wN0hRcXVxMGNVTF9ONS1nYzNDYzFSeXdqNTJ5YmFSRDNNb2huWVZkUzRnLVRQV2k?oc=5",
-   "title": "China's fertiliser firms threaten copper smelters' turf with waste-to-acid push",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-08T08:08:06+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
-   "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-08T08:00:54+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Labour",
-    "Andy Burnham",
-    "Politics",
-    "UK news",
-    "Housing",
-    "Society",
-    "Climate crisis",
-    "Energy"
-   ],
-   "description": "Ditching first past the post, rejoining the EU and confronting the threat of AI are just some of your suggestions for the PM",
-   "image": "https://i.guim.co.uk/img/media/b72743bfb79ef488419a70280021aadc81d5d986/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bebd2934b1e20082a512489fdf2cb305",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Andy Burnham is expected to unveil his much-anticipated 10-year plan this month. The prime minister has promised it will “lay a path for this country to go forward”.",
-    "We asked people in the UK to tell us what they want to see in the plan and the issues they would like Burnham to address. About 400 people responded to an online callout, with the topics discussed ranging from the climate crisis to wealth inequality, AI, housing and the relationship with Europe.",
-    "Providing cheap, clean energy is the UK’s ticket to long-lasting prosperity. We are not exploiting renewable energy fully. One of the most predictable sources is tidal power. Burnham could revitalise many postindustrial communities by building and maintaining this power source. Jim Loft, 70, retired engineer and HR manager, Swansea",
-    "A lack of affordable housing is at the core of so many problems facing our society. It prevents young people from maturing and finding a partner, it stops people having children, it creates homelessness. A massive at-cost council-housing building programme is needed, along with measures to ration ownership of multiple homes. David Youngs, 59, programme manager for local government, Bury St Edmunds, Suffolk",
-    "I think we should urgently rejoin the EU to strengthen our defence, now that the US is more concerned with the Pacific and China than the Atlantic and Europe. We should join others in their fight against the rise of the far right within the EU. A dominant far right in the EU would be a menace to our democracy, rule of law and human rights. We are much more “sovereign” as a free and equal partner of the EU, with a veto, than as a very junior partner to the US. Stephen H N Smith, 82, retired, Chingford, London",
-    "I believe we are approaching one of the most significant economic transformations in human history, yet the political discussion barely scratches the surface of what this could mean. AI isn’t simply going to change how people work. It has the potential to fundamentally change the relationship between employment, wealth creation and taxation. What happens when more economic output is generated with less human labour? Who benefits, and how do we ensure those benefits are shared? We need an honest national conversation about this. Lee Parry, 48, technology procurement manager, Kirkcaldy, Fife",
-    "Among other issues raised were foreign policy, including the UK’s stance on Israel and Palestine, crime, the approach to immigration and the maintenance of public transport and infrastructure."
-   ],
-   "lede": "Andy Burnham is expected to unveil his much-anticipated 10-year plan this month. The prime minister has promised it will “lay a path for this country to go forward”."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Wa2FQWEl6Q01iTWhxV2M3c1VoTzFnSDR3VEhRTWU3cU5YOUlEckYyTWVORVFGRi1fOUJCZFVSUVR6cmROcjl0MlZnVWxSQmxReGZSTHJDM05pSnF2eFl4Z2o0TUpMUmlUYTJiNg?oc=5",
-   "title": "How unpopular is Donald Trump?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-16T18:57:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlJ5S0RmRC11bnpZM3FVRm9jQ20yS1FDOXV2eTA5cXBudHgzLVkyMm9UeXRzc1JLN0lRRVVPN1ItbV8yQzB3UEs5eC1qX1JvTkRUZ2M0dzNOb0R5TVhhVjF4eFBWbWczOUNkYkRGT2kya1lQcUI4dGlVZFNzeWhYUFlGMkR1Y2FBWVY1bjBsMW9WejloZmYw?oc=5",
-   "title": "The World in Brief: Musk’s mega-merger plans fall apart; transcripts from Huang hearings released",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T07:57:29+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWVIeGkwSmJPSHZ3U0pmbXZTcGRwdUNXYXVWTkdCNkxMRXhTZWdhNG50S3lBOVNDNzktVktQRWdYRmFVUkRDR0c1N2xEOFZvaDdzNXFGZVdFcFRRd1BXZzBwZVphUndJeDlhUGE0MHJTTGZWOUxpbjN0bU1lbmNWQTZwVU14VGZfQ05BM3ptUWgzUnRURHF1eFZiTFNmVUx6NC1tWWR1MHQtaFJlU21POUtpbHg?oc=5",
-   "title": "New York City teens charged with murder on subway, China protests killing",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-08T07:39:00+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa1AzMGIxQjdoX0JOUEVHNF92YTRoa3d5U3FjZXpTNk40SV8tMWNaYjVrWTg0Q0NMd3N4SHVHbDM4TjdhRGY4NXdfWXgyMFhGc3RyZWVpSHFvdVVnWE1KcjNqZU1qeW1nLThtWW9ISkYyZ1JVbXlNeE1qMzU0SlZxemEtbVJ3ZFZOQTVBNG45ZzVjUzA4emZrR0wwaFFYYTBMbWZSMVFlaE1SbFZPc3I3YQ?oc=5",
-   "title": "AFC Invests $306 Million in African Power Developer Gridworks",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T07:38:00+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUVkZXJuVFNPVzhwdDRlOThFXzRLdUMxNGZrNVgzWHJfdWU1emhMUWRMM29YcEVsT3IwU0liQzdibDJqd1JibWg5LW9uU2JJelp6VWZFY0Y2Um1pUWxRY2h0ZG0yU19FcG5PRlNiR2ZJdV9EZFc4Wl94QU92cGxhd2dJYWpveUZLWkhxZjdxb0ZGeU92dTdxWUJNLVQ3c3l4NlN6TUhrMGJ0RmtPMDVleA?oc=5",
-   "title": "JPMorgan Slashes Korean Stock Target by 42% as AI Trade Stutters",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T07:26:00+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/07/new-study-greenland-was-7c-warmer-than-now-a-few-millennia-agoand-ice-free-400000-years-ago/",
-   "title": "New Study: Greenland Was 7°C Warmer Than Now A Few Millennia Ago…And Ice-Free 400,000 Years Ago",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-08T06:04:00+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Glaciers",
-    "Greenland ice sheet",
-    "Paleoclimatology",
-    "greenland",
-    "Holocene"
-   ],
-   "note": "Skeptic blog",
-   "description": "This supports the conclusion that Greenland’s climate history has not been driven by variations in atmospheric CO2.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/aguilar-2026-greenland-temperature-anomalies-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "A new study examines past summer temperatures in northwestern Greenland during Marine Isotope Stage 11 (MIS 11, roughly 400,000 years ago) and compares them to the Holocene and Last Interglacial (LIG) periods.",
-    "Proxy records from lake sediments and macrofossils show that peak Holocene summer temperatures at the ice-sheet margins were 2 to 9°C warmer than modern levels, while LIG July temperatures were 4.5 to 9.5°C higher than today.",
-    "Peak CO2 concentrations were alleged to be ~260 to 280 ppm during these periods, or lower than they were throughout the Little Ice Age. This supports the conclusion that Greenland’s climate history has not been driven by variations in atmospheric CO2.",
-    "Chironomid records from western Greenland indicate mean July temperatures were 7.1 ± 2.9°C warmer during peak Holocene warmth, and 9.7 ± 2.9°C warmer in northwestern Greenland during the LIG.",
-    "Using sediment biomarkers retrieved from the base of the ice sheet at Camp Century, the authors confirm that northwestern Greenland experienced so much sustained warmth during MIS 11 that it was ice-free (~400,000 years ago), whereas currently it is buried beneath 1,387 meters of ice.",
-    "To recap: 1. 288 K with the RGHE – 255 K without the RGHE = a 33 C cooler, -18 C Earth is just flat wrong. 2. A solar 63 W/m^2 and a calculated 63 W/m^2 are duplicate bookkeeping and concealing one of them is fraud. 3. A S-B 16 C BB 396 W/m^2 is imaginary as are its daughters 333 W/m^2 “back” & 63 W/m^2 duplicate. 4. No RGHE. It’s that easy. Ad hominems & insults & stomping out of the room is not a valid rebuttal.",
-    "Refusing to deal with nonsense is not “stomping out of the room”. You’ve been corrected many many times.",
-    "Just because you can’t find anyone to agree with your nonsense, doesn’t prove that everyone else is a denier.",
-    "Could you throw in a few more abbreviations and buzzwords please? There were a few moments where I actually thought I understood some of that, but those moments passed.",
-    "I have just completed my data summary of Greenlands (SMU) station and BRW (Alaska) stations in situ CO2 and temperature measurements from 2005/ 2008 until end of 2025. The CO2 max (seasonal) peaks lag the seasonal Temp peaks by 0.543 months!!! Assuming the so called consensus arguments, if the CO2 peaks led the Temp peaks by 0.543 months, (rather than lagged), how do these consensus scientists explain how it takes 0.543 months for the Temp sensor, right next to the CO2 sensor, albeit with a height difference of 12 meters between the sensors, to respond to the so called CO2 temperature driver??"
-   ],
-   "lede": "This supports the conclusion that Greenland’s climate history has not been driven by variations in atmospheric CO2."
-  },
-  {
-   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-rosebank-zev-mandate-carbon-emissions",
-   "title": "Labour’s Rosebank rebels should obsess about EVs instead",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-08T06:00:52+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Energy industry",
-    "Oil",
-    "Business",
-    "Oil",
-    "Climate crisis",
-    "Fossil fuels",
-    "Environment",
-    "Energy"
-   ],
-   "description": "Plans to water down cuts in one of UK’s top sources of domestic carbon emissions should prompt roar of protest",
-   "image": "https://i.guim.co.uk/img/media/6be6f9bcc09ca8a6714c2114e02271af9bfe64aa/355_0_2936_2350/master/2936.jpg?width=140&quality=85&auto=format&fit=max&s=f4eeea1d88830d4f125a8e569d6c2409",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "N ow that a decision on the Rosebank oilfield has been booted into next year, can we talk about a bigger net zero story that is being lost amid the noise? It has nothing to do with North Sea licences but could, conceivably, lead to the government being sued for climate inaction. If the Labour rebels are angry about Rosebank, you’d think they’d be obsessing over this issue. But, weirdly, it’s getting a fraction of the attention.",
-    "It was the Climate Change Committee (CCC), no less – the government’s own adviser – that warned three weeks ago that the UK is “likely to miss” its carbon budget if ministers dilute the zero emission vehicle, or ZEV, mandate, which requires 80% of new car sales to be electric from 2030. Watering down “would put the government’s commitment to tackling climate change at risk”, it said.",
-    "The CCC’s chair, Nigel Topping, spelled out his view of the implications in a sharp letter to the transport secretary, Heidi Alexander. The mandate underpins “the largest share of emissions reduction to 2037”, he said. The department’s own assessment showed that cutting headline targets under one option “would mean that the legal sixth carbon budget target would not be met without alternative action at the same scale”.",
-    "Let that sink in. The CCC is saying that, unless the government has a big alternative emissions-cutting scheme up its sleeve, the carbon budget for 2032-37 could be in ruins. The legal reference is not a minor detail: the Tories were taken to the high court in 2024 over compliance with the Climate Change Act and lost.",
-    "Are Labour’s Rosebank rebels up in arms? There has been muttering from the backbenches about the ZEV mandate, but nothing like the din over Rosebank. There have been no leaked letters to the prime minister imploring him to heed Topping’s plea to “stand firm”. If MPs have posted Rosebank-style denunciations on social media, they have not gone viral.",
-    "The CCC, it should be said, has not opined on Rosebank because it has not been asked by the government to do so. It tends not to volunteer views on live policy matters – its intervention on the ZEV mandate was therefore unusual, which may be significant in itself.",
-    "Instead, here is an interesting assessment from Lord Turner, the first chair of the CCC between 2008 and 2012: “Rosebank is a marginal decision. I could argue it either way. The problem is that supply constraints just don’t work if the rest of the world is not applying them. Look at Canada and Brazil – both are increasing production.",
-    "“It means that you have to look harder at attacking demand and accelerating electrification. To my mind, if the MPs want to make a difference in reducing global warming, they would do better to focus on the ZEV mandate and the financial support for getting rid of gas boilers.”",
-    "That makes sense. Hoping to sway the Saudis on oil production, when even the nice Canadians aren’t listening, feels delusional. But the UK can try to show leadership by reducing its use of fossil fuels faster."
-   ],
-   "lede": "N ow that a decision on the Rosebank oilfield has been booted into next year, can we talk about a bigger net zero story that is being lost amid the noise?"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSmczNTZpSzEzQjJsM1J6RFNpNDRxUEhLcTdqdDVqbm1NZEJ4UFJDNDZONnpoaVF4TldVeHc2MkM4RU9xOXRBaXFYYThlMDNIa09Oa3dxaGt6S1ZGYTFmajVraVlWdnBIMGFXMzJDYkpkX2s2Vnh3TzAtV3V1UGYwS1kzbEx1cjEwMmZxSFN5MUg1UnBGWmZn?oc=5",
-   "title": "A watershed moment in German politics",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T05:11:21+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVFkweUxKQlVwWU82dGNBbFR4N2FPanFZVVlNVVFkQU5HM0d6Z0lyWlowVmVNVy1RUlFPeUlKUzBJVTdkRi02MWRjcll2bFFyZ3pUVHB1c2c1N2dBRV84ZXk4Z0VsendTakhncmhyVUIyaVBDd29hNnBVaWE5ZXUwd2pScHdnZldOLXMwS0Q0Sk9aemQ2X19F?oc=5",
-   "title": "The World in Brief: Musk’s mega-merger plans fall apart; transcripts from Nvidia hearings released",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T05:11:21+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNzBPY2l6SThQcm5PWlNrUVNHbUkzWGxaZjVFVkpHT1hDWk80a2F2Ry1lTEtVT2tSOGE5b1E1U0F0SFAtWVpwX0VlV2V4RC1lRFRiYWw1U0RIa01DM2hGZmxkMzVxWGg5UGV4MkVtanlJeFo2cVhjLVl3ZGdDN2FxY05BSzFBVXlLR05zc0FhMExpQjlwYl95Z3dhY2JjUnlIS2RQQS1Ed2FFTE1PTW1taQ?oc=5",
-   "title": "US Home Solar Installs Hit Six-Year Low, Industry Report Says",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T05:01:00+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMFU1V2d1X3JzVnlSazZOdl9Cb1RoTmNDQUgtWWJ6cWRuWWNEcFE3d0lHLUVFZzBEdmYwYUdnbndIOFR5cWxENS0wVTZoRnloc0x5YlZfQ2tLenhOSnFZQ2cwWmtPeTE3Qnd6LVFUYTYyVW0zR0hWaE1BSTVvOWVKZEwxd0RwWUVreTlqYTN2RDJaYUxEMEFwRm9uTXBxdUtSdEJVOThjZ2psclN3T1E?oc=5",
-   "title": "Bonus Season at UK Banks Comes With a Stark Gender Divide",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T05:00:00+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
-   "title": "Flooding Along the Saint Johns River",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-12-08T05:00:00+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cats": [
-    "Earth Observatory",
-    "Floods"
-   ],
-   "description": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122_th.jpg?w=720&h=480&fit=clip",
-   "paragraphs": [
-    "A week after two bouts of extreme rain hit Florida in November 2026, parts of the Saint Johns River were still rising. By then, the swollen, overflowing river stood out even in satellite views spanning the width of the peninsula.",
-    "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-21 satellite captured this image (right) on November 27, 2026. For comparison, the left image, captured by NOAA-20 on November 22, 2025, shows the same area under more typical conditions. Both images are false color, combining shortwave infrared, near infrared, and visible light to make it easier to distinguish water (dark blue) from vegetation (green) and urban areas (gray). Floodwater along the river and its chain of shallow lakes, including lakes Poinsett, Harney, and Monroe, traces a dark ribbon northward.",
-    "Parts of the river flood periodically, but much of the water present in November 2026 was out of the ordinary. NASA’s Near-Real-Time Global Flood Product separates recurring flooding, which shows up in the same places in roughly one-third of years, from unusual flooding. Along this stretch of the river, the product shows unusual flooding spreading well beyond the areas that typically flood.",
-    "Two rounds of extreme rain soaked parts of Florida in November, first at the start of the month with slow-moving storms, followed by another round of storms that stalled along the coast beginning on November 17. According to the National Weather Service’s Melbourne office, the Melbourne area saw its wettest November on record with 23.43 inches (59.51 centimeters) measured at the airport, well above the previous record of 9.72 inches (24.69 centimeters) set in November 1963.",
-    "Much of that rain fell over the Saint Johns River’s headwaters in east-central Florida. The river flows north and drops less than 30 feet over its roughly 310-mile course, according to the U.S. Geological Survey, so water drains slowly and the flood crest creeps downstream over weeks.",
-    "The river near Cocoa crested at 18.77 feet on November 21, according to National Weather Service (NWS) gauge height data. That’s almost 3 feet above flood stage and well above the previous record of 17.55 feet, set in October 1953. By November 27, when this image was acquired, the crest had passed Cocoa but the river remained in major flood stage, measuring just over 18 feet.",
-    "Farther downstream near Sanford, where the river passes through Lake Monroe, gauge measurements showed that waters reached nearly 9 feet on the day of this image. The river kept swelling, and by early December, the Sanford gauge peaked at 9.24 feet, surpassing the record of 8.96 feet set after Hurricane Ian in 2022.",
-    "After one week into December, the Saint Johns River was still in major flood stage at all five NWS gauges between Cocoa and Astor. Water levels were expected to fall slowly, with forecasters in the weather service’s Melbourne office noting that it could be several weeks before the river near DeLand, north of Sanford, drops below major flood stage."
-   ],
-   "lede": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVkZMMDlRNlFQRWlQT1NhV3lpTmVQZXpza1IyenhQbHZqVkRFaXBCcUx2SDhuZXlyeU1keHBwMmttdW1xZjdIcUJ4bktvTi1WVHFVOEZPVlJXYWxQYlV1MUJmUEVNVVJHVWR3ZmN0X3hoeVI0Z01GUDdldnNmQjFKWXdmNFZuQmpoYzUzNjFpcWRRRmJqdVhjbHpjcEZwbFp3UVdwUmFSRlVUeXJnM2dTRkxIRmwtalAwMjFGUmdLbUlxMmxC?oc=5",
-   "title": "Abu Dhabi’s Alterra Seeks to Raise $1.6 Billion for Climate Fund",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T05:00:00+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmw5QXloRHl1VjBoZ3A0TlNCd1pnM1dQa0lpbFNYd3hkblNxemlhVHNWWUNHelNYQ0h3bm9EU00wQkM1Q1VnSXdUWmRpck15aF94cUdPamhRZFRKWEtwUmJaQ2hZSTJ2Unl3eG56NmREdnBfT191QmljaF9BRHZjZkVUQ3dhUkQyVDZnQ3ZaaW1zQU9WWFhfeTIzcUJhVFBiM09pc1MwRzJidVlEaklCYg?oc=5",
-   "title": "China’s Cold North and Unusually Warm South Boost Power Demand",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T03:32:00+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdk00clE2X2lBdlJZekVRcXVaNVV2WDVGLXlrWVFCWE5KRXprU0lkalZ4NUYtMnNXNThialBEbVVJZzZCTFlBcXdUWGdGY0hqaXBHRENmeUNjSHAyYzUzc3BMS0l1QkFRcTdpMElGQXpGNVZGbk1KZDVMOXZMSjdLcS1CT1ZaTEJDWVJKS2x3Sl9oVnJNOUt1OExLM3hYTHV5QnhHdkgzQ0hVTGE1WEEw?oc=5",
-   "title": "German Far Right Moves to Take State Power in Historic Test",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T03:00:00+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/07/governor-hochuls-new-nuclear-plan-prepare-to-be-fleeced-again/",
-   "title": "Governor Hochul’s new nuclear plan: Prepare to be fleeced … again",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-08T02:08:00+00:00",
-   "seen": "2026-12-08T05:03:53+00:00",
-   "cats": [
-    "Climate Economics",
-    "Climate Politics",
-    "Energy",
-    "nuclear power",
-    "Kathy Hochul",
-    "New York",
-    "NYSERDA",
-    "rggi"
-   ],
-   "note": "Skeptic blog",
-   "description": "But the Governor’s highly publicized announcement is unlikely to produce anything but more bureaucracy and special interests feeding at the state trough.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2025/12/hochul-money-in-pockets-state-of-ny.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "If you think that means the state’s sky-high electric rates will be coming down, think again.",
-    "The savings estimates are based on last year’s State Energy Plan, a 1,000-page tome chock-full of unrealistic assumptions that promise “affordable, abundant, reliable, and clean energy for New York.”",
-    "Having been forced to write these sorts of energy plans when I was employed at the Vermont Dept. of Public Service many years ago, the 2025 Plan’s best use will be as a birdcage liner (with apologies to all caged birds). The world changes too fast for long-term plans to remain relevant after they are published, especially when written by committees.",
-    "The new nuclear Plan assumes the federal government will cover most construction costs, while the state chips in and shields private investors from financial risks, such as cost overruns. The Plan also admits that any new nuclear plants will not be able to survive financially just on revenues from electricity sales and will require “revenue support” from the state. In other words, ratepayers and taxpayers will be on the hook for the inevitable cost overruns and subsidies required, just as they are for high-cost offshore wind facilities. And, given the state’s history of “pay-to-play” cronyism, such as former Governor Cuomo’s “ Buffalo Billion” scandal, the costs are sure to balloon.",
-    "As the Plan recognizes, building nuclear plants takes many years. Given the vehement opposition to the Governor’s nuclear push from Democrats in the legislature, as well as the usual environmental and anti-nuclear suspects, the Governor’s proposal is likely to be tied up in courts for years before any construction begins, if ever.",
-    "I’m a fan of nuclear power and am optimistic that the costs of advanced, standardized plant designs will fall over time. And for those wanting to reduce greenhouse gas emissions while ensuring reliable electric supplies, nuclear is a far better option than far more costly wind/solar/battery storage proposals.",
-    "But the Governor’s highly publicized announcement is unlikely to produce anything but more bureaucracy and special interests feeding at the state trough.",
-    "Yet RGGI has no impact on global climate because its emissions reductions are tiny compared to even the growth in annual worldwide emissions. So, New Yorkers pay a high cost, but receive no benefits.",
-    "But don’t hold your breath for the Governor to withdraw from RGGI and lower your electric bill. After all, it provides a billion-dollar slush fund for her and the legislature to hand out to their friends. The new nuclear plan will do the same.",
-    "Safe, clean, affordable and plentiful power should be the goal. Anything interrupting that goal should be severely punished, that goes for government also."
-   ],
-   "lede": "But the Governor’s highly publicized announcement is unlikely to produce anything but more bureaucracy and special interests feeding at the state trough."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVkgzTDJPQjh5SEpFcURfR2J6VlJGVzcyMlFTbURRb0NvOGZaeHpBNzM0ZWtMNG9QRmZTcmd3SnZFa0VWRjZjbjUtYmFTVk16MWpVQXRuajJsZkEyWk9PYzBJeWVkUXBOeExuREp5TU42Z1RrYXp5Mjc0a1g2bTdKMG5FWFR2YlhQY214VXVTS3VRclUtN3cyOEZKVFR6OVZaV1M0UkVNR09SMGk0VFp4ZTFKSVROUlNGaHNXQlJXRFZWYmc?oc=5",
-   "title": "Tom Cruise plans Golden Globes return five years after his protest",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-08T00:42:29+00:00",
-   "seen": "2026-12-08T05:03:53+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status/",
-   "title": "Existentially Threatened by a Data Center, This Colorful Fish Moves One Step Closer to Federal Protection",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-08T00:30:22+00:00",
-   "seen": "2026-12-08T05:03:53+00:00",
-   "cats": [
-    "Justice & Health",
-    "Alabama",
-    "Bessemer",
-    "Bessemer Data Center",
-    "Birmingham",
-    "Birmingham darter",
-    "Birmingham darter fish",
-    "Data Center"
-   ],
-   "description": "After more than a year, government officials have found that the Birmingham darter may warrant listing under the Endangered Species Act.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/DJI_20261111150805_0069_D-1024x683.jpg",
-   "paragraphs": [
-    "BESSEMER, Ala.—The U.S. Fish and Wildlife Service plans to move forward on a petition seeking protections under the Endangered Species Act for the Birmingham darter, a newly discovered species of fish found only in a few places in central Alabama. The decision comes in the wake of an announcement by Alabama nonprofits that they intended to sue the agency should it fail to act on the petition as required by law.",
-    "A draft of the preliminary finding published on Monday said that the federal agency had concluded its initial review of evidence submitted by the Alabama Rivers Alliance, Black Warrior Riverkeeper and The People’s Justice Council. Based on that initial review and “readily available information regarding habitat destruction and loss due to ongoing quarrying and a proposed development project,” the agency found that the petition presented substantial evidence that the darter warrants protection under the Endangered Species Act.",
-    "The development project mentioned by the agency is likely Project Marvel, a massive hyperscale data center in the early stages of construction in Bessemer, Alabama, just southwest of Birmingham.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "Thomas Near, the Yale biologist who led the team of scientists who first discovered and described the species in 2025, said that the agency’s preliminary decision is a meaningful step in the right direction toward protecting a fish already at risk of extinction due to human activity.",
-    "The draft finding comes 389 days after officials acknowledged receipt of the initial petition to list the species—a decision the agency is legally required to make in 90 days. In November, the environmental nonprofits that had submitted the petition notified officials they planned to sue if the agency did not act within an additional 60 days.",
-    "USFWS has a history of long delays in listing species entitled to protection under federal law. On Monday, the agency also said that the saltmarsh sparrow, native to the Northeast, warrants protection after a delay of two and half years and the filing of a lawsuit."
-   ],
-   "lede": "After more than a year, government officials have found that the Birmingham darter may warrant listing under the Endangered Species Act."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbE5VT01ia0hHVm0wbV9JVGdab184SDZLclVJZVlzQUlmZkZubUhOeHFHWEFMa0lPWWRONncwSjRVMXVBeXdHcWF6ZEtWeVVMVGk4dkoxdmN0eFlHc0hwWEN2MHo2TklWSm5yVVhGZmFhSUFCS2hLQWNEZmNfOVVzRTE5enpqX1dkTWh3MWp4Yi1yRk0zTDg0Z0N1clY0bmMxdG14dnNVTGV4THZiT0V3cFJya2pIRnNlU1Y1clB3VWxfTFcxRjZ0Zw?oc=5",
-   "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-08T00:08:18+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
-   "title": "Government failing to protect homes in England from chronic flooding, green groups say",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-08T00:01:44+00:00",
-   "seen": "2026-12-08T05:03:53+00:00",
-   "cats": [
-    "Flooding",
-    "Environment policy",
-    "Environment",
-    "Climate crisis",
-    "Extreme weather",
-    "England",
-    "UK news"
-   ],
-   "description": "New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050",
-   "image": "https://i.guim.co.uk/img/media/34846a527e00c1c1340fd64978269d8ea99f15c9/0_0_5411_4329/master/5411.jpg?width=140&quality=85&auto=format&fit=max&s=445d0416206b5033a501eeb829cafd7a",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "The government is failing to protect households from chronic flooding, green groups have said, as a long-term plan to increase England’s climate resilience was published on Tuesday.",
-    "More than 6m properties in England are at risk from flooding and coastal erosion. This is projected to rise to 8m by 2050 – or one in four properties – as the climate crisis worsens and extreme weather becomes more frequent.",
-    "In a new 80-page plan on how to tackle this challenge in the long term, the government said it would take a place-based approach. This would task mayors, regional water councils and local environmental groups with aligning investment with the needs of local communities.",
-    "Julie Foley, the Environment Agency’s director of flood risk, said this would allow communities “greater flexibility to take action that reflects their priorities”.",
-    "Under the plan, insurers, tradespeople and faith groups will help households “prepare for our changing climate”. As part of this, community preparedness activities will be offered to residents to ensure they understand their risk.",
-    "The government said it would also partner with the US army to exchange knowledge on improving climate resilience.",
-    "As the UK heads into a historic El Niño winter which will increase the chances of wetter, stormier conditions, Lois Ramirez, the managing director of the non-profit group Flooded People, criticised the plan for failing to protect those who are suffering from chronic flooding today.",
-    "“This strategy is long term, but the government has recently said it is reviewing the existence of the body that has authored it. Development in flood risk areas is accelerating amid egregious denials by the ministry of housing. And the future of insurability and mortgages for hundreds of thousands is in question,” said Ramirez.",
-    "“Until the government clearly explains to the public what it is trying to achieve and what an acceptable level of resilience is in its view, meaningful collaboration with the public will remain a challenge”."
-   ],
-   "lede": "The government is failing to protect households from chronic flooding, green groups have said, as a long-term plan to increase England’s climate resilience was published on Tuesday."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRkVJbXdQcDViQ2FvcnlPOG8zeGFpRWZ5ajVtaHBqcUlSOWdIUVp3MjBfTG12RXB5N0hleWpfNlc3QjU0dHhocHZ5NGRSLURvaGVOWHkxSkFrZ2FZUTNwRThTY0pMQWpUa2JqMzNRYXdnNkIwMUJxS1RiZkt6T0R5LXFQLVhtMF9pcmx4NDlKOFJMdGtyZTZPYzFKaEFHMW5kbC1hOVpPMW5IdHBFVEtMNlNtTGtWaHQxbzQ1U0kzdFZwNlJFX0ZkWkdURnY?oc=5",
-   "title": "Ford hit with US lawsuits over Bronco, Escape SUV recalls",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-07T23:57:59+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true

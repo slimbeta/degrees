@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:45:24+00:00",
+ "updated": "2026-12-17T23:39:05+00:00",
  "briefing": {
   "headline": "Fossil fuels, extreme heat and flooding",
   "period": "Dec 11–17",
@@ -45,12 +45,102 @@
  },
  "articles": [
   {
+   "url": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/",
+   "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-17T23:36:04+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "cats": [
+    "Politics",
+    "ai",
+    "Artificial Intelligence",
+    "Data Center",
+    "Data Centers",
+    "Georgia",
+    "Georgia Power",
+    "Georgia Public Service Commission"
+   ],
+   "description": "A recent utility commission vote and a moratorium pledge from the incoming governor signal growing scrutiny of the industry’s rapid expansion.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2190953056-1024x683.jpg",
+   "paragraphs": [
+    "Georgia has become one of the country’s leading markets for data center development, and the industry’s growth shows little sign of slowing.",
+    "But growing concerns over electricity costs and the demands of powering the industry’s expansion are prompting a closer look at that growth. The Public Service Commission recently voted to make data centers pay their share of fuel costs, while Gov.-elect Keisha Lance Bottoms has pledged to pause new development. According to a Pew Research assessment in early 2026, Georgia ranked fifth in the country for data center development when accounting for both operational and planned projects. That growth has been fueled by tax exemptions and a utility that has routinely supported the industry by providing and pledging additional energy capacity. Most recently, the PSC approved nearly 10 gigawatts of new generating capacity for Georgia Power, largely to meet anticipated demand from data centers. About 60 percent of the expansion is expected to come from natural gas. The utility is also planning up to 6 gigawatts to be added by 2032.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "If all 16 GW are realized, the generating capacity of the state’s largest utility would more than double.",
+    "Since Georgia’s data center industry took off, consumer advocates have been concerned that costs to pay for additional infrastructure and fuel needs are being passed onto residential customers. Georgia Power assured them data centers were paying their share.",
+    "“In the spring, we noticed something wasn’t adding up,” said Marqus Cole, organizing director at Georgia Interfaith Power and Light, a nonprofit environmental justice group. “What has come out in the past few months was a confirmation that data centers weren’t paying their fair share.”",
+    "After concerns were raised, the commission agreed to examine Georgia Power’s real-time pricing program."
+   ],
+   "lede": "A recent utility commission vote and a moratorium pledge from the incoming governor signal growing scrutiny of the industry’s rapid expansion."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/17/response-to-mathematical-falsification-of-the-fossil-dominant-hypothesis-for-rising-atmospheric-co%e2%82%82-using-the-keeling-relation/",
+   "title": "Signed Fluxes, Isotopic Disequilibrium, and the Limits of Keeling-Based Carbon Attribution",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-17T22:00:00+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "cats": [
+    "Climate Science",
+    "CO2",
+    "Carbon cycle",
+    "Demetris Koutsoyiannis",
+    "isotope",
+    "Jonathan Cohler",
+    "Keeling",
+    "Willie Soon"
+   ],
+   "note": "Skeptic blog",
+   "description": "Consequently, the paper does not establish a mathematical falsification of conventional fossil-dominated atmospheric CO₂ growth. Rejecting that inference requires neither rejecting the underlying observations nor abandoning isotope mass balance.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/mauna-loa-observatory-co2-monitoring-instrument-panel-featured.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Cohler and Soon (2026) correctly demonstrate that a fitted Keeling intercept of approximately −13.2‰ is incompatible with fossil dominance within a positive, fixed two-endmember mixing model using their stipulated isotope signatures. Their stronger claim of mathematical falsification of conventional fossil-dominated attribution, however, does not follow. The atmosphere is an open carbon reservoir subject to simultaneous emissions, uptake, isotopic fractionation and bidirectional exchange. Effective isotope signatures of signed residual fluxes need not lie within the range of their constituent physical flux signatures. Furthermore, net accumulation classified by carbon origin cannot automatically be assigned the isotope signature of freshly emitted carbon.",
+    "A signed-flux counterexample reproduces the reported −13.2‰ signature with fossil emissions as the sole external input to an illustrative atmosphere–biosphere system; an explicit origin-based partition also demonstrates the algebraic possibility of a fossil fraction of unity in the net atmospheric increment. The counterexample is not a calibrated Earth model. Rather, it establishes that the claimed bound is conditional on additional assumptions, not a consequence of conservation alone. Köhler et al. (2006), cited by Cohler and Soon, already provide carbon-cycle simulations explaining why an industrial-era Keeling intercept differs from the isotope signature of anthropogenic emissions. The distinction between residence time, perturbation adjustment time, carbon provenance and causal attribution is also essential. A decisive empirical test requires an independently constrained carbon-and-isotope budget, transparent data provenance and reproducible model comparison.",
+    "Cohler and Soon (2026, Eq. 7 and Section 5) express the effective isotope signature of net atmospheric carbon addition,, as a two-endmember mixture. Throughout this response, denotes in per mille (‰), and denotes a carbon inventory unless otherwise specified.",
+    "With, and, this gives. Holding both endmembers fixed and varying the intercept by the reported ±0.2‰ yields 0.25–0.27. The counterfactual choice gives at the central intercept. These are correct conditional calculations. A value of 0‰ is not universally impossible for natural carbon reservoirs; its applicability to the particular effective flux is what must be justified.",
+    "The first is an emissions-accounting question, the second is a provenance question and the third is a causal-counterfactual question. Conventional attribution includes anthropogenic land-use change as well as fossil and industrial emissions, together with land and ocean responses (IPCC, 2021, Chapter 5). It does not require every additional atmospheric carbon atom to have originated in fossil combustion. A single fitted bulk isotope signature cannot independently identify all three quantities.",
+    "The issue is therefore not whether Eqs. (1) and (2) are algebraically valid, but whether their parameters and bounds represent the actual carbon cycle. A conditional incompatibility is not a general mathematical falsification of causal attribution."
+   ],
+   "lede": "Consequently, the paper does not establish a mathematical falsification of conventional fossil-dominated atmospheric CO₂ growth."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX0hpYzBwV2h6UlppeE9ZRWlwTG5relJuNGpkRmwxNC1nR3ZsWWs2R1J0ZGRLMXZTYnQxcS0xZTB3QkZ2UExvbjRqSWJVejNpOHZHMFE5SWFpTVdlRUx5clpjbkhKR0VCbHNXNlNrZm9SNWs0UkxqNmRuczA0YVp2aUNMMU1UUjl2Y0pCQUxMMlVZbUh2Zm9QZzIyTjBrajJSZTFwYlJEN0F0TE80UGlZdWZZbw?oc=5",
+   "title": "Samsung to End Oven Production in Mexico in Wake of Tax Ruling",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T20:24:15+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWJNTFpVTGdDR3V3MUdHT0F6UWFmUlJDcHJQMFVrbUVWbGhhWjBLWXpYMndmeldjQ0NRUUcxbG0tdDZhcXhKSHFrVXNheXZabUthdXcwTWFDUDdNRkxINXRCOUhsMWJWUHFaOVJKVWdQSXF0RXdVcWdBUUQ0VEFnRUJqbGtFMjBsVVJzZ0Z0V1hyclJGVHJyUW1oLVZ3YWNkYW91V3FFVGdBbjloeUlOTA?oc=5",
    "title": "A Key Financial Metric in China Logs a Worrying Milestone",
    "source": "Bloomberg Green",
    "desk": "reporting",
    "published": "2026-12-17T19:20:33+00:00",
    "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONW56ZVZtRW5ZYllPVkZ1eHRNWkthZEdnclo4OER1U1N5anNiRGNya3JZWmxrYktvVC1uUkFOc2FMLTNwQ2VNY0RFbzdKaHF6UllFRUdWZDA1Wk5LN3BhbFhzT2Z3V2c0Y1VWZ1NXQ3BJM3pVSml0WDFwaDQ4Vl9icGZXaEV0QUZYUGF0Q1BiQ2pwN195M1dQZ05QYkQtR3pfb09TYVJyZWU4ZVd0Q0ZzZ29zRE9wUGdoVDN3WGprbnBuQjRZ?oc=5",
+   "title": "US judge says transgender troops can't be forced to serve in their 'birth sex'",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T18:54:03+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -177,6 +267,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWEYzdHV2SVRCMFhCaXdQcFlkdTFsVFhFdml0NktfRi1TQU0ya3pINzdrOXlMSEFLVFp2OHczZnNKNnVUcm5xZ1V3MjhuYlZDMmM1WFN6c2pGcGdBYzVNdmF4Q1czN0g0b2I4YmY2WWRaZHk1MW1MUXVQSDdqUEgzRjVzcG9sbllObUEtdmk5UmhVZ1F2T2QyMlVrd2sxWUY2NnBZZ2ctcnpHZjAxc3NlaS1Ta1VfLVE?oc=5",
+   "title": "France braces for potential unrest ahead of December 19 protests",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T17:03:46+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6NFk1YWhTb082T0FlRWd0OWwtOE85OFRETm80X18ya0w3Uzk0NXA0SzZrMktObG8yaC1iLXRIWUMzN056bGVjQUV2VkZ0dWxpemxzQXZ5cTdldzQ?oc=5",
    "title": "Five countries first to receive cash from UN loss and damage climate fund",
    "source": "BBC",
@@ -184,6 +286,95 @@
    "published": "2026-12-17T16:38:34+00:00",
    "seen": "2026-12-17T19:45:24+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVNQS0YzV3J0S3F0cUV6S3cyWFFfcUpIUUN4ZE14S3o2YTZ3Q0c0T0FoZk9wc0E3WWQzYXpmLUhVY3VlTzBfSXR2bFcxNlA1T3FQbDdEYWFMdmxydjVRa0xjSkRMb19JVWpqLTJqdS01aEJoQnVIWWhoRzZpbHhkbEhuRzM2R20zajR6bHhYZGF0VGFvOExj?oc=5",
+   "title": "Welcome to the mesopelagic: the biggest chunk of life on the planet—and the least understood",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:42:16+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVF9zM216Tk44eDQ2b3E3dnNtTG4tSklDZGdNN041LXY5MVBTbXhRQUF6ZmFSMFNBZGZZRmNHMW1ueGNQTFdDZzROMGVwYVdhYmpzLUFxb3FzVkFNZ2ExdmFhZTdpWmR3R2tsRnJ2THZXSnZNMFFSeTdXMm5fT3FlamVpQzZicGJoWG9QLVZtM3F2YXMzSVhjcGJvQmNrQTAtLUhxVl9YdjY3ajZRNkVJ?oc=5",
+   "title": "Stray dogs a growing menace in Egypt as human and canine populations rise",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T15:22:17+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXFBc1E4cmZHYlU1UnZUcnJPcE50RW5QQ09oTzJicVktUW5tX0lHSkgzeFY0NVp5RVVOQlZzbmpGQ2ZDZnVUbm5UYmNnc0hlSE5jbHJtZWprV25ucE5La3hBM0MzRVZFeHlYcXpJTlNGaGZla1E5V3Boel85eFJVMFJfUXR3eEsweDN1Vmd1NERlaFVwN3c?oc=5",
+   "title": "Will there be blackouts in Britain this winter?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUC1zTTRzVkF4WGlEWDNURUsyQmw3VWlzUmxmU2ZmTC1iaWtneElWZ2RaTXF6SG5JcXgxazFkZzZ2QlhGX3FSdHFxS2ZPdlI5YnBuUFN5elZXaW9UYVVfck1pVXNBVWJRVHZIcFFYNVZKTDd1bkJJXzNPd1pyRFZmdWwtUDd0YVU2Ym0tbVJNWDdxNmZydkdUekNxMGNCcWZsZndGdTJpWGdvb0kza0MzS2Y0RE1HOVJq?oc=5",
+   "title": "Forget the legions. It was concrete that made the Roman empire",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc2ZaUzBYVmFWVEttdnZ4dTR6S3FZOVpWLTIxQkc3VE5KOWtxUHhWVlFKdUNCRzJUMUo3clFYbloyOGRWdml4RU01WmdZVUJLby1NaTV6QV83N3hGSTdrT2hVNUlwVXluTG5ZUktGb2JEMUQ0MGdDVWFhb0p1QngzWTdmZjBsZ0hzeU5jNHVqQXN5aS1qcjVfZEt4M1A?oc=5",
+   "title": "Japan’s prime minister produces a feeble defence budget",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONmk0UVp3NDNLN0dYUUJhZW1zYlR2QkhfZUJHVGQzT2lYN0Z2Wnh2cU16TEtqdjh2YWJNU0ZUeHdnM0VSV0hFTTBqTGRCSTFsbkwyUng2dy1ydFY4Ym5WUTNUWkZ5OHVUOHFCb1hndUdzME95R1JBeGZTUmE4UmtRTEFuQlAzdXl4cEFmSA?oc=5",
+   "title": "Lindt needs a new boss and a new board",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOckh3S2haYy1PMkllRDNfWndQWmJCMjM2S21ZMHMtZml6M0c2YjNSUWlOTGxJNUZlTk1NYjRpeFI4SkNXSm53WmdzeC1pazFxYlctNTUxRDhoY2Z5RUNxZFdKdkM0WnFIXy1PckVxLUxTMGx4UEFlY0hZYWFqR25jclJoREJXbEU3VUxxWGxhdG1qR2ZKSHdMV0lSOVp5Y1p6eVZiOW9JZw?oc=5",
+   "title": "Dog owners want to ban fireworks. Maybe it’s time to ban dogs?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQXd2NVhHS1RuU2lKM0hvX3pMZWUxQ2lWWEF2ZzhxVi1PWEIxQUJGbTBSc0NwbzFocGVJQzFBMTFzNTVGZ2V2NS1GMmptWGpVdjNSMktZbF9OSWw4UkRBcDc5b3pzV0E2M1JqT1RrSlNNbHFEbktjUEFxdDY4QzBTbW1SYklmUU8xakM3eG5ScEQ1bTM1dHNRd1pRZkNzQQ?oc=5",
+   "title": "Europe dreams of forcing China to compromise on trade",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -250,6 +441,18 @@
    "desk": "reporting",
    "published": "2026-12-17T14:49:38+00:00",
    "seen": "2026-12-17T15:07:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV3RxSzZ5STJfdnlBdjZhMThuai1OTjhfN3Y3SmE1Mmx5M2lOWVBxVTk2ajFlY2xveG5HWkhpQ1lPUEs1YTlMQXZGbkg2dG1sWVN4bUlTYThQbTcxMjQ3cXVEb2E5Q1NNVXFaNlUzWjhsRnFJQ29qX19jdUFRc01NNWttWThfQjhUSXJTY3FHTWtuV251b1NZc0NkWWRQRlBSMFgyN1JRU185Mm8?oc=5",
+   "title": "UK to divert $26 billion of carbon capture funding to affordable housing",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T14:47:49+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -368,6 +571,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUGFlM3BlMFFsVWh2REFvVHhjdTFnRzA0WHY4SUVmekJDRDR0Y0hjMlFOMTRINlFpaUFidXpXTkFXcF9HeTV1U0Z2ZVdkcEwyTV9aRXVPQktOVWpabDZOZHB1SmpLZXoyV1Qybkl6ZnhySnlQMWJQQlRtMDJsaEpTVnZHQ0RvelRJXzFMbFZnRQ?oc=5",
+   "title": "ECB raises key inflation projection",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T13:28:59+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
    "title": "ECB readies hike after pound downed by BoE rate hold",
    "source": "Reuters",
@@ -397,6 +612,18 @@
    "desk": "opinion",
    "published": "2026-12-17T12:30:51+00:00",
    "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVHZVUDJ0VmJVelhmMmNySWt3RkRCMEZkRll1MG9VTmVlWndZTGd1VWxvWWZtckZEdElDRlZ4OWVFcG9nTzEtT2lnTW0ycENvTHhfUkwwbERJNHNnQmliY19YWDNHUFNjVjl2YkFFdXNPVTVZRVhGZ09lMElGQjRIT1pUR19qMGxjUHYzYlVtcmZhWEJGV2ExZ1JoRnA4WkQzYTBQQ2ZPTHRjRFpOdzZFbEFTRUZnZGliTTU4?oc=5",
+   "title": "Japan solar use drops due to record wasted output, bucking global surge",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T12:17:37+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -617,6 +844,29 @@
     "The prime minister “wants to use this funding for green, energy-efficient council homes that will save the taxpayer billions from housing benefits and contribute to our climate targets”, said the government."
    ],
    "lede": "Andy Burnham has promised to bring all buses in England under public control, price caps on train journeys in Britain, a £20bn “council housebuilding revolution” and the prospect of water companies being nationalised as…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmhtQUxJemVyY203WXdKMG10QUpFNjVnRlBvRElJT2pYX1pQMjRhbEdJVENicE1xN0FjNFN6c29NQmZTQno5NXRBemw3X2dPbWZOOWdrMi1OM0RtVHFuVnFUVTdnT2c3WEpTUTV2S2duRUJPX2hRaTNKc2FiZ1NkOTBrZUtTcDlmdWlYWjVvUkRMdEtJUG44cjlHMXgwX0J6Rk9wQ0FWanJDaUhTS1BOT1hzdmpMdw?oc=5",
+   "title": "German Business Outlook Dips With Economic Revival Proving Rocky",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T09:07:01+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHR5UW9KVlhycnJxMFFUc1VjNy1JNUtSWVJWQ0JyMmpDdlFNYVFGel9LX295ZE9mMHhyRVRHb3hkODVTN2tfMVV0dmpNaVNsZURNc1d1WFBTUFVkNHp5N2l0Z2VMMDJjMFdEM1dmWjZQZjRzN0JCVTRsTmw4LWNmY0NHZlJRWHlNU0hZTkR4ZkZjODl4Uzg1MzBvZEowd2FqMU43U3ZLcm9TMlE?oc=5",
+   "title": "Australia's ANZ escapes third 'strike' over executive pay",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T07:42:05+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NaGhqUmdZOFVndGItczAtUXI1bHRTNzFfMWwwaWtCcnRYOXdaS1pZWlFUcll1SmdjYzdvZ0FjREU1bEFIM0xDS0V6ZTczb2pqN2xwQlA2THA?oc=5",
@@ -1128,6 +1378,18 @@
    "lede": "Guest Post by Willis Eschenbach (@WEschenbach on X, my own blog is here) Nine years ago I wrote a post styled \"Where The Temperature Rules The Sun\"."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2pGblJBdVFGekpsRUNBb1hudDRVRGZKdE5peEM5NEI1YzFrcjFDWkhjSTZUSEhCbmZkNkVoeGYyNE8yZUtQSDFDbE90R1JnWGJQU2dDM2wxMFpqQkc4MTMwUjdMdExIT0pVQXVEVGRKWThBUEo4VGVLWUxJdXNidzliM05EZWtXZjB2M2RMZGNOYjNtblFieXJUcDBsV29ZbHZVUDh4VTNCV21ZcmllMmxWcDBCdw?oc=5",
+   "title": "Stellantis delays payments to suppliers, sources say",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-16T17:40:59+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmJPM0FNZnZWY0stVFpDdmVvX0M0N0NZVEE3NTM3bkExWFpmUVNOU0lvcFdIX05Wcm9jLVVYZVhaXzdCU244dUJxUkxSZGwtaXdLRG83dTdVcURVREhPdHNLNkhFMVJFaWZwWHh4VlJfSXVWOG9KcXFqcm90UW0tT3FfNEl6TEEwRGZlTV9JRTQxQTdkQ1QxbnNHWUZiODFFNUtkTUs4aXlNc01a?oc=5",
    "title": "Britain, inventor of the licence fee, abandons it to fund the BBC",
    "source": "The Economist",
@@ -1245,6 +1507,17 @@
    "desk": "reporting",
    "published": "2026-12-16T15:25:05+00:00",
    "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkdLOWZ4QmloOW5HYWdONjJuQm11SE1GZllOZnFleUNyak9sSkphNGQyUHBZYkprVGpGMHptakI4bGhFUVlwdm10cXJLc3RydVRrZ3BxbFJXYUxmVURJMHZUX2FHSmdGaXppdm5mVzRPS3VaN0JlV19qWkduM0RtUGVyUmxxOUZRMk50YmZDWjVHemY3WHpwMURrUW1TWHlVZlphVDVPb29mYmE2eWE3S25TUQ?oc=5",
+   "title": "Turkey Seeking ‘Made in Europe’ Inclusion to Defend Auto Exports",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T14:12:38+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1964,6 +2237,17 @@
    "desk": "opinion",
    "published": "2026-12-15T21:49:10+00:00",
    "seen": "2026-12-16T08:04:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNk9TcjFHMW9KYW9NTGdzTk05U3phM2N6eW0zZmhDWDkta3hEd0VpWS1wVHlOdWVkeEZCVTV5OEFjMTZ4dnFUVjNOT2V3WWt1SFJfTWtiSE9KQWwtMnFRVlRlYWNYUHByQmpyaHkwNzF5dkJGNk9WTC01cWFRY2tYa2h5ZWtzUkZJOFZBY19ITHhYdVBWSXNkY0FGb0h5ejBIckRzWHlraENOZzlHWGgtVkFGU3NCNExmSVE?oc=5",
+   "title": "Our country of the year is always one that did better than expected",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-15T21:20:07+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2847,6 +3131,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVm0zWC1mSG90Qko3X3lTeTZfaGVId1A5d0JfTFAtVWg4MUk0WXA5ekJnNUwzSVk3dl81WkJNc0laWXljZTlNcWpBRnBEd2MyWkFUNXpGdndzSUstUm9uR2V2Z1V4M3lhekVXS1cxU0dUczNZai10NnZyOXVEYjE2LXZUTU5fc0FwMk1DXzhKYWptRE0xb0twN3RWUU1Sei1nWUNjZDVEZ1YzYUp3NHhPZ3E5aGYyYUhOZi10aWtNOTJVUQ?oc=5",
+   "title": "UN Deadlock Leaves World Body Without a Successor for Guterres",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-15T05:01:00+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlFlRjlBeUZSMktxWXFzMlFwSG56b0hXYlVCY0JEQjk5M1g1bTFXSGVfTTBQOWg4Vk9xdjJ1NGkyQjJQUTNNektXMXRCZWZvRndZUV81Wk1zRlZQRHNnWHFyQ2l4a0tQSDcyRjlBNThGSXNBby1TU1E0MU5LNlNUQjQ2N2hXWWpKRmt5MjYzNmpaaDItWU5Kd0VkUEpYUVlsaVMyRmtIMzlfOHZodW93Rk9iSzRwcmNlUnA0?oc=5",
    "title": "Driverless taxi begins service in Seoul as South Korea chases US, China",
    "source": "Reuters",
@@ -3647,6 +3942,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYV9vejgwLWJ6VDdweVFaaktHWXNEQlJicVdQOGYya1RHZHZsS1BiVDJXWk5zcVBvS0JWX2VnSkQ3R2trblIzcGtIdG5yajd0M0xPS2FYV1UzNVA4SS1FTE5BdzhtZ19Zdi05U2NEOUVDR1pRckoyZTZreks3Mmh3Z3NrYUE1S050aVdiNjNEN1dRclBqVjRFOHlSNFRpZmhnY0RuLVVQWjhGTi02UnJhRDk1b3g?oc=5",
+   "title": "Russian Satellite Row Spurs Europe to Strengthen Space Security",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-14T12:07:04+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS3ZlamJVcTl4aEpZSU1UWGFlRzhKOUVVY0VIX3VscGx5RlQ4a1VPbXdDbmJpZXdyYUFFTnhZUjZjVzN6dG5IVWxUWkZ3LTE3ZVRJVGxvYXFYQlF6bF9zWjVZOWxYMzZYTWdCcWhoR2ZGaTdRRzR2aEFQTXdveE1SaV9lWWI2VldrY3hvQ096Vm1ySUFTYWhZeHNKcFFuNEtnUk9UVExuVDU5RXI4dTROTTdPVQ?oc=5",
    "title": "Power Corp. Raises $503 Million for Second Renewable Energy Fund",
    "source": "Bloomberg Green",
@@ -3891,6 +4197,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnh3RWZDNVRVVXBGRTdFYm9ndTBVemNrRlFDd19OLTl5ZkU2QjBLOUtvQVJ5c3M2OFZtYTBwazlXamtBekRGTHVBd0VaYW15eUFJVGlIaVN5ejBkcXVnMjQ3YVJFenc2SnBqUW1aRGRoT0M1V0x1Vk9xWVlTOGxFOWl2Zk1fOUt4WnZfNld3ZmI2d1FTOHExR1VwWFBhdW1YdFQ1MEY5TkViMC12QU9QcDZQQ2Jhdw?oc=5",
+   "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-14T09:18:47+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY0k2aTRyeWtUdWl5M251cGJlTkMteC1uVzMzdl9kUTQ5WklEN3gzYS1CMHI1TjNHejdmWm1ob0x6TjhURXhsaWkyWUZaaDdCTEhXYzM3ZUFRNEltSkp1TjhRZlRPRE14MWdRWllxOC1GTG1jdjhuQ081d2pkQ0I4bVNQcHBlb3VfenNESUlQbXREbUdUYTZsejYzR3VuTWtzSHA0bTAxWGdzMGlwZWlsWVhQZGEwck5TbkJjWFIwajRPaWRzckhR?oc=5",
    "title": "EXCLUSIVE: Myanmar's military-backed government prepares new peace plan to engage rebels",
    "source": "Reuters",
@@ -3937,6 +4254,28 @@
     "There was also flooding in the LA region, after heavy rainfall on Dec 1st. Reports suggest 9 inches of rain over two days at Lake Sherwood, but this location in Ventura County is 1100 feet above sea level, set in hilly terrain where rainfall is inevitably much higher."
    ],
    "lede": "Again, it’s been very wet there, but a long way from being a record. The wettest autumn was in 1947 and there is no evidence of any long term trends, never mind the Telegraph’s Godzilla."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUJ2UGpDa3BHVnc0YmRMaTM2bG91TjJaWUpJRkJrVVFfd1hrYlN6SHh4WC1CY0J0T2syMndvNTlyRy05bmg2WkVjZzV0dXFYVXBzbFdwOTU3aUFWQ05YU0JqZnpra01JWGRzMG1RN2tycVBEZ3hmVUZITUwyb1FicUY4X1BHLVNnT3czanlDbXZIc2NNYzNaQUhHWDgxSTlQSmFHSVFWSUd0SndPX1pEREdB?oc=5",
+   "title": "Albanese Meets AI Chiefs as Fallout From Cyberattacks Lingers",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-14T05:39:00+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdmhYTG5zbnNvTFZ1RnFIWXV4SjNqWnNfd2s2aVRmY0Q3WXBrSWVoc0hNeGxoUDFiUUN6R2NUTnF1czZpUmowZ05kTEpiSHhJcnNESFVjd0doNkppb1lxUkx5bzU0b1NfbzFFTEFlc0s5cW8xSUo2RkdIbE1abndvTktWcFFCX2ZRNW1OMVJ2YnJzVW90c1NJQmp4Qkx5OVV5dmlfMGNFNlNGb2lmNnU4?oc=5",
+   "title": "Watch Aftermath of Deadly Blast At Explosives Maker in Serbia",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-14T05:24:28+00:00",
+   "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3RYVl9KbWVWc095ODNZdnNLYUNsSEFNb0Z2Y0FxQnNCektzSjNWUldpUVJzdnRqUURLOW9wZE9KMDh0N09mNkpPYU5yWU83NERYcHk4VEhaU19FRmRiaFZSSUxxTEdGWDYwR3dCNTZTY0ZVM3B2dG9mN1F6WEVSSDI3MzVPZjJ1NGtrQktYZjFSaHYweVp5SWpiOEptR2ZjWGlHcnVsWTFYbi1mQ1Y1Z0NqNFZhUlBQWTR6aG5YenVqOFItZUxN?oc=5",
@@ -8284,519 +8623,6 @@
    "published": "2026-12-09T09:35:07+00:00",
    "seen": "2026-12-09T16:50:03+00:00",
    "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/08/climate-fact-check-november-2026-edition/",
-   "title": "Climate Fact Check November 2026 Edition",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-09T06:05:00+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cats": [
-    "Climate News"
-   ],
-   "note": "Skeptic blog",
-   "description": "Refuting the last climate claims about floods, ‘student anxiety’, ‘climate extremes’, tornadoes, insurance rates, & Thanksgiving pies!",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/november-2026-fact-check-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Editor’s note: This compilation serves as a fact check on the most widespread false claims made about climate change by the media in November, 2026.",
-    "Refuting the last climate claims about floods, ‘student anxiety’, ‘climate extremes’, tornadoes, insurance rates, & Thanksgiving pies!",
-    "Links: The Independent report, Fiji flood study, follow up study, Nature Communications study, increasing land of Tuvalu.",
-    "Links: The University of Utah article, MDPI study, Journal of Health Communication study, 2023 paper, frequency of extreme weather.",
-    "Links: Guterres claim, WMO State of the Climate update, ENSO, SST anomaly data, historical reconstructions, IPCC finding.",
-    "Links: Newsweek article, Sen. Sheldon Whitehouse claim, U.S. Department of the Treasury report, property values, Nature Sustainability study.",
-    "I am surprised we are still seeing the endless need for the MSM and official publications to report false conclusions about normal variations in weather/climate conditions. Now I can accept there is a major desire by authorities to maintain control via fear involved but over the past forty years every claim of doom and immediate, well ten years hence destruction has been shown to be rubbish make believe nonsense. With that as the background why do they persist with this failed nonsense reporting? The ongoing loss of credibility males these publishing papers more like comics than newspapers.",
-    "I see in the news that the scaremongers are at it again saying that the AMOC is weakening. I suppose another ice age is imminent again. They never give up."
-   ],
-   "lede": "Refuting the last climate claims about floods, ‘student anxiety’, ‘climate extremes’, tornadoes, insurance rates, & Thanksgiving pies!"
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-   "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-09T06:00:02+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cats": [
-    "Oceans",
-    "Iceland",
-    "Climate crisis",
-    "Climate science",
-    "Environment",
-    "World news",
-    "Europe",
-    "Greenhouse gas emissions"
-   ],
-   "description": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’",
-   "image": "https://i.guim.co.uk/img/media/22ce7895feac6de7307bbc610d1fbf619b25f662/0_0_5866_4694/master/5866.jpg?width=140&quality=85&auto=format&fit=max&s=c6d6c2b756fa96cdf9b4ea56eca31340",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "The collapse of the key Atlantic current that warms western Europe is an “existential threat” that would “hit almost everything we depend on”, Iceland’s climate minister has said, urging other governments to seriously reckon with its effects.",
-    "Brutal cold would grip western Europe in winter months if the Atlantic meridional overturning circulation (Amoc) were to shut down, with Iceland on the frontlines of disastrous climatic changes for countries including the UK, Ireland and the Netherlands.",
-    "Jóhann Páll Jóhannsson, Iceland’s minister of environment, energy and climate, said Iceland’s climate, fishing grounds and “our way of life in general” were shaped by the ocean around it, meaning the collapse of Amoc “would hit almost everything we depend on”.",
-    "“A complete Amoc shutdown [before 2100] may be unlikely,” said Jóhannsson. “The fact is, however, that we cannot rule out that it would be an existential threat for Iceland. The consequences of such a shutdown would be severe and irreversible on a human timescale.”",
-    "The vital ocean current brings warm water to Europe and regulates monsoon rains in the tropics. Though it is not projected to collapse this century, a tipping point that would render its future shutdown inevitable is expected to be crossed in the coming decades.",
-    "Last year, the government of Iceland – which is just south of the Arctic Circle but enjoys a temperate climate due to the heat Amoc brings – elevated the potential of collapse to a national security threat. Jóhannsson was one of about 100 experts who took part in wargaming exercises in September and October that explored severe Amoc weakening.",
-    "“We are a nation with a long history of dealing with possibly catastrophic natural disasters,” said Jóhannsson. “We live with volcanoes in our back yard, and this is why we know that such high-impact, [high] uncertainty risks warrant an approach grounded in national security.”",
-    "Several of the world’s top climate scientists wrote an open letter to the Nordic Council of Ministers in 2024 warning of “devastating and irreversible impacts” from major ocean circulation change in the Atlantic, arguing that recent studies showed the risk had been “greatly underestimated”.",
-    "Since then, further research has strengthened evidence that Amoc has weakened, while climate models extended past 2100 have highlighted the risks of crossing a tipping point this century that results in a shutdown further down the line."
-   ],
-   "lede": "The collapse of the key Atlantic current that warms western Europe is an “existential threat” that would “hit almost everything we depend on”, Iceland’s climate minister has said, urging other governments to seriously…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTNPX3luOUZMdm4wRG5Tc29oNUVWcW85M2cyaGFwYUstSXZmWTFiX0I2eVpMLU05Zi1rcFpnTXZ5Vl8wR2Y0dWtaaFBuLVBHQ0luVkY2SGhTWU5QOTFoVXBnVk5DM3otV2tXY3AyYjFuOU5GeE00alF4QklzckUxTl9LUGw4WVVlMHdGMXlIcnlOcmgxNU5QaUk4UkZCQmZ6U2hBbHh2czhZLWhQX3NPYWJJUVc?oc=5",
-   "title": "Synthetic Gas Startup Raises $100 Million to Tackle Europe’s Energy Crisis",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-09T05:45:00+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdmV5TzQ3LXo2Rm1Dal9wbjNWQkI5dEhFWGFZRHJLRWZEbjZFQWNwdGxsX2JLMVpNQjZFWllrYXJacVRBVmlPWkUwWkFicEJFOEkzWlE2NHJfNVRLNEZndVM0dkJya05tQ0NuU1hRQmNPWFV5OTNSYnlGU3ZGcjFYRU54MkJmd1lIanVuZlMwcEtPU3o0UTVSRHMtX3B5SmZuZHNROVh2bndFZkdxSllkdEdJZzk0aWFE?oc=5",
-   "title": "New Zealand court rules government carbon target plan unlawful",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-09T05:14:35+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
-   "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-09T05:00:04+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cats": [
-    "Environment policy",
-    "Climate crisis",
-    "Scotland",
-    "Scottish politics",
-    "Environment",
-    "UK news",
-    "Politics"
-   ],
-   "description": "Julia King says Britain must show global leadership, as CCC says Scottish government failing to act quickly enough on extreme weather",
-   "image": "https://i.guim.co.uk/img/media/d9541bab98a8bbdd9dfe5c0a6388c6af8e6fb8f0/41_0_1500_1200/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=0db21d1197d9d08a4290ca243dd027b3",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "​A leading member of the UK’s climate advisory body has a “real worry” that ministers could start watering down their climate pledges and cut funding for net zero policies.",
-    "Julia King, the chair of the Climate Change Committee’s adaptation group, said there was “a concern nationally about potential backsliding”, with ministers softening the UK’s targets for phasing out petrol cars or reducing spending on cutting emissions.",
-    "She said the UK must keep showing global leadership by campaigning hard to limit global temperatures rising by 2C and prevent them rising by 4C by 2100.",
-    "“Anybody with grandchildren and who thinks their families are going to be living in this world should be saying this would be totally unacceptable. We have got to get out and stop that from happening,” she said.",
-    "King was speaking as the CCC warned that the Scottish government was failing to act quickly enough to introduce the protections needed for homes, roads, hospitals and businesses to cope with increasingly extreme weather.",
-    "In a new report on Scotland’s third national adaptation plan, King’s subcommittee urged ministers in Edinburgh to introduce clear targets and increase long-term funding for flood prevention, nature protection, the fire service and on drought measures.",
-    "Although Scotland’s policy on adaptation was the best in the UK, its delivery of that policy fell well short, with “critical gaps” in the information available, it said.",
-    "“There remains a fundamental disconnect between adaptation policy and the scale of the climate change impacts that Scotland already faces,” the report said. “Available indicators of adaptation show that delivery remains stalled or is not changing fast enough to deliver existing commitments.”",
-    "It warned that by 2050, the number of properties in Scotland at risk of flooding would rise by up to 46%, with the annual costs of flooding damage as high as £210m with £1.2bn worth of buildings, roads and rail lines at risk."
-   ],
-   "lede": "​A leading member of the UK’s climate advisory body has a “real worry” that ministers could start watering down their climate pledges and cut funding for net zero policies."
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
-   "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-09T04:31:29+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cats": [
-    "New Zealand",
-    "New Zealand politics",
-    "Climate crisis",
-    "Asia Pacific",
-    "Environment"
-   ],
-   "description": "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action",
-   "image": "https://i.guim.co.uk/img/media/9dbf6eb54dcacd8f58ce3894418fc5363f89ae40/384_0_3838_3070/master/3838.jpg?width=140&quality=85&auto=format&fit=max&s=2096e7c561a89abdac0e3e2b794def76",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has ruled.",
-    "The New Zealand government has a legal obligation to reduce emissions and the case - the first litigation of its kind - found that the coalition’s plan to do so was “insufficient.”",
-    "The judgment came just a day after official figures projected the country will miss its ambitious climate target to reach net zero by 2050.",
-    "In the ruling on Wednesday, justice David Boldt said the government’s plan, spanning 2026-2030, was “insufficient to provide the required level of confidence” cuts would be met.",
-    "Boldt directed climate change minister, Simon Watts, to reconsider it, saying the “vague promises of future measures cannot overcome the risk of non-compliance”.",
-    "“Policies and strategies which ensure compliance with the budget are the touchstones of a valid emissions reduction plan,” he said.",
-    "The lawsuit filed in June 2025 by Lawyers for Climate Action NZ and the Environmental Law Initiative – who represent more than 300 lawyers – was the first time the country’s emissions reduction plan has faced litigation. The applicants said the government’s plan to reduce emissions to net zero by 2050 was “dangerously inadequate”.",
-    "The executive director for Lawyers for Climate Change, Jessica Palairet, said the ruling was “a landmark result” for climate accountability in New Zealand.",
-    "“This judgment makes clear that it’s not enough for our political leaders to assert that we will meet our climate targets,” she said. “The law requires that we have a plan in place that is actually capable of meeting them.”"
-   ],
-   "lede": "New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has ruled."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONllzdG9KWmpKQWpZdjR2RlhjdTFmSFNTOUFoZ0ZEVlFyLVBkbGVSUF80a21vRmVabHRYNFl3eWtWaWtRc1NZWW9xR1lmTk5qWnNfMTJmRy1aR3hmSkd2dVhCcmN5MGxzTHpqS3FWbWt2MXVhVXVBR1I3dmVrd2wwcGVLR2FLdG1ILS1wT1JrOE1rTC0ybDFBd080MTllZWVoQ2w3eGxpbUd1OXVuRkhXcEtn?oc=5",
-   "title": "Asia’s Rice Supply Crunch Fuels Inflation as El Niño Persists",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-09T02:30:00+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills/",
-   "title": "An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-09T01:12:45+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "cats": [
-    "Justice & Health",
-    "Data Center",
-    "Data Centers",
-    "electric bills",
-    "electricity",
-    "electricity bills",
-    "electricity grid",
-    "electricity prices"
-   ],
-   "description": "As regulators, advocates and the region’s grid operator fight over technical details, rising data center costs continue to be passed on to consumers.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2283604617-1024x682.jpg",
-   "paragraphs": [
-    "The agency is basing that estimate off figures factored into an auction the regional grid operator, PJM Interconnection, is holding over the next seven days to ensure there’s enough capacity to meet electricity demands.",
-    "In emailed comments, David Lapp, who represents residential electric consumers as the Maryland people’s counsel, said the estimate is based on demand from actual and forecasted data centers, noting that these computing facilities have already inflated capacity costs in the previous four auctions.",
-    "Lapp said his office would consider challenging the auction results and seeking a reduction in capacity costs for residential customers.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "Capacity costs are payments made to power suppliers for staying available in times of peak demand or to meet future electricity needs. That expense is passed on to consumers in a charge on electricity bills that’s separate from the charge for the amount of electricity used, and it’s spread throughout the customer base, which is how big power demands by data centers ripples to everyone else.",
-    "In November, the Office of People’s Counsel and consumer advocates from four other states filed a complaint with the Federal Energy Regulatory Commission, seeking the auction’s postponement to avoid imposing massive data center costs on non-data-center customers.",
-    "The complaint argued that PJM’s existing tariff rules, which govern capacity auctions, electricity procurement and cost allocations, are “unjust, unreasonable and unduly discriminatory or preferential” and fail to protect 67 million consumers in the PJM region against the unprecedented impacts of power-hungry data centers."
-   ],
-   "lede": "As regulators, advocates and the region’s grid operator fight over technical details, rising data center costs continue to be passed on to consumers."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY3Zsbk1fWXhmLUptRXhaUG1fUEZzZ2VXc2dfc2JkQ3Z2NXhzZV9EbHBpcC1rRm9fbHZoSUpZTGw1aW5Hd2I4SV8yeTVHa2RuaWlWWTY4SUpsOExPTm9iUTZBc3dlQ3RvMklvaVpNdTZYcU9XMDZvOTBOd3VFV1JQdGJaRTdQRFc0SGZqNXVfLXctOHROTzk4?oc=5",
-   "title": "Recovery will be a stretch for Lululemon",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-09T00:33:26+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3B3LTdOdUZhV1ltbWhOeVBnZFZ3RjBEZHJPMUNvRjlZVjNwOVBYQm8weDREU3BlanpfVmN2ZXhZbEZlSlZBYXBIaURUQXJrYXQyNWJRUFJNTW1pOEk2SG91Y2E2NVgxZ2pseURYX1h3QnVZMTdfMld0UjJTY3p2Qjd3aWFkd01DNkloS1RyeFhmNjZadTFCc3VpN2o2R29pcW1VSjByMkp4LXZzeFJDTEozY1pLQWx6UlVn?oc=5",
-   "title": "Sheinbaum Seeks to Calm Business Fears Over Supreme Court Tax Ruling",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T23:22:21+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://berkeleyearth.org/berkeley-earth-at-agu26/",
-   "title": "Berkeley Earth at AGU26",
-   "source": "Berkeley Earth",
-   "desk": "science",
-   "published": "2026-12-08T22:07:22+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "cats": [
-    "Featured On Home",
-    "Uncategorized",
-    "AGU2026",
-    "climate change",
-    "climate model sythesis",
-    "climate science",
-    "cmip6",
-    "ERA5"
-   ],
-   "description": "AGU26 · Moscone Center, San Francisco · December 7–11 Berkeley Earth at AGU26 Moscone Center, San Francisco · December 7–11. Two presentations from our science team. Berkeley Earth is presenting new research at AGU26, the American Geophysical Union’s annual meeting, at the Moscone Center in San Francisco from December 7 to 11. Our science team will share…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://berkeley-earth-wp-offload.storage.googleapis.com/wp-content/uploads/2026/12/08185801/AGU26_AnnualMeeting_VT_RGB.webp",
-   "paragraphs": [
-    "Our science team will share work on two questions at the center of what we do: how to turn global climate models into reliable local projections, and how observation-based temperature records compare with reanalysis datasets.",
-    "On Thursday, Berkeley Earth’s Chief Scientist Dr. Robert Rohde will introduce Berkeley Earth Climate Model Synthesis, which pairs our historical observations with bias-corrected, observationally constrained projections drawn from across the CMIP6 models. On Friday, Bruce Calvert will present a poster comparing Berkeley Earth High Resolution with ERA5, with guidance on which dataset suits which applications.",
-    "Climate adaptation depends on information that connects observed change to future conditions at the scales where decisions get made. Synthesis couples Berkeley Earth’s historical observations with bias-corrected, observationally constrained projections drawn from the full span of CMIP6 climate models, downscaled to 0.25°.",
-    "Rohde will walk through the method. Model temperature fields are broken into climatology, seasonality, long-term trends and daily variability, and each component is corrected against observations, including the Berkeley Earth High Resolution dataset. Models are then weighted region by region on how well they reproduced the historical record. Within each emissions scenario, this typically reduces the spread of projected temperature outcomes by about 50%.",
-    "The result is ready-to-use projections of average, minimum and maximum temperature for thousands of cities, with full global coverage under all major SSP scenarios. These support hazard metrics such as heatwaves, annual maximum temperature, threshold-exceedance days and cooling degree days."
-   ],
-   "lede": "Our science team will share work on two questions at the center of what we do: how to turn global climate models into reliable local projections, and how observation-based temperature records compare with reanalysis datasets."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/08/shaken-not-stored-shells-quest-carbon-capture-project-set-off-magnitude-4-earthquakes-felt-in-edmonton/",
-   "title": "Shaken, Not Stored. Shell’s Quest Carbon Capture Project Set Off Magnitude 4 Earthquakes Felt in Edmonton",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-08T22:00:00+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "cats": [
-    "Carbon sequestration",
-    "Earthquakes",
-    "Alberta",
-    "Canada",
-    "Carbon capture and storage",
-    "CCS",
-    "earthquake",
-    "Shell"
-   ],
-   "note": "Skeptic blog",
-   "description": "A Geophysical Research Letters paper ties Shell's Quest carbon capture project to magnitude 4 earthquakes felt in Edmonton, and its pressure models cannot say what happens under the city.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/quest-edmonton-feature-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "A paper published on November 18 in Geophysical Research Letters ties Shell’s Quest carbon capture and storage project, northeast of Edmonton, to the largest earthquakes ever linked to CCS. The lead author is Ryan Schultz of ETH Zurich, and he told CBC the findings challenge the idea that the practice carries only a minor risk. The abstract says many experts had assumed the risk was small.",
-    "Carbon Capture and Storage (CCS) projects have not yet induced significant earthquakes, and many experts assume that seismicity poses a small risk. Recent earthquakes in Canada challenge this assumption.",
-    "In the three decades before injection began, the area recorded only one earthquake of magnitude 2.5 or larger. In the decade since, there have been more than ten.",
-    "On April 1 a magnitude 4.1 quake struck near Bon Accord, 35 kilometres from the wells, and on May 9 a 4.3 hit near Waskatenau. Both were felt in Edmonton, about 70 kilometres away.",
-    "Given all this information, there is clear evidence that this sequence of earthquakes is induced by the Quest CCS project.",
-    "Injecting fluid raises the pressure underground, Schultz explained to CBC, and when that pressure reaches an existing fault in the rock below, it “acts like a hydraulic wedge” until the rock slips. The authors found the earthquake rate rose 20 to 40 times after injection began. The quakes started near the wells and spread outward over the decade at a speed that fits how pressure moves through that rock, with 98 to 100 per cent of the events falling inside the expected band. A separate study from the University of Bristol, Verdon, Lim and Rodriguez, looked at Quest and the nearby Redwater oilfield and concluded the quakes “were likely caused by CO2 injection at Quest, making this the first known example of felt induced seismicity caused by CCS operations.”",
-    "Shell halted injection for months and began a phased restart in August with extra monitoring. It says Quest “operates within strict regulatory requirements and defined operating limits with response plans in place.” Turning the pump off is the usual first remedy for induced earthquakes, but the authors’ pressure models say the rock keeps working after that. Even if Quest had stopped on May 1, the pressure at the Bon Accord site would have kept climbing until about 2033 to 2035. The abstract adds that pressure management “could take several years before reductions are realized at these distances.”",
-    "Then there is Edmonton. The authors ran two versions of the underground model, and both match the measurements near the wells, but they part company in the city:",
-    "Unfortunately, our current reservoir model ambiguities produce divergent predictions: the base case parameters indicate that no significant overpressure increases would be expected at Edmonton […]",
-    "The other version, according to ScienceAlert, has pressure beneath the city rising by up to 18 kilopascals. CBC reports the study suggests that if operations continue as they are, moderate earthquake activity would reach downtown Edmonton by 2032. Rebecca Swinscoe of the Geological Survey of Canada, who was not involved, cautioned that other industrial sites in the region can also cause quakes. She added that CCS “is still in its real infancy.”"
-   ],
-   "lede": "A Geophysical Research Letters paper ties Shell's Quest carbon capture project to magnitude 4 earthquakes felt in Edmonton, and its pressure models cannot say what happens under the city."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdFFONW1DQW55d3VZM0xOVDJDWGZtdUYxblNRalE4eHZjVV9tWHBuVGFTWC1FMnhMd19sZmd2WDZsYTNSV1BKeHBpeG85MnAyN3pfTzhVMl9aSHJLSmxrUnRfUl9mRUJhSHhGWDdMT242dVlQbXBpQlZaYU0wTTI3UVRna2R6T1lWb24wbmYybHhMUE15TDJFNDB6NzB6UFE2djRwMmtMSGVzRnVqdUZr?oc=5",
-   "title": "Gulf allies are angry with Donald Trump and Democrats alike",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T21:39:45+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5blpNc2xzbXBCSm1GckpoaEx6d1Y2b25kU016RmdtZnRpbUFfTjhDV0lpMGs0eXhmY1JJT0pMUGpZdkVlU0FEdVhXNkJTMHMzMU43YlFpUUhqd0xZdXRvYXVBU2FGYngzaGRUWk5ZUGZQZ2Z2dHQ0UEdKS0c?oc=5",
-   "title": "Westminster is falling down",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T20:39:37+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQTJlSlM1ZExDcEJpRzFBY1NuSFNia3RsWmwzWHpoTko0QzlqSlJGcHVrZnJUdU5kTnFndGVjTzlLZkxvZUlzWHRwLW1xZkNpRjYzWXZFYmpYRHd6d0RndWtxT2I3MmNZN3E5RHc4bHVzb0JFbUxzZzdHblNEc2dTSzh3OEVwUHNlZ3VOU3M2N3ZfX0hmTWYyX29FNjZ4a0k5MTNndDNoRmlJZXdQOVo1RDJ1R3E4RTFzUzR6UFU2VjRjMU5DQzJKUDNYbWpHQ3NS?oc=5",
-   "title": "Canada shrugs off reported US threat to curb defense cooperation",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-08T20:10:48+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ09mREZPdEV5RHJobTNJX3gxblB6N3ZZYlhVZ0VtcUNtam1jOWwtS2Y5NU9XU3pkTWpxdUhXMkstYTJoei1zd1dhbWRjOHF1UmhqV0ZNOGFHZll2YzNFNFRweF8yWDZLMnpyaDJsSWJxTTVqWEg1SUhFdDdxNXBwSTI0Z3p1cHpGUXhHV1dnNEJ3Zk85cEt2dlhzckZ5ZnRs?oc=5",
-   "title": "'Batman' and 'Sin City' comic book writer Frank Miller dies at 69",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-08T20:03:31+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/a-mild-november-wraps-up-the-warmest-autumn-in-u-s-history/",
-   "title": "A mild November wraps up the warmest autumn in U.S. history",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-08T19:54:27+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "cats": [
-    "Eye on the Storm",
-    "Feature Article",
-    "Weather Extremes",
-    "Bob Henson",
-    "Monthly summary"
-   ],
-   "description": "After a 5th-warmest November on record, 2026 is nearly certain to be the warmest year on record for the contiguous U.S.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/12/california-unclog-drains-freeway.jpg",
-   "paragraphs": [
-    "As a record-strong El Niño event began feeling its oats, the contiguous United States had its fifth warmest November on record in 2026 – coming in just behind last November, according to NOAA’s National Centers for Environmental Information. The warmest U.S. November on record occurred in 1999, followed by 2016, 2001, and 2o25.",
-    "Although moisture from the El Niño–warmed tropical Pacific fed into torrential rains over parts of the Southwest and Florida (see below), El Niño itself doesn’t always produce record U.S. warmth in November. In fact, three of the four warmest Novembers – 1999, 2016, and 2025 – played out during moderate La Niña conditions, and cool-neutral conditions prevailed in fall 2001. It’s a reminder that the most reliable U.S. effects of both El Niño and La Niña occur during winter rather than autumn.",
-    "Where El Niño did show its hand last month was in the geographic fingerprint of U.S. warmth. Just as it typically is in midwinter during a strong El Niño event, the nation’s warmth in November was concentrated along the northern tier of states (see Fig. 1). November placed among the ten warmest on record in 26 of the 48 contiguous states, and nearly all of those were north of the Mason-Dixon line. All six New England states had their warmest November on record, as did New York and New Jersey.",
-    "The national-scale warmth is even more dramatic when you pan out in time from last month. Autumn 2026 (September through November) ended up as the warmest in U.S. data going back to 1895. And the nation’s average temperature for this year to date (Jan.-Nov.) is head and shoulders above any other on record, coming in ahead of 2024 by nearly a full degree Fahrenheit (0.98°F). It’s now a virtual certainty that 2026 will be the hottest year in U.S. history once the full-year data are in.",
-    "As for moisture, November wasn’t a particularly wet month when averaged across the contiguous United States: it came in as the 41st-wettest among the 132 Novembers in the long-term record. That moisture was widely distributed, though, as all but eight of the 48 contiguous states had near- or above-average precipitation for the month.",
-    "East-central and southeast Florida were hammered with torrential rain, helping to make last month the second-wettest November in Florida history. Many counties from the Space Coast southward had four to five times their average amounts of rain for the month. Melbourne had already locked in a record-wet November just two days into the month, after racking up 2.00 inches on the 1st and 11.51 inches on the 2nd. The city’s eventual November total of 23.43 inches exceeded that of all other months across 90 years of recordkeeping. The broad, slow-moving St. Johns River ended up breaking all-time hurricane-induced record crests at both Cocoa and Stanford, and it remained at major flood stage into early December, as noted in a NASA analysis.",
-    "Moisture-packed systems also continued to flow across the U.S. Southwest, especially into southern and central California and across the Four Corners area. Both Arizona and Utah had top-ten-wettest Novembers, as did Minnesota. No states had a top-ten-driest November, although the normally moist Arkansas and Louisiana were substantially drier than average."
-   ],
-   "lede": "After a 5th-warmest November on record, 2026 is nearly certain to be the warmest year on record for the contiguous U.S."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYlU2VlhMeEVHSnRaOVRreWxYc0gtOGVYWllBV3dwVzI4MExFWGZYdngtb3NWclRnbXRSUDF4M0NVMWlIdHlKUjZwXzVaSlhxbXMxWWwxSkF1T0JiSXRtTVpILXZPbTc2MUNIQmRwZEdDUDQxYzMtLTBFZUFBUkEyM0hDVFFjRkdvYmNtanExbW9QYm1STmw1dQ?oc=5",
-   "title": "Is bitcoin dead, for real this time?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T19:02:14+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnhkd25YWnFYdWVkeWt6dTMwS3NoYklXRVpvRXdnUTdINmYzR1c4SUhGLW92R3lBV2d0Smk1aTFzNjBfRVhLME5rVjJvbnI2U0hlbERmaDY0VUVaalVTMTVOdkFFN3U2alYyNDNOeGthX1Q0U2pkanBSOUk2OFhQZGl4eHRlSWpqSzl0ekE2czcyck1hZUt6YTJIdmZlVmV0cm1xMXJwel9aZ3RfMFVKaklEejYzbWJtYk15cWNKeW9fWFNnaUpV?oc=5",
-   "title": "EU lawmakers consider British EVs and Asian auto parts as 'Made in Europe'",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-08T19:02:00+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzJLSGRIeHRKc1BURHlkMEtmblZVajRXQlRIX2hhcmRZR0JTNkYwMV85OTJaOFMwR2VTRjB5b0hTenlPVzctUERKUTB1ZFN2TlUzU1NUTDFTeTZUZkY0TlZLeUozRGpPZnpOQjAxYW9lMERiNnBlRHBaNUdxQ3Z1ZjZuNmJaMjJlQk9qcnhpSmJTN2o5VjNLQ3otM2ZGZi0zSWFYV2ZZS0RHY2dz?oc=5",
-   "title": "AOC Seeks Ultimate Insider Club After Ditching ‘Crazy’ Woke",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-08T18:45:31+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWw0WkdPeUVkNG10bDRsWHVzdWk5TnU2ckZ3eEd0M3o4NFJxSFFyNUxnOGUyTXE4SDhueUVfbTZ2LUhDcm54a2dlaVVDcFZHUzZmcXdwUXBJU29BZDZieHNnRXFsWnlxbVYyTG9KMHZWWXQzQ0FrUGtHc1AyZmRpMEt1LWZ5X3JEYUNSX2xHOVlCMGJu?oc=5",
-   "title": "The AfD is turning German politics upside-down",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T18:26:26+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdEZUZjNzVFhuSU82bmVSWFRtNmVOYzZqVkNFV1Ayb05MeHpaQ2RZb2VXTXFncWs3WDlOREo5enA4d29adjhlcXh1dHBmN01UYWtUSzFBS1pERTFrcjIwNHVjOS02MDk5TWllRjU5cDRmUElkM21kcnZoYUhaUVFHcHZ3S0ZpZHV2bXlhOUxuaWFUdE9YMXE4?oc=5",
-   "title": "Can a rudderless Substack thrive in the AI era?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T18:15:36+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/08/my-recent-presentation-why-you-should-no-longer-fear-global-warming-aka-climate-change/",
-   "title": "My recent presentation: Why You Should No Longer Fear Global Warming aka “Climate Change”",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-08T18:10:00+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "cats": [
-    "ClimateTV",
-    "Presentations",
-    "Anthony Watts",
-    "Friends of Science"
-   ],
-   "note": "Skeptic blog",
-   "description": "You should no longer fear global warming or climate change; the data supports calm, rational confidence in the future rather than fear.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://wattsupwiththat.com/wp-content/uploads/2026/12/fos-watts-no-longer-fear-global-warming-1024x512-1.webp",
-   "paragraphs": [
-    "I was honored to be invited to give a presentation in Calgary, Canada by the organization Friends of Science, which has been operating even longer than What’s Up With That has been. I was greeted warmly by everyone, and it was a real pleasure being there. I thank them for this opportunity – Anthony. From Friends of Science:",
-    "This is the recorded version of the Friends of Science Society’s special event of November 16, 2026, titled “Why You Should No Longer Fear Global Warming aka ‘Climate Change’,” with guest speaker Anthony Watts, meteorologist, author, and founder of Watts Up With That?",
-    "In 2006, Watts founded WUWT as a blog dedicated to exploring climate and energy stories that were not being presented in the mainstream press. According to the site, “WUWT has grown into the most widely read climate website in the world — with over 600-million-page views and contributions from scientists, engineers, statisticians, and independent researchers across dozens of countries.” WUWT celebrated its 20th anniversary the day after the Friends of Science Society’s live event.",
-    "The event coincided with the failed COP31 conference, where climate activists claimed that “Exceeding the 1.5°C limit is a moral failure” and that humanity faced an “unthinkable future.” Watts’s presentation calmly washed all such fears away.",
-    "In this video, Watts presents twenty-five climate topics grouped into four sections: Extreme Weather, Climate Impacts, Science & Models, and What We Were Told Was Wrong. The presentation draws on official climate datasets from NOAA, NASA, the IPCC, and the EPA. He has also incorporated data specific to Alberta and Canada, showing there is no cause for alarm and much cause for optimism.",
-    "Watts wraps it up with the bottom line: you should no longer fear global warming or climate change; the data supports calm, rational confidence in the future rather than fear.",
-    "As for me, I NEVER feared “global warming” aka “climate change” because I researched Earth’s history of glacial/interglacial cycles.",
-    "It is truly irrational to fear an IMPROVING climate. It is a COLD climate that should be feared, not a warm one.",
-    "I believe that there is an additional reason to not fear global warming. Unless we can control the oceans we cannot control atmospheric CO2 even if that causes global warming.",
-    "The IPCC data itself debunks the claim that emissions are the predominant cause of increasing CO2"
-   ],
-   "lede": "You should no longer fear global warming or climate change; the data supports calm, rational confidence in the future rather than fear."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/08/stay-tuned-climatetv-passes-3000-videos/",
-   "title": "Stay Tuned. ClimateTV Passes 3,000 Videos",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-08T18:04:00+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "cats": [
-    "Announcements",
-    "ClimateTV"
-   ],
-   "note": "Skeptic blog",
-   "description": "ClimateTV passed 3,000 videos this morning, from a 24-second Cronkite clip on a coming ice age to some 1,600 hours of panels, podcasts and full-length documentaries.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://wattsupwiththat.com/wp-content/uploads/2026/12/climatetv-3000-videos-feature-1024x512-1.webp",
-   "paragraphs": [
-    "The ClimateTV archive crossed 3,000 videos early this morning, and the count stood at 3,003 when I last checked.",
-    "Nearly all of them, 2,944, are YouTube embeds, with 36 from Rumble and six from Vimeo. The ones with a listed running time add up to roughly 1,600 hours, which is more than 66 days of nonstop viewing. The oldest is a 24-second clip of Walter Cronkite on the CBS Evening News, September 11, 1972, warning of a new ice age due to global cooling. The most recent is from December 4.",
-    "The speaker tagged most often is Peter Ridd at 87, then Bjorn Lomborg at 78 and Andrew Montford at 76.",
-    "For a place to start, try Richard Lindzen and William Happer on Joe Rogan, Judith Curry on climate science and pseudo-science, Nir Shaviv on cosmic rays, Willie Soon on wildfires, Patrick Moore on Triggernometry, or the 4K version of Climate: The Movie.",
-    "The archive sorts by date or by importance and filters by speaker, topic or organization. If there is a channel, speaker or video I have missed, put it in the comments and I will have a look.",
-    "Thanks 1e^6, WUWT, for making these videos available to the general public, including the misinformed lemmings."
-   ],
-   "lede": "ClimateTV passed 3,000 videos this morning, from a 24-second Cronkite clip on a coming ice age to some 1,600 hours of panels, podcasts and full-length documentaries."
-  },
-  {
-   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-   "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-12-08T18:00:51+00:00",
-   "seen": "2026-12-09T02:39:09+00:00",
-   "cats": [
-    "Heliophysics",
-    "Heliophysics Division",
-    "Heliosphere",
-    "IMAP (Interstellar Mapping and Acceleration Probe)",
-    "The Sun"
-   ],
-   "description": "Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=1024&h=576&fit=clip",
-   "paragraphs": [
-    "Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos.",
-    "“The IMAP mission is giving us a better view of our heliosphere and home in the universe than ever before,” said Joe Westlake, director of NASA’s Heliophysics Division at the agency’s headquarters in Washington. “The step-up in resolution IMAP provides is like seeing mountain ranges and rivers where before we could only see continents.”",
-    "The high-resolution data is unveiling structures like a wispy feature called the “filament,” which suggests the edges of the heliosphere are scalloped and change over time. It is also sharpening details of previously identified structures, offering insights about the heliosphere’s tail and the interstellar magnetic fields that surround the heliosphere. The results additionally pinpoint our location in the local stellar neighborhood with unprecedented precision, showing we’re situated where two interstellar clouds converge.",
-    "“These structures are important because each one of them represents a different physical process taking place in the outer heliosphere,” said Matina Gkioulidou, IMAP project scientist at Johns Hopkins Applied Physics Laboratory. “We have seen galaxies gazillions of light-years away, but we don't know what the outer reaches of our own solar system looks like. We’re finally getting a clearer picture.”",
-    "Launched in 2025, IMAP charts the heliosphere from its location at Lagrange point 1, a million miles from Earth toward the Sun. The mission builds on the legacy of NASA’s IBEX (Interstellar Boundary Explorer), which first mapped the heliosphere in 2009.",
-    "“The step-up in the quality of the observations is so great that even with six months of data from IMAP, we can already answer questions that nearly two decades of IBEX data couldn’t,” said David McComas, IMAP principal investigator at Princeton University. McComas is also the principal investigator of the IBEX mission.",
-    "The new findings from IMAP were presented in multiple sessions at the American Geophysical Union’s 2026 Annual Meeting in San Francisco on Dec. 7 and 8.",
-    "The IMAP mission charts the heliosphere with instruments that collect energetic neutral atoms, or ENAs. Many ENAs originate as positively charged particles in the solar wind — the material constantly expelled by the Sun in powerful gusts. After racing across the solar system, some of these particles pick up electrons at the edge of the heliosphere. In this interaction, those positively charged particles become neutral, creating energetic neutral atoms. Some newly formed ENAs then travel back toward the Sun.",
-    "Charged particles are forced to follow magnetic field lines, but ENAs travel in straight lines, unaffected by the twisting, turbulent magnetic fields that permeate space and shape the boundary of the heliosphere. This means scientists can track where these atomic messengers came from to map the heliosphere’s boundary and study distant regions of space."
-   ],
-   "lede": "Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2MtY2d4VGtNWUVVcmxCSmVMbXlUTHZXQlI3aENYNVZibWRRUlY5bnRpY1A3R2hSM1E2UlhJV0dXSEpKT1dRVXFqVlBPNURMZUtlTWJyZEJ4R0tMLXIxR0FBT0dvZU9YbW5qai1MYXdGbFJvRDlubnVBR2dQSW5hN3VMU2QyalhkMjNYTVROVHVxWml0WE5qQndDNWpHSHAyUkxibmJ3?oc=5",
-   "title": "Reforms are making China’s courts more just. AI is helping, too",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-08T17:28:02+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:57:35+00:00",
+ "updated": "2026-12-17T00:57:03+00:00",
  "briefing": {
   "headline": "Fossil fuels, extreme heat and clean energy",
   "period": "Dec 10–16",
@@ -44,6 +44,211 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+   "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-17T00:01:58+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "cats": [
+    "UK weather",
+    "Met Office",
+    "Climate crisis",
+    "Environment",
+    "UK news"
+   ],
+   "description": "Average mean temperature expected to be about 10.25C, beating record set last year",
+   "image": "https://i.guim.co.uk/img/media/de224279e6717dffb727b497ccbb4b4458eaa5c2/648_0_6797_5437/master/6797.jpg?width=140&quality=85&auto=format&fit=max&s=11669db6395d8f544d939ccbea064f1e",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”.",
+    "In the past 11 and a half months there have been an unprecedented number of days above 30C, with the heat particularly focused in the south.",
+    "By 31 December, the UK’s average mean temperature for 2026 is forecast to reach or surpass 10.25C, beating the record of 10.10C set last year.",
+    "Scientists said the influence of this year’s El Niño on the UK had so far been negligible. The Met Office said the primary cause of this year’s record heat had been the human-caused climate crisis, driven by the burning of oil, gas and coal. This makes record heat in the UK hundreds of times more likely.",
+    "Mike Kendon, a senior scientist at the Met Office, said: “As our climate warms, it greatly increases the odds of a record like this being broken. Climate change weighs the dice. What we’re seeing here should not come as any surprise.”",
+    "Most of the warming occurred during the eight months from February to September, which were more than 1C higher than the 1961-1990 average. Only January and November were colder than average.",
+    "Kendon said: “It’s been a really extraordinary year in the southern half of the UK in particular where we’ve had these heatwave events in the summer months. It’s worth noting that we have finally broken the longstanding 50-year record set in summer 1976 for average maximum temperatures for the UK.”",
+    "He said the number of days above 30C in Greater London had quadrupled in the past decade compared with the average from 1961 to 1990.",
+    "This year, England had the greatest increase in heat, with a projected mean temperature of 11.38C, breaking last year’s record by 0.4C. Wales, with an estimated mean of 10.67C will also set a record, while Scotland and Northern Ireland are likely to register one of their 10 warmest years.",
+    "World temperatures are also entering new territory, with an unprecedented number of consecutive days with average daily temperatures in excess of 2C above the preindustrial era."
+   ],
+   "lede": "This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/",
+   "title": "Unprecedented Rainfall in Florida Leads to Persistent Flooding",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-16T23:54:39+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "cats": [
+    "Science",
+    "El Niño",
+    "el nino",
+    "Flood",
+    "flooding",
+    "floods",
+    "Florida",
+    "rain"
+   ],
+   "description": "Record-breaking rains in November and December have inundated communities across the state. More rain may be on the way.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2305739306-1024x683.jpg",
+   "paragraphs": [
+    "Floodwaters in Florida are unlikely to recede anytime soon, after unprecedented rainfall in November and December.",
+    "“There has never been anything like this before in recorded history,” said Alan Harris, emergency manager in Seminole County, situated along the St. Johns River in central Florida. Up to 30 inches of rain have swamped the county since October, he said.",
+    "“It’s just a horrible situation,” he said. “We’ve been flooded now for multiple weeks, and we’re going to be flooded for another four or five weeks.”",
+    "Across Florida, back-to-back rain events in November and another this week have flooded homes and forced the closure of roadways and schools. Since mid-October, between 30 and 40 inches of rain have drenched parts of the state, an amount representing 300 to 600 percent of normal precipitation, according to the National Weather Service. The state expects about 50 inches of rain annually and usually transitions in October and November from a wet season to dry season.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Floridians are accustomed to rainy tropical systems, but few have experienced any like this. The eastern half of the state has been hit especially hard, particularly along the slow-flowing St. Johns River. Major flooding was forecast at multiple points along the state’s longest river, including in Cocoa, Deland and Sanford, according to the National Weather Service.",
+    "It likely will be weeks before the stormwater drains away from inundated homes and businesses and through the river, said St. Johns Riverkeeper Lisa Rinaman. Her organization is part of the worldwide Waterkeeper Alliance."
+   ],
+   "lede": "Record-breaking rains in November and December have inundated communities across the state. More rain may be on the way."
+  },
+  {
+   "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+   "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-16T23:09:10+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "cats": [
+    "Great Barrier Reef",
+    "Australia news",
+    "Climate crisis"
+   ],
+   "description": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast",
+   "image": "https://i.guim.co.uk/img/media/c66385dcfc392b2cd5c2f22ab5d4cb699d498005/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=609e6f459c3eff49397a658cad187958",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts.",
+    "Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again putting corals under threat.",
+    "Research also showed the climate crisis that has added vast amounts of heat to ocean waters had greatly increased the risk to corals over the coming months.",
+    "While an El Niño climate pattern in the tropical Pacific was adding extra heat, the research found the climate crisis was the key driver of the risk.",
+    "“A lot of people talk about whether we can detect the fingerprint of human-caused climate change, but this feels more like a punch in the face,” said Dr Christopher Trisos, a senior scientist and director of the Climate Risk Lab, based at the University of Cape Town.",
+    "Corals bleach when they sit in unusually hot waters for too long, causing them to separate from the symbiotic algae that helps to feed them and give them their colour.",
+    "Trisos and colleagues looked at weather model forecasts of ocean temperatures for the coming months and looked at how corals around the world had responded to similar levels of excess heat in the past.",
+    "In a report that included the latest forecast, the Climate Risk Lab said corals in the Caribbean had already been exposed in recent months to levels of heat stress bad enough to cause severe bleaching, but it was “too soon to assess surveys of observed bleaching”.",
+    "The forecast suggested by February all reefs on the GBR were at risk of severe bleaching – that is, bleaching on at least 30% of the corals. More than half of reefs in the Coral triangle to Australia’s north and all reefs in the western Indian Ocean would face the same fate by May."
+   ],
+   "lede": "The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis…"
+  },
+  {
+   "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+   "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+   "source": "Carbon Brief",
+   "desk": "politics",
+   "published": "2026-12-16T23:01:00+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "cats": [
+    "Uncategorized",
+    "coral bleaching",
+    "coral reefs",
+    "corals",
+    "marine life",
+    "mass coral bleaching",
+    "ocean heat",
+    "Ocean temperatures"
+   ],
+   "description": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/RFYFPC.webp",
+   "paragraphs": [
+    "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including to the Great Barrier Reef, according to a new “first-of-its-kind” analysis.",
+    "A “ coral reef bleaching forecast report” from Climate Risk Lab and Barcelona Supercomputing Center finds that 77% of reefs across the Indian Ocean, the Great Barrier Reef and the coral triangle around Indonesia, Malaysia and the Philippines face a “severe” risk of bleaching.",
+    "The analysis calculates damage to the world’s coral reefs between December 2026 and May 2027 by forecasting sea surface temperatures.",
+    "It then carries out “attribution analysis” to determine the impact of climate change to the bleaching.",
+    "The researchers find that human-caused climate change will be the main driver of the severe bleaching over this period.",
+    "Across the Great Barrier Reef, for example, nine times more reefs will be at risk of bleaching by February 2027 than would have been expected in a world without climate change, according to the report.",
+    "It adds that mass coral bleaching may be exacerbated by the rise in temperatures caused by the ongoing El Niño.",
+    "Bleaching usually occurs when high sea temperatures put stress on corals, causing them to expel the colourful algae that lives inside their tissues. Without these algae, which act as the coral’s main source of food and energy, they slowly starve.",
+    "There are four global mass coral bleaching events on record since 1998. During each of these events, a wide spread of different coral reefs and species across the world bleached at the same time.",
+    "The most recent mass bleaching event took place over 2015-16. This was the longest bleaching event to date and coincided with an El Niño event that drove up global temperatures."
+   ],
+   "lede": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including to the Great Barrier Reef, according to a new “first-of-its-kind” analysis."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/16/the-push-to-restrict-c%cc%b6o%cc%b6n%cc%b6s%cc%b6e%cc%b6r%cc%b6v%cc%b6a%cc%b6t%cc%b6i%cc%b6v%cc%b6e%cc%b6-bad-actor-access-to-ai/",
+   "title": "The Push to Restrict C̶o̶n̶s̶e̶r̶v̶a̶t̶i̶v̶e̶ Bad Actor Access to AI",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-16T22:00:00+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "cats": [
+    "Artificial Intelligence",
+    "Climate ugliness",
+    "Government idiocy",
+    "Opinion"
+   ],
+   "note": "Skeptic blog",
+   "description": "How AI standards and ID checks lead to mandatory government spyware on home computers.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2016/10/obama_dicaprio.jpg?fit=750%2C346&quality=83&ssl=1",
+   "paragraphs": [
+    "A future where humanity is a well-kept dependent of something more efficient and powerful—comfortable, entertained, and rewarded for pursuits that no longer influence the direction of civilization—is not a future we should aspire to. Our continued intellectual and moral development needs to be an explicit goal as we pursue the material benefits AI has to offer. We should be willing to accept slower progress with less efficient systems if that allows us to preserve our capacity to understand and shape the world we inhabit.",
+    "These concerns sit alongside potential risks from misuse, economic disruption, and misaligned model behavior. Addressing those risks remains an urgent priority across our research and policy work. This post focuses on what remains at stake even if we manage those risks: the more fundamental challenge of preserving human agency in a world with superintelligence.",
+    "Full recursive self-improvement is a closed development loop in which AI systems design, train, and use successive generations of models, without humans assessing the research and deciding which results to adopt or scale.",
+    "Automating experiments or synthetic-data generation within human-defined and reviewed limits does not by itself constitute full RSI, though it can still create significant risks and require pacing. Human involvement is necessary but not sufficient for meaningful control: even research we understand can rapidly produce systems that we cannot reliably evaluate, align, or safeguard.",
+    "We are not pursuing full recursive self-improvement 2. Even at current levels of automation, maintaining human understanding of AI-assisted research doesn’t happen by default. Our goal is to preserve researchers’ ability to follow the research and make deliberate, informed decisions about advances in capability, even when doing so slows progress.",
+    "Notice the word full. And check out footnote 2 – OpenAI is renaming its “RSI” team to “Research Intelligence”, because the old name confused people about whether OpenAI plans to let AI build its own successors. Changing the name on the door doesn’t change what goes on behind it.",
+    "Of course AI building better AI is exactly where the hyperscalers are heading. Back in September OpenAI’s Chief Scientist Jakub Pachocki wrote that internal results gave him “a strong expectation that this speed of progress could be sustained into recursive self-improvement”. If you read the quote above you’ll see some weasel words which appear to suggest their version of recursive improvement is somehow more controlled than anyone else’s.",
+    "And it’s not just about OpenAI holding itself back. The same post says the industry should “move in lockstep” on RSI, and calls for “shared standards across developers” and shared rules on pacing development. Who do you think gets to write those standards? Rules written by the biggest players, which everyone else has to follow, would install a permanent capability advantage for the hyperscalers, and would help to protect their business model, by creating a potentially insurmountable compliance burden for smaller players."
+   ],
+   "lede": "How AI standards and ID checks lead to mandatory government spyware on home computers."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkhVckxmNVFUOW9NckpTZGZ3UkltSk5Rc1N3Yi1OR244dG1LckotSmkxV1FrcjA1dlJTcGowUmhpNlJaeVB5bUluSzhva2hUMUloRnZkNm52Tlp4M1ZxNVpnVXphVWEydERPc05mWmVxdHFXU0M4TEVTMHBNb0Q0SHd4SGhOemJZT25sQ2NmRUxqTmhhX240?oc=5",
+   "title": "How the Big Apple came to loathe Big Tech",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-16T21:50:16+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdWZBd092emxuMHJrRzg3Y1M1QlFlWVF4M3VLZHQ5U2hqRURUZ0liWWFlM3ZOUmJEUWhXakxtb25fMlBIWnFVaHJxX1N1REM3U3NEM0VVdUZ2cVhqbzlVcE5CeHNjSXg3Z0JrdzZQMHc3MlphRnZObjBZbXIyZXdIbDl1YW8zVUFvak44QS03eExud1R1QUE?oc=5",
+   "title": "Seven days on Haiti’s gang-riddled streets",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-16T18:47:54+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRk51TVlBR0h0MUdERnR3bmk0ZFh4TGZNR1ZleUtuYmY3emJ1enhlaDdrbTVHcUUzMjZZaVlqZ2pLYTZlb3JzdnpWekY4VWJXa0doSllOVWNuX1pIazVIU2MxZWttUHF5T3JLMWZqT003dXpoaG9MZWFJVFRoMDEwS1hBcWxONVJfbXNQRS1DQW8yNEFNUFE?oc=5",
+   "title": "Why nobody wants luxury stocks this Christmas",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-16T18:17:39+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVnVFb3pHRUdGQmFKcGtobmlTN0o0VU1hMlNudjlYdGxYc2VqMVM4b0xsRFo2aEw1LUI2bGJEMGVwdEdWaUg3WWpZT0E2dnExbG1TN1k5d0tsZzVzQkpud1BNWFlsU3A2SmE2dmI1MV9XNHUzVzZmRUhZclpudGZ6YVB5SmdnQmY3OGltZUM3akZSa3dPYXk5d3BhSWpVQzhNMjd2d0JmckFRNDJPNzZ3TGUtRmtOTG9DYnJUX3VCY2p2SGdvWkdzNndRNA?oc=5",
+   "title": "The Economist Pro newsletter: A world of suffering from continually updated encryption",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-16T18:04:35+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://wattsupwiththat.com/2026/12/16/earths-built-in-cruise-control/",
    "title": "Earth’s Built-In Cruise Control",
@@ -97,6 +302,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd2tUR1QxLTlsY04yd2hZbzRqaHNKcHBMUnpBTGZVRUx5QXRjOEstMkpVNDcyVWVTV0lRZEJOcUptVXZxelktcmUyNHpyMExxb29kU1pyby1aMm1vLWxWSmNGeURpLUd5MmMxZVZoeEZINFZtUlpzTmRJcVNVa2VsYjJFX0JJV25DeEtLX3dMUDJiamQ2ekZkUHBmajVsNEdqYlp4Y2dpSzZIbEw1YzMtOWlCTG1rZDlQYW5tN3ozRWRKQms?oc=5",
+   "title": "A newly discovered material superconducts at a record-breaking 0°C",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-16T16:25:41+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
    "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
    "source": "NASA",
@@ -129,6 +345,28 @@
    "lede": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTEwRm5kN1pGMzR5V3E4MFNfNVhRMDRjSFhlcDNMbVgteDJvbndQTnZKR0M4TDJVc0NYSFA5OXlmU0todW1SZHJReTNKRng0QlJBS090MjlWN2l4TFhual9RMWNXSEpybFFxQ2FOaGZ3NUdnMkdadDkxbUpzYkNDZFVDcVpPR3l4REg1M1FJZjBlRkxkOUU1Wjh4YUFBbUowUkZqNWltVQ?oc=5",
+   "title": "How the Grinch stole China’s consumer spending",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-16T15:57:25+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmE3RTRfYjZQTExqMzlvY19oRVB2Q3dYYkVlY2U5Rl81NFZqWTVwRTdtbnMzTW45dFVQXzFFSzZMc3BYaVJxYWhSVDF4WGZPc1U1THAwVEc3SEhZOUx6SWh0ZDQzcG1fQkVPVmwySEN4d3JkVXNLYlRFbUZ4M0pLeHF3TXJoSnFBRFFwX2JaR2VLQ1VKTWRDUy00Q2l5ZmFuZ21QVUZVR1liWWhSZzNZWjVOSQ?oc=5",
+   "title": "Lula Emerges From G20 as Trump’s Counterweight in the Americas",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T15:25:05+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/16/new-yorks-vaunted-energy-transition-fading-away/",
    "title": "New York’s Vaunted Energy Transition, Fading Away",
    "source": "Watts Up With That",
@@ -158,6 +396,17 @@
     "But in New York we have Niagara Falls, by far the largest hydro-electric project in the country. On its own, the power plant at Niagara Falls produces between 15 and 20% of the electricity for the entire State of New York. When you see that 29% of New York State’s electricity generation in 2019 came from “renewables,” more than half of that came just from Niagara Falls. Obviously, nobody is going to exclude that huge contribution in determining whether the CLCPA mandate of 70% of electricity from “renewables” by 2030 has been met."
    ],
    "lede": "In the six years from 2019 to 2025, we made it all the way from 29% to 30%."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaXdmR2cwVzQ0c0VXcnQ1RlY3b1A3UUc2LTJCY2pMXy1tTW1kOFh1dkJ1OU9DS2tjVVFpVnphS0RMLXdZd3BLUEZ4Q3VBVHh3eXJWa3RqWndHZkhoUmhYVlVNQ2hfak1jZjI4d2VIRVZTTm5scTl0YmhNZWJFa0hjM0tXNzRJMUd6bmR0TWRhTzVrbmdIV202NS1yYmRUbnZiY3RNMUJLdkV0SjYyOXpmaF9iank?oc=5",
+   "title": "Germany Seeks Extra Gas Options for January as Storage Runs Low",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T12:40:49+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://yaleclimateconnections.org/2026/12/global-warming-can-increase-the-intensity-of-snowstorms/",
@@ -507,6 +756,17 @@
    "lede": "Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0Y0T1pyYnVnVC1QWGh6ZTAyNUh3OE1fbFp0VnFKMVdrdi1WQWdkNjF0WF9ueGhVOVhUb2Npa2xGRE1Gd2RmOUxWalV6cVV0azJnVmZucUdIYmcwS0d1UDE4TGZCRUh2a0hxVmZxQlNRWVpDYlNmbzRFT2k1MFFYUXF0YzBWN3JVcVRZRk84Q3Y1ajZrSW1uZjdBMU51RGp5RUpSSDJtNEcxQU1lWGw1ZUU5M1kxZw?oc=5",
+   "title": "World’s Largest Gold Mine Set to Grow Even Bigger",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T05:00:00+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
    "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
    "source": "Reuters",
@@ -577,6 +837,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ2dkdlZ0TDhaZ295ajAwSE9TNk9LRzVYakZjRUVIMVRjZHV6UlY5YVlwenY3NjAwbHhrdHpneW9Ma3VOUjg0TnJ0M3k5YzBpYWRBZjFQRmV4ZXF3THpWNVo1R1VzeUd1ZXVZWFNnc083WVVtZEwxWXhudjhHU003ck9CQUdUOF82Z3BNUzU2eUxjYnQyNlBn?oc=5",
+   "title": "The world in brief: Trump suggests Zelensky should go; Google’s $1bn AI search settlement",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-16T00:00:00+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkpFRHN0eFMyYlg0ZWFvZHo2eUhsMXRudVJramZDOUJpcVZkd2RSMndFTTNsellHTGxRYTV0SlR0azFjZUx6SWtsdlBrSkNPeEhVUjdIYk9RSTBfeEpwVHl1RmwxaGg2a1FQV2NsenNxbktrYWN2b0lZY3hmS0N0UWZHSW5Oc01GbHNtdHhKMlEwRkNhQ3dn?oc=5",
    "title": "World in Brief: G20 summit concludes; a middle-powers partnership forms",
    "source": "The Economist",
@@ -588,12 +859,47 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN2hsdmM1dTVCRHBEOVJOa0dPcW9ieXROZU9ydjRJZkZaRGRtdUpsMVZPTE5uYXJrMW13eHVVbVNIMWFBVkJHSWo5QkFsNW1UWnJyNEIzMzl2VExNMWdHWXVnOU1fam5wV0JFZHQxY1R5T0NzTS14YS1tVmdQTlNHNjNZY0FKNUFrcXhwcjZRN2l4ZXhkbS0zSEprZzZ3MVZiQXdjckVnajZYanJIT3cxSmc3RnQ?oc=5",
+   "title": "World Leaders Look Past Trump at G20 That Put Him at Center",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-15T23:10:34+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdkpBYk91VFF4anY4Zi1zYVM0end3dWhuOTJsUUt1bVdtdThHTVpONlhWVXZxY1JZeFE0RjNXcUgwNkF3Tk1IVUtHVkZyeU5TMWtSR2QxLVFTNFlUVG9FODlUcjJ2V0VXa2tiN1g0QnFISS1DS0ZwVHdfeEpTaFZNVzBObE1wd0t5MjRZQUpHdEU0SWREbHFYVEM3cFNrUWs?oc=5",
+   "title": "Merz says Germany will end up paying more into EU budget",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-15T23:03:03+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdml6SWh0RUpDc0xTckhqcC1vTlJzMGY1d3Q1Q2hRQ05CV1F4SDNmbzg2TVRNRGVCSTByb1hKYTBsY3dhUVdFM0o2REliVVRhcnEzQzVlbk9Pd0t3ZjdYV2V0S1I0WWVYZGF5MEJnOXRzOW1aZGNRaVU3TXpwTE9rb2Q2QmJpWDM5N3VCWHMwTHNUTVJjd2VOQnZRYk9iZ2lSQlF5TlZPa21xLXNKbjZfQ3BMWnF5eTljd2s1U1ppakRaUGtsYkhQVlpIRDVnOGFOUlhxYTBB?oc=5",
    "title": "Moments leading up to the fatal shooting of Olivia Kim Quinn in San Francisco",
    "source": "Associated Press",
    "desk": "reporting",
    "published": "2026-12-15T23:02:00+00:00",
    "seen": "2026-12-16T08:04:35+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVFJjTFdyOWc2eVB1WWF6Vjk0MDU1TEg3ZTBKaTRaV3FDY1NFaEF6b0V5YjVhOHlWRTRqYmFZOGJBU3lJUmRDakM5T2U5QktBT0JZX0UtV01IMFpuX0otMHpPcjc4YUNJcEtyeVZ1RmJabm9UYVZfNVJSWkNQTzMxNUxzVGN2SkZ2eE1kc05QM09yd0d5ZDJQZzhjVnVTQ0RXTllVM0l1c2VOR3VQUUhhZXh2cFpyZmZfUW9lcDNVVQ?oc=5",
+   "title": "Michigan sues Meta over allegedly profiting from scam advertisements",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-15T22:52:11+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -979,6 +1285,18 @@
    "lede": "The US Environmental Protection Agency (EPA) is planning to shut down a huge public archive of records that chronicles decades of the agency’s policies and responses to environmental disasters."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRFZ0OFQwNTZlRGNjODE3TTYyYkxrSkRFSF84cTBTaW14dkZjVWczdkxQSXpsQzRiR1hfY01jSUU0LWNmX0p4V1VJS2padlFwMGtxcGZhZC1PeUhOZVpyV3hGNmJnQ1NpVjNhVkY2OWN3YzhDZXlrNUVob05JNlRSVGI5TG9obXdPZlVfNEFvcVNKd2xfckVqNk5neWZlNnFmcDBRZXBTU0VUNkkyTlVuWTJEcEFCcmpqeHprcEdwXzR1WFZ6emc?oc=5",
+   "title": "Bangladesh probes Russian nuclear worker deaths as toll tops 50 since 2018",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-15T15:39:03+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZkNONjFYci0xOU9HS1FmMldMX3ViS29lY0tRa0hrdm5QMThnaHQ3cVZaMDdGcnlzRXMwWDRrMFFCOVd4SzNWUW1GMzJQajg2Y0RaVEZ6cXY5ZGtQaVdWYWY3WVF0ODJJa1pQVW9HWU9yblFXUWhveVZmSVNaUTRjVnJrZldLcVE3bG1PZWJHbXFsXzM3c2xEdVYwcjlfcWFDVEdfWHBNbHZseDZHVGxR?oc=5",
    "title": "Cyber-attacks surged in “Black October”. November was blacker",
    "source": "The Economist",
@@ -1167,6 +1485,18 @@
     "Freeman: “Primary care doctors, nurses, or even in some countries, traditional healers have an important role in caring for people with skin disease.”"
    ],
    "lede": "A global survey highlights growing concerns about skin conditions linked to extreme weather and infectious diseases."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeENkVF9RMlFyajY3alRGRnk5S3kwRTJjVW5IOGhkc3ZOUHQ2UVJJc1ZCMmk3Z0pMdkJKczZnYXI4UlJ4NkJWY1ZiUC1sRWI4cEFpczN5YXdhQWh2bF9FalNUbDZCWENObDhhTk55TkwwalJtckhTeU5VU3JiM1drLXdsZDRfYmZ2WWVUTWE5WHlHYWg3Y2tYdlhhejhVdnZkd3E2REI1djhFUQ?oc=5",
+   "title": "State Street explores deals for UBS US businesses amid Swiss capital curbs, FT reports",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-15T11:24:24+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGpwYzdVbzB2SWs0a0Q4YS1tTDFqejhPbnZvcUZPbElXMzJCR0NwdFhmVG9idVE3Um5IVzZBT2U2S19wS3dRQ3VKRnBpdEhuWHpqTWloX0tYdW40NWdoWFozMnNaLWt3aldPMW5GdXk4SFFoUmN2TTg4YWo3cS1FdXVBQmc2TVQwdlliY2hvcHZfa2NVZkhWSlRmOWtXblFxM3JxM2ZBSjVhUTZnY3h6MUF6N3l3X0E?oc=5",
@@ -1395,6 +1725,30 @@
     "The film was created and crowdfunded by the team behind a “first-of-its-kind national emergency briefing” in November 2025. Nine experts gave stark assessments in Central Hall in Westminster of the scale of the changes needed in the UK to adapt to the rapidly changing climate and ecological landscape."
    ],
    "lede": "The government must “level with people” about the scale of the threat posed by climate and nature breakdown, MPs have said."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlFlRjlBeUZSMktxWXFzMlFwSG56b0hXYlVCY0JEQjk5M1g1bTFXSGVfTTBQOWg4Vk9xdjJ1NGkyQjJQUTNNektXMXRCZWZvRndZUV81Wk1zRlZQRHNnWHFyQ2l4a0tQSDcyRjlBNThGSXNBby1TU1E0MU5LNlNUQjQ2N2hXWWpKRmt5MjYzNmpaaDItWU5Kd0VkUEpYUVlsaVMyRmtIMzlfOHZodW93Rk9iSzRwcmNlUnA0?oc=5",
+   "title": "Driverless taxi begins service in Seoul as South Korea chases US, China",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-15T04:34:00+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX1hNbTgxc1YyTkdDS0RCNzQ4eTgxUFBPTnJDRnVyaXd6MXh1Yy1qVG4xNV9KcjUzajh5YUpBbDc5VUdyZFJrRVNwU1doUnI4cldIZUstLW5aaWtpN0IwVHBqY2FXcGxiME1XZUxTS0RDRm9pYlVReTFITmxrRFNBYUdpS2RQcVl3YTlEUzlXeUNiVXVjZHZ2aHJDRm01Z2FKTVoyOVB3aVBrTGFlVDNEMg?oc=5",
+   "title": "AI reality check shifts Asia 2027 IPO spotlight to safer bets",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-15T04:28:15+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQzZ0WXJQUDY2OVhCNEYwdzVuQVlNbmxEUGJabGhxWXljak9TNVhNTm5xblRBb0NTQ2F3eHB6ZHd6blRtTEgwdXJMYmx5MXAtUkZLYXFiRm03SFZyVlVjZ1F4d0x3dllWY0RDMUdNRUFncEtvSi1vVWRxVzQtd2laX0NLTF93ekpOQ3kw?oc=5",
@@ -1630,6 +1984,17 @@
     "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters."
    ],
    "lede": "Miles de millones de personas en países en desarrollo como Guatemala queman el plástico en fogones abiertos, desprendiendo una mezcla tóxica de sustancias químicas peligrosas y contaminantes climáticos."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaGxSTmhsTHlJb2RiODhQMWhmSGpKTkZDU1NVY1Fiel9XWE5MeTc2aXJjVExJSm5yalNZdGQ4dDdYTTNfaktjRGNIQkZwd1lXMTctSmhIeDJLWExnY2kwMjZ0R1l0TnJpRVZRdm5zdWxMUHJOU2hzNll4dWNGNE80N1ZWUlBkTms1N3NwckVCVUpqY192ejdySnhMc000ZDVGQ0hFQ2hmaERuWjBrTWd1X2hn?oc=5",
+   "title": "US Backs $3.5 Billion AI Push in Argentina’s Vast Shale Region",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-14T22:05:46+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://wattsupwiththat.com/2026/12/14/trump-suspends-federal-funding-for-regulation-hungry-california-coastal-commission/",
@@ -1965,6 +2330,18 @@
    "desk": "opinion",
    "published": "2026-12-14T15:50:10+00:00",
    "seen": "2026-12-14T22:44:21+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWVQNTAybTFIby14QnBtRXJuekdlZWhxSDNpM2NqdnNITEpxd2E1SGVsSjFRdXBCV2JraDdjdU5HQmo3dmJvRWloV0d0OVpBVmtzVG5JMVV3RVBTbjdCeThPeFdwY3pyWDE5b2JhNERlN2xESGQyUGhkbTlMWVNnZ0VZQUFZX3lBNzVzT01SbUZyUG5EZ1N3UGlLM3JHWVBIeHFOY0dn?oc=5",
+   "title": "Data platform ClickHouse valued at $25 billion in funding round",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-14T15:20:06+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2326,12 +2703,35 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa1VFSDRfdFdOSVRNR2lFSElNTUN2Rk1adzFCSEhZQTZ2UU5NMG5Xd2Y5Q2dJekdIblI0VHZPbkR0QzBBbE5lbS1kM0dkbmxiQ2FiWTJuSFUzeUM0bTlLeV9PT0xYRDVkMFdOYVhBT29iUVBBaU12aFR3cGMwT3JGb29TSjhSWGZPczA1Tm1kZTc0OFBuTWVQRC1uYnlvcW43a2lHZkpBLUppX053amptYkFkU0doODQweGNmem9EZU9FZURKQWFUYQ?oc=5",
+   "title": "Europe’s Anti-Migrant Pioneer Isn’t Tough Enough for Voters Now",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-14T09:50:08+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRlZlamNfZ2l2clFHWEhrQXg2NDI0SHBudFhZbHE3TW5DWFl3MDN5U1d2QUxJek1HeGEwU0lpQldjYnlUc1VBMXp1enhYQlc1b0ZBWW1YUEYybU4zY2luNGNGaVRkRXpXYmM1VXlpMlhSQ3ZNWF9TdjZZVEZKSm9BbkdLazJZalVTdVJmeFltTFcxY1pqSjNsOUhJZVJPR1ZjVTdITU5mUFFpdElHOXV3?oc=5",
    "title": "Xi Arrives for G20 as US Shrugs Off China’s Chip Threats",
    "source": "Bloomberg Green",
    "desk": "reporting",
    "published": "2026-12-14T09:36:15+00:00",
    "seen": "2026-12-14T22:44:21+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY0k2aTRyeWtUdWl5M251cGJlTkMteC1uVzMzdl9kUTQ5WklEN3gzYS1CMHI1TjNHejdmWm1ob0x6TjhURXhsaWkyWUZaaDdCTEhXYzM3ZUFRNEltSkp1TjhRZlRPRE14MWdRWllxOC1GTG1jdjhuQ081d2pkQ0I4bVNQcHBlb3VfenNESUlQbXREbUdUYTZsejYzR3VuTWtzSHA0bTAxWGdzMGlwZWlsWVhQZGEwck5TbkJjWFIwajRPaWRzckhR?oc=5",
+   "title": "EXCLUSIVE: Myanmar's military-backed government prepares new peace plan to engage rebels",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-14T08:44:23+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3905,6 +4305,17 @@
    "desk": "reporting",
    "published": "2026-12-11T18:19:10+00:00",
    "seen": "2026-12-13T13:31:29+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX05Cc3BVb2lzaTBGM1BHbW5UVVBiUURqT0dhNkNMbTVsM1RGSlU2Y01tTTJ3R2dFSXhpM3NyRDMxbEpHVVFidDQ2emdMRjVKSTUxVUdEenZ0ZWNIeVU1OG1CTVlvUGxDX2xya095Sl9HM0piR0RNcjl1OWkzQkdtOVluWGEzQTctcWFfV0xoLTNobGVpTWFFN0J0eHFqbUl0TlRPS1c2U0hrLUV3Q2c?oc=5",
+   "title": "Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-11T17:54:08+00:00",
+   "seen": "2026-12-17T00:57:03+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -8659,514 +9070,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/the-thanksgiving-noreaster-showed-the-mid-atlantics-vulnerability-to-sea-level-rise/",
-   "title": "The Thanksgiving nor’easter showed the mid-Atlantic’s vulnerability to sea level rise",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-07T14:22:50+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cats": [
-    "Eye on the Storm",
-    "Feature Article",
-    "Oceans",
-    "Weather Extremes",
-    "delaware",
-    "Jeff Masters",
-    "New Jersey",
-    "sea level rise"
-   ],
-   "description": "The storm brought unprecedented coastal flooding to the region. It's going to get worse.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/12/thanksgiving-noreaster-damage.jpg",
-   "paragraphs": [
-    "Hundreds of millions of dollars in storm damage from nor’easters in September and November 2026 along the New Jersey and Delaware coasts would not have occurred without the sea level rise of about 1.5 feet in the past 100 years.",
-    "Natural subsidence is playing a role in rising sea levels in the region, but so is the human-caused climate change that has melted glaciers and warmed oceans. If the sea levels of 100 years ago had been present this year, much of the damage from the September and November nor’easters would have been avoided.",
-    "Sea level rise has made what was, in 1900, a one-in-100-year coastal flood — one with a 1% chance of occurring in a given year — into at least a one-in-24-year flood by 2005 over the entire mid-Atlantic, according to a 2026 study. Most coastal engineering works in the U.S. are designed for return periods of 100 years, so this increase in flood risk represents a drastic increase in vulnerability.",
-    "Sea level rise is often referred to as relative sea level rise, since it reflects not only the rise in waters from climate change and other factors like ocean current changes, but also from the sinking of land at the coast — subsidence. Subsidence in the mid-Atlantic is primarily caused by the compaction of young sediments, groundwater extraction, and the land still adjusting to the loss of glacier mass since the last ice age. Over 50% of the relative sea level rise at some locations in the mid-Atlantic results from subsidence.",
-    "Between 2007 and 2020, subsidence rates of 1.3 to 2.6 millimeters per year were observed over most of the mid-Atlantic coast, compared to 6.25 millimeters per year of total relative sea level rise. Subsidence rates in hot spots like the Chesapeake Bay, Atlantic City, and Norfolk were greater than three to five millimeters per year.",
-    "Although we are confident that the current acceleration in sea level rise will continue because of climate change, predicting the future contribution of subsidence is trickier to predict and subject to large errors.",
-    "The mid-Atlantic lies in a vulnerable location for coastal flooding from storm surges. A large expanse of shallow water lies offshore; the width of the continental shelf narrows from about 120 miles in the north to about 20 miles off Cape Hatteras, North Carolina. These shallow waters allow the powerful winds of a nor’easter or hurricane to pile up large storm surges. The National Hurricane Center’s storm surge hazard maps show that a mere Category 1 hurricane can generate a storm surge of six feet or more from Atlantic City, New Jersey, to Virginia.",
-    "But because the mid-Atlantic coast is oriented north-south, the region tends to escape the most punishing storm surges from hurricanes and nor’easters. These storms rarely have a westerly component to their motion, making direct landfalls unusual. The big exception was Hurricane Sandy of 2012, which was moving to the northwest when it made landfall in New Jersey, setting many all-time surge records.",
-    "With the mid-Atlantic so vulnerable to storm surge, it is concerning that climate change may bring an increase in wetter and more intense hurricanes and nor’easters to the coast. As I wrote in April, at least four factors might increase the risk of a major hurricane in the northeast U.S. as the climate warms."
-   ],
-   "lede": "The storm brought unprecedented coastal flooding to the region."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/07/they-stopped-counting-in-september-lomborg-finds-10300-fewer-temperature-deaths-in-europes-cities-in-2025/",
-   "title": "Lomborg Finds 10,300 Fewer Net Temperature Deaths in Europe’s Cities in 2025",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-07T14:07:00+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cats": [
-    "Alarmism",
-    "Climate mortality",
-    "Bjorn Lomborg",
-    "cold deaths",
-    "Europe",
-    "heat deaths"
-   ],
-   "note": "Skeptic blog",
-   "description": "Using the heat-death study's own data for 854 European cities, warming in 2025 caused about 17,400 extra heat deaths but prevented about 27,800 cold deaths, so about 10,300 fewer people died.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/2026-12-05-lomborg-heat-cold-feature-prague.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Bjorn Lomborg has a paper in Risk Analysis, published December 4, that takes the study behind last year’s 16,500 heat-death headlines and counts the rest of the year. Using the authors’ own data and models for the same 854 European cities, he finds that warming in 2025 caused about 17,400 extra heat deaths but prevented about 27,800 cold deaths, so about 10,300 fewer people died from heat and cold.",
-    "My new peer-reviewed article: To measure how climate change affects temperature deaths, you must report both heat and cold deaths",
-    "In mid-September 2025, researchers at Imperial College London and the London School of Hygiene & Tropical Medicine released a rapid report estimating that climate change had caused 16,469 extra heat deaths in those cities from June to August, about 68% of the summer’s 24,400 heat deaths. The figure was rounded to 16,500 in the Guardian, Bloomberg, and a New York Times piece on “thousands of extra deaths.” The peer-reviewed version, published in Nature Health in October 2026, put the summer 2025 climate-change toll at 16,768 and extended the count to every summer since 2000: 233,626 heat deaths attributable to warming, out of 430,365 summer heat deaths in all.",
-    "The Nature Health methods say “attributable fractions were calculated only for temperatures above the minimum mortality temperature,” and only for June through August. The 2025 report itself ran a sensitivity that also counted cooler summer days; that cut the climate-change toll from about 16,500 to 11,827.",
-    "Lomborg first reproduces the summer heat results, then counts heat and cold over the whole year. The paper’s central estimates for 2025 are 17,380 additional heat deaths and 27,757 avoided cold deaths, a net of 10,324 fewer, with a 95% interval from 3,976 to 17,621 fewer. Since 2000, the same balance shows about 222,000 fewer deaths rather than 233,626 more. The central estimate is that warming saved lives in every year from 2000 to 2025. He has posted the city and country figures at CountTheCold.com.",
-    "A later post looks at the coverage. In those cities, cold killed about seven times as many people as heat over 2000–2025, while major newspapers wrote about seven times as many stories on heat deaths as on cold deaths, and research papers did the same.",
-    "Lomborg, B., 2026, “Informative Climate Change Analysis Needs to Account for Both Heat and Cold Deaths,” Risk Analysis, https://doi.org/10.1111/risa.70441, used under CC BY 4.0. Charts from his December 4 and 5, 2026 posts, used with credit.",
-    "Lomborg continues to compromise his own work. These were weather casualties, not climate change.",
-    "Lomborg was correcting an article which specifically attributed increased “heat deaths” to climate change. He was making the point that the original article was cherry picking a small subset of data to draw an incorrect conclusion. He was not obligated to correct the original article’s incorrect reference to climate since that would divert readers from his main point on the incorrect data leading to an incorrect conclusion."
-   ],
-   "lede": "Using the heat-death study's own data for 854 European cities, warming in 2025 caused about 17,400 extra heat deaths but prevented about 27,800 cold deaths, so about 10,300 fewer people died."
-  },
-  {
-   "url": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
-   "title": "Chevron’s LNG plant in WA burned off six times more gas than expected, FOI reveals",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-07T14:00:27+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cats": [
-    "Energy",
-    "Western Australia",
-    "Gas",
-    "Climate crisis",
-    "Fossil fuels",
-    "Environment",
-    "Australia news",
-    "Chevron"
-   ],
-   "description": "Documents show greenhouse gas footprint of Gorgon gas project off Pilbara coast significantly larger than estimated, while also releasing unburned methane",
-   "image": "https://i.guim.co.uk/img/media/faa5166a612505751e3a7e17e9e3171134d7b3e3/0_0_3478_2782/master/3478.jpg?width=140&quality=85&auto=format&fit=max&s=9e08a56d0179dfbc7eeb7a5c26b0b9b9",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "A giant Chevron fossil fuel plant in Western Australia has burned off excess gas at a level six times higher than initially expected, substantially adding to its large greenhouse gas footprint, figures obtained using freedom of information laws show.",
-    "The revelation follows a separate investigation by WA regulators that found Chevron’s Gorgon liquefied natural (LNG) gas development off the Pilbara coast had also been releasing large methane plumes to ease pressure building in its struggling carbon capture and storage (CCS) system.",
-    "Documents obtained by the Guardian and investigative journalism organisation Point Source show 217,338 tonnes of unused natural gas were burned off – a process known as flaring – at the Gorgon LNG development off the Pilbara coast in 2024-25.",
-    "This produced the equivalent of 621,371 tonnes of carbon dioxide. In 2015, a preliminary forecast by Chevron suggested the annual emissions from flaring at the site would be only 100,000 tonnes.",
-    "The executive director and founder of oil and gas monitoring organisation Oilfield Witness, Sharon Wilson, said she was not surprised by the difference between Chevron’s 2015 estimates and the recent elevated flaring levels.",
-    "“It has become industry standard behaviour for oil and gas companies to deliberately lowball pollution estimates [at the planning stage] so that they can get permission to build facilities, because they know that they won’t be shut down once they are up and running,” she said.",
-    "The amount of flared gas at the Gorgon LNG plant has raised doubts about fossil fuel data released by the World Bank, an international development institution based in Washington.",
-    "The documents revealed flaring emissions at the Gorgon plant are more than 25 times higher than the World Bank estimated. The bank suggested only 8,551 tonnes of unused gas was flared for the same period.",
-    "In a document published in June, the World Bank estimated LNG terminals across the globe were responsible for flaring more than 3bn cubic metres of gas in 2025. Experts now believe the true figure could be much higher."
-   ],
-   "lede": "A giant Chevron fossil fuel plant in Western Australia has burned off excess gas at a level six times higher than initially expected, substantially adding to its large greenhouse gas footprint, figures obtained using…"
-  },
-  {
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/07/expecting-a-baby-in-a-climate-crisis-jess-harwood",
-   "title": "I'm expecting a baby this summer. Is that wrong, given the climate crisis?",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-07T14:00:26+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cats": [
-    "Climate crisis",
-    "Pregnancy",
-    "Parents and parenting",
-    "Environment",
-    "Children"
-   ],
-   "description": "Rather than despair, I have been seeking some wisdom from others",
-   "image": "https://i.guim.co.uk/img/media/7cf2653860bd8f38cbda106b41edfb0c3a55b93d/33_0_2749_2200/master/2749.jpg?width=140&quality=85&auto=format&fit=max&s=7dcaf1d5746b439886821e54a3d89a45",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "N othing makes me feel angrier about those in power driving the climate crisis than extreme heat. During the latest heatwave, I’ve been hot, cranky and also pregnant. The higher body temperatures and dangers of heatwaves during pregnancy are no joke. This summer is likely to be one of the hottest on record, and I can’t stop thinking about what summers in the future will be like for those yet to be born.",
-    "With no air-con at home, my partner dabs a wet cloth on us in front of a fan as I hear the Albanese government has approved the biggest expansion to a coalmine ever proposed in New South Wales. Smack bang in the middle of a severe heatwave. Just weeks after being lead negotiator at the UN climate talks, which failed to reach an agreement over the inclusion of coal, oil and gas. It’s like raising the middle finger to future generations.",
-    "The sense of hope I had on Labor’s win in 2022 has long since evaporated. Forty-one approved coal and gas projects later, I feel conflicted at becoming a parent at this stage of the climate crisis. Am I doing the wrong thing?",
-    "I’ve held a range of opinions about whether I should have children over the years, views personal to me as someone who worked in climate advocacy. I’ve felt it’s unethical for me to have a child knowing the trajectory we are on. I’ve felt I would despair being a mother, watching the world’s ecosystems and communities unravel.",
-    "Aware that these thoughts are still simmering under the surface of this big life change, I contacted a few people who work in climate science, academia and advocacy for some wisdom.",
-    "Indigenous peoples have already lived through catastrophic times. Having children must have been terrifying but ultimately was an incredible act of resilience, defiance, survival. Dr Amy Thunig-McGregor, a Gomeroi academic specialising in education, a writer and a mother, shares a perspective with me that is fortifying. Thunig-McGregor sees raising children with an understanding and respect for Indigenous cultures and, particularly, supporting Indigenous children to step into their roles as future custodians, as an active solution to climate change, inequality and injustice.",
-    "Reminding me that “a child and Country-centred approach, and the intention of raising custodian-minded future ancestors, matters”, and that over 80% of the world’s biodiversity is cared for by Indigenous peoples, Thunig-McGregor encourages me to support organisations such as Seed Indigenous Youth Climate Network and SNAICC National Voice for Aboriginal and Torres Strait Islander Children. This is a welcome reminder that we can actually do something to bring about a future we want to see, rather than just wallowing in our worries.",
-    "Speaking of managing worries, I’ve been wondering how parents who are also scientists cope, being at the forefront of the latest climate research.",
-    "Dr Linden Ashcroft, a climate scientist at the University of Melbourne and mother of two, says having children brought the worst case scenario climate projections into sharp focus for her, but that thinking about the future as an “apocalyptic wasteland” doesn’t serve anyone. Ashcroft says she tries to remember that among the hard times, the future will of course contain love, laughter, family and community, awe and joy. The urgency and importance of working in the climate space is a tension with her being a mum. Ultimately she wants to be present with her children and wants them to know that she did all she could with the skills she had to leave them and the planet in a safer position."
-   ],
-   "lede": "N othing makes me feel angrier about those in power driving the climate crisis than extreme heat. During the latest heatwave, I’ve been hot, cranky and also pregnant."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaXRNMndrUk1aVk9nOUl5VjJpVkRySnY3M2NoT1dSNks2QnBNS19lN2JmWGN6UVExTkRqUE44YTFrQ2NlSG1KcFh4Vk5UQTNNUUd6MmwxR1hRSElIVVZtcC1MRjR0WGo1NGdVdzlabW9kWENfeTl5M1BORU15bkc5TmJUT1EtSlZyTnFaMnVMQ3NHNkdfQnBBZ1JhS2tRcWgwTlpXZFNBZTdoWFhpZnBEYW5JR2RlSjItd1p1X2RrOA?oc=5",
-   "title": "Green Stocks Underperformed in 2026. Will Next Year Bring a Re-Rating?",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-07T13:09:08+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnhoY0VpUm1INXctalF3YWYtbWdFZkMtcUZKYjlZb1Q0N0ZLdFNyc0xLbXA0bkxVR0tyOVR1RTU0Tk9TdWNfRFNCZlVldGxNOEx3M3ppWVdzZzJDQmZUVVJRRnVPbUlTSVBiM2NNOTNuX1VHcGJaVHBobUN0S3A5UFlCVEl1Y3JYZjhUblpQYlItYXQyZjdrVlJBWE9SUG9ZTXNoWDFjTm9fMDdseWc?oc=5",
-   "title": "AI Firefighting Drones Are Taking Off in the Wildfire-Prone West",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-07T13:00:26+00:00",
-   "seen": "2026-12-08T05:03:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeldqNE8zWlNwa2ZhbW96Yi14b24xU0xXZUtQbGdfaGN0OHgzZmhBLWxtRVhUWEk3S3loQncycWdSaFFBelF0TS1WVHVOX0JDQWhLdTdPQ1lGazBkdHZ1SFpMdlhrZTVlV3k2QkFUaTJvSzdfUmFKQ3VzYzlqUExOZnl0REdLbFNyX3dTXzlZZzJQMlFETHVxM1BfaGNMeDNnTzFCeWxRLXMxUUw1a055RVNWN2tYcWhHQmpDQVNsZlJlSG1uZ09zN0ZR?oc=5",
-   "title": "Iran Attacks on Ship-Transfer Hub Are a New Hurdle for Oil Flows",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-07T12:46:57+00:00",
-   "seen": "2026-12-08T05:03:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORjdHZFU2YzNOUk1GVk9hdmliUjE0REMydDIxdXkxVEdNS1BaaGgzMG83SjU1TGRlcllUWFZzSFVVcGZSRUlGcDNNWVpxYlRtWDh1MU9sZlAtQThPLTRBYzFlY3lDcjBLakw0S1hvbHJzUGUzY0ZGWmczNUJqRWZjMlcwNUdxTHEyWkN5VjFqNC1iZi1OZkFNLTRhdEw1dktEX09hRENpR0FFdTAwdWdwZmtCVzNFdC1Bb0N0MWo5eDJXU3J6VC1aNg?oc=5",
-   "title": "The Climate Issue newsletter: The greatest geoscientific show on Earth",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-07T12:41:16+00:00",
-   "seen": "2026-12-08T05:03:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMGVpd083VlUzTFFqRW4yVF9FSlc1ekVzZS1MSWc2WlJEOGtiWUpwQlFLR01fZEZBUEpxSnNSb3Bzb2tvMjkzbTZEc0FDNldOd2dLa1ItQksyRXFha196MjQwY0pEWXdXdFBSeHNRWUdQYXV3V2s5YlVHRGRVSGp5SnV5bHc1SUVIXzR3UlFSMkRIdjA2R2lfSUR4aHNrQml3Ym8xcGEzWmVNQnQydlZVcGFDcDVJMDM4WGFMZEg2T3M?oc=5",
-   "title": "Tata Sons IPO may include stake sales by group firms, Bloomberg News reports",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-07T12:26:15+00:00",
-   "seen": "2026-12-08T16:46:12+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5",
-   "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-07T12:00:01+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/ai-and-machine-learning-could-help-scientists-find-better-formulas-for-batteries/",
-   "title": "AI and machine learning could help scientists find better formulas for batteries",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-07T11:59:00+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cats": [
-    "Audio",
-    "Energy",
-    "Solutions",
-    "Chicago",
-    "Illinois",
-    "United States"
-   ],
-   "description": "Researchers are streamlining the search for battery chemistry that improves cost, safety, and performance.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/120726_battery_1600.jpg?fit=1600%2C900&ssl=1",
-   "paragraphs": [
-    "In modern life, batteries are everywhere – from remote-controlled toys to electric vehicles to large energy storage projects on the power grid.",
-    "Amanchukwu: “I think everybody understands the importance of having a battery that can last longer, a battery that can fast charge, a battery that is cheap.”",
-    "So Chibueze Amanchukwu of the University of Chicago and other scientists are hard at work developing the next generation of battery technology.",
-    "Amanchukwu’s lab focuses on a key part of a battery called the electrolyte. It’s the material that allows charged particles to move between battery terminals.",
-    "The exact mix of compounds – for example, salts and solvents – that make up the electrolyte can impact a battery’s cost, safety, and performance.",
-    "To speed up the process, his team now uses AI and machine learning to identify promising formulations, which the researchers can then make and test in the lab.",
-    "He says the approach could accelerate the development of new battery chemistries – and help speed the transition to a clean energy future."
-   ],
-   "lede": "Researchers are streamlining the search for battery chemistry that improves cost, safety, and performance."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSkE1QVdsMlNUWlBmMmEwYXNlSVVkVk5Xc29nc0Z0SmpYOE8tRUJmeV9Jc0U2ajZBNGlKS29CRG5ZeHdTSG1LTnhMLTFXbVk4Y2pveS01WjQ2R2NvMm4xQnR4aTg2ZzRzdW1GSnhrSlBXTGt6RWt3Tk01U3Bmd2dzcXlFZUVqQQ?oc=5",
-   "title": "Cryptonite: has AI cracked bitcoin?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-07T11:49:30+00:00",
-   "seen": "2026-12-08T05:03:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUMyOHBLaFFZZTZwbUFNTVFVc3lRd284RV8yVDVONEZjRFk5YzN1MmlwYXlZZG52THMySnV4dENBcGZsbXlaODdpWC1HVXk1d3dhck5VLVo2TS1tRmVFaGhFbGMtbWVaTEJwYnBEVnZDMHQzU2pKUDRIdWhMQVRPdnVhMkVLLW5kV0NWdG5TTEFTRktydHlCVl9LeldDbWpaRFhVcGprTlg1Z2VVXzBmY2ViOTk?oc=5",
-   "title": "Gambia's Barrow holds off six challengers to win third term as president",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-07T11:13:03+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMExOejMtUkU4UXp1UHhJVFJtX3lwLUg1enJmbGVsaVAwelppc1FwQktjN2JZdC1adER2clktUjN2WnF3ZWJQbl9uamY3dDEwd05jZWE5R0pIRUk0VHFVdEJxLWxzTnphS3Q2WTI1Z0FLUUZvWFF3ak1QV2std21FeXNFTzI5WEU5VWRvOVEzTktPYVF0b2IyYU9sZ0FycVhKM1hyMHpqS095TTlZQ2FQMnRvWGZWeFh1Nzlub0YyNi1QU3pQd2JqZF9RY2hyR3BZalVvZUJpUFNfc1UzQXRUc0NuQ0ZUR0ZtY256dQ?oc=5",
-   "title": "COP31 fails to advance methane cuts, despite warnings over rapid warming",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-07T10:58:46+00:00",
-   "seen": "2026-12-08T05:03:53+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.climatechangenews.com/2026/12/07/for-the-marshall-islands-no-cop-deal-was-better-than-a-bad-deal/",
-   "title": "For the Marshall Islands, no COP deal was better than a bad deal",
-   "source": "Climate Home News",
-   "desk": "politics",
-   "published": "2026-12-07T10:46:01+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cats": [
-    "Comment",
-    "Justice",
-    "Politics",
-    "Climate finance",
-    "cop31",
-    "TAFF"
-   ],
-   "description": "We are part of a group of countries not willing to compromise our future as the world rushes towards 1.5C overshoot",
-   "ftries": 3,
-   "lede": "Breaking consensus at COP is a big decision for a small island developing state. So I want to make sure that the world is clear why we did it, and what we think it means for our future.",
-   "cop": true,
-   "fetched": true,
-   "image": "https://www.climatechangenews.com/wp-content/files/2026/12/UNFCCC-COP31-0768-Cover-decision-Pacific.jpg",
-   "paragraphs": [
-    "Breaking consensus at COP is a big decision for a small island developing state. So I want to make sure that the world is clear why we did it, and what we think it means for our future.",
-    "This year, the United Nations Environment Programme found that crossing the 1.5°C warming limit is inevitable. This COP's success rested on whether we agreed on a credible and comprehensive response to that overshoot – by reducing our dependence on fossil fuels, and moving us forward on the finance needed to protect ourselves, and to respond to climate impacts."
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa3JKY3FDd3JNZjAyOTRiVm90QWtNc0tSU0Y5Q0QxdWRqT1FWbi1IODNJUG5lU1VQYUlHZEV2aHBnWHdiZ1NlY1VVM1BDdFgwNG5JNHVvX3czUWpoWnZ0Wnc4WWxJNDFSZ2g1cDNyenNtdTdKN0F3Xzk4bzRJZ1p3SkdneFNkcDhwNWN0YmxIbWZvSzViV3dtdm9rSzcyWWpGUTJlNEh6R2JURVIwQzE5S19pQTVNY3VFdDJ0c0VUSmxxS0MtVUpyNnF3?oc=5",
-   "title": "Billionaire Duke Doubles Down on Canada Property, Exploiting Trade Agenda",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-07T10:30:00+00:00",
-   "seen": "2026-12-08T05:03:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/07122026/inside-climate-podcast-pennsylvania-abandoned-wells/",
-   "title": "Abandoned",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-07T10:30:00+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cats": [
-    "Inside Climate"
-   ],
-   "description": "This week, Inside Climate goes back to the birth of America’s oil industry and looks at what it’s left behind—in the form of leaking gas and abandoned mines.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/InsideClimate-preview.jpg",
-   "paragraphs": [
-    "The oil and gas industry has left its footprint across vast swaths of the American landscape.",
-    "KILEY BENSE: People listening may or may not know that America’s oil industry was born in western Pennsylvania in 1859. The very first commercial oil well was drilled in PA.",
-    "KILEY BENSE: Some of them are leaking different kinds of gases like methane, which is a climate pollutant.",
-    "ANYA LITVAK: Some have been shown to leak other hydrocarbons and volatile organic compounds, including things like benzene, which is carcinogenic.",
-    "Inside Climate News and the Pittsburgh Post-Gazette set out to identify where these oil and gas wells are located in Pennsylvania, and what’s being done to plug them to better protect public health and the environment.",
-    "JESSICA SHIRLEY: It’s going to take us years to be able to plug all of the wells that we have. We know of about 27,000, but we suspect that there are upwards of 300,000.",
-    "ANYA LITVAK: I talked to a woman who’s been waiting for two years now after identifying a well in her backyard. She said, “I’d like to have it plugged in my lifetime.”",
-    "When you think of the oil and gas industry, images of the Permian Basin in Texas often come to mind. And while Texas is currently the top producer of U.S. crude oil, it isn’t the birthplace of the industry.",
-    "That distinction belongs to Pennsylvania, where the first commercial oil well was drilled more than 160 years ago, tapping into rich oil fields.",
-    "Over time, as the oil dried up, hundreds of thousands of wells were abandoned and orphaned because they no longer produced fossil fuels."
-   ],
-   "lede": "This week, Inside Climate goes back to the birth of America’s oil industry and looks at what it’s left behind—in the form of leaking gas and abandoned mines."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGl2WVVITkktTjRIX01lVnlxcVd6QmRPcUdXZmU1aFR2OHl0YXR3d09nbGtKS2dQQUhISHdhR3Vkdl9jaGVfRldHTmN5NWdDU2dyWWhsWmpKcjVha1paN2oxN0t2NnRLLU1CQW43QmRDVHl6a05xMzZZcHl1YlVqMEgyNklqb3Z0LV9EN3RROVBfN1BsUjRfN1dTRGpOM2RmWXQ3bFNkeS12UzRIOGhiV0hYOA?oc=5",
-   "title": "Failures in Global Climate Diplomacy Are Sparking a UN Rethink",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-07T10:21:30+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPczA4UjNxZmJ3eE41Wl90Q3JEUS1qLWtpb05scXcwMW90RHVabG84dS12UmQzeS11eHdBWTF1QkVfTkk3RUl1NF9icm4ycVpwcWNMSzVJMG15OFViQl9BY0E1aTdjQUw5RVJWN1RXeHlNbkw4aG1xZ2tVQ3ZQTHVyRndGTmFkZWtTX3R3?oc=5",
-   "title": "Why democracies must outproduce China",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-07T10:10:45+00:00",
-   "seen": "2026-12-08T05:03:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcHcybTNFVExETHhSOTQ4MEtMXzlkTTAzOFVuNDlZUU9HTHZSanVGWG5IWTBoODNBbXdpcGk2dFcyV1lIUEJiM0t2UlJITmE3dHg3cWM5S085cVRjclk0UkpFZXAyZGhncnRuVW5PMWs3aTdOcWg2enhqUFdmbHJnbEpXU2NpZnRvbmh5b0huWGpXdVRtMVpmeEpfbDZWN3gwb0hGYzE2ZEZ3TElXVUtZamhERldYaHN3OHZEbEE0ZjJwMk03YjJCcE00QXdmVVBsY05INm5hTDdzcktfdFliT0tn?oc=5",
-   "title": "Can energy transition credits help Asia wean itself off coal?",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-07T10:10:22+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/07122026/exotic-animal-cafes-in-america/",
-   "title": "Exotic Animal Cafes Are Leapfrogging From Asia to the US—and Causing Problems",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-07T10:00:00+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cats": [
-    "Justice & Health",
-    "Animal Justice",
-    "animal welfare",
-    "Animals",
-    "Capybaras",
-    "Exotic Animal Cafes",
-    "Florida",
-    "Japan"
-   ],
-   "description": "Animal-care issues and other troubles have followed in the wake of this new twist on petting zoos.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2161618095-1024x683.jpg",
-   "paragraphs": [
-    "In South America, capybaras—the world’s largest rodents—roam freely in herds across tropical wetlands, grazing on grass or taking a dip in lakes and ponds to escape the heat.",
-    "In St. Augustine, Florida, the animals can be found in an office suite next to a real estate firm.",
-    "The concept was borrowed from Asia, where exotic animal cafes have exploded in popularity over the past decade—showcasing everything from owls to otters. But just as the trend picks up in the U.S., countries including Japan and South Korea are clamping down amid a flurry of animal welfare issues, disease transmission risks and conservation concerns at cafes across the continent.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "Now, government agencies, scientists and conservation groups are flagging some of the same risks in the U.S.",
-    "State and federal government documents obtained by Inside Climate News show several wildlife infractions by the owner of the Capybara Cafe, including the death of four capybaras from late 2024 to 2025, which prompted concerns about “potential mistreatment” from veterinarians who treated the animals. The owner denies any mistreatment and says several of the capybaras were in poor health when she acquired them. Other new wildlife cafe experiences across the country are operated by companies with ​​past issues at longer-standing animal encounter businesses.",
-    "While many exotic animal cafe operators say their encounters promote conservation, wildlife advocates are questioning the entire concept. They’re worried about both animal and human wellbeing if it continues to proliferate in the U.S."
-   ],
-   "lede": "Animal-care issues and other troubles have followed in the wake of this new twist on petting zoos."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/07/weekly-climate-and-energy-news-roundup-717/",
-   "title": "Weekly Climate and Energy News Roundup #717",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-07T10:00:00+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cats": [
-    "Climate News Roundup",
-    "twtw"
-   ],
-   "note": "Skeptic blog",
-   "description": "\"In wartime, truth is so precious that she should always be attended by a bodyguard of lies.\" – Winston Churchill to Stalin, November 30, 1943",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/twtw-glacier-np-st-mary-lake-ai.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Quote of the Week: “In wartime, truth is so precious that she should always be attended by a bodyguard of lies.” – Winston Churchill to Stalin, November 30, 1943",
-    "Scope: This TWTW begins with different views on the failure of UN COP-31 and continues with different views on what may come after COP-31. TWTW discusses some possible new causes the UN may attempt. TWTW discusses the re-appearance of the “ozone hole” over the Antarctic. TWTW discusses a biography of William Happer and concludes with a brief discussion of the false energy transition.",
-    "COP-OUT: The 31 st Conference of Parties of the United Nations Framework Convention on Climate Change (UNFCCC) ended without a cover story. The traditional agreed upon report was not agreed upon. There are a number of interpretations as to the cause and the consequences. Paul Homewood wrote:",
-    "“While the media has been blaming fossil fuel producers for the breakdown of COP31, that is far from being the whole story.",
-    "As I pointed out earlier, the idea that a nuance of wording brought the whole thing down is a stretch to say the least.",
-    "“The EU has rejected this text, but it cannot wash its hands of the wreckage it helped create. Adaptation, finance and the Just Transition mechanism are dead in the water, while loss and damage has been systematically erased from these talks. For countries facing failed harvests, destroyed homes and mounting debt, this amounts to abandonment by the wealthy nations most responsible for the crisis.",
-    "“Europe’s hypocrisy is staggering. Its governments demand fossil fuel roadmaps from others while expanding fossil fuels themselves and blocking the finance poorer countries need to make the transition. Without money and credible action at home, those demands are hollow. The EU cannot help to sabotage the negotiations, then pose as the climate conscience of the world.”",
-    "African nations and other third world ones are not interested in the intricacies of COP Agreements.",
-    "Of course, they have been told for years that every bit of bad weather and failed harvests is because of fossil fuels. Many therefore call for these to be phased out.",
-    "But what really motivates is what they see as the unfairness of it all. Europe and other wealthy countries have not only enriched themselves with the help of fossil fuels for years."
-   ],
-   "lede": "Quote of the Week: “In wartime, truth is so precious that she should always be attended by a bodyguard of lies.” – Winston Churchill to Stalin, November 30, 1943"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdFdHQnlMWk9qbGloc0NaYWdsc3hOa0ZoQVhkX0ZDWFhNVjNtYlJ1d1VQTzNoaFdJMEdsSE9HVDd4OFpLVVJuTlZ6bG5tblNwenZMN1VVMGtjcVJFNEQ2NkhXUEMxbjVpaXlncWN5ekxmQVVxZ3pXNjNsQjR2MHpISEFxWVJKeU5OUFZEVHZpcWxuWTlDUG5BT2tDaUNuVFYyUnRzWjlBQmFXemtCbW9nZmlicFF0SHNJRmI4ZHBnRjNqcmY5bWh2RVln?oc=5",
-   "title": "WiseTech founder Richard White enters financing deal over 42 million shares",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-07T09:11:43+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZW84M21TaDA3amJyMU5hV21vU3A1WW44aFVNcnJQNS1idzdfbEpvd2ZCUDAzZDMzdTJOTDNjdjF6RG5UQWo2LU5HRE5zNGE4XzN3cURMS0J0WHpndDYzYUhsSXFDbnh6bm15VU5WYXpfU3M5SDIxeE5lVWlRQ3ZrcUlJQ1NURzhiODRXU1ppTUtsQWFhT2xjSXlxXzZVUjJpVE9MTzllUzNlSjVqYzNfVm53Nm5SOWF5VUdnUWJFLW9aTnhVbjJBRE80Ry1ZQmM?oc=5",
-   "title": "Honda shares gain 2.3% after report veteran engineer Shikama to become president",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-07T08:31:19+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2tJV3ZDWEVpZXZwMXBFTkQtZDZYeDJPWFRpWFpsNUhjb2d3VVVvUFpaa3pGUHVVaXpzUzdsTGVPUkhzZEpqS0FBWlBJdXZPV2dfZXh0SEhfVW5UdkVhbG0xWFI1VWtQNzN1QWZPaE5mSHB5RHd5LUNFSWY3Yk5teEg0dzVIbXJDazBicWNCUDluTWczRGFVMnBBZXlHMExlUHkyZlV6aW01UVJwbzF6MXFHZWNJa181SGczdENpa0dDTkp4Tnc?oc=5",
-   "title": "El Niño’s Global Economic Toll Is Taking Shape in Rural India",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-07T08:00:00+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTJSTHl5WTRTY3hsQV9YRzVyN0R6RTRnZC1iN1RVYXJQOVg0eFRKWnJQSXk1ckpYQTY4NUY5NkEwUHpXNFZjcGdCTHFkNlBfQTNWN2ZaZGg1SHRyN3pYNzg3SjVVNVZSd2FQdzNrTnJYQXNUb1ROODNBejhVMmlXSm5RUHhZY2NpZmRxOGdYYnpWdEh4YTIwRXU4VjUyZXVUSWNJWlZ3b3d1eHJl?oc=5",
-   "title": "German Factory Orders Unexpectedly Sink on Cars, Machinery",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-07T07:10:00+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/business/2026/dec/07/shrinking-tubs-higher-prices-why-the-climate-crisis-is-the-grinch-for-christmas-chocolate",
-   "title": "Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-07T06:00:17+00:00",
-   "seen": "2026-12-07T15:27:20+00:00",
-   "cats": [
-    "Food & drink industry",
-    "Chocolate",
-    "Commodities",
-    "Climate crisis",
-    "Business",
-    "Environment",
-    "Christmas food and drink",
-    "Nestlé"
-   ],
-   "description": "From Quality Street to Celebrations, Toblerone to Terry’s Chocolate Orange, cocoa price hikes have hit festive confectionery hard",
-   "image": "https://i.guim.co.uk/img/media/a49be8b88671bc8812fd1696f6ce0f6b0838e952/44_0_2041_1632/master/2041.jpg?width=140&quality=85&auto=format&fit=max&s=da6d021817d72c1c8ea6012e87a9412d",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "The Christmas tradition of diving into a box of Quality Street or Celebrations costs as much as double what it did only a few years ago, research shows, as tub sizes have shrunk dramatically and manufacturers face soaring costs to keep the festive treats on shelves.",
-    "In the last five years, the price per 100g for box of Celebrations or Roses has more than doubled, while Quality Street has risen by 73% and Terry’s Chocolate Orange by 139%, according to the Energy and Climate Intelligence Unit.",
-    "Manufacturers have responded with price rises, as well as “skimpflation”, where the amount of cocoa is reduced or substituted with cheaper ingredients, and “shrinkflation” by reducing the size of products.",
-    "The weight of a box of Celebrations has experienced a touch of the Grinch, shrinking by 23% between 2021 and 2025, from 650g to 500g, a phenomenon repeated across numerous chocolate products.",
-    "Meanwhile, the Guardian reported last year that Quality Street has been put on a diet, losing 50g in weight, taking it from 600g to 550g.",
-    "Nestlé has also made alterations to Quality Street’s “Purple One” and “Orange Crunch” chocolates. As well as changing shape, they are now lighter: the unwrapped Purple One used to weigh 9.59g and is now 8.46g. The new look Orange Crunch is down from 9.06g to 8.72g.",
-    "However, according to analysis by manufacturers, chocolate prices have risen by less than the EICU’s estimates. The manufacturers’ estimates from 1 January 2022 to 21 November this year has Quality Street prices up by about 23%, Celebrations and Heroes up 48%, Roses up 61% and Terry’s up 90%.",
-    "A spokesperson for Nestlé said: “We know value remains important to shoppers, which is why our Christmas 2026 range includes a 550g Quality Street sharing tub, the same weight as it was in 2025.",
-    "“Each year we introduce a new Quality Street range with formats, sizes, weights and recommended retail prices based on a range of factors including the cost of manufacturing, ingredients and transport and the preferences of our customers and consumers.”"
-   ],
-   "lede": "The Christmas tradition of diving into a box of Quality Street or Celebrations costs as much as double what it did only a few years ago, research shows, as tub sizes have shrunk dramatically and manufacturers face…"
   }
  ],
  "dropped": [

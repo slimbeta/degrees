@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:39:05+00:00",
+ "updated": "2026-12-18T05:27:09+00:00",
  "briefing": {
   "headline": "Fossil fuels, extreme heat and flooding",
   "period": "Dec 11–17",
@@ -45,6 +45,110 @@
  },
  "articles": [
   {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5",
+   "title": "Asian Stocks Rise, Yen Holds Gains After BOJ Hike: Markets Wrap",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T04:37:00+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
+   "title": "US says China inaccurately quoted Trump on Taiwan",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T02:57:22+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/17/practical-environmentalism-realistic-cost-benefit-required/",
+   "title": "Practical Environmentalism: Realistic Cost/Benefit Required",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-18T02:04:00+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "cats": [
+    "Climate Economics",
+    "Energy",
+    "Opinion",
+    "Bjorn Lomborg",
+    "energy poverty",
+    "social cost of carbon"
+   ],
+   "note": "Skeptic blog",
+   "description": "Restoring it is not anti-environmental. It is the condition for environmentalism that is practical rather than performative.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2025/01/Dung_cooking_fire._Pushkar_India.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Ed. Note: The post below is a common-sense call for cost-benefit analyses to be based on economic realism about human betterment. The “social cost of carbon,” for example, does not consider the CO2 benefits of warmer winters and global greening. Worse, cost/benefit studies have often been based on exaggerated climate-model predictions, such as the infamous, now rejected IPCC RCP 8.5 model. In any case, government intervention into voluntary market transactions should bear the burden of proof–and include the dangers of “expert failure” and “government failure” when considering attempts to address “market failure.”",
+    "It has been sidelined by an approach that treats energy development as an environmental moral crusade rather than a practical human project.",
+    "The result is that basic cost-benefit analysis—the same discipline a Wisconsin farm family or a small manufacturer applies every day—has been allowed to drop out of the global energy and economic development discussion. That omission has real consequences for the billions of people still living in some form of energy poverty.",
+    "Practical environmentalism starts with measurable outcomes: cleaner air and water where people live, better health, longer lives, and rising incomes. It does not begin with highly speculative targets (like Net Zero) or absolute timelines (like current EU dates) that ignore the trade-offs. Cost-benefit analysis is the tool that keeps the discussion honest. It asks what a policy or investment actually delivers, at what cost, and for whom.",
+    "Without it, energy debates drift into environmental ideology, and the people who can least afford the costs pay the highest price.",
+    "The scale of the unfinished work is not abstract. Recent tracking reports show that roughly 655–730 million people still lack access to electricity, with the vast majority in sub-Saharan Africa. About two billion people still rely on polluting fuels and open fires or inefficient stoves for cooking.",
+    "Household air pollution from those practices is linked to roughly 2.9–3.2 million premature deaths each year, including hundreds of thousands of children under five. Women and young children bear the heaviest exposure because they spend the most time near the hearth, or collecting fuel and water.",
+    "These are not distant future risks. They are daily, measurable harms that modern energy can reduce.",
+    "Analyses that apply cost-benefit methods to development priorities consistently rank energy-access high. Work associated with the Copenhagen Consensus found that expanding access to modern cooking fuels and electricity yields strong returns—on the order of several dollars of benefit for every dollar spent, and higher for more targeted approaches.",
+    "Doubling research and development in energy technologies scored even better in some estimates. By contrast, simply doubling the share of renewables in the energy mix scored poorly relative to the resources required."
+   ],
+   "lede": "Restoring it is not anti-environmental. It is the condition for environmentalism that is practical rather than performative."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGdqclZzcWZWejBhMjNzdU84U3dnQWxyMC1FSHp1Ym1TTnYwVDc2eWtrUFcwN2lBLXQ2eldMaFJMTDNFWU1BdTI0OUhwZElKeFp0UWpVcWRQaEUxZER6V0p0c1ZVV2pqRmJpaDdSWDlHbFFHNGhYaWI4Z21mM2ZWZmtUUUtZOFdzbU4xVFQtWmJIdGNwY1AxSjFGTGVEOTN3eERVamVZTGo2eEMzRVpNQWo5MnVnR3Nh?oc=5",
+   "title": "Congress overrode Trump’s veto of Epstein transparency bill. Now what?",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T01:09:45+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5",
+   "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T00:59:00+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNFRWUUV2SXZSbnVkdjZ0MkFkZmtLRXlDWjVvbjJfMUhGaU56NkVJcmNSOUZTVzcwbTI2YWxnRTB2VEgxTURqQ2wtaUVaNjRmbUI0T2t1NGhIREpGTlBXSXdWNU5vSW9yTjc3cXFNR2JseDR5SUpkUUdZd0plSG1WV1pWWlBRZ0p4TzBFT1ZlRE44aWowdEtScHcwMnAyZ0o4dTFNQllTNmlJS213TFo2R01aSFBjamVicVZyVA?oc=5",
+   "title": "Arkansas Supreme Court suspends chief justice amid bar exam scandal",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T23:45:02+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5",
+   "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T23:36:09+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/",
    "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
    "source": "Inside Climate News",
@@ -78,6 +182,18 @@
     "After concerns were raised, the commission agreed to examine Georgia Power’s real-time pricing program."
    ],
    "lede": "A recent utility commission vote and a moratorium pledge from the incoming governor signal growing scrutiny of the industry’s rapid expansion."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
+   "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T22:05:56+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://wattsupwiththat.com/2026/12/17/response-to-mathematical-falsification-of-the-fossil-dominant-hypothesis-for-rising-atmospheric-co%e2%82%82-using-the-keeling-relation/",
@@ -244,6 +360,18 @@
    "lede": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security” threat posed by climate change."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2s5ak1sYzA2Q0FwNFk5d2hlclBzTmZjc3RsNU9XelJ2UzJ5OWdzNnREbkZLa2h6VFFHUjQ2ZUVaTjVzSzFXWFBBWjh1RHVqYnJjbi1TZTRISnlXTTVETTlyeVhSamdrWkJvWHJtYVUwOFZ6MFlqUEVKTFJHRlRFWmNaV0c0cG5QZ3V5UkpLVGtWYlhkVGpBRURqRkwyRndKS0swWHdhWHFxUmM?oc=5",
+   "title": "Rare BP disclosure highlights importance of BP trading arm",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T17:50:04+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkxzUGM2YlNCWWRVRlBPeUdvNUhyQjVYSE1McDA5MjdOOGJDbWRZZGhjajlhbi1Lc3RQUTVWNjNGXzdBa1ZSbDVTU0pka2o5aWg0enRtMHJvR05YZEFtaEdrNGpFX0ZweDdzckd6Rkd1OG9fdEk4WEhEcFdvdEtiM1F6Q2VLRXN3TW9XV1I3RXBRWWxodFlCOFVpWUQ1VldFQWlpMUxTUzBwNmdrVDRF?oc=5",
    "title": "KLM to phase out loyalty programme citing climate concerns",
    "source": "Reuters",
@@ -309,6 +437,83 @@
    "published": "2026-12-17T15:22:17+00:00",
    "seen": "2026-12-17T23:39:05+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUlAxYVZFTkJjNWhsLWljY1RqRmtYRUx6NlhQRDNJOGRmdnFwOVdEVUdsVlZfTFgtU2pSc0NuT0l3cWV3MDhqa3VnRzhvcDltZHRBUWJqTXZqa2trTEtUMG4zaGZIdmZvQm9LcjZDcVJDdlBlczhHeFZUMU9jVmlGa21yNkdoeG9QcXBMQ1pMYzVJa1QtVDAtM1I5Snk?oc=5",
+   "title": "The sweaty business of saunas is booming",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHZwNVRxMkpKX0hRekpONTVaODItcV9MOTMxV19NOVRjNkdGOWhNbXhRc1BxaFVMZzZNSGtVWGZ2WklmQlg2MUdZRXlmU3dtd3MwZlJRTHpmQVFKRDA4TkVXRTVVLWVnWGt1MEtVZlJfSFpkcWU1R0x4Yzdkc2F4aEg5ck9BRng2REhNRjBuRldnME14bGk1REpMcU9Jdw?oc=5",
+   "title": "A rare chance to rescue Haiti from rule by gangsters",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVGQzSmRVSWtQcEFlRmI1R0doRXJZN0lrS1BBb3hTbS1WMmJTdFJ2UjhZZmpnTUNvV0pZdmpmRGdWemNYTXR5bklfUENIWGZ6SHhoWU1uSFNZZlhlSFFJZmpSR296MjZiTHIwX21TZVJaVDl6YU8ta1RuS3Zud3dxbHJqN3o4M3NZ?oc=5",
+   "title": "Will Sheikh Hasina return to Bangladesh?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWdlb3BQVWg4UmhjRm5yZS0tZmF6VzAtTFVrem5GWGpocjI0anRqWldva3JkaXJtWGxsQnBTcFc5bllTQ2xIV2RqdVdNRnkwTERHMjI3RDNZSEhPcmFUNXQyMHFVNHBWVjdsQ3VjZEIxNG5QSC1Pbm9fVTlqUi1sU3RfZWhPVjdzMl9yaW9NaFNWbllsYnVpSjZlMHQ0SmJoUllzdzV3?oc=5",
+   "title": "Nigeria’s election preparation is a shambles",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT1Y2aEFHODRkMU1GZy1HN2FadkdfdklvN0Vkc19ZbnFjSjNtaWVmemtiZ1g3MVNsVlJKWk9xOGtUbmtDSi1nZTlSemtKVzA0dkFBVTZWOGYtZ2J2cmtFQkQyNFNHQ1psUndUcWtkMkdyYm5ZdXdTdXc1Zm9EazNyeGFGd0hrN3FvQTR3czdGV3ZyNzZOZmZBdURaRy03cjQzT25DQURQaThGRVI3VkxNZQ?oc=5",
+   "title": "What newcomers to Congress can learn from their predecessors",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNUlMckw1NktzMklZX2FDRTB5Wk94M0RiM2tGbTREaVpVMDRaMk5TZ0hJa2hVSWhpSlZMQ2h0c2U2UmQ0T0t2OElKRC1ualNoRURaZ3pUY19kM0tvZXlRVEh5M0p1RTJldG9Ram90aEIzcHJRYkdxRjFuVWg5V094ZEpyQ0ZrZXdtOUJnNmI2SS1SZDBrQXZ3RWlncG9INU95R3VhVA?oc=5",
+   "title": "The EU risks creating a protectionist bureaucratic monster",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVF9lSUw0UnAyelFSazZMS3BQTVBKdlk2ZUhEdHVmajZyWmxrWm5UNUxCaFcwWkppb2Z3OW9FeXowTFVVOHB1SmRUbE5CendQcmJRNS1ackZqTkU5YnFESnpUOGZhT214LW9UNG1YWXZZY08taUVTSi1Ha1VlaHJRdXF5MlRmcU0teTBqajdCNzhocU13N01CTm9YWktQQkl5NDAtZ21ibWRUV3pqZFE?oc=5",
+   "title": "Why some Democrats don’t want Donald Trump’s education money",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -640,6 +845,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSDBrX3JOd3QzSmoyR2s0a0taeUFfbVZ2Z0ZwR1VWcWFkWTJiQjQ4S2RlT1BPaTJTQ01GR2EtSC1PVWZfRUpCdHBndTdlWlh4c0xDcEN3blEyelVmai0zWDFfeXB5ZFJRZXA0Z1dINTlPZkREVHl1bXh6d1NOd2pkNkFKRnB0MTVDTG52LXd6UWZtTUxBZkRQdTdDMUx4QkloMjg4elc4aXppZUxU?oc=5",
+   "title": "The coaches who help you decide whether to have kids",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T12:00:52+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://yaleclimateconnections.org/2026/12/a-california-citys-stubborn-stand-against-the-sea/",
    "title": "A California city’s stubborn stand against the sea",
    "source": "Yale Climate Connections",
@@ -852,6 +1068,17 @@
    "desk": "reporting",
    "published": "2026-12-17T09:07:01+00:00",
    "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcEM3Y3ZkOUxHRTc5ZzJFdFJnYk9FZHJ1VVhVYmRKcnozczk4WDBIRkVUOTlRMlRrazVPc2xsTkxrdXIwbW1wWXJ4VzEyVjNfNjhtRTlxUVRSTzlXdVlkN1JDS1dIR2IwX1ZYR2NNc2ZGQzd6UmlnTnVfS2VETmJJX2YtVWFyRDVNcmFKRUZaOGx5QVByUWpKMmxYSndmc3NjeDRBUEJDR0h4cXhCenl3?oc=5",
+   "title": "Coal Use to Hit New Record on War-Driven Gas Rally, IEA Says",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T08:41:57+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1109,6 +1336,18 @@
    "lede": "Scientists have determined that thicker “barrier layers” intensify El Niño events. The intensity and frequency of El Niño events are due to complex dynamics, not the greenhouse effect."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
+   "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T00:39:00+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
    "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
    "source": "The Guardian",
@@ -1250,6 +1489,18 @@
     "The most recent mass bleaching event took place over 2015-16. This was the longest bleaching event to date and coincided with an El Niño event that drove up global temperatures."
    ],
    "lede": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including to the Great Barrier Reef, according to a new “first-of-its-kind” analysis."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON2gzTWUyY2JPc3k4d0JnbENrRHlZR0xzLW8yT0JqOHZWN1lkUTk3UWZ5aV83Uk5hcWxfR2VuWFBlN0EzUUMzRnd3cjVabzBfdUw3ZkFoZTZDelVtTVhRbnFINUNNcDE0TGRTSXpnc1lZck5oaTk2d0Jkb0dFVHZ6Y19la2xQcU5UWmRRM3RUbERyY0VsN01nOXplTU1PVF9XZlRUN042LWhpU2pVX01pTXl1N2Job05NQlF2NERMVHVlMmRlaHpEQmFkSFoxd1FUbngxWUJFTXNzMVJ1?oc=5",
+   "title": "A North Dakota airport goes the ‘extra mile’ to reunite a girl with her stuffed otter",
+   "source": "Associated Press",
+   "desk": "reporting",
+   "published": "2026-12-16T22:22:00+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://wattsupwiththat.com/2026/12/16/the-push-to-restrict-c%cc%b6o%cc%b6n%cc%b6s%cc%b6e%cc%b6r%cc%b6v%cc%b6a%cc%b6t%cc%b6i%cc%b6v%cc%b6e%cc%b6-bad-actor-access-to-ai/",
@@ -3797,6 +4048,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUkh1amJ5ejAyM2Z1TWphYlh1d3ZrRUx2eHRwS1RyRjFPbFZqSGpHdHdxQnlzaGhCRGxCWjFsWllmWHlvbzVWQ2tTVW9HeV9YX2phVXUxdEQ0MEdBYndSeElmVFRYSzdZQWpXMkd0b0g0QWcyLWRpVTlKTVFKWU9rWWxSTjVPN2NwVHROZ1pWTUR5OUphRFdVaS1PTjJqaXFwNVU0d3RMSk5zYmU2aU9GQWk1cWU?oc=5",
+   "title": "New York Faces Record Warmth While Florida Braces for Tornadoes",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-14T14:53:11+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeDBJV25hQmp1RUNIaW80Y0VrTkI2bEktNHlfUWZ6aGxjWGZfTzhROS1IRDVRWldNdjJQR00zU3FPcVkzMnBhNnZpazlSX3gtS0JoeDQ2OWhESXl4Mkx2OWtRdHJrdHhRWGVJVVhlX0tBSEpseFpjQmc5ZHVLOEtERzZ5b2M2N0lPdHZrVXdnNXQ2eW5lOTVhdGQ5N1piTGFTWXdHT0VaTE5BWW4xcUFnU1JR?oc=5",
    "title": "Sugar Rises Most in Two Months After India Eases Import Rules",
    "source": "Bloomberg Green",
@@ -4906,6 +5168,17 @@
    "lede": "The second multi-state heatwave just two weeks into summer has continued to build on Sunday, as millions of Australians were warned of severe heat – and worse to come on Monday for most of New South Wales."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObFdvaWs4SkRIeGVET3hWWmZHMmpXWG9jbElQM0xPR1EyWTVYWWVVM3Vqd1FacE1yUjRpbUJabm9ZMEVoa2ZrejdXUGUzVjYwYW1ZMGVySlJKOXhIUDJ2VnpvWGZvcG55QXgxcHBpcHFUck5hUEllRWpXdS1WMW5kLXhZY0pUbVY5aElxLTBJR00wSFFNLXhCMlNCMzAwc3ZPRDVqYVRn?oc=5",
+   "title": "Watch Israel’s New Government Faces Netanyahu Protests",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-13T00:00:00+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVjM1Sm96TUR0QlloTzBYMHBzVGxLd09XS0pxaWg3Z1ExQ0VEazFjUU1rU0xYeEQ0STV6blFkVGg4Ynpoa21xQ2h3eDlJblFOSVhZSmg4SVRCaUtfSnh3ZWMtMTZkdVFNMzhKcHNwWGNrVS1aYXlfWE1vdW0xU0xSb2F4cWRBZFNETFFJSXVUR05iSWhJUFhUdnRJM2E3U3B6NWtPVVBJRTNIdUR5eWhQdA?oc=5",
    "title": "Vance Implores Business Leaders to Boost Worker Prosperity",
    "source": "Bloomberg Green",
@@ -5389,6 +5662,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd04tRXBsZDY1RG01Y1ZkV2N2UVZ0UktBN1NMbjMtU2g0T1JnSTBOUUZvcXFkS2RxcFhPLWRSVHd2MXZWbnlPWlZXUWdsOWdfdEJkRDdCdUxGM011OF9HQ2FyNWxTajNZWjlxLTlleExLSG11c2tPN01wLUVDc0xNYVlXcXlSRzhDM1R2NzFIR3ZOcTJ6QWhzMUgwMzg2N3IzX3ktR0lDcEoxbG5mZWZZ?oc=5",
+   "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-12T09:00:00+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtckJLek1nanJ5TENuSC1YQTltNUpsaFJFYWNQMXZLVzNaN0dIeVRodHhnTWxyVk1HNURVel9LNUhKUXVmUUFyOEhYUlBjREtBMTZVaVhYdGdMV2RwR3JIVllUQ3dPek4zaktqOXRMSHNtVHRUQUVteDRrZ2k?oc=5",
    "title": "Backstage in Amish Country",
    "source": "The Economist",
@@ -5742,6 +6026,17 @@
    "desk": "reporting",
    "published": "2026-12-11T20:53:18+00:00",
    "seen": "2026-12-13T13:31:29+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSUk4OXFITVZYMUtHaXdLQm5JSUtBaHBDRG1mSW5vZWxBTUFEM2F2SUdjTWxsQTVldWh4d0xSRlBHcGUzRkpjZkN2RER6aEtNNEVBNmpaa2tYY0Q2R1JPV0lsTG1YSFo0anIwY3FGNk52TVREUy0zeElsOHRQUnRjWUt1QVZZX05aYzJTREJHS1BKeEk?oc=5",
+   "title": "Watch Power On: Amazon’s Bet on Humanoid Robots",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-11T20:36:36+00:00",
+   "seen": "2026-12-18T05:27:09+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -8174,454 +8469,6 @@
    "desk": "reporting",
    "published": "2026-12-09T16:18:00+00:00",
    "seen": "2026-12-11T15:18:31+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
-   "title": "US House to consider bill with new China tech curbs amid Nvidia scandal",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-09T16:05:25+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
-   "title": "Afghanistan and Pakistan say they launched strikes on each other after Barrick mine attack",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-09T15:51:35+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
-   "title": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-12-09T15:38:28+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "description": "NASA’s EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon payload passed its readiness review ahead of a multiday flight from the South Pole as",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/img-1100.jpeg",
-   "paragraphs": [
-    "NASA’s EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon payload passed its readiness review ahead of a multiday flight from the South Pole as part of the agency’s Long-Duration Balloon campaign that began Nov 1.",
-    "The EXCITE mission is designed to study the atmospheres of exoplanets, or worlds beyond our solar system. The flight now awaits the correct weather conditions for launch."
-   ],
-   "lede": "NASA’s EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon payload passed its readiness review ahead of a multiday flight from the South Pole as part of the agency’s Long-Duration Balloon campaign that began Nov 1."
-  },
-  {
-   "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
-   "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-12-09T15:37:07+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cats": [
-    "Scientific Balloons",
-    "Astrophysics",
-    "Exoplanet Atmosphere",
-    "Exoplanet Science",
-    "Exoplanets",
-    "Studying Exoplanets",
-    "The Universe"
-   ],
-   "description": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015000/a015098/EXCITE_Goddard_June11_SW_001.jpg?w=1024&h=768&fit=clip",
-   "paragraphs": [
-    "NASA’s EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon mission has completed preparations for a multiday flight from Antarctica to study the atmospheres of exoplanets, or worlds beyond our solar system.",
-    "It will launch during NASA’s austral summer 2026-2027 Antarctica Long-Duration Balloon campaign, near McMurdo Station, which is operated by the National Science Foundation.",
-    "“The EXCITE mission is designed to watch a planet the entire time it orbits its star,” said Peter Nagler, EXCITE’s principal investigator at NASA’s Goddard Space Flight Center in Greenbelt, Maryland. “The infrared data it collects can help us construct a three-dimensional picture of the world’s temperature and atmosphere. We had a successful test flight in 2024, and now the team is looking forward to collecting science data during this Antarctic flight.”",
-    "The mission will study hot Jupiters, giant gas exoplanets that complete an orbit around their stars once every few days and are tidally locked, which means the same side always faces the star. The EXCITE payload will observe how heat is distributed across a planet, from the scalding dayside to the relatively cooler nightside.",
-    "It also will determine how molecules in a world’s atmosphere absorb and emit light over the entire orbit, a process called phase-resolved spectroscopy. This data can reveal both the compounds present — such as water, methane, and carbon dioxide — and show how they circulate globally.",
-    "On space-based observatories, time is a limited resource. Phase-resolve spectroscopy surveys must compete with hundreds of other requests. NASA’s Hubble, James Webb, and retired Spitzer space telescopes have only collected a handful of these measurements among them. The data EXCITE collects can help fill the need for dedicated phase-resolve spectroscopy and complement these other missions’ capabilities and existing observations.",
-    "For example, in 2014, Hubble and Spitzer observed exoplanet WASP-43 b. Scientists needed 60 hours of Hubble time and 46 hours from Spitzer to cover the entirety of this world’s 22-hour day.",
-    "Near the South Pole, the stars EXCITE will study don’t set, allowing for uninterrupted observing time of a planet’s whole orbit in a fraction of that time.",
-    "“There are about 20 continuously visible planets we could choose from with a variety of orbital lengths and brightnesses,” said Tim Rehm, a post-doctoral fellow at NASA Goddard and EXCITE team member. “The ones we select will depend on factors including our launch date and the duration and altitude of our flight. We’ll also be looking at candidates that missions like Webb have previously observed. We’re always at the whim of the weather in scientific ballooning, though, so we have to be flexible.”",
-    "The EXCITE payload will fly to about 132,000 feet (40 kilometers) via a scientific balloon filled with helium. That will take it above 99.5% of Earth’s atmosphere. At that altitude, it can observe light from distant stars and exoplanets in infrared wavelengths not detectable from the ground."
-   ],
-   "lede": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMHM2QUNPX3RRMDdGc0RGQ0dfd2FCOVZ3SWJYUlp4VHZYWkE0UUYwUm9tLVRibWIxWE5mNTM3UjROOUdqa0c3YVJLN01xT053OERHeExlanREZFRXUndIUGF1b24tSUhqVEFqcGI5SklreVEyVGVWWTlpRTVUNnZYcDF0cjB6dENYbldwSFBxRGh2ZGk2b3NWeURFaHFldm5lZUxqSlN3?oc=5",
-   "title": "Ethiopian Airlines to manage Mozambique's state carrier under 10-year deal",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-09T14:40:20+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWZkOW54bC05Q3FOaERKX0d6UG1ZazRpRU9CbzU5X1B1a1dRbFZ2YjROWk9kUEJiRFJZUnZCMlRscWNQS0hFSXpnbW4wVzJxSHpsME5zT2ZiX2NLX0VKRG5qMlppMHRfUV9HR3g1OS1OR0JWZXQ3QllXa1NTUklYYUVQSWpFeWI0RERtU1RZTl8wVkRFMHhNRlJMdERmdFNYNFpNaFpCU2RWZWt4YlpCUXhIM18?oc=5",
-   "title": "When will war be over, some Russians ask before Putin's marathon Q+A",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-09T14:39:35+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWEt5dU14YVBaN0VOZjZjenBleXJHRWFoemVtdi00TXd5eTVCWWpQeXk0T1hhSlVxaEhxdnIwMGpobVVYZDk5cmFubGdTLUlfUXJlc2t5LVlFY01RX3E0ZVljMkpjYm9jODNIVUtrR3pDRWt2V1JWM29xRTI0alJySU5Xa21qc2ozZXE0ZW1DTWV4dVZDZ2ViSTRHb1VhemVvTU0wVnR2UjFEeXhmcURWcw?oc=5",
-   "title": "EU Targets China and US With Robust New Trade Defense Powers",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-09T14:24:28+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONmJkNnpodVVWYUN0UmRvbDI3QWJvQ25fSjM4Y1JIYzFFeEN6RFVXQV9fa2MwYWhUWHpMMmR0c2NZN0pSZExMaVAwWGhLWXRXLVJ0TmNrQ29TaVE4Xy1uWnlHZF9sekUtRDRiWUdzekVLb3NPdWpNWEpiOWpDZlo5WXZZUW9FUmItQmktdDc5UEFsNWdrQzNnX1VrSGZtWVI1QUlZMkdyLVZtVEVOTHh3?oc=5",
-   "title": "Rivian starts limited rollout of Point to Point assisted driving tech",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-09T14:07:55+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/business/grogonomics/2026/dec/10/labor-greenhouse-gas-emissions-report-climate-global-heating-coal-australia",
-   "title": "Labor’s latest dire emissions data has been quietly buried. A look at the absurd figures shows why",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-09T14:00:42+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cats": [
-    "Climate crisis",
-    "Greenhouse gas emissions",
-    "Labor party",
-    "Australian politics",
-    "Chris Bowen"
-   ],
-   "description": "If emissions reduce at the languid pace they have in the past year, we can kiss goodbye to net zero by 2050 – in fact, we won’t even get there this century",
-   "image": "https://i.guim.co.uk/img/media/50b16fd2f595502405aef88e33efd2f382e7ae7a/387_0_5413_4333/master/5413.jpg?width=140&quality=85&auto=format&fit=max&s=2b1e01cfcd5b4346508f4fb23bdc5f1e",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "E very three months the government releases the quarterly greenhouse gas emissions data. And every three months it gets mostly ignored. This time around, the figures were so dire the government seems to have tried to ignore both this release and their projections for emissions until 2040.",
-    "Could you imagine the quarterly GDP figures being released without the treasurer giving a press conference or an interview? Impossible.",
-    "And yet on 26 November when the government released both the latest greenhouse gas emissions quarterly update and the annual projections for emissions out to 2040, the minister for climate change, Chris Bowen, presented a statement in parliament but did not give a press conference, did not set up a Dorothy Dixer in question time or even issue a media release.",
-    "A week before the figures were released, the Cop31 climate summit co-chaired by Australia collapsed with no agreement.",
-    "A week after the figures were released, the government approved an extension to the HVO coal mine in the Hunter Valley, which will release more than 800m tonnes of CO2 over its lifetime.",
-    "In that same week, the European Union’s climate service announced November was the first month on record to be 2C hotter than pre-industrial levels.",
-    "Little wonder no one in the government wanted to brag about data that showed it was failing to cut emissions fast enough to reach either its 2030 or 2035 targets.",
-    "The first is that in the year to June, annual emissions fell just 6.2Mt CO2 to 454.0Mt. That pace is not only slower than the annual average fall of 7.4Mt since June 2005, but less than a quarter of the pace needed to reach the government’s target of 62% below 2005 levels by 2035:",
-    "But forget that: if we keep reducing emissions at the pace we have in the past year, we can kiss goodbye to net zero by 2050. We won’t even get there this century:"
-   ],
-   "lede": "E very three months the government releases the quarterly greenhouse gas emissions data. And every three months it gets mostly ignored."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/09/one-metre-down-4999-to-go-terrawave-says-a-laser-drilled-hard-rock-and-could-cut-geothermal-drilling-costs-20-times/",
-   "title": "One Meter Down, 4,999 to Go. TerraWave Says a Laser Drilled Hard Rock and Could Cut Geothermal Drilling Costs 20 Times",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-09T13:55:00+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cats": [
-    "Energy",
-    "geothermal energy",
-    "Geothermal",
-    "Geothermal Energy",
-    "Geothermal Power",
-    "Israel",
-    "Laser"
-   ],
-   "note": "Skeptic blog",
-   "description": "U.S.-Israeli startup TerraWave says a laser alone drilled one metre of basalt and aims to cut geothermal drilling costs 20 times. A look at the claims, the earlier laser-drilling record and the distance still to go.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/feature-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "TerraWave drilled a one-meter vertical bore through solid basalt using laser energy alone, with no mechanical or hybrid bit, and with the beam delivered through its drill head inside the borehole, as it would be in a real well.",
-    "The bore was 10 centimeters across. The company says it was drilled by melting the basalt, which it calls “the harder case.” In separate short tests, it reports a peak drilling speed of 47.5 meters an hour. Its list of goals also includes a modelled target cost of 2 cents per kilowatt-hour for always-on geothermal power. The site notes that figures described as targets, projections or models are forward-looking statements based on internal analyses.",
-    "TerraWave was founded in 2024 by CEO Hagay Carmi, CTO and chairman Michael Pechatnikov and VP of R&D Vadim Zlotnik, and has 15 employees, according to Calcalist. The round was led by Square One Labs, with Ormat New Ventures, the venture arm of geothermal operator Ormat Technologies, among the investors.",
-    "The laser sits on the surface, and its light travels down a fibre-optic cable to a head inside the hole, where it melts the rock in front of it. The company told New Atlas the test was meant to prove that a laser of tens of kilowatts could get through hard rock on its own, but that “the final system will need hundreds of kilowatts.” TerraWave tested a millimeter-wave gyrotron beam too, the approach used by the MIT spin-off Quaise, and chose the laser for a faster path to market, lower system cost and lower risk in delivering energy over kilometers of depth. A patent application assigned to TerraWave, filed in April 2025, is titled “Millimeter-wave drilling with fluid.”",
-    "Melting is the costly way to take rock apart. A 2007 report for the U.S. Department of Energy by the Gas Technology Institute found that the energy needed to remove a given volume of shale jumped from 0.5 to 2.2 kilojoules per cubic centimeter when the laser moved from cracking the rock to melting it. The same report says that “avoidance of melt is essential to efficient rock spalling,” meaning efficient flaking of the rock by heat. The European DeepU project reached the same conclusion in laboratory tests with a 30-kilowatt laser, finding thermal spallation the most efficient way to remove rock, and it said in October 2025 that its prototype was ready for field testing. Laser drilling has a longer history than the headlines suggest. ThinkGeoenergy notes that several earlier attempts, by private startups and EU-funded research groups, have not made it to industrial or commercial use.",
-    "The numbers show how far one meter is from a geothermal well. One meter is a five-thousandth of the 5 kilometers at the shallow end of TerraWave’s target depth. For comparison, Quaise reported drilling to 100 meters with its millimeter-wave system at a Texas granite quarry in July 2025. Fervo Energy says its Sawtooth 7 well, drilled with ordinary rotary equipment, reached 19,448 feet measured depth with a 7,500-foot lateral in 21 days.",
-    "The cost claim has its own fine print. In a cost breakdown for a 4.5-kilometer well in a Geothermal Resources Council paper, drill bits account for 4 per cent of the well cost, while casing and cementing together make up 22 per cent. A laser removes the need to pull worn bits, but the well still has to be cased and cemented. WUWT’s Dave Middleton looked at Quaise’s deep-drilling plans in If Wishes Were Horses, We’d All Get Ponies for Christmas: Geothermal Edition in 2023."
-   ],
-   "lede": "Israeli startup TerraWave says a laser alone drilled one metre of basalt and aims to cut geothermal drilling costs 20 times. A look at the claims, the earlier laser-drilling record and the distance still to go."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDdhTTF5OFJPMnZJbmlfUFh5YWZiT09XWkNySmxIMW53bkVCTmRodHRPSGQzV042UXVfdnhjUUVqN2ZSNXFXNlhhVnFGQUI0TnlMaWFvbW82dFBRWFZ6Qm1vS2F6dDF4YWM3WElHUThzSF9nRHBnd2NsblFwTlIyTzJXdFlVVDJVTnJickQ5Q3dTcmZidnE2LTNTcTRVVkZEa3RrcUNOVkdIYWw4MXI1TWNBWjU?oc=5",
-   "title": "EU Chiefs Plan to Meet China’s Xi at G20 as Trade Tensions Grow",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-09T13:45:25+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRlNfamNNazQ5ZTJfYUFUX1E4bkhxTkVSM1lpZ3NGN3ZYT2xsRnFGZGlXUWRPVEk0eENVMkNvRGtjNHFtSzFjaEFuc2RnU2NzWGhMTHdlUy15WmhMc3NMRmJ5Nnd4NGNtLVkwVHViU3o2cER0dGtqelF2QzcyczRPTmZuTmZLUlMxSDgyMzM2aWhNTk9zTFBkT21RT1h3cXhoWnRBcA?oc=5",
-   "title": "India Inc.’s Investment Appetite Is Finally Returning",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-09T12:52:17+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeVBRTmZmR29OTHBLVGtET0R6MXotRGJBdG55elh6VUVoakxVdXBOR2drVmpfQWF5bktJS1NLSi1JRUh5MXJqU3AtRW1WY3pnUF9icHlHSmdmNVI5SlNpSTUxNi1DVldkUXM0Q0dhMmhDVUpfaXhCQmFxY3g2c0pwQ3R4cVlQM3drX25WRG9ZYlM5N3FFLVlxVC10eWN2Mnc3TmluN2VHaw?oc=5",
-   "title": "America’s Diesel Price Nightmare Is Finally Easing",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-09T12:23:44+00:00",
-   "seen": "2026-12-13T00:12:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX2ZCZDBRV3FEc19wak1fUjUwUGdlSkVzX2pqUDhXZUdJNDRaaTNzSUxQZWZ6RmdYTDJLVUVoMTRWNkplSEtGaElldzQzWXk2bXNDNnd1NVVYVXRJa241RGZPcWFMZ0tCQ09KWkxVdkZ3eVNiT1I2VVI4QWMzb1BQQzlRRUFBSXFDcm01Yzgwb0ZUOEhJeW5hd24zRzJtdUZ1Q3E0V2YtbXZkS3U5eGpTR3hJU1BsbzJSQVl0QTRRbw?oc=5",
-   "title": "Extreme Weather Is Pushing a Farming Hub in Brazil to Breaking Point",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-09T12:00:03+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/whats-the-climate-impact-of-biofuels-it-depends-on-what-goes-into-them/",
-   "title": "What’s the climate impact of biofuels? It depends on what goes into them",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-09T11:59:00+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cats": [
-    "Audio",
-    "Climate Explained",
-    "Energy"
-   ],
-   "description": "Fuels made from waste materials may offer climate benefits, while those that drive agricultural expansion and deforestation can do more harm than good.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/120926_ethanol_1600-1.jpg?fit=1600%2C900&ssl=1",
-   "paragraphs": [
-    "They’re made from plant or animal material, like corn, vegetable oil, or animal fat, and are often touted as climate-friendly alternatives to fossil fuels.",
-    "But Colin Murphy of the University of California, Davis, says in some cases, biofuels harm the climate more than they help it.",
-    "For example, about 20 years ago, a European push for biofuels led farmers in Southeast Asia to expand palm oil production – and in the process, destroy carbon-rich tropical rainforest.",
-    "Murphy: “And it was an utter environmental catastrophe. The fuels that were produced as a result of that were quite clearly worse than petroleum on a greenhouse gas footprint.”",
-    "And when biofuels are made from crops like corn or soybeans, it can also incentivize farmers to clear more forests for agriculture.",
-    "But Murphy says some biofuels avoid these downsides – particularly those made from crop residues and other material that would otherwise go to waste.",
-    "Murphy: “A lot of organic matter goes in the landfill. … That’s stuff that would be fantastic as a biofuel feedstock.”",
-    "So when deciding the role that biofuels should play in a clean energy future, he says it’s critical to weigh their far-reaching impacts – and err on the side of caution."
-   ],
-   "lede": "Fuels made from waste materials may offer climate benefits, while those that drive agricultural expansion and deforestation can do more harm than good."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWlEWEJ6Qkl1M3pPekNBVkZrUm1Fc3M5R2p3ajVhbXdackQ3NllrN3BscVUyMW44M3cta0sxbF9LbDU4alh3bV92S2hOQWJqY0ExU3pKc001b1dTZjZxc0NoMFBYb2xLR1dFeWJRQ1NzTExUY3NVX1Nhc1hTblQxdzFrTTV6ZDNrZlZCT21oam1jNllWamY0?oc=5",
-   "title": "World in Brief: America’s allegations against Megaspeed; Anthropic’s cryptography safeguards",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-09T10:48:06+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM2t2NE5ZVjdtM2c3WVFrWEdXRS0tc1FFVmU1QlczSjVvUXI0OHBRZHZIb3VPNVI1RnJTQVBNa2JpTXBqLVh0T3p6LUFQbUwyTnd5TmJQOWZNaV83VVY0MkpsTzV5aFZZT0NuRkdqOXRZcjMyWEszVEZodGpSRG9VTXhaVjlpMDJYNlJCd3U2XzRmOUhGWmttRktTT2ZmZVkySEhGWDhKLWtqYzZOQkdzSzlSb3E3Szd1X0h1NjA5ZUs?oc=5",
-   "title": "Years of Extreme Weather Push Brazil’s Agricultural Heartland to the Brink",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-09T10:30:06+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQmNIQjBadGV1bWtCTUhOMkV4Qy1INU0ycldzVDVuZDltTTc5LWJubTdYM3I2b3gtQ0NfNGRPQVFZR0lmQTI4R1NqOVhOd1RMRXJqNHdoX1huNHJuMmdlcWxQWDVfQlRxTTh5NTFqdTdkRVh4dTBYUWVvVEEwZ25TaWRiSlRTTC0zM0NrNnZ3YmJiUklQdEhoN3pXc3N0QlFtcGVYZWMtOUNZVlpQZkN5MVJtRVhRTzBqbUlKTmFlUEFLaXRnTnc?oc=5",
-   "title": "AP Breakthrough Entertainer: Austin Abrams’ anxious autumn",
-   "source": "Associated Press",
-   "desk": "reporting",
-   "published": "2026-12-09T10:30:00+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
-   "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
-   "source": "Carbon Brief",
-   "desk": "politics",
-   "published": "2026-12-09T10:22:00+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cats": [
-    "Uncategorized",
-    "electricity",
-    "Energy",
-    "Hormuz crisis",
-    "IEA",
-    "International Energy Agency",
-    "interviews",
-    "Iran war"
-   ],
-   "description": "In an interview with Carbon Brief, Dr Fatih Birol says countries should be looking “as much as possible” towards “home-grown energy” sources and the electrification of energy demand",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/54565210351_50759cd95c_o-1.jpg",
-   "paragraphs": [
-    "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds me of Stockholm syndrome ”, says Dr Fatih Birol, executive director of the International Energy Agency (IEA).",
-    "In a wide-ranging interview with Carbon Brief, Birol says that these importing countries – which represent 75% of the world’s population – should be looking “as much as possible” towards “home-grown energy” sources and the electrification of energy demand.",
-    "For the UK, where high electricity prices are “mainly driven by the natural gas price increases ”, he says that it is “now time…to build a modern, nimble and clean power system”.",
-    "Birol adds that UK climate leadership will be particularly important as it takes on the rotating presidency of the G20 through 2027.",
-    "Globally, there have been “ big responses” to the Iran crisis, particularly on transport, renewables and nuclear power, but these will take time to show up, as the energy system is “like a big tanker”.",
-    "Birol continues that the “very strong” recent growth in clean-energy technologies means that global carbon dioxide (CO2) emissions have “at least” reached a plateau.",
-    "While nations meeting at the recent COP31 in Turkey did not adopt the “ 35% by 2035” electrification target, Birol says that “over 80 countries” have voluntarily signed the pledge and could lift electricity’s share of global final energy use to 33.2% by 2035, up from 23% today.",
-    "Carbon Brief: Dr Birol, executive director, thank you very much for making time for Carbon Brief. You said at COP31 that adopting the “ 35 by 35” electrification target would send an “ unmistakable signal “. How should global investors and energy markets interpret the COP’s failure to adopt that goal by consensus? (Obviously, there’s still the voluntary pledge signed by around 80 countries.)",
-    "Dr Fatih Birol: Two years ago, I said that the world is entering the “ age of electricity ”. At every time in the history of human beings, one fuel dominated [all the] others. During the Industrial Revolution, it was coal, for example – remember the novels of Charles Dickens, or Émile Zola here in France. [The IEA is based in Paris.] That was followed by the “age of oil and gas”.",
-    "We still use a lot of oil and gas – and we will continue to use it. But [for the last] few years, when I look at the numbers, I see that there is an undeniable dominance in the growth of electrification – the electricity sector. Therefore, I said two years ago, we are entering the age of electricity."
-   ],
-   "lede": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds me of Stockholm syndrome ”, says Dr Fatih Birol, executive director of the…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLTlKWnp2eXdrdFpITjdROTlDYkk3T1dhLXJ2SUVGVzU1ajJIZ3VYSkpIMUZXV1BSd0VsbGZuclI4WUxiTU1xREl0dzRwOXFNcHFYUUdva2ZzNUlPNHRNanhsWGVVRG1BaGg4bi1zTEhOOVNvR05oZmRXa2tXczhtbzB0REZFNk1RdkV6OHVNVWMtZVVfSklHR3ZMdUViNjYzTWJOdE9jUklLVUY0UnNNbWJlZG52LU5tRldmekRuOTE0dw?oc=5",
-   "title": "Middle East Dispatch newsletter: The quandary facing Gulf leaders",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-09T10:01:52+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
-   "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-09T10:00:38+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cats": [
-    "Greenhouse gas emissions",
-    "Environment",
-    "World news",
-    "Gas",
-    "Coal",
-    "Climate crisis",
-    "Energy",
-    "Fossil fuels"
-   ],
-   "description": "Emissions from burning and producing gas had risen by more than 10% since 2015 and coal use also grew, study finds",
-   "image": "https://i.guim.co.uk/img/media/79138dc6e9964d4cf057c393526aa26bb04bb071/2320_755_5936_4749/master/5936.jpg?width=140&quality=85&auto=format&fit=max&s=a1591ac0758070dfa3e4ac35b1f6c3f0",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Global carbon emissions from fossil fuel majors were the highest ever recorded last year, new data has shown, with emissions from burning and producing gas rising by more than 10% since 2015 and the use of coal also rising.",
-    "Gas has been touted as a “transition fuel”, while the world moves away from coal, which has higher emissions. But according to data published on Wednesday by the InfluenceMap thinktank, coal use produced 7% more carbon dioxide in 2025 than in 2015, the year of the Paris climate agreement, where governments pledged to limit global heating to 1.5C above preindustrial levels.",
-    "The data covers historical emissions for fossil fuels and cement producers, up to the end of last year, and so does not reflect any further changes in fossil fuel use prompted by the war in Iran, which has sent the price of oil and gas soaring, and in some regions hastened the use of cleaner technologies, such as electric vehicles and heat pumps.",
-    "Emissions were the highest ever recorded last year, the database showed, reaching a record 35 gigatonnes (Gt) of carbon dioxide in 2025. Coal was the biggest culprit, producing more than 14Gt last year, compared with about 13Gt in 2015. Gas produced about 8.5Gt, up from 7.7Gt over the same period.",
-    "The United Nations recently acknowledged that global heating driven by the burning of fossil fuels would reach at least 1.8C in even the most optimistic future, well beyond the Paris agreement goal of 1.5C, intensifying destructive extreme weather events across the world.",
-    "Global coal use declined sharply from 2015 to 2016, but in the years after, made up lost ground after China resumed its reliance on the fuel. After a further dip during the Covid crisis in 2020, global coal use increased again from 2021.",
-    "Using gas produces much less carbon dioxide than burning coal, and in some countries, particularly in Europe, its use instead of coal has helped to cut emissions. But in others, such as Indonesia, gas appears to be used alongside coal rather than displacing it. In India, gas as a proportion of electricity generation has declined in recent years, while the country’s coal use has increased, though last year coal-fired power generation fell slightly for the first time. China’s coal-fired power generation also fell slightly last year, as it expanded renewable energy capacity. Emissions from four major Australian fossil fuel companies increased by 10.2% from 2024.",
-    "Emmett Connaire, a research manager at InfluenceMap, said: “Natural gas emissions have been rising steadily over the past decade and have shown no signs of stopping.”",
-    "The report, Carbon Majors 2025, an update in an annual series, also showed that the top 10 entities responsible for these emissions were all state-owned, as were 17 out of the top 20 producing companies. The top 10 emitters, which accounted for more than a quarter of carbon dioxide emissions from fossil fuels last year, were Saudi Aramco, Coal India, CHN Energy, the National Iranian Oil Company, Gazprom, Jinneng Group, China Cement, CNPC, Shandong Energy and Rosneft."
-   ],
-   "lede": "Global carbon emissions from fossil fuel majors were the highest ever recorded last year, new data has shown, with emissions from burning and producing gas rising by more than 10% since 2015 and the use of coal also rising."
-  },
-  {
-   "url": "https://insideclimatenews.org/news/09122026/oregon-sea-otter-reintroduction/",
-   "title": "Sea Otters Could Help Restore Oregon’s Kelp Forests. But Crab Fishers Have Concerns.",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-09T10:00:00+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cats": [
-    "Justice & Health",
-    "Alaska",
-    "California",
-    "Elakha Alliance",
-    "fish",
-    "fishermen",
-    "fishing",
-    "Indigenous"
-   ],
-   "description": "The marine mammals’ appetite for urchins could benefit the state’s climate. They also prey on dungeness crab, posing a potential problem for local fishers.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Newport_BobEder044-1024x683.jpg",
-   "paragraphs": [
-    "You’ll find them depicted in public sculptures, gracing gift shop windows and appearing on an array of postcards. Eight miles to the north, the unincorporated community of Otter Rock sits perched above a craggy shoreline continually battered by waves.",
-    "But the only living sea otters in Newport—or anywhere along the Oregon coast—reside in an indoor exhibit at the local aquarium.",
-    "After the fur trade wiped out huge swaths of otter populations along the West Coast during the 19th century, they have made a partial comeback. The animals are currently thriving along the coast of Alaska, British Columbia and all the way down into Northern Washington. They’re also flourishing in the Monterey and Morro Bay areas of Central California due to decades of conservation work in the area.",
-    "But an 800-mile gap separates the southern and northern populations that span all of Oregon and Northern California.",
-    "Oregon’s last sea otter is believed to have been killed just off Newport Beach in 1906 by a Siletz Tribe member who sold it to fur traders.",
-    "“That makes it all the more important that we help bring them back,” said Robert Kentta, a historian and elder in the Confederated Tribes of Siletz Indians.",
-    "Kentta is among a growing chorus of people who want to reintroduce the popular marine mammals to the Oregon coast.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters."
-   ],
-   "lede": "The marine mammals’ appetite for urchins could benefit the state’s climate. They also prey on dungeness crab, posing a potential problem for local fishers."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/09/cereal-output-trends/",
-   "title": "Cereal Output Trends",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-09T09:48:00+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
-   "cats": [
-    "Agriculture",
-    "El Niño",
-    "FAO"
-   ],
-   "note": "Skeptic blog",
-   "description": "The latest UN Cereal Brief, published last week pretty much confirms that cereal production will be the second highest on record, “despite” El Nino:",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/fao-cereal-production-utilization-stocks-dec-2026-feature-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "The individual categories are shown below. Rice is forecast to be about the same as two years ago, despite El Nino induced dry weather in Asia. Also note the strong stock position for all cereals and rice in particular:",
-    "Tony the Tiger says that cereal output trends are gr-r-eat! Have you thanked a CO2 molecule today?",
-    "Kellogg’s Corn Flakes generated over £50 million in UK sales in the year to 29 December 2024, and were bought by more than one in seven UK households. – DuckDuck Search Assist",
-    "I confess to having a box in my kitchen. But they aren’t the same as they used to be, to my mind.",
-    "‘It’s too fast, too big’: speed of climate crisis is devastating crops, say farmers – Guardian",
-    "That and the other solar farms the mad monk approved cover huge amounts of prime agricultural land, land that could be used to grow it ourselves.",
-    "In elementary school, classes used to take field trips to Kellogg’s headquarters and production facility in Battle Creek. This would involve travel via school bus as well as eating a packed lunch (what a treat it was) on the Kellogg grounds, which was park like with playground equipment, lots of grass to run around on and ponds, etc.",
-    "It’s fuzzy, but I recall one boy collected a rather large snail from one pond, and while on tour threw the snail over a glass partition into cereal on a conveyer belt just prior to boxing. I imagine someone eventually received this “prize.”",
-    "Connecting back to article – grow grains where the land has few other uses even if the land is marginal. eg if you could tear up Wall street and grow the worlds best squash: Dont!"
-   ],
-   "lede": "The individual categories are shown below. Rice is forecast to be about the same as two years ago, despite El Nino induced dry weather in Asia."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFZqUG1YR2FEZTlPbWpoVnNYSXdWSTdFbmRSNnFQLXA2QWFQQVpaOWFkblU0N3hQdU55R2M0VEFpSXljRjRTeGl4MWthLXo1QVBWbkNJMHpzNE0zbnFJOGZMZWJUYnZUTmhvaHV3dzNFelk1dnZFZGl5TkplZGJscVgtb29TbW1vb190QzZDMXZVSjh5MlBoYkoxd2RBV0pucXMzcjQ0YkVScjBSazY3LUtlU1VrVjF5S01uYkJQUGpfZ0VTcjdhNE5IUUg2dw?oc=5",
-   "title": "China displays swarm and strike drones at air show as rivals assess capabilities",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-09T09:35:07+00:00",
-   "seen": "2026-12-09T16:50:03+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,

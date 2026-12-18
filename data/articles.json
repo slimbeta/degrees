@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18T05:27:09+00:00",
+ "updated": "2026-12-18T12:50:23+00:00",
  "briefing": {
-  "headline": "Fossil fuels, extreme heat and flooding",
-  "period": "Dec 11–17",
-  "made": "2026-12-17T15:07:05+00:00",
+  "headline": "Fossil fuels, extreme heat and AI’s power demand",
+  "period": "Dec 12–18",
+  "made": "2026-12-18T12:50:23+00:00",
   "bullets": [
    {
-    "text": "The administration hopes to end a decade-long battle over emissions from oilfield infrastructure, but political upset in Texas raises fresh uncertainty.",
-    "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+    "text": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
+    "source": "Carbon Brief",
+    "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
     "theme": "fossil fuels"
    },
    {
@@ -18,15 +18,15 @@
     "theme": "extreme heat"
    },
    {
-    "text": "Conservation programs pay landowners to convert flood-prone farmland back into forests and other natural vegetation.",
+    "text": "Here are three ways the industry is boosting heat-trapping emissions.",
     "source": "Yale Climate Connections",
-    "url": "https://yaleclimateconnections.org/2026/12/tree-planting-offers-a-way-to-reduce-flooding-in-the-mississippi-delta/",
-    "theme": "flooding"
+    "url": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/",
+    "theme": "AI’s power demand"
    },
    {
-    "text": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including to the Great Barrier Reef, according to a new “first-of-its-kind” analysis.",
-    "source": "Carbon Brief",
-    "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+    "text": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+    "source": "NASA",
+    "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
     "theme": "oceans"
    },
    {
@@ -36,14 +36,376 @@
     "theme": "record warmth"
    },
    {
-    "text": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-    "source": "NASA",
-    "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-    "theme": "El Niño"
+    "text": "The administration hopes to end a decade-long battle over emissions from oilfield infrastructure, but political upset in Texas raises fresh uncertainty.",
+    "source": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+    "theme": "Washington"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXdQTjhZT3ZHelJLc1h0NVM5eFdMLUNOY19vZGxPbkREclhrU3RDYlZPenhYNDZYVGs4T1lISHNOQ0doZ1dnZ1hNd2VlUjBKMGdPMW5CQ0F3bDFJUVNZR3F6eXNFaTdCeWxGZHNBMURCN3cwaXhUdUFIUExqYWVXQkFGYl8yNjM3U2dWZFctRWlLYWpIcm9CMmdBbFc1NE1YVFNpV3BCcThXX1kwR1Z5VVdHWQ?oc=5",
+   "title": "Fourteen migrants, including children, drown off Italy's Lampedusa",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T12:27:06+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+   "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+   "source": "Carbon Brief",
+   "desk": "politics",
+   "published": "2026-12-18T12:10:52+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cats": [
+    "Uncategorized",
+    "Climate pledge",
+    "Democratic Republic of Congo",
+    "DRC",
+    "Emissions",
+    "forests",
+    "Greenhouse gas emissions",
+    "Nationally Determined Contributions"
+   ],
+   "description": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/2F8RKJJ.webp",
+   "paragraphs": [
+    "The country submitted a new UN climate pledge – called a “ nationally determined contribution ”, or NDC – during COP31 in November.",
+    "Most countries have by now submitted a 2035 NDC, almost two years after the near-universally missed UN deadline.",
+    "The DRC’s pledge says it will reduce emissions by 21% compared to a “business-as-usual” future scenario of emissions rising without new climate policies to stem them.",
+    "This represents a cumulative saving of around 700m tonnes of carbon dioxide by 2035, with most of its emissions-cutting efforts focused on tackling forest loss.",
+    "The climate-vulnerable nation produces few emissions from fossil fuel and industry, but high amounts from deforestation across its vast forested area.",
+    "The level of ambition in the DRC’s target is not “satisfactory”, a Congo basin researcher tells Carbon Brief.",
+    "The DRC is a megadiverse country that holds 60% of the Congo basin forest, the world’s second-largest tropical rainforest.",
+    "Based on emissions from fossil fuels and industry, the nation has the world’s lowest per-capita carbon emissions.",
+    "But, factoring in land-use emissions, it is a significant emitter due to deforestation and forest degradation."
+   ],
+   "lede": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
+   "cop": true
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/",
+   "title": "AI is worse for the climate than previously known, studies find",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-12-18T12:00:00+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cats": [
+    "Feature Article",
+    "Jobs & Economy",
+    "Policy & Politics",
+    "Dana Nuccitelli"
+   ],
+   "description": "Here are three ways the industry is boosting heat-trapping emissions.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/202612-ai-impact-on-climate-change.jpg?fit=1600%2C900&ssl=1",
+   "paragraphs": [
+    "Americans are increasingly worried about the data centers used to power artificial intelligence, as they demonstrated by voting to limit or prevent their development in 40 out of 41 ballot initiatives in last month’s election.",
+    "Part of the concern is the climate pollution produced by these electricity-hungry, industrial-scale buildings. The developers behind 59 U.S. data centers have announced plans to install off-grid gas power. If built, those systems could increase climate pollution from the U.S. power sector by more than 10%.",
+    "But AI may also worsen climate change in lesser-known ways that could dwarf the impact of electricity consumption – putting pressure on lawmakers to develop policies to address that pollution. A new paper just published in the journal Nature Climate Change found that AI could increase global climate pollution by as much as 11% over the next 15 years if governments fail to take action to align rapid AI development with climate goals. In the worst-case scenario, AI could increase emissions by an amount equivalent to adding another United States’ worth of climate pollution to the atmosphere each year.",
+    "Other recent research has pointed to two indirect consequences of the artificial intelligence boom that could have enormous consequences for the climate. The first is that oil and gas companies are using custom-made AI tools to boost cheaper and faster fossil fuel extraction.",
+    "The other potential climate problem is the economic and consumption growth that AI may unleash.",
+    "Until recently, AI data centers have usually connected to the power grid to supply their electricity needs.",
+    "But some proposed data centers are mind-boggling in size. Planned data center projects in Texas, Wyoming, and Ohio could each ultimately require 10 or more gigawatts of electricity – as much as New York City consumes during an extreme summer heat wave. Already, data centers’ thirst for power has begun to overwhelm the capacity of the grid.",
+    "As a result, data centers are increasingly resorting to building their own off-grid electricity sources powered by natural gas, which is primarily composed of climate-warming methane. Manufacturers of big, efficient gas turbines have been unable to keep up with surging demand, so data center developers have resorted to repurposing smaller and less-efficient gas turbines or engines that produce significantly more climate and air pollution.",
+    "These inefficient off-grid gas generators produce at least 50% more climate pollution than the grid, according to climate scientist Zeke Hausfather, who has also been a Yale Climate Connections contributor. Hausfather estimated that off-grid gas could be about twice as bad for the climate as a grid connection over a data center’s 20-year lifetime.",
+    "Adding it all up, data centers could increase the country’s climate pollution by around 200 million tons of carbon dioxide per year – close to the emissions from the entire country of Spain."
+   ],
+   "lede": "Here are three ways the industry is boosting heat-trapping emissions."
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/12/how-one-minnesota-community-came-together-during-a-wildfire-crisis/",
+   "title": "How one Minnesota community came together during a wildfire crisis",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-12-18T11:59:00+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cats": [
+    "Audio",
+    "Solutions",
+    "Weather Extremes",
+    "Why we care",
+    "Wildfires",
+    "community",
+    "Ely",
+    "Minnesota"
+   ],
+   "description": "As fires threatened homes near Ely, residents formed an emergency response network that matched people who needed help with neighbors willing to provide it.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/121826_fire_1600.jpg?fit=1600%2C900&ssl=1",
+   "paragraphs": [
+    "Schurke: “You could see stretching miles and miles across the horizon just flames from multiple different fires just glowing orange. … And that felt very too close to home.”",
+    "And to help others in her community navigate the crisis, she and a few friends formed a group called Ely Community Response.",
+    "They set up shop at a local theater where people could get information, pick up supplies like N95 masks, and ask for help from a familiar face.",
+    "Schurke: “We had quite a few elderly people who came in person to talk to us, and most of them needed help getting air purifiers set up in their homes.”",
+    "So soon, her group was operating like a matchmaking service – collecting requests for help and offers of assistance in person and online.",
+    "Then they drew on those offers and their knowledge of the community to put the right people in touch.",
+    "Schurke: “Someone could say, ‘I need help moving my horses,’ and someone with a horse trailer could put on there, ‘I have a horse trailer.’ … And then we would connect those people.”"
+   ],
+   "lede": "As fires threatened homes near Ely, residents formed an emergency response network that matched people who needed help with neighbors willing to provide it."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/18/harrys-solar-farm/",
+   "title": "Harry’s Solar Farm",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-18T10:02:00+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cats": [
+    "Energy",
+    "Intermittent Wind and Solar",
+    "solar power",
+    "heat pumps",
+    "solar panels",
+    "United Kingdom"
+   ],
+   "note": "Skeptic blog",
+   "description": "Nowhere in his video does he explain where he gets his power from in winter! I assume he still needs the National Grid!",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/solar-farm-dane-street-farm-kent-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Harry of Harry’s Farm fame has been revealing the uncomfortable truths about his solar panels – 40 mins in:",
+    "As he points out, solar is fine for him in summer, because he uses the excess power to heat his outdoor swimming pool!",
+    "But in winter, you can forget about charging your EV or switching you heat pumps on (which don’t sound very impressive either when the temperature drop below 10C).",
+    "Nowhere in his video does he explain where he gets his power from in winter! I assume he still needs the National Grid!",
+    "Solar and wind is fine if everything in your house that can be powered by something other than electricity is. Trying to heat your house with wind and solar at zero dark thirty in January is stupid. Wind frequently dies down to calm at night KMWC",
+    "The panels are far too flat for any generation between the autumn and spring equinoxes! I think the formula is something like 90-lattitude for optimum output.",
+    "Harry’s no fool. He’s also wealthy enough to risk experimenting with new technologies to see how good they are.",
+    "He’s a motoring journalist who founded/co-founded a successful car magazine, which I think he sold.",
+    "He runs a YouTube channel and does weekly reviews of cars loaned to him by manufacturers, but he also reports on the success or otherwise of his family transport, which has included various EV/PHEV vehicles, including Range Rovers. Well, he is a farmer. Not a fake farmer like Jeremy Clarkson, Harry went to agricultural college in his youth and runs another YouTube channel called Harry’s Farm.",
+    "I think we can discern his approach to ‘environmentalism’ (which, as a real farmer, he knows more than most) by his latest choice of family car. A Maserati Levante Trofeo – An SUV powered by a Ferrari built with a 3.8-litre twin turbocharged V8 producing 572 BHP with 729 Nm of torque, a zero to 60 time of under 4 seconds, with a top speed of 188 MPH."
+   ],
+   "lede": "Nowhere in his video does he explain where he gets his power from in winter! I assume he still needs the National Grid!"
+  },
+  {
+   "url": "https://insideclimatenews.org/news/18122026/alabama-residents-left-out-of-new-data-center-rules/",
+   "title": "Alabama Regulators Wrote New Data Center Rules. Average Alabamians Had Little Say.",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-18T10:00:00+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cats": [
+    "Politics",
+    "ai",
+    "Alabama",
+    "Alabama Power",
+    "Alabama Public Service Commission",
+    "Artificial Intelligence",
+    "Data Center",
+    "Data Centers"
+   ],
+   "description": "Docket 33709 was supposed to allow citizens to weigh in on how the state should scrutinize utility contracts with large-load customers. Most Alabamians have never heard of it.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/DJI_20261111150851_0075_D-1024x683.jpg",
+   "paragraphs": [
+    "Wired for Profit: Seventh in a series about Alabama Power’s influence over electric rates, renewable energy, pollution and politics in the Yellowhammer State.",
+    "A longtime nurse and community organizer, Kimble-Foster had heard that the Alabama Public Service Commission, the state’s utility regulator, was preparing to implement new regulations governing large data center contracts with Alabama Power, the state’s powerful electric company. She had thoughts.",
+    "For years, Kimble-Foster had worked as a high school nurse in McIntosh, Alabama, a town of just 250 people about 40 miles north of Mobile. There, she’d witnessed the impacts of industrial pollution from nearby chemical plants on the community’s youth.",
+    "Since then, Kimble-Foster said she’s done what she could to stay informed and try to make her voice heard on issues she believes will impact the lives of those like the students she served. So when she heard about the PSC considering the data center issue, she began to do her research. She put her concerns together as succinctly as she could and typed them up—a couple of pages, single-spaced. She searched around to find out where to send her thoughts.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Kimble-Foster, like a dozen other residents interviewed by Inside Climate News, was initially unaware that Docket 33709, buried among thousands of other regulatory filings and proceedings on the public service commission’s website, was the place where she’d need to file her comments. Even then, she would soon find out, doing so wouldn’t be so simple.",
+    "“Writing the comment wasn’t close to the hardest part,” Kimble-Foster said. “The saga that came next was.”"
+   ],
+   "lede": "Docket 33709 was supposed to allow citizens to weigh in on how the state should scrutinize utility contracts with large-load customers. Most Alabamians have never heard of it."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzJlT2lmUTR2bkZMcUxhV0RpNHJNZHpVblJpVTVBM0RYZGsteml5dmJ0U3o1LW5fUkV0WUpxYVEtVHY4MnNFaGU0UmZoWlNnRF9aQ3Bsc1p6bzR2czBmX2pfWVpjeDZmUDM2QUNXRFRmbHZfdWt1eWkxM25QbzI0Q3FDOXJCWVZVenRMczNpb2E5X3I5REhDYzlGbzdlTDZlajVPUXk1SVFDbU92cHhnSEFxSzcyamFZclRnbWRBbkxKUQ?oc=5",
+   "title": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T09:09:16+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWdocFh6VFRFYzRIUUt0QU56R0NYUEt3MGFXbG1ad1Mxb2tNSnZMbHRueFdvQ3V2RVFDN2VTa2ExdHhmYmZaMWpXb0Y3cDVfVHFEQlN2eEk2RW1RVDZ6eWE5eHMtM09XYjBWcnN6MTNHdl8wMlhISG9haldmNEg4Rk9KZXB1RzZUOVNDQ3lRUXU5eUp0OFBXRDNONGlEUWtyYmo1dDJNczhFOEQwT1U0UWtKTEoxOVlDcEE?oc=5",
+   "title": "China stocks lose their lustre as AI euphoria gives way to hard reality",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T08:36:28+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzlfZzJXbnRTVkZEWmEySG80eWpCbzVYNXkxRHZLLTRQWnZDTUFaeFlGaEVzTXducTJ6aUhhNEZnbVkxaHdjMXlHVE9CWG40UmI1cWVtZ1lwYm5JQ1Z6dndLSFUwbDY0VjVzTjJtcWF2d3UycjM2a2szUTBxb2lEdV9hRUdfVmh4MlQ2cWZzclB3V3J4b3AweXBDNmVqR3lUZkpsNzhBYVJIWVFTSWViTnM3WQ?oc=5",
+   "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T08:27:58+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
+   "title": "Food insecurity is a serious and existential threat",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-18T07:00:02+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cats": [
+    "Environment",
+    "Biodiversity",
+    "Food security",
+    "Farming",
+    "Cyberwar",
+    "Climate crisis"
+   ],
+   "description": "From cyber-attacks to extreme weather events, our food supply chains are at increasing risk of collapse – yet our leaders are still woefully unprepared",
+   "image": "https://i.guim.co.uk/img/media/af5a3cfe0e408d0aac0859b573338fe4acd7b235/0_0_6240_4995/master/6240.jpg?width=140&quality=85&auto=format&fit=max&s=2000e38967631c77c0ebfacd618eef04",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "S ince the UK government launched its Be Ready campaign, I have slowly been stocking up on bottles of water and cans of food to ensure my household can survive three days should a serious weather emergency or cyber-attack hit.",
+    "So imagine my frustration when I learned that while I have been anxiously adding tins of soup to the weekly shop, the government has no plan to deal with severe disruptions to the UK’s food supply, according to MPs on the Commons public accounts committee.",
+    "Scientists have long warned that climate breakdown driven by the burning of fossil fuels is leaving our global food systems in peril, with floods, droughts and erratic weather patterns all affecting crop yields and food security.",
+    "Toxic fumes, trespassers and 100lb fish: the strange final days of the UK’s last coal plant",
+    "British defence experts warned, in a report the UK government has yet to publish in full, that the country’s national security is under severe threat from the climate crisis and the looming collapse of vital natural ecosystems, with food shortages and economic disaster potentially just years away.",
+    "With 2026 on track to be the hottest year since records began and the UK recording its worst harvest on record as a result of extreme heat and prolonged drought, these effects are already being felt.",
+    "Economists warned in July that this year’s “super” El Niño weather pattern could cause a severe shock to global food prices lasting into 2028. The UN estimated that about 50 million people could be pushed into acute hunger before the end of next year due to this rapidly developing weather system.",
+    "And yet the worst may be yet to come, with scientists forecasting that 2027 could be hotter still. Tom Lancaster, head of land, food and farming at the London-based Energy and Climate Intelligence Unit, has warned that the UK’s climate is already becoming less suitable for staple crops such as wheat and barley.",
+    "But extreme weather is not the only threat to our food supply. A spate of cyber-attacks across Europe, including suspected hacks on supermarket freezers, which resulted in temperatures in some fridges soaring to 50C, have highlighted the growing threat to food distribution.",
+    "According to a damning report published by the Commons public accounts committee this week, this “perfect storm” of extreme weather and cyber-attacks poses serious risks to food security. The MPs said the government has no clear strategy for developing a resilient food system, with no contingency plans for how the food supply chain would respond to severe disruptions."
+   ],
+   "lede": "S ince the UK government launched its Be Ready campaign, I have slowly been stocking up on bottles of water and cans of food to ensure my household can survive three days should a serious weather emergency or cyber-attack hit."
+  },
+  {
+   "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
+   "title": "Revealed: UK falls £170m short of forest-finance pledge",
+   "source": "Carbon Brief",
+   "desk": "politics",
+   "published": "2026-12-18T07:00:00+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cats": [
+    "Uncategorized",
+    "biodiversity finance",
+    "Carbon offsets",
+    "Climate finance",
+    "Deforestation",
+    "Finance",
+    "forests",
+    "Plants and forests"
+   ],
+   "description": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/G4XY6W.jpg",
+   "paragraphs": [
+    "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data obtained by Carbon Brief.",
+    "As part of its wider climate-finance goals, the government committed to spending at least £1.5bn from its foreign-aid budget on forest conservation between 2021 and 2026.",
+    "But official data acquired via freedom-of-information (FOI) requests reveals that this target was missed.",
+    "This is in spite of ministers stating in May that the government had hit and even “exceeded” its forest-finance target.",
+    "The UK has pledged to retain a “strong focus on nature” in its overseas spending, even as the aid budget is being reduced to historically low levels.",
+    "Yet, forest conservation projects in the Congo basin and other nature-related schemes are among those already undergoing cuts.",
+    "As part of its wider goal of providing £11.6bn of “climate finance” between 2021-22 and 2025-26, the UK pledged £3bn for “protecting and restoring nature”.",
+    "Within that £3bn, the Boris Johnson-led government said in 2021 it would set aside £1.5bn specifically to support a pledge made at COP26 to “halt and reverse forest loss and land degradation”.",
+    "This funding from the UK aid budget is all part of its obligation under UN climate treaties to financially support climate action in developing countries.",
+    "It is also considered part of the nation’s contribution to global biodiversity finance, which the UK and other developed countries have also pledged to provide."
+   ],
+   "lede": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data obtained by Carbon Brief."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
+   "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T06:14:56+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibHk4RUxFUmlZVEFsd0VUcG1TeXlfZjdNa0FsYU9UM2F2RzhialBtUWJsdnEyM2tuU3RRSk5vSlZHY3NHVmowZzg1UTM1OWJiMXlqRWd4NjVnSlR2ZDBTZ09vNXBlbkxKRVZ6cXZXWVBSa251SVZaOGlqSzRwOU0?oc=5",
+   "title": "Morning Bid: When 87% margins aren't merry enough for Santa",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T06:06:32+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/17/nuscale-power-hyperbole-meets-reality-again/",
+   "title": "NuScale Power: Hyperbole Meets Reality Again",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-18T06:01:00+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cats": [
+    "Energy",
+    "nuclear power",
+    "NuScale Power",
+    "Small Modular Reactors"
+   ],
+   "note": "Skeptic blog",
+   "description": "Today, NuScale looks on the rocks.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/05/NuScale-Upper-One-Third-Mockup.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "“The quest for competitive commercial nuclear power has been long on promises and short on performance. Technological complexity and government policies have resulted in the worst of all worlds, with today’s situation not unlike that of the 1950s.” – Robert L. Bradley, Jr., “ Nuclear Power: A Free Market Approach” (2026), p.1. [1]",
+    "More bad news for the for small modular nuclear reactor pioneer, Oregon-based NuScale Power (NYSE: SMR). On December 9, Romanian state-owned Nuclearelectrica (SNN) announced it was firing NuScale as the reactor supplier for a small modular reactor project. The 462 MW project called for six of NuScale’s 77-MW, pressurized light-water reactors to be built at a former coal plant site 90 km northwest of Bucharest.",
+    "In a press release, the Romanian firm said NuScale failed to meet three conditions: failure to conclude “a binding Framework Agreement;” clarification of whether there are natural gas hazards from a nearby well that could jeopardize the deal; payment for only the first unit, with payment for the remaining units depending on how well the first performs.",
+    "The online investment site The Motley Fool commented, “In other words, Romania wanted NuScale to carry the financial risk that its first module doesn’t work.”",
+    "Romania’s is not abandoning the U.S. in its SMR quest. Nuclearelectrica said it “will continue to be implemented using American technology and with the support of U.S. partners, under technical, economic, and social conditions favorable to the Romanian state.”",
+    "NuScale was born in Corvalis, Oregon, in 2007, the product of several academics at Oregon State University. They designed a 45-MW nuclear reactor, conservatively based on conventional light water, pressurized reactor technology. In 2008, the company applied to the Nuclear Regulatory Commission for approval of its reactor design. That was approved in 2020.",
+    "During all this, NuScale received federal subsidies in the “hundreds of millions of dollars,” according to AI. [1]",
+    "It has also generated litigation. On Nov. 11, securities litigation law firm Kessler Topaz Meltzer & Check, LLP sued NuScale in federal court in Oregon ( Chang v. NuScale Power Corporation) alleging that the company’s “business, operations, and prospects were materially false and misleading and/or lacked a reasonable basis at all relevant times.”",
+    "In the fall of 2025, TVA revealed an ambitious but amorphous non-binding deal with Entra1 Energy, the business end of a strange partnership with pioneer NuScale. Nothing has yet resulted from that deal, but it is the only potentially revenue producing nuclear project in sight.",
+    "[1] Bradley explains: “Splitting atoms to steam water to spin the turbines is a major undertaking, fraught with danger. Containing and controlling fission safely and reliably necessitates ‘the perfect machine,’ composed of complex, redundant infrastructure with long construction schedules. Financial economics is complicated by post-completion sales of price-undetermined electricity. Consequently, from the industry’s inception, special government favor and protection has been necessary for new reactors to compete against other forms of thermal generation.”"
+   ],
+   "lede": "Today, NuScale looks on the rocks."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGVMMkh1UWJVckgxZWpJZ1kxTXpTaS13MHFtOXQtVjA1MTI2MnJLT1Zvak9DWndyVW5mU1BvZmpRSmxLZEptSUlXYnVtcldRaWk1Zk1LdS16bGFLSG9XbExsRGVnSkFweTdBMWVROHh0Y2c4Q2RPWnNGTjlLaV85NkxmTVhnWE56TlQ1eVVkNzYtNkhiNk9lUjRyLThCRF9E?oc=5",
+   "title": "Oyo Hotels' parent rises 14% in India market debut, valued at $2.8 billion",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T05:46:40+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGxnOTdyS0hncWRoNjlkS19tNlhkcDRWVm1hQnA0QW85cmxxc1U1MjQ3NS1FM1JxS2MxZ1RPQS1DeFFRM2E3UzVuYWpuTFZLWFl2cXNKZXZiS2lyb3J6LUtjcFJ4NV9YaWstZmpVMVN1WVFzUG1HLUJkYlJVc2laS2JsQlNXQXQwMURnOHlVQ09xZU5ldlkzM09mV1liYWNQU2FpLXVlaw?oc=5",
+   "title": "Chinese battery company CATL sues US over military designation",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T05:09:55+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5",
    "title": "Asian Stocks Rise, Yen Holds Gains After BOJ Hike: Markets Wrap",
@@ -120,6 +482,18 @@
    "desk": "reporting",
    "published": "2026-12-18T00:59:00+00:00",
    "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN3dpQXVfZmpXbTlZdlFGa0FMa2hiMVl0dGE5Z1BNX3VLOF8wUlh3ck5kSHZNZ2NTZkxhZzBSQU40dmZlTmNOUnpyUWs1ZDBiY0pucVZpZ3JuSU5OcmZzaEdOeFhiXzhSYnNNWWxrR1ViNklZMDRmX0dwVTNoRUxzQmhON3lsd04yaGVOalhNMEljajlKaHFkZ1g2SWxnYlIzN251dWwzQl96V3NXMzVGS1Nua2JLc3paTEJ3cVNqbw?oc=5",
+   "title": "UK auto production ends three-month growth run as shipments fall, SMMT data shows",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T00:09:37+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -234,6 +608,17 @@
    "desk": "reporting",
    "published": "2026-12-17T20:24:15+00:00",
    "seen": "2026-12-17T23:39:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT3U4WVV1dXJwdmFNSlk1YXpCMDVGM2x4MUJDTkUxUXhLc3pyNGdNNGpILThKTGJNX3hnWks4UnZHY2NJRkViUXV3RlQ1RVlVZHYzcWpzLUpzWWZRVWo4dmJEMUhfdnE1OUk3Wng4eGJYOXdyVzBtcGp2YXkzcVVtVXg3Z2pJMG5TNVQ5Qk9yV3FsS1k3ckRMVGNodFE2cjhtV2VZd19vdXZnZU1pbElGbQ?oc=5",
+   "title": "The Secrets of Nagasaki: Exhuming the Bomb’s Radioactive Legacy",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T20:00:18+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -419,6 +804,28 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHBrdGJoOWFWX1EtdEp4UW1zS1IxZEEzeFRMeElsQUV6OWhBeWh0bjdWWi1DS3hjTEozSnYtZFBwU1p1Ykp3VGVBS21XbTRMdnd5ZjhmQ2xwQm9NZm56ZWpMOVZDY2xrWWlJbTBLXzdZZ01qclljbXdCcHp6OFlTa180Uldtb1VENnBrbnkta0NwZk9QVlNLLWFnYnRRQS1IYjU4Wl9sNmNBZlRhN2ZZMGE0QQ?oc=5",
+   "title": "UK Weighs Gas Power Plant Profit Caps and Storage Support",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T16:31:55+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94X0VlLU9ROXZFMTRUTzFIWk9IWlVfZDZuelV5cHA0OEpvU3FEVVpTQ2JlQjR0MUR1STBRNDVtcUdYR0xNOHh1RDNGVWdaWFZHcVNXOENBVTRnRV8wcXF6b0JXdUlvOS1TeU8xWEJncGFnWWpvbXVR?oc=5",
+   "title": "What to watch this week",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T16:10:59+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVNQS0YzV3J0S3F0cUV6S3cyWFFfcUpIUUN4ZE14S3o2YTZ3Q0c0T0FoZk9wc0E3WWQzYXpmLUhVY3VlTzBfSXR2bFcxNlA1T3FQbDdEYWFMdmxydjVRa0xjSkRMb19JVWpqLTJqdS01aEJoQnVIWWhoRzZpbHhkbEhuRzM2R20zajR6bHhYZGF0VGFvOExj?oc=5",
    "title": "Welcome to the mesopelagic: the biggest chunk of life on the planet—and the least understood",
    "source": "The Economist",
@@ -437,6 +844,72 @@
    "published": "2026-12-17T15:22:17+00:00",
    "seen": "2026-12-17T23:39:05+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFFTVE9rUVNqdHdlMFRfYjlJMVMxMDRITEI0ekhZc0NKZjY0ZlZFUlBiMkhCUko3TEZNTUtiWlJwaTh3a1pRbkJPUXpFRTJyUk5HQVdvZkIxbE1SOEdocTl3OXZUZUx6dmZvbW9nM21LSHBoS0tybWxmb2FCMUlYbS12bGhTcXJI?oc=5",
+   "title": "The world this year 2026",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMDctUHMtaWtxN0JCUmNSX1FwaXl3LUdnWENWb0hMZjdVcTkxbmtHV0VuaURSNEFTQXBaSHhwaHh0UnN6aG91ckhLVzZ3aGM3dGgwc0RrclMzTjdDdmxkaEhzLUR5Y2J4M2NidFUxdGoyMy1MWjM0cXJGcHFrQlE1b3BRRmRUWWpGM0F0eVFoNGhYRXU0Nm0tSzRaLVV4c0FRZWU0?oc=5",
+   "title": "Cartoon: Putin continues to challenge reality",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPazVjQm1FSE41RWhGYVVWZnpNbGk4aWE0MXhHRnRYN25xS09uS3drcnZURGltMnI3UzBOWnd2TmhHU3ZuSXBFOVpNdWVKNER2ZTQ3SmxvcVY5aWEzaXhDb0ZKU2k4NGhqSjF5cnNTdUZHRDFYTTI1OVhRMmlNOXN5NUJDN0VXRFZwOWFEUVhtcEI2R09lVUp2OWZPYjZ6Mm9xcmZjcWtVYTYwNmc?oc=5",
+   "title": "What the changing world of porn reveals about shame",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDJxSEJGREJfVWF1dlBnY3lhY1UzMkdjZWJFb2VrcDlHN251TUZBSC1ETzFRMDZsTVcwZzFaNENEVXkzTnVUeVlwNjhqSWxYUHAySTNyY0ZlSmU5Z1FQdnl1T3l4NlVhc0RPc3kxN3FNVnl2RVVPclpMLThsNGtyNGhLR3I?oc=5",
+   "title": "Reading Kafka in Kabul",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVVJd3g0dTBjUkN1YkFtM3U2Wnp2MGMzSXYyV2NSRnBadm1wZTRxbFlnSm9BWmdPbHlDNlBnRTk5WW14UHRxd25pcVVwUmVpZ2JHdm84ZlNhYktyQmp0aU00WkpjTW0tTlJYa1ltMlZjcThUWmhkR1pOdHBEazVwNnczVmlXTzMzTGpMdWJ0dEFuYVo3Si1YNzlIR0lkdEotMndPZGpmN04zQ1E?oc=5",
+   "title": "A French dessert is a study of innovation—done the European way",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1pFdGFBNVBncnNUTlk5TWRTRFgwem1idUhEXy1TZzlWZGR2MDJuZnRFVUZDNlhFVDZIYlhVdmhtcFJzOXl0a3kyLWFZSUp6X2wwMmNWUFJtdHZZWE9CZW93clJ1V0xEQWNlb19VUU5vNmZ2aGIwOU15UzRkbG5rWTR0b19hWFladHc?oc=5",
+   "title": "The great British butcher bifurcation",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -932,6 +1405,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeHl3TjkwbG5HeGNLRUxIZ1IzVU9zZ0pZdUxuLTFvbGhCNkxZT053TWhKR3FZUnMtSGt4UXZBZ2lrWFZEMkpXYzNCYTBoaVh0VG9nMG1Kd1cwV2hJa3l1OEV5bHlPWVU3QjlKa2t0R19mUDU3REhlMWRTemNJNHNqSjFHM0xKdnhUX0sxT3pFUlJBaVpZNEdmdlFFeGoxOUw2OUktRVpFVlVfdw?oc=5",
+   "title": "Baloch Separatists Upend Pakistan’s Investment Plans",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T10:59:46+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYUlyakZuNGdUMmM0YkU5Z3BielM0YW5RMFUwUE0zaWthdVlZbFpCS1JZeVNPOXJFT3VyTUZlbjBwTVFKUFd6QmJMdFlsMG93NmJvcnY0UFc3a1g1ZVJOYVlkY3ZhVnFSeTkyYkp3WG5zZ1IyeU9ScElFN0dJWmtCWDk4V1g4M0FER3c?oc=5",
    "title": "Are we ready for a world without work?",
    "source": "The Economist",
@@ -1060,6 +1544,17 @@
     "The prime minister “wants to use this funding for green, energy-efficient council homes that will save the taxpayer billions from housing benefits and contribute to our climate targets”, said the government."
    ],
    "lede": "Andy Burnham has promised to bring all buses in England under public control, price caps on train journeys in Britain, a £20bn “council housebuilding revolution” and the prospect of water companies being nationalised as…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS0hraXpKdTVhaEo1M2xUTGZqOGhBRl82emg1MUItTGVCUXVRdHQ3X01hYXVVV3dwOGducG5WeEhadHdhWUZNTUxwbUw5QTdteU5BREhEUF9BcmFyVTBuTGhyVnlrcVE0d3BhRW5hczI0TGZONloxOFVZb2tkR2hIdWlpc2NwWXROMVMxSWhzTXZKMkRVb0lpNlRvc25hSHpQYlQ1NFN3dHdRdw?oc=5",
+   "title": "Indians are borrowing against their family gold",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T09:35:00+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmhtQUxJemVyY203WXdKMG10QUpFNjVnRlBvRElJT2pYX1pQMjRhbEdJVENicE1xN0FjNFN6c29NQmZTQno5NXRBemw3X2dPbWZOOWdrMi1OM0RtVHFuVnFUVTdnT2c3WEpTUTV2S2duRUJPX2hRaTNKc2FiZ1NkOTBrZUtTcDlmdWlYWjVvUkRMdEtJUG44cjlHMXgwX0J6Rk9wQ0FWanJDaUhTS1BOT1hzdmpMdw?oc=5",
@@ -1380,6 +1875,17 @@
    "lede": "This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZi1Gc3dmNVc0ejVnZm54YW9CMk1OQWZOVG14Mi1XRUlqM3NMcG5lUkwyU2JhTjIxajh1MF85RVRyTlhUUkNwVTUzTFBhYXE4SVMzMENzR1lnUV9lZEM0LTlLOWE0WjVTOHhIVWw4UjlzeGY0TU4tWTI1TXRHdmItVndKV09yNmdoWHBwNlFWbG9HTnZJcVI1d2d2N3JacU1EcXc2dEtUOXNMNk1HaXc2aER4MA?oc=5",
+   "title": "UK Closes on Hottest Year With More Extremes Forecast for 2027",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T00:01:00+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/",
    "title": "Unprecedented Rainfall in Florida Leads to Persistent Flooding",
    "source": "Inside Climate News",
@@ -1539,6 +2045,17 @@
    "desk": "opinion",
    "published": "2026-12-16T21:50:16+00:00",
    "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQalFicXpPM2tXSzU1eGd0b2VkVElfcWVtOXZFZ3FUZDJjUEJWb0JzeFF5X1FNNFNKRzJPd1FwU3J0Tkh4YUNxUGw1R0ptMlJNUV90ZWxtUDBMRGVKYUR6TmJWY2RjVjZlclh2ZWNsZUhJbVJELTQwdXZZSTRxUGFZUnl5VXpabHdYeUVpNlhxQUh1ZUNVMEl0Rk5ad3QySFc1R1Z2UktDa1JsbDBaeTYzWlhhSnVLVTZy?oc=5",
+   "title": "Merkley Looks to Build Bridges in New Post After Permitting Dustup",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T20:31:08+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1758,6 +2275,28 @@
    "desk": "reporting",
    "published": "2026-12-16T15:25:05+00:00",
    "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSW1LUkI5ZjkwQVlXM2pod3Atb0x4ME1LWERPNkJUamh4UGpWeGdxelJ0a2VGVU5fWkpfNXVDby1fRjI5YnJiSElVbUNFV0VfTVhaVkU4aVlpVTJ1ZnYyRE9iWnFNTGFuaWk4U05HMTlmS1AxdFN6dWJxMkNJZFFwendkV0RSQ3VITlY3eUd1bVVoWkZ1U1pXNWROdGowZ3NHYWNpZFlMTlFzQUZzdnpOZWNaZw?oc=5",
+   "title": "Why a Breakthrough Cancer Treatment Faces a New Test",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T14:30:00+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRXZFVkU3djVIUVQ3SC1EWkE0NldlUXFlNFFGWXd3S0t1QnByNG84Uk5hRnN0RVRmSEY2bmJrLTBtVmJ4OExRU0lGbjU5X3d3M3Uyd2N0T1o0SURHYzBjNVpMQ3hCYmVwTWZpdGRwV2FIaFVkaTRfcmZNR2dXUnhGckZRQnM4cHFEZ2g2X0JxN0owbnVKZVprR29FRmJ1LUVtZEh4SFZtSjkybHVwZjZXNEoxRldVcDJ2OWN4X0x4SHI1SUk?oc=5",
+   "title": "G20 Nations Disagree on Climate Change and Underscore Green Divide",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T14:23:46+00:00",
+   "seen": "2026-12-18T12:50:23+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7896,583 +8435,6 @@
     "The report says that the degraded area is expanding by at least 100m hectares every year – an area around the size of Egypt."
    ],
    "lede": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/09/when-the-wind-doesnt-blow-the-factory-doesnt-go-kathryn-porter-on-europes-dunkelflaute/",
-   "title": "When the Wind Doesn’t Blow, the Factory Doesn’t Go. Kathryn Porter on Europe’s Dunkelflaute",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-10T06:00:00+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cats": [
-    "Energy",
-    "Intermittent Wind and Solar",
-    "wind power",
-    "Dunkelflaute",
-    "Electricity Prices",
-    "Energiewende",
-    "Germany",
-    "Kathryn Porter"
-   ],
-   "note": "Skeptic blog",
-   "description": "Energy consultant Kathryn Porter on Europe's December dunkelflaute: factories stopping production when the wind drops and prices soar, Germany leaning on imports, gas and oil, and gas and hydro reserves already low.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/2026-12-08-porter-dunkelflaute-feature.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "On December 6, energy consultant Kathryn Porter posted “European dunkelflaute sees industry closing as the wind drops” on her Watt-Logic blog. The next morning Judith Curry shared it on X with a question: “How did anyone think that wind energy was going to drive industrial economies?”",
-    "Europe is experiencing another energy crisis. A large area of high pressure across the continent has suppressed wind generation while persistent cloud and fog have limited solar output – a classic dunkelflaute (dark doldrums). At the same time, falling temperatures have increased demand for both electricity and gas. Wholesale electricity prices have reached levels not seen since the height of the 2022 energy crisis, and in parts of Germany and Sweden factories have stopped production because the cost of electricity makes it uneconomic to operate.",
-    "This is happening at the very beginning of winter, with European gas inventories unusually low, Norwegian hydro reservoirs depleted and nuclear availability in parts of Europe disappointing. The disruption to global LNG supplies as a result of the conflict in the Middle East has exposed the extent to which European energy security still depends on natural gas, despite the hundreds of billions of euros spent on the energy transition.",
-    "The prices were spread across the continent. On Thursday, December 3, day-ahead prices topped €500 a megawatt-hour in 11 European countries, including Slovakia at €580, Hungary at €560 and Germany at €558. Porter’s point is that a high-pressure system doesn’t stop at borders, so the countries counting on imports can all come up short on the same day.",
-    "Interconnection is valuable when there are differences in the availability and cost of electricity between countries, but it can’t magic up additional electricity when shortages affect an entire region, something weather correlation makes increasingly likely as European countries transition to weather-dependent renewables.",
-    "Germany’s grid data show how much of the gap imports filled. On December 1 and 2, German wind turbines averaged about 22 gigawatts and Germany was a small net exporter. From December 3 to 7, Energy-Charts shows wind averaging between 1.3 and 8.5 gigawatts, gas plants running at 16.7 to 18.8 gigawatts, and net imports of 9.2 to 10.7 gigawatts every day. Over those five days Germany drew a net 1,143 gigawatt-hours from its neighbours, about 15 per cent of its electricity demand over the same stretch. By the morning of December 8 the wind was back.",
-    "One of the factories she names is Ortrander Gusstechnik, a foundry in Brandenburg that shut down on December 3 and 4. About 200 employees were expected to take vacation or use up overtime. The company buys its power at exchange prices and normally spends about €15,000 a day on electricity. Its managing director estimated that running on December 3 would have cost about €70,000. Porter lists similar stoppages at the Feralpi steelworks in Saxony, three plastics factories in southern Sweden, and steel mills in Italy and Poland."
-   ],
-   "lede": "Energy consultant Kathryn Porter on Europe's December dunkelflaute: factories stopping production when the wind drops and prices soar, Germany leaning on imports, gas and oil, and gas and hydro reserves already low."
-  },
-  {
-   "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-   "title": "A Wet Turnaround for the Four Corners",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-12-10T05:01:00+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cats": [
-    "Earth Observatory",
-    "GRACE (Gravity Recovery And Climate Experiment)",
-    "GRACE-FO (Gravity Recovery and Climate Experiment Follow-on)",
-    "Surface Water"
-   ],
-   "description": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcorner_grc_20261207_th.jpg?w=1024&h=682&fit=clip",
-   "paragraphs": [
-    "What a difference three months makes. Virtually all of the Four Corners region was either abnormally dry or in drought in early September 2026, according to data from the U.S. Drought Monitor and NASA. About 30% of the area of those four Southwestern states (Arizona, Utah, Colorado, and New Mexico) faced extreme or exceptional drought at the time—the two most intense categories on the Drought Monitor scale.",
-    "By early December 2026, after a series of unusually intense rainstorms charged through the region, the situation was dramatically different. Only 3% of the area of the Four Corners states still met the threshold for extreme or exceptional drought.",
-    "The region’s changing fortunes also show up clearly in NASA estimates of shallow groundwater. The maps above depict wetness percentile—how the amount of shallow groundwater compares with the long-term record (1948–2014)—in early September (left) and early December (right). Blue areas have more water than usual, and orange and red areas have less.",
-    "The maps are based on a land surface model and data assimilation system developed by scientists at NASA’s Goddard Space Flight Center. The model incorporates water storage observations from the GRACE (Gravity Recovery and Climate Experiment) mission, which operated from 2002 to 2017, and its successor, GRACE-FO (GRACE Follow-On), which has collected data since 2018. It combines these observations with long-term meteorological data—precipitation, temperature, and solar radiation from ground- and space-based sources—to produce a continuous record of soil moisture and groundwater dating back to 1948.",
-    "“Droughts can end abruptly, but it’s still remarkable to see this amount of change,” said Matthew Rodell, a scientist at Goddard. He noted that the Four Corners states were hit with back-to-back major rainstorms in late October and early November that caused serious flood damage. One of these storms included the remnants of Hurricane Trudy; the other was an atmospheric river.",
-    "Both storms—and other autumn rain events that drenched the region—were likely influenced by the current El Niño, the pattern of unusual warmth in the central and eastern tropical Pacific Ocean. Precipitation averaged across the four states between September and November was the highest on record, according to NOAA's National Center for Environmental Information.",
-    "“What we’re seeing depicted in these maps is the model’s estimate of how much of all that September, October, and November rain filtered down below 2 meters,” explained Benjamin Zaitchik, a hydrologist at Johns Hopkins University and one of the scientists who helped develop the techniques for assimilating GRACE data.",
-    "While wells provide complementary ground-based measurements of groundwater, they are unevenly distributed and completely absent in some areas. GRACE observations help fill those gaps.",
-    "The U.S. Drought Monitor uses GRACE-based groundwater and soil moisture data on a weekly basis as one of the inputs for mapping the intensity of drought. The red areas on the maps above (low wetness percentiles) line up closely with the Drought Monitor’s “extreme” and “exceptional” drought categories, Rodell noted."
-   ],
-   "lede": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUWFMRWdqNjhkYlU0REVpQVRnb3ljcEczcjdkTFNWVkI0NE5GNGdlSExCbkxzM2tWc19WS1pqQXBOS3o5MDlFLWpHaEtmalhvZWoxQ3dPYzg5OFdfMmk3d2M5NTQ5aFVsYk0xNEJqOEQwcUFRMU03MHJWbFZndndCOUREcWM0Sk53czBCMW1GX19Hc2k4UnZ6S2RVN21yakN4eTdkX3FabV8zVnRrWXFmV2Nn?oc=5",
-   "title": "Sydney Faces Severe Heat Wave That Risks Straining Power Grid",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-10T04:27:00+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaldfVWhELWRGbE8zZHdwT0tfMTl0ZHhFVWRPTC1icWNFQjEzSW52WmJld0t2VGZ1NXFJTE55Z2dtb0xhQzVUaTI2WkFldExNZzE0X1RXQ196UjhETl9qSWtnOEtycjhoR0dVZ0NtSzJJRVdPZkZORTA3WDhJYXZIT0cxREhwVVdpZkRUNWFPNlJybmttM1ZMVThleWhhSFZBeEtKM1BIN1VMdU5iM0VjM0d4TG1GRmVfSXRySGdUdkhhNlFHOVFUV2dSbw?oc=5",
-   "title": "This year could be the hottest yet as November warming exceeds 2 degrees, EU climate service finds",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-10T03:49:12+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1BBQmg1bnZjREQ0TlV0NGZQMnEzOGNvVGhablc3ZnJTR2NCYVpYTkNYUjFTZV9JQmZvc3NRYlcxWlhUTjVmLUhDLUl5XzJyTkhXSFhWaW01VVBmOXN1bVNBMGE5ZUpiOXVON2lhSWt2U3FMS3RSX2oyVDdUVGtoTXRhaFJib2E3cE9VcWtKR2RidnRqNXMw?oc=5",
-   "title": "Global warming breaches 2C for first time in monthly record",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-12-10T03:01:00+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWkMxNXpKaEdQVy1HVS0tV0VCWTVyUHJ3ODNjTFNiUTliOXpOT1lGSjhVUHNqZ2tBaUFsU2V1TF9Zc2RESTJJMklwenFfbXVyVXc5Z0tMQ0Nla3NGRlZlQUFTQjdibzJKS2tkRkVSbUtodWM5T3k0UGZTMHJNNC1DeC1WN1RfZWwtMzB2Z3lfZUl1WURrMENoQmloMlF2WXdwSGFmLXVRN0NUNnJSdDRmSnc3OVhjRVdhRzdr?oc=5",
-   "title": "Colombia president says he was target in attack which killed one person",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-10T02:14:56+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
-   "title": "‘Exceptional and dangerous’ heatwave forecast for Australia’s eastern states",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-10T02:00:14+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cats": [
-    "Australia weather",
-    "Australia news",
-    "Climate crisis"
-   ],
-   "description": "Temperatures above 40C expected across NSW by Sunday, as well as much of Victoria, South Australia and southern Queensland",
-   "image": "https://i.guim.co.uk/img/media/f4ec33ee9f3837d8267f095b7ab3c9143e9b8ea4/62_0_740_592/master/740.jpg?width=140&quality=85&auto=format&fit=max&s=865e66333ebf3802243cfe6521bf30ee",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "A second major heatwave of a summer that is barely weeks old is heading for eastern states this weekend with “exceptional and dangerous heat” pushing temperatures above 40C in many places.",
-    "The Bureau of Meteorology is warning that severe and, in some places, extreme heatwave conditions will cover the entire state of New South Wales by Sunday, as well as large parts of Victoria, South Australia and southern Queensland.",
-    "In Sydney, temperatures are forecast to hit 40C on Monday which, if the forecast is realised, would be the first time the city has seen two December days at 40C or above since records started in 1859, the bureau said.",
-    "Last week’s official start to summer came with a dangerous heatwave that pushed temperatures to 40C and above in every mainland state, increasing the risk of bushfires and heat-related health conditions. NSW Health said 70 people had visited emergency departments in the week to Sunday 6 December with heat-related illnesses.",
-    "Jonathan How, a senior meteorologist at the bureau, said the source of the coming heatwave for the east was the same heat from last week.",
-    "“That heat didn’t really go anywhere, it circulated back and has rebuilt. We’ll see that heat slowly march across the country this week,” he said.",
-    "Clearer skies in the north of the country had enabled heat to build, he said, and warm ocean temperatures were also likely contributing to the high temperatures on land. Maximum temperatures during the heatwave would be 10C and more above average for many places.",
-    "The heatwave conditions were also in line with expectations from the strong El Niño climate pattern that is locked in place over the tropical Pacific, he said.",
-    "Heatwaves are identified as a run of at least three days with unusually high temperatures and the bureau’s forecast showed these conditions tumbling eastward through the week."
-   ],
-   "lede": "A second major heatwave of a summer that is barely weeks old is heading for eastern states this weekend with “exceptional and dangerous heat” pushing temperatures above 40C in many places."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/09/new-zealand-high-court-rules-the-government-plan-to-cut-emissions-is-too-vague/",
-   "title": "New Zealand High Court Rules the Government Plan to Cut Emissions is too Vague",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-10T02:00:00+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cats": [
-    "Climate Lawsuits",
-    "Opinion",
-    "Christopher Luxon",
-    "Jacinda Ardern"
-   ],
-   "note": "Skeptic blog",
-   "description": "Jacinda Ardern's climate lunacy is still haunting the New Zealand political stage, years after she left office.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/Jacinda-Rising-from-the-Grave.webp?fit=800%2C400&quality=75&ssl=1",
-   "paragraphs": [
-    "Jacinda Ardern’s climate lunacy is still haunting the New Zealand political stage, years after she left office.",
-    "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action",
-    "New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has ruled.",
-    "The New Zealand government has a legal obligation to reduce emissions and the case – the first litigation of its kind – found that the coalition’s plan to do so was “insufficient.”",
-    "The judgment came just a day after official figures projected the country will miss its ambitious climate target to reach net zero by 2050.",
-    "In the ruling on Wednesday, justice David Boldt said the government’s plan, spanning 2026-2030, was “insufficient to provide the required level of confidence” cuts would be met.",
-    "New Zealand’s right-leaning government committed to the 2050 net zero emissions target introduced in 2019, by the previous government of Jacinda Ardern. It required future governments to detail how New Zealand will meet its greenhouse gas targets in five-yearly emissions plans. …",
-    "In my opinion this mess is New Zealand Prime Minister Christopher Luxon’s fault. He tried to play both sides of the fence on climate change, and now he has splinters in his butt.",
-    "“ If you’re a climate change denier at the moment or even a minimalist, I just don’t understand how you can hold that position to be honest.” – The words of New Zealand Prime Minister Christopher Luxon in February 2023.",
-    "To his credit Luxon does appear to have tried to water down New Zealand’s economy destroying climate regulations, but the regulatory minefield left by the previous Ardern government has now tripped him up."
-   ],
-   "lede": "Jacinda Ardern's climate lunacy is still haunting the New Zealand political stage, years after she left office."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGZqZGxHNkNxUkZ2S3dBbUFLTkswblRKa00wdHdKLVAwLW0xdlFvUnpCSGJfU3E4TVE0clQ2djUxTlFQbTlIYW16WTNCUHp2WllEeEsxcGRxa3RaZHotX3AyeEpzcGtkSXhIbjVqcTBlTjBVYWIzMl9EZjQxV2dfeGdOY0tZSkdfUnJFN2VGUjF1eW9qc2I1SUV1TW1SVVB0dHNZdURkR3hWRk9YaW8tVlA3ZURSeUFCSHc?oc=5",
-   "title": "South Korea, US reaffirm North Korea denuclearisation goal at talks",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-10T01:50:19+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUl2UWdvTFBMeTRWOWVCRlB1dVQwNHNEcFpob3VFNWFER3VTeHNvcU83NUZkU3VRNHYwSzRNRm84cmhKOWpZcG5PVW91Z3lZaUhUM1JFWDZicHNqdWJROGFaaTIwV2x3d0dNWkE5YUVacnVXV0NaZjhmME92eDU2RktQNmxGdFFEVjhhWHFrRG9tZDVjN0tIVkhHbUdZaFcyR0trWVFmdWZFRTBUT05KNTBVaw?oc=5",
-   "title": "OpenAI Says 30 Million Queries Equal a Shower’s Worth of Water",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-10T00:17:00+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
-   "title": "‘Truly alarming’: Met Office forecasts 2027 will be hottest year on record",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-10T00:01:12+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cats": [
-    "Climate crisis",
-    "Environment",
-    "UK news",
-    "Met Office",
-    "Fossil fuels",
-    "Energy",
-    "El Niño southern oscillation",
-    "Paris climate agreement"
-   ],
-   "description": "Global temperatures expected to average 1.7C above pre-industrial levels, with El Niño adding to warming caused by greenhouse gasses",
-   "image": "https://i.guim.co.uk/img/media/397f3fbd9a5eafda5dc75ddd47da2b28e750f7f0/540_0_5419_4335/master/5419.jpg?width=140&quality=85&auto=format&fit=max&s=bbfb30db5d184bb2f88127d62ca306a7",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Next year is forecast to be the hottest on record, with global temperatures predicted to be 1.7C above preindustrial levels, the UK Met Office has said.",
-    "Prof Adam Scaife, who leads the team behind the Met Office’s annual global temperature forecast, said 2027 was “virtually certain” to be the hottest year since records began in 1850.",
-    "The 2027 forecast follows a series of warm years, including the record-breaking rise to 1.55C above preindustrial levels in 2024.",
-    "The forecast is based on simulations using global climate models. Unlike day-to-day weather forecasts, the longer-range predictions use slowly evolving influences on the climate, particularly ocean temperatures and greenhouse gas concentrations.",
-    "Higher-resolution models and improvements in satellite measurements have allowed the Met Office to make more accurate predictions.",
-    "As 2026 is expected to finish at about 1.5C above preindustrial levels, though it could end higher, it is not yet clear whether 2026 will break the record for hottest year. If forecasts hold, 2027 would be the fifth consecutive year with a global average temperature at least 1.4C above preindustrial levels.",
-    "Dr Nick Dunstone, who led the forecast, said this highlighted the pace at which the climate was warming.",
-    "The primary cause of this temperature rise is the increase of greenhouse gases in the atmosphere due to the burning of fossil fuels.",
-    "El Niño, characterised by exceptionally warm sea-surface temperatures in the tropical Pacific, is also contributing to the current high global average temperatures. However, the Met Office said its effect was temporary and small compared with the long-term influence of greenhouse gases."
-   ],
-   "lede": "Next year is forecast to be the hottest on record, with global temperatures predicted to be 1.7C above preindustrial levels, the UK Met Office has said."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnJuUldPTmFkZTNpbzRydVY2aGthUF9vSmJwTEtuY2J3RzJwb2N5R3k5VXllakZnZmlTeWJqZEs1YU0zbzdZUXF4TVk3SFluS3hOV0Fycm1ZY3lmXy1LSTk1YTNFbzZnalo0Q2dueFlsN2RGa21VSmt1ci1UTmQwbXFXTnFrYkZzUEpRVlRrY1NLS1d2REVuT18teWpheF9haUlJeVE4VzVOeC1NNjh2MmlpanJBbUx0VnhiSg?oc=5",
-   "title": "Russian strike on shopping centre in northern Ukraine kills one, injures more than 30",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-09T23:34:58+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU1Vra2xnZEtNTHF4b3BkeVlWel8tVGtrNVk3WFY3NGpneDh4eDJZd3FBelFIZ3ZLRGNqQU5QdnZ2bV8zYlRjVXpVX3VqSEZhZ2VMV3MyM2pwUmtWSHFUbmRhRTZlMEw2bzRXaDFZUEpkYW5KWWJLU05Ib2wxMFh0bldtaHEzM0lUUDNfSjJZUjEzSE03RWNaZC1CVzl2anNpVzh3VnlfbWR0eFlQbHJPODFJdmZ0OXZHdXdLd1drdm4?oc=5",
-   "title": "The Battery Technology Unlocking an Era of Electric Trucking",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-09T23:00:28+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/opinion/andreas-malm-sweden-france.html",
-   "title": "Swedish Academic Andreas Malm Was Expelled From France. Why?",
-   "source": "The New York Times",
-   "desk": "opinion",
-   "published": "2026-12-09T22:39:39+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cats": [
-    "Malm, Andreas",
-    "Global Warming",
-    "Freedom of Speech and Expression",
-    "Demonstrations, Protests and Riots",
-    "Vandalism",
-    "France",
-    "European Union",
-    "Gaza Strip"
-   ],
-   "byline": "David Wallace-Wells",
-   "description": "The academic and activist Andreas Malm was expelled by France, the latest in a string of actions seemingly intended to silence him.",
-   "ftries": 3,
-   "lede": "The academic and activist Andreas Malm was expelled by France, the latest in a string of actions seemingly intended to silence him."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaGxKTDg0eG50T2FjVm1ibmE5LTFiVkxVUlMwTGNBQ01Dbm1ybFJqMzhtNG1YZUpWNVBpajdiU3BCRndGNV9ib000d05tRWpBNWk3ZGNwMHFBM0dzZDhwU2wwSzdKUkpMZXBJUFRjMmJSeHZWQkNzd1pxOVdnYmcxYWF0UHExNm9Id0ZocnYzenU5YV82Z2YtMUxOQnNqTWNIMHBuQXRkdDV2VkYxX3RVX2g3TFlQZVBoTjR0VVBTZE80R3ZL?oc=5",
-   "title": "Do blacklisted Russian firms still channel a vital alloy to America?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-09T22:23:54+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/09/bloombergs-climate-evangelism-a-glassful-of-nonsense/",
-   "title": "Bloomberg’s Climate Evangelism",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-09T21:55:01+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cats": [
-    "Climate Economics",
-    "Climate Propaganda",
-    "Energy",
-    "Intermittent Wind and Solar",
-    "Bjorn Lomborg",
-    "Bloomberg",
-    "COP31",
-    "Mark Gongloff"
-   ],
-   "note": "Skeptic blog",
-   "description": "Mr Gongloff, Bloomberg’s opinion leader who studied “magazine journalism”, sees a glass “half full” at the conclusion of the failed COP31 in Antalya. Instead, it’s a glassful of not much sense at all.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/owid-global-primary-energy-use-by-source-1800-2025-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Reading Bloomberg – whether it’s news or opinion – is like imbibing the liturgy of the Church of Climate. The latest slop on offer is Monday’s op-ed by Mark Gongloff, Bloomberg Opinion editor and columnist covering climate change. It’s hard to read, within the confines of an op-ed of fewer than 1,500 words, a piece that is so full of half-baked assertions, outright fictions and faulty logic. Being a journalist these days – especially in the realm of opinion – is a licence to pour forth verbiage that supports pre-ordained conclusions with little if any homework, not an iota of economic logic and bereft of common sense.",
-    "Let us then proceed with the act of creative destruction of Mr Gongloff’s shibboleths – creative, hopefully, because the reader might emerge with some idea of what the cost of economic illiteracy is in the realm of energy policy.",
-    "The first item on the charge sheet against the Gongloff op-ed is the assertion that renewables are cheap or, in his words, “solar and wind power are cheaper than all fossil-fuel alternatives and have been for a decade”. His evidence? The cost of “solar power has plunged 81% in cost, and onshore wind has fallen 47%”. Citing the work of the financial advisory firm Lazard, Gongloff proclaims with a flourish that “Based on these compelling economics alone, investments in clean technology can now shrug off failed COPs like prime Lionel Messi shedding hapless defenders.” Messi’s brilliance in football may well render defenders in the field hapless, but “compelling economics” favouring ‘cheap’ renewables has been debunked repeatedly.",
-    "The author’s claim that renewables are cheaper than fossil fuels rests on the Levelised Cost of Energy (LCOE), the metric favoured by Lazard in its widely cited annual reports and repeated as gospel by climate journalists and green policy advocates. But LCOE is not fit for purpose, capturing only the costs of generating a unit of electricity from a wind farm or solar panel considered in isolation from the grid into which it feeds. It entirely ignores the system costs imposed by intermittent generators on the wider network. Lazard itself warns that the metric leaves out the intermittent nature of wind and solar and the grid impacts of deploying more of them – which is, of course, the most important thing to consider. Its latest LCOE+ report even adds a separate “Cost of Firming Intermittency” analysis, which the Gongloff column never mentions.",
-    "In case Mr Gongloff is not aware, intermittency refers to weather-dependent solar and wind energy that only work when the wind blows (but not too hard) and the sun shines (but not too weakly behind clouds). As MIT economist Paul Joskow noted as far back as 2011, levelised cost comparisons are a misleading metric for comparing intermittent and dispatchable generating technologies, because they ignore differences in production profiles and the large variations in the market value of electricity produced at different times of day and year. Once again, in case Mr Gongloff might not have covered it in his homework, “dispatchable” means supply on demand whatever the weather and time of day or night."
-   ],
-   "lede": "Mr Gongloff, Bloomberg’s opinion leader who studied “magazine journalism”, sees a glass “half full” at the conclusion of the failed COP31 in Antalya. Instead, it’s a glassful of not much sense at all.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMTFtRTUyeFljNzVKOXZ1eW9aYkRhUWlaQk9DTXBaSTg1Y3lGSVVPMnRWaVlxQ3RQNnItWkVpNVdOOFVkUjBnWW1DWlRKSzk3YjFRZUVPblVkejYzbl9mQmFZbUloQnQ3T1ZxT20tRW5UdG5CMHNTVm02ZjhTZHQyZFplZXZWZEd2NUV2WGJyLW9zbkRkNkl0V0d0ZTN2dVg2cDR4cXJGSC1nbnpXY3hHYXpwNDRkMGs0RFM5X0l1dThNdW5RQWRjM19n?oc=5",
-   "title": "Trump-Epstein themed Christmas display appears in New York’s Times Square",
-   "source": "Associated Press",
-   "desk": "reporting",
-   "published": "2026-12-09T20:31:00+00:00",
-   "seen": "2026-12-14T05:06:32+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWpxczktb180Q0dHWWNjR1lDV3Q5aWtfcEZfVlp6dEQ5QkFJR29BS2FldnpmU3BSeE90bHExSHQ4YThVVGVUeEhydVc3dnpWSXFHT29xeVYwYWE1bUFTeGFyV0dmOGRYUlR0d2dfVXZpZXRDZ2RGanhfb3BWdm5fWFVNRlZZLVZpdHFUYkVPbmRzVzEtSkpjLUhrcmU4aS0xTTFuTlZpOEItLVo3VmprMA?oc=5",
-   "title": "People prefer films that mirror their personalities",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-09T20:14:18+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcEpFX3B5Z1p0Y0NsQzlubDVqaFBsdmtVRmlTZGp6N253cWYxeEotNjlnMXNjTnlyc1YwQ2dWQUM2SjFmU284RDZpVHUwVVRJMXgtQmdEVnpMWU9pcTBoYVI3dUpSdlZGVFdZbjNlNmx1TTNmdnMwaVNmUUxPMDhBM2dUd1E5UmFoSEN3aHRHLU95Y25GSllJOEVlNXlxTUFXMTdVckg1ai1uZlhacVhuWWduR3RjRTVp?oc=5",
-   "title": "NASA’s new pictures are as important as they are beautiful",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-09T19:53:38+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWFLNXVSUzJjTEw2b0dHSm4xSzU0V2Nyb01Mc0xmRUNxcy1PU1hWeE5wUDc3OG1RdWJUdHY1VnYzWGszVGJkSVpMbkt1OWQ3QkY3Z2ZRZXVuaWZNaWg3RFRsUmg1UGFqNHRlSmRheTVCMnRqc05nemk1NS1QeDlKVXNBSEhqQ2lCN0hlZzdYSXpyTDB3TW9LMmdjT00?oc=5",
-   "title": "Should America steal technology from foreign firms?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-09T18:56:50+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/09122026/trump-administration-sues-landowners-over-border-wall-access/",
-   "title": "Trump Administration Takes Landowners to Court Over Big Bend Wall",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-09T18:52:49+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cats": [
-    "Justice & Health",
-    "Politics",
-    "Big Bend National Park",
-    "Border Wall",
-    "El Paso",
-    "immigration",
-    "Lawsuit",
-    "Lawsuits"
-   ],
-   "description": "Seven lawsuits recently filed in the Western District of Texas seek access to survey private property for border barriers on the Rio Grande.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2290123098-1024x683.jpg",
-   "paragraphs": [
-    "EL PASO, Texas—The Trump administration is seeking access to seven properties along the Rio Grande in Texas’ Big Bend region for border wall surveying, according to recent legal filings.",
-    "The Department of Justice filed the first condemnation suit Thursday against Concepcion Prieto, an 88-year-old veteran, as reported by the Big Bend Sentinel. Five more suits were filed Tuesday in the Western District of Texas against landowners in Hudspeth and Presidio Counties. A seventh suit was filed early Wednesday.",
-    "Bill Guerra-Addington, 70, has been an outspoken border wall opponent and is a plaintiff in an ongoing lawsuit seeking to halt construction. The federal government is seeking access to 880 acres of a farm and ranch property in Hudspeth County that has been in his family for more than a century.",
-    "“It’s not unexpected, but I thought we would still be negotiating,” Guerra-Addington said in an interview. “But they are real anxious to get access.”",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "Customs and Border Protection has shifted its plans in Big Bend National Park and Big Bend Ranch State Park to build vehicle barriers and install detection technology instead of a wall. But the agency is moving ahead with a 30-foot steel wall to the west of the parks along the Rio Grande in Presidio and Hudspeth Counties.",
-    "Opponents of the project have warned that the wall will jeopardize farming and ranching, access to the Rio Grande and the region’s famously dark night skies. The federal government has waived dozens of laws, including the Endangered Species Act and the National Environmental Policy Act, to speed construction."
-   ],
-   "lede": "Seven lawsuits recently filed in the Western District of Texas seek access to survey private property for border barriers on the Rio Grande."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmwtZHhzQWlyejRhd0R5ZVo0QnpUcG5CTEtMZ3BQTkg2MzB3eU9CSUpLdVU1Vk45aVNUN2ZLYTJUVWdCU2tNOVdNRUN6NUExaG9oeFFSbHdYd3NTNmNJaDhvRXRyaFpVSmRYeXR1Z0VILW5CVWczTjg1WEhMbktvMUZWSEI0UWpUc2xnWEtGZVJna1JfVkp2NDNYTHNzVWk1N1FJTGFGd0FCM0dVQjZtR21FRzk5QQ?oc=5",
-   "title": "Apollo CEO warns of some risks to AI ecosystem if Nvidia steps back",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-09T18:35:11+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTEhPd2pNcVM0NWlTc1dwc2dUR2lGVVcwMGdTOUdlNktKeUpHU2hiWThRQUVtUm12eXRkNks0NDFiX2M5NnJtYW80aVVkdElUSEFtY2xBOG5JdGVCZU9EcFhVbjFzUFpQS2ppR3Z5dlQzLXNZTDRJT1ZhTXZkVmJRaHlHMVZ3d2ZNRk5WZVpZd3VjMjg?oc=5",
-   "title": "America’s packaging giant is back in its box",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-09T18:20:33+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/un-noviembre-templado-pone-fin-al-otono-mas-calido-de-la-historia-de-estados-unidos/",
-   "title": "Un noviembre templado pone fin al otoño más cálido de la historia de Estados Unidos",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-09T18:20:07+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cats": [
-    "En español",
-    "Los Estados Unidos",
-    "Bob Henson",
-    "Irene Sans",
-    "Jeff Masters"
-   ],
-   "description": "Tras el quinto noviembre más cálido desde que se tienen registros, es casi seguro que 2026 será el año más cálido jamás registrado en los Estados Unidos continentales.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/12/california-unclog-drains-freeway.webp",
-   "paragraphs": [
-    "Mientras el fenómeno de El Niño de intensidad récord empezó ‘a sacar pecho’, los Estados Unidos continentales registraron en 2026 su quinto noviembre más cálido desde que se tienen registros, situándose justo por detrás de noviembre del año pasado, según los Centros Nacionales de Información Ambiental de la NOAA. El noviembre más cálido registrado en Estados Unidos fue en 1999, seguido de 2016, 2001 y 2025.",
-    "Aunque la humedad del Pacífico tropical, calentado por El Niño, favoreció lluvias torrenciales en algunas zonas del suroeste del país y de Florida, este fenómeno no siempre provoca temperaturas récord en noviembre en Estados Unidos. De hecho, tres de los cuatro noviembres más cálidos —1999, 2016 y 2025— ocurrieron bajo condiciones moderadas de La Niña, mientras que en el otoño de 2001 predominaron condiciones neutras con tendencia fría. Esto nos recuerda que los efectos más consistentes de El Niño y La Niña en Estados Unidos ocurren en invierno, no en otoño.",
-    "El Niño sí dejó su huella el mes pasado en la distribución geográfica de las temperaturas elevadas. Como suele ocurrir en pleno invierno durante un episodio intenso de El Niño, el calor de noviembre se concentró en los estados del norte del país (ve la figura 1). Noviembre se situó entre los diez más cálidos de la historia en 26 de los 48 estados contiguos, casi todos ellos al norte de la línea Mason-Dixon. Los seis estados de Nueva Inglaterra registraron su noviembre más cálido, al igual que Nueva York y Nueva Jersey.",
-    "Las temperaturas excepcionalmente altas a escala nacional resultan aún más impresionantes cuando se amplía el período de análisis. El otoño de 2026, entre septiembre y noviembre, fue el más cálido en Estados Unidos desde el inicio de los registros en 1895. Además, la temperatura media nacional acumulada en lo que va de año, de enero a noviembre, supera ampliamente cualquier registro anterior, situándose casi un grado Fahrenheit (0,98 °F o 0,54 °C) por encima de 2024. A estas alturas, es prácticamente seguro que 2026 se convertirá en el año más cálido de la historia de Estados Unidos una vez que se disponga de los datos correspondientes al año completo.",
-    "En cuanto a las precipitaciones, noviembre no fue un mes especialmente lluvioso en el conjunto de los Estados Unidos contiguos: ocupó el puesto 41 entre los 132 meses de noviembre más húmedos registrados históricamente. Sin embargo, las precipitaciones se distribuyeron ampliamente, ya que 40 de los 48 estados contiguos registraron cantidades cercanas o superiores a la media mensual.",
-    "El centro-este y el sureste de Florida fueron azotados por lluvias torrenciales, lo que contribuyó a que el mes pasado se convirtiera en el segundo noviembre más lluvioso de la historia del estado. Numerosos condados, desde la Costa Espacial hacia el sur, recibieron entre cuatro y cinco veces la cantidad habitual de lluvia para el mes. Melbourne ya había batido su récord de precipitaciones de noviembre en apenas dos días, tras acumular 2 pulgadas (50,8 mm) el día 1 y 11,51 pulgadas (292,4 mm) el día 2. El acumulado mensual de la ciudad alcanzó finalmente 23,43 pulgadas (595,1 mm), superando el de cualquier otro mes en 90 años de registros. El caudaloso río St. Johns, de corriente lenta que corre de sur a norte, superó los niveles máximos históricos provocados por huracanes tanto en Cocoa como en Sanford, y permaneció en niveles de inundación grave hasta principios de diciembre, según un análisis de la NASA."
-   ],
-   "lede": "Tras el quinto noviembre más cálido desde que se tienen registros, es casi seguro que 2026 será el año más cálido jamás registrado en los Estados Unidos continentales."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMU8xMFhlLXZpSUl5dGdGWFNkMDZWTjRjZDdBcWF0RFRYQlk4SXZFOVcxeVB2RXRHNzN3cE5JcVoxeTFGSlBtM05GWHk1VWRBNE51eHA4T1NXaEhucXdDZkRaTmVzNEZ3aHF4cERranBOTklpdGVZclo2MFBuZ09nYmxlMEVBTEV0bUZmUnJHSTVnR2hyNVc0bldtZFF6OG9HV3NLMmp4c3Q2S28?oc=5",
-   "title": "Why Karachi, one of the world’s least liveable cities, keeps growing",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-09T18:01:14+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/09/csiro-renewables-are-cheaper-than-coal-but-30-of-coal-or-gas-will-still-be-required-by-2050/",
-   "title": "CSIRO: Renewables Are Cheaper than Coal – If you Assume Coal Plant Capital Cost is 3-8x the Going Rate",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-09T18:00:00+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cats": [
-    "Climate Economics",
-    "Coal",
-    "Opinion",
-    "CSIRO"
-   ],
-   "note": "Skeptic blog",
-   "description": "CSIRO also suggests renewables will only cover 70-80% of requirements by 2050.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://wattsupwiththat.com/wp-content/uploads/2022/07/Unicorn-Coal.jpg",
-   "paragraphs": [
-    "Australia will need to source at least 70 per cent of its electricity from large-scale renewables to achieve the cheapest possible power system by 2050, modelling from the national science agency has found – undercutting Coalition and One Nation claims that a rapid clean energy shift will drive up household bills.",
-    "The CSIRO’s latest energy cost projections, published on Tuesday, show a grid generating 70 per cent of its electricity from solar and onshore wind farms – rising to about 80 per cent once rooftop solar panels are included – would be cheaper than any alternative system relying more heavily on fossil fuels.",
-    "The findings push back against intensifying political attacks on the rollout of renewables and power lines across the country. The Coalition and One Nation are campaigning to dismantle Australia’s green power and climate targets, and insist fossil fuels must play a greater role in the grid to avoid imposing unaffordable costs on consumers. …",
-    "However, the modelling also complicates arguments from green energy advocates that coal must exit the grid entirely by 2050 to keep prices down. It found that some coal-fired power generation would be needed, alongside open-cycle gas turbines, to plug the last 30 per cent as part of the lowest-cost electricity mix, which would be inconsistent with Australia’s goal for net zero emissions.",
-    "If it’s useful for a submission or an article, I can make a small sensitivity table showing coal LCOE across a range of discount rates, capacity factors and fuel prices.",
-    "What the gap means for LCOE. I kept every other GenCost input the same (7% discount rate, 30-year life, same fuel and O&M) and changed only the capital cost:",
-    "This understates the effect, because fixed O&M would probably fall with cheaper construction too.",
-    "There was once a time we could trust reports produced by the CSIRO, but in my opinion not so much these days. If they had produced alternative LCOE estimates based on a lower capital cost, then tried to justify the higher capital cost, I might not have agreed, but I would have respected an effort to provide more complete information.",
-    "Any of the journalists who crowed about how this report makes life difficult for climate skeptics could have run the numbers for themselves, or did what I did – spent 2 minutes asking claude to analyse the document for them. But they obviously couldn’t be bothered, which in my opinion says a lot about the prejudice, incompetence and sheer laziness of Aussie mainstream media.",
-    "Claude did point out that recent Aussie megaprojects such as Snowy 2.0 and Kurri Kurri (a large gas pipeline) show Australian projects frequently overrun estimates, but this risk could be mitigated by negotiating a turnkey fixed price contract with a team of expert foreign builders, as Bangladesh did with China for the Daudkandi project 2016. Importing an entire project workforce would be a rough break for Aussie workers, but it would protect the broader Aussie economy from spiralling energy costs."
-   ],
-   "lede": "CSIRO also suggests renewables will only cover 70-80% of requirements by 2050."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObkFuWDdxMUlkQVFUYm1IeVVDRnJsSEFBWkJqTTFyb3I0TGNqWkZvbWpIZzVYbDl5aXI1UWpoT01mT2NUR2NxUmh5YnJ2b1U5NW94VmVfbzQ4eGMteEtidmd1VWtCaXluRDZIV0dKdUZCLWxYUy1WSHFpTUc3b3RETWpjMS1ZQVVUdE5xLURIM1lydFZOLUxZSmkzSEd4c3lXV0daTEZHRXFJSjZxZm1SVW9QNA?oc=5",
-   "title": "Stellantis in Talks to Take On Marelli Assets to Secure Supply",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-09T17:44:21+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/earth-just-set-a-gobsmacking-new-heat-record/",
-   "title": "Earth just set a ‘gobsmacking’ new heat record",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-09T17:21:20+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "cats": [
-    "Eye on the Storm",
-    "Feature Article",
-    "Weather Extremes",
-    "Heat",
-    "Jeff Masters"
-   ],
-   "description": "November 2026 is the first month to exceed 2°C above pre-industrial levels.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/12/shrek-parade.jpg",
-   "paragraphs": [
-    "November 2026 was the planet’s warmest November since modern recordkeeping began in 1850, and it had the largest departure from average of any month on record, NASA and NOAA’s National Centers for Environmental Information, or NCEI, reported December 9.",
-    "The Earth is typically at its hottest during the Northern Hemisphere’s summer, so November was not the hottest month on record. (That record belongs to August 2026, tied with July 2023.) But November 2026 was the most anomalously warm month, relative to average, of any month on record.",
-    "With a temperature of 1.63°C (2.93°F) above the 20th-century average, November 2026 exceeded the prior all-time monthly records of September and November 2023 by 0.23°C (0.41°F). And using the Copernicus/ECMWF ERA5 dataset, November 2026 was the first month to exceed 2°C above pre-industrial temperatures.",
-    "Global land temperatures were the highest on record for any November, as were global ocean surface temperatures, which set their sixth consecutive monthly record. November 2026 produced the highest departure from ocean-temperature average for any month in 177 years of analysis (tied with October 2026).",
-    "North America, South America, Africa, Asia, and the Arctic all had their warmest November on record; Oceania, its 10th-warmest; and Europe and Antarctica had warmer-than-average Novembers that did not rank in the top 10.",
-    "The global average temperature for January-November 2026 was the second-highest on record, trailing only 2024. The September-November 2026 global surface temperature was the highest on record, beating the previous record from 2023.",
-    "The Climate Dashboard maintained by Zeke Hausfather (who has contributed to Yale Climate Connections) and projections from NASA both show that 2026 will likely be the first or second-warmest year on record, close to the record-warm year of 2024. The year 2027 is expected to run away with the record. (Strong El Niño events normally peak in northern winter, and global temperature is typically higher in the second calendar year of the event than in the first one because of El Niño’s massive release of heat from ocean to atmosphere.)",
-    "An El Niño advisory continues in the Eastern Pacific, NOAA reported in its November 12 monthly discussion and latest weekly discussion of the state of the El Niño/Southern Oscillation, or ENSO. A new monthly report is due out on December 10. Sea surface temperatures in the benchmark Niño 3.4 region for the period August-September-November using the new Relative Oceanic Niño Index, or RONI, were at 2.2°C above average, which was tied with 1997 for the warmest on record. These temperatures were 2.7°C above average using the traditional Oceanic Niño Index (ONI), which was by far the warmest on record for that period. The RONI for the past week was 2.4°C above average.",
-    "Whether we use ONI or RONI, we have shot well past the threshold of 2°C above average that is used to define “super” (i.e., very strong) El Niño conditions. See our writeup from November 11 for more on these indices and on how this El Niño event may shape the coming winter across the U.S. Gulf Coast and East Coast states."
-   ],
-   "lede": "November 2026 is the first month to exceed 2°C above pre-industrial levels."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVVpQWGdWRk0tbEcwT2xFbTVfSEdxNkpJRG5vOTJaa2cwc29YRTlRUHJtTlZrM2ZfSV9DSGx0VHlPOEx6ZHVmVGk3ME8zMFlEa0xIR1VjekpqVVFVS1dSTDBlQXh2Rml2ZjNsd0Rwd3E4ZldZOTdLdEVOc29oUUw4bnlKVXZhUnFnVlFHWUZhbHBMdUkxUmxz?oc=5",
-   "title": "World in Brief: America’s allegations against Megaspeed; Houthis strike Riyadh’s Kingdom Tower",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-09T17:03:23+00:00",
-   "seen": "2026-12-10T06:53:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONEFzc2JnbHVUN3h5b1J0eHdLbk45OGtRN1RpV1lGVENXeEpVd2EwWDlnYWJ0V0hRYzktYm16UC1BMHNMcjNPWnQ5b1BJYnN5RVJMaHo5a3VSX3N4TjJab3h1QThnaVBmbkNPeEZ6Yi1HdW9XVDc0eEN4eFNIbmhrd2xjbkEwazZ3TDRwSkFQZ2ZBWTRlWU04bFVhcHpFMy04SWRubTFfdGxNMlRFQVJqcGowYzc?oc=5",
-   "title": "UK to Crack Down on Meat Smuggling to Limit Animal Disease Risk",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-09T16:29:05+00:00",
-   "seen": "2026-12-13T00:12:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdXhPLVVjZUJCSTdsWE9peEpGSDRJNVNtaGk2U0RoQWd5cjJzY0FzTnBIOThuVklQTVphX1VuaE5CTEhjczlxSEF0eENXSW9WbGJkMjBYSDljNUhVSUkwbkhrR0VpUVFWb05uN2lYN3ZOTl9XUzJyXzl4cWxrNDJtMEJ2N2hPb21NYS1kRnFzRTROUVdkMnkwTDVMR3c2WW0waWR4WEZBRUp0bWgwTFRSdTNpSU0?oc=5",
-   "title": "EU Parliament Biggest Group Seeks to Delay Carbon Overhaul Vote",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-09T16:19:36+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPamQtcVAzel9PcW1scWwxd1NmbDNNSkRhdnNwOUNvMFhPWjZMdldCY2o2R2VfSjhUWTJHd3NmdFhSR0VjNEJkY29DdEFIaFlkdmlBQUFYLWNxUTFyUElvaC1faWd1ZTUzdXNLMWtSNFpMZngzd2x2bExsM3Z0MGFsY0NTZXM?oc=5",
-   "title": "Burnham government set to delay decision on EV targets to 2027",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-12-09T16:18:00+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [

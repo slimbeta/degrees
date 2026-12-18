@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:09:00+00:00",
+ "updated": "2026-12-18T22:01:28+00:00",
  "briefing": {
   "headline": "Fossil fuels, extreme heat and AI’s power demand",
   "period": "Dec 12–18",
@@ -44,6 +44,167 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnVNUHFkeUg0bTBDcEQxY2lCTjFvdlRkbGM1Zm1LUU51R1ZyQjBBNVpESEpNekR2TU9fSXJaVzFjOHl3VVEzTGd1Sm5SNDFCeXZkc1VaSEhOZ3B4WnBhRmx2RFVzV0oydXVQMHRadkFzaXZVUWVpTURyZVZ1T1BuMEU5bEdDY2gwbDFLLVZRdUo2dXB1SWV3?oc=5",
+   "title": "The World in Brief: Putin calls for more troops on NATO borders; BoJ raises rates",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-18T21:25:40+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
+   "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-18T20:11:38+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "cats": [
+    "Politics",
+    "deep sea mining",
+    "National Oceanic and Atmospheric Administration",
+    "NOAA",
+    "Pacific Ocean",
+    "The Metals Co.",
+    "The Metals Company",
+    "Trump Administration"
+   ],
+   "description": "The Trump administration has certified an application to explore and recover polymetallic nodules in the Pacific Ocean.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1234090760-1024x683.jpg",
+   "paragraphs": [
+    "The Trump administration has cleared a first-of-its-kind hurdle to scour the Pacific Ocean seabed for increasingly coveted, metal-rich rocks.",
+    "The National Oceanic and Atmospheric Administration certified a deep-sea mining exploration and recovery plan by The Metals Company USA this week, moving the application into environmental review. In 2025, President Donald Trump signed an executive order stating the U.S. has a “core national security and economic interest in maintaining leadership in deep-sea science and technology and seabed mineral resources.”",
+    "The proposal covers 25,000 square miles —an area roughly the size of West Virginia—of the Clarion-Clipperton Zone, a wide swath of ocean between Hawaii and Mexico. TMC estimates the patch holds over 600 million tons of potato-sized copper, nickel, cobalt and manganese rocks that each take millions of years to form.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Though the certification does not yet authorize mining, it is the first commercial application seeking to recover deep-sea nodules to reach this stage under U.S. permitting rules. Before making a final decision on the license, NOAA will draft an environmental impact statement and open another round of public comments.",
+    "“[This] is an irresponsible step towards allowing an unproven industry that could harm Pacific marine monuments and the ecosystems they protect,” said Sheila Sarhangi, founder and executive director of the Pacific Islands Heritage Coalition, in an email to Inside Climate News. “Deep-sea mining also risks disrupting migratory species, ocean food webs, and the fisheries they sustain.”",
+    "NOAA’s decision, delayed by six weeks after over 1,600 public comments poured in, was welcomed by The Metals Company."
+   ],
+   "lede": "The Trump administration has certified an application to explore and recover polymetallic nodules in the Pacific Ocean."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+   "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T19:21:40+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+   "title": "How are forests responding to global heating? Tree ring data has encouraging results",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-18T19:00:15+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "cats": [
+    "Trees and forests",
+    "Climate crisis",
+    "Greenhouse gas emissions",
+    "Environment",
+    "World news",
+    "Climate science",
+    "Science"
+   ],
+   "description": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species",
+   "image": "https://i.guim.co.uk/img/media/2c47ae950b4e27a9f7e6d8f118e09cbe12c1fe9b/79_0_1120_896/master/1120.jpg?width=140&quality=85&auto=format&fit=max&s=d8f728e90a1ce70194779e8ed44ea1e0",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop the planet from heating.",
+    "Leaf photosynthesis rose 25% between 1901 and 2014, according to the study of tree rings from 144 species around the world, driving an increase in how efficiently trees use water. Scientists already knew trees were retaining more water, but had previously attributed this to the closure of tiny pores that regulate carbon dioxide and water flows, rather than an increase in photosynthesis.",
+    "Converting more sunlight and carbon dioxide into food was responsible for more than 60% of the increase in water use efficiency, the study found. The researchers said the finding suggested climate models “underestimate” how forests respond to global heating.",
+    "“It is encouraging to see that trees have been able to take advantage of rising atmospheric CO 2 by increasing photosynthesis while becoming more efficient in their use of water,” said Marja Haagsma, a water engineer at Oregon State University and lead author of the study. “However, the fact that trees are benefiting from one aspect of climate change does not mean they are benefiting from climate change as a whole.”",
+    "Climate scientists in many regions have grown alarmed by forests turning from a carbon sink to a carbon source as fossil fuel pollution and the destruction of nature heat the planet to less hospitable levels. In northern ecosystems, droughts, wildfires and broader degradation have resulted in vegetation releasing more carbon since 2016 than it stored, a study found last year.",
+    "The new research uses tree ring data to reconstruct how rising carbon pollution has influenced two fundamental processes governing the exchange of carbon and water between trees and the atmosphere. The researchers said these historical estimates were “essential” for improving climate models by ensuring that they not only reproduce observed changes but do so for the right physiological reasons.",
+    "Separate research has found trees may store less carbon than hoped, as drought and heat shorten the periods in which photosynthesis leads to wood growth. In June, a study of 137 sites across the US found trees stopped growing months before the point in the year at which photosynthesis stopped.",
+    "Mukund Palat Rao, a carbon cycle scientist at the Lamont-Doherty Earth Observatory at Columbia University and author of that study, said the results of the two studies did not necessarily contradict each other, as rising CO 2 could have a net positive effect on photosynthesis, while worsening heatwaves and droughts could hamper growth.",
+    "“The most important carbon pools in forests for long-term sequestration are in woody biomass and in soils,” he added. “While photosynthesis may have increased, the long-term sink is also regulated by how carbon is allocated to tree growth versus respiration and other pools such as foliage [and] reproduction.”"
+   ],
+   "lede": "Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop the planet from heating."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/18/american-nuclear-is-singing-t-for-texas-t-for-tennessee/",
+   "title": "American nuclear is singing T for Texas, T for Tennessee",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-18T19:00:00+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "cats": [
+    "Energy",
+    "nuclear power",
+    "CFACT",
+    "Duggan Flanakin",
+    "Tennessee",
+    "Texas"
+   ],
+   "note": "Skeptic blog",
+   "description": "Nearly 75 years later, lawmakers have reawakened to Eisenhower’s vision and – especially in Texas and Tennessee – working to bring abundant, affordable, efficient nuclear energy to America to enable us to continue to be “constructive, not destructive.”",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/watts-bar-nuclear-generating-station-tva-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "On December 8, 1953, President Eisenhower announced his Atoms for Peace initiative to the United Nations. After stating that America “wants to be constructive, not destructive,” he added that the U.S. “knows that peaceful power from atomic energy is no dream of the future,” but “that capability, already proved, is here now – today.”",
+    "“Who can doubt,” he continued, “if the entire body of the world’s scientists and engineers had adequate amounts of fissionable material with which to test and develop their ideas, that this capability would rapidly be transformed into universal, efficient, and economic usage?”",
+    "Nearly 75 years later, lawmakers have reawakened to Eisenhower’s vision and – especially in Texas and Tennessee – working to bring abundant, affordable, efficient nuclear energy to America to enable us to continue to be “constructive, not destructive.”",
+    "Texas Advanced Nuclear Energy Office Director Jarred Shaffer says the selected programs span multiple parts of the industry, from reactor construction to manufacturing to nuclear fuel.",
+    "Blue Energy says its Blue Energy Center at the Port of Victoria is a first-of-its-kind, phased gas-to-nuclear power plant using the “Blue Way” method that moves nuclear construction from the field to the factory. The 2.5 GW power plant will first bring 1.2 GW from GE Vernova 7HA.02 gas turbines online together with balance-of-plant infrastructure that will later be used up to 1.5 GW of energy from up to five GE Vernova Hitachi BWRX-300 small modular reactors.",
+    "Dow just received an NRC construction permit for an advanced nuclear facility in Seadrift that will combine four Xe-100 small modular reactors to deliver both electricity and high-temperature steam to its Seadrift Operations. Each unit can generate 80 MWe (electric) and 200 MWth (thermal) for a total of 320 MWe and 800 MWth. When completed, this will be the first of its kind in North America to serve an industrial site.",
+    "Fermi America plans to build the world’s largest private grid-energy and AI campus, with 6 GW of a maximum 17 GW already permitted on about 8,400 acres in the Texas Panhandle on which the Texas Tech University System holds a 99-year ground lease. The project intends to integrate advanced nuclear power with natural gas, solar, battery power, and utility grid power.",
+    "That group also included Last Energy, Inc., for preconstruction work at the Caldwell Advanced Nuclear Energy Center in Caldwell County, and Terrestrial Energy Development Inc. for a small-scale test reactor at the Texas A&M University RELLIS campus in Brazos County.",
+    "The Department of Energy meanwhile has authorized unrestricted operations for a 100-watt nuclear reactor in a 35-foot concrete pit on a ranch in Lockhart. Oklo Energy’s Groves Isotope Test Reactor, which it calls Groves-1, now moves into the research, testing, and training phase.",
+    "Oak Ridge, Tennessee, is the birthplace of America’s nuclear program. The Oak Ridge National Laboratory and the Y-12 National Security Complex both date back to World War II’s work to develop the atomic bomb. Today, ORNL is managing the U.S. contribution to the ITER international fusion facility and Y-12 retrieves and stores nuclear materials, fuels America’s naval reactors, and continues to ensure a safe, effective U.S. nuclear weapons deterrent."
+   ],
+   "lede": "Nearly 75 years later, lawmakers have reawakened to Eisenhower’s vision and – especially in Texas and Tennessee – working to bring abundant, affordable, efficient nuclear energy to America to enable us to continue to be…"
+  },
+  {
+   "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/",
+   "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-18T18:11:07+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "cats": [
+    "Justice & Health",
+    "Côte d'Ivoire",
+    "Developing Nations",
+    "disaster aid",
+    "Disaster Assistance",
+    "disaster recovery",
+    "Jamaica",
+    "loss and damage"
+   ],
+   "description": "The historic step from the Loss and Damage Fund also highlights a huge gap between the needs of poor nations and how little wealthy countries have contributed to help.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2244369996-1024x683.jpg",
+   "paragraphs": [
+    "Developing countries have pushed for decades to have wealthy nations help them pay the costs they are facing from climate change. This week marked a historic—though very small—step in that direction.",
+    "While the fund’s board had agreed during an emergency meeting in October to allocate money to Nepal after a devastating flood, this week’s vote was the first to actually disburse money.",
+    "“This is truly a milestone,” said Camila Minerva Rodríguez Tavárez, co-chair of the board, after gaveling in the decision to approve the last of the grants at a meeting in Manila, in the Philippines.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Smiles spread across the room as representatives of countries and civil society groups from around the world broke into applause. It was a moment of relief, said Liane Schalatek, associate director of the Heinrich Böll Foundation in Washington, who was attending the meeting as a civil society observer. But it also highlighted how slow and inadequate the fund’s response has been, she said.",
+    "It will be months, at least, before money begins flowing to communities, Schalatek said. When it finally does, the amount will be far short of what’s needed, said Harjeet Singh, global convener of the Fill the Fund campaign, which has pushed wealthy countries to contribute more to the effort.",
+    "“It is historic,” Singh said of the approval. “We welcome that, but with a caution that we are way, way far from the scale of money that is required by communities. So we cannot celebrate.”"
+   ],
+   "lede": "The historic step from the Loss and Damage Fund also highlights a huge gap between the needs of poor nations and how little wealthy countries have contributed to help.",
+   "cop": true
+  },
   {
    "url": "https://wattsupwiththat.com/2026/12/18/live-at-1-pm-et-crazy-climate-news-of-2026-the-climate-realism-show-229/",
    "title": "Live at 1 PM ET: Crazy Climate News of 2026",
@@ -101,6 +262,18 @@
    "lede": "The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSkdTRF9oR2tNaTNDMnBoMVp2TWkzN1FMd19VcXlnNlBMUjdIOFd2enU2VFR4LVlySFRHSEtPalhGZThqa09sRFIySU51Q0FocllubXlYbnM3am4xTHJyWTM0VVB1T3lCbWNvN3pYbXN1d0JqdGZuQmVwWDBGM0FlM1YwZ19qOWJ4Y0dkelBfYnFKSVZIM0JoTEZlTHdTZUNWVHRkdnB6eWhjcU9lMlN2YUs2UUVjb2EzeGJ4M3Nqcw?oc=5",
+   "title": "Marseille handed suspended European ban, ordered to play behind closed doors",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T14:39:09+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/18/a-new-york-times-update-on-cuba/",
    "title": "A New York Times Update On Cuba",
    "source": "Watts Up With That",
@@ -132,6 +305,29 @@
     "It all comes down to one fundamental cause: a “U.S. oil blockade” is “starving the country of fuel and electricity.”"
    ],
    "lede": "It has to be that either Communism doesn’t work, or wind and solar electricity don’t work."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHJXOXMtRk44LWRyMnVxNEtyNWRHcnVpRnQ2QW1pd0ZEOFZHdzAtbGdfZWhCSWFMblZTdkVZcUxEcEpxYngtdUpXSEFvVHQzbFhLWVRNeUdkTUUxbHJ1aUFzUzZ0VjM4N2RCT29hbFBkS2dOS0RuaWpSMXgwV01oZFpJQ2w1eEYycUh1RmtEcWZJMk82RkIydmg1N3BycGlpSktUYXh6Q2UtNlJEdHMwU1ZXTHZoRmlaTkFV?oc=5",
+   "title": "India’s Growth Engine Is Set to Lose Steam in 2027, Say Economists",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T12:54:23+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX00yTWZiaGl5b053dWlPT0ZRODEyb1NBMkNwdUc2SjM1N2dydDNJWktZOWhVMEZUNnhISzlwcTdrT05lUEQ5NFVpWGZmZDdoVGFxdEZWR2NOM1gzbkFmMFpjY24zbDh5R0dqTWxWc1Q1MG5kcWx6WkxsOWtNNjl2eWZUVUMtckFWSkR5MGlxbnRMTzM3RHZUQUN2UnhPM0Jf?oc=5",
+   "title": "From airports to airlines, India's Adani eyes aviation empire",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T12:39:37+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXdQTjhZT3ZHelJLc1h0NVM5eFdMLUNOY19vZGxPbkREclhrU3RDYlZPenhYNDZYVGs4T1lISHNOQ0doZ1dnZ1hNd2VlUjBKMGdPMW5CQ0F3bDFJUVNZR3F6eXNFaTdCeWxGZHNBMURCN3cwaXhUdUFIUExqYWVXQkFGYl8yNjM3U2dWZFctRWlLYWpIcm9CMmdBbFc1NE1YVFNpV3BCcThXX1kwR1Z5VVdHWQ?oc=5",
@@ -323,6 +519,28 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVlzajRYZVphTG1uR2d5TXlyRkhtNVRCajB6YWhXc3g3MjVJUGd3MEduV2htRFdIaTBvSGZPZ1Zvbm0tdXUyUUkteFExaWFzclp3YnktMTVQYTNFZUtXOXRER0RJWWpHd2hvNjg1aWNUb0NRMjlGYjZTOEpiaUNEVEtzN2ZmUG1IQXh1Z0JtUlI0Vm8?oc=5",
+   "title": "The parent trap: jumping the queue at Disney",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-18T10:52:16+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMEc4UmdGRXUwdmctbjBsZ2pBaHl4VEd4dmszWXJFd0ZNeVdwUDBZN3hfd0RTWlR2VDlPdk53UzY0S0wzSGxwQTFlb3hMbEV2RjloemVmdFBCRjJiTnA1Tk4wdi1MU2FCbF95RF9uVHB4UzFBc29zNUhEZm5VT1ljLXRGTUhtZ0l0UnF6SEphMzYyRld4bWc?oc=5",
+   "title": "The improbable success of London’s Wigmore Hall",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-18T10:37:41+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/18/harrys-solar-farm/",
    "title": "Harry’s Solar Farm",
    "source": "Watts Up With That",
@@ -392,12 +610,48 @@
    "lede": "Docket 33709 was supposed to allow citizens to weigh in on how the state should scrutinize utility contracts with large-load customers. Most Alabamians have never heard of it."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWUFGX1VNbURHem9RWDAzUXNXUE95NVlyd3BSUDAzVGxsTXVSeVJCaFU5YmtXaEVxZWRhdlFKb0pKRWI2eGdhVGY0UEtiWXMyVk92T3o4czVvT2NtdnRGdVlPZWhhTUh5WDB3NzUzZXhKRU5CVGtNODdydWg5MkNYdFJmWVNtb3ROMW0zQkcyazg1Y25sUXc2TGFHZFdjaG1kZVNrR00ycEFQUUVSazJfU0J4NDBYdnNqSjcxdkJ4NjFIdGxGMHZIVElLNjY?oc=5",
+   "title": "Bargain hunting in beaten-down technology funds eases US equity fund outflows in week to December 16",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T09:58:19+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXltTW0xYjUxMHVuYXlfUGUwd292TW5UbjR5c19Hc3hsTWRpcXFvMjNjQi1EWTVIdVRkd1pCODUwamE0dF9KWHRSallUbl9fUHd1eWZtWExZbmM3SVozZ085cVo2c054b2ZHVHhEekVGN2tfV1ZnbWtydm1hS0RPTGJrNGh4RXdMVTFPQ0FmdFE2TmxkRG9sNkRPdW9TRXFoWUhvWkx2bFh3ckd2VVRnZzR3?oc=5",
+   "title": "French economic recovery on hold as central bank downgrades outlook",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T09:57:47+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzJlT2lmUTR2bkZMcUxhV0RpNHJNZHpVblJpVTVBM0RYZGsteml5dmJ0U3o1LW5fUkV0WUpxYVEtVHY4MnNFaGU0UmZoWlNnRF9aQ3Bsc1p6bzR2czBmX2pfWVpjeDZmUDM2QUNXRFRmbHZfdWt1eWkxM25QbzI0Q3FDOXJCWVZVenRMczNpb2E5X3I5REhDYzlGbzdlTDZlajVPUXk1SVFDbU92cHhnSEFxSzcyamFZclRnbWRBbkxKUQ?oc=5",
    "title": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says",
    "source": "Reuters",
    "desk": "reporting",
    "published": "2026-12-18T09:09:16+00:00",
    "seen": "2026-12-18T12:50:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYWxYWnVhdEtkSkFpRjZ2XzRwRWd6TkUxckduT3laTVY1U3Q4c0J5S1Bja3RUYlVhNGdLbGxqZ25KQk1acmhtNDhDNk5ycXBoV2lNR25NSTYwUTFSc0x0SDNGY25YU05OcV9FZHVWWlJNVlJLb25GbkE5Q3VPUGU0QlN3ankyd05HNlo5eWdxMm1ZRFdYRDFQLXVBVjFKa0diRE9DOFZ4T01jV01kVlE?oc=5",
+   "title": "Mercedes limits India price cuts to rebuild margins as tariffs fall",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T09:01:55+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -1076,6 +1330,39 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ0hhXy12bmpDRTV5a1FTOVdHeXYxVFV5eHV4WDVKVU41SF9nc2V2SktPNy1IZl81S3ZyWHVjYjMtN2RWTVlJLWF2X3haUW1lc29Od1RCTjk4ZjFnWkZzWW11Y25NVWtrajlpQXBYLXRmcWxFZVhBQUlzYUYyQTFQcXIyeTBTWGt5YkJQbkktZmlRQjRNYmltaWtNOHZINlJyRlJhMW1WU1BBVFpHV3ExTjh3?oc=5",
+   "title": "Why there are so many miraculous comebacks in basketball",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkZoc1RnU3poNldXSXdVZjN6LTRaM1o3WE9xYkZseXVmNVN2QXY5VmZSRVhwS0lEQm9UOXVKZ2htU1hXdWdabFpNTzdHczFFc2s4WXBXUlIySWRSTnlabjVEaWFZcnRMdllVaXUwbzRYNTNJTzBNY0ZZNElKUGhOeGhraFBKZXFPQy1BdUF6dzNVenFNNF9ZbjdnQzlBNmg5Ry1PWmpFb3NRSjBKbXo0empNNA?oc=5",
+   "title": "Does Johannesburg’s new mayor have a plan for the city?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRWRkeEFmV1Bpdkk5NnF2UTFUdWRDNWpYQlVtWTh5amRpQXhPTHRzRHhmY1dNdUs4UFBtNjJNZTRIQW9qSVlZTmVUWlFkaDBjd0E2UklLSzJhSzZKV2ZYM3NpTG1QRzVDRS0tWmE0ZllCcExLWU5ScUQ0RnUyUG5xWlVCSGY1MldmcUk1V3BoUzFIMTlmMUpaYmY5R2Q0ZzZWR2FIbkFyZFBnYnQ5SElDUW9GTlpmXzYz?oc=5",
+   "title": "The little Amish town where pop stars get their acts together",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU3dweV8xSjl2LU0tVzNqUks3N1hqZUJhN2g0N213VEFOT0lYZlI5LXkweWY3cjFMazlZZEM2Q292V3Z1bHJpTk1WSEdtTmFMUUFzMXhtaG5TblRnLUNNWndwY2tVYzdsOVZaTzJ5RzdIdVVNR250bDRoMFdEekJYLUZpWW9kQjhmWUo5d2ZtVHhDQ1VYVHROVXV3YjdBTGdqN19YWlBfaGNFVkxmaDV1SVhITFpjTUp0SnZjSQ?oc=5",
    "title": "As the history of Hong Kong shows, free trade has never been easy",
    "source": "The Economist",
@@ -1595,6 +1882,17 @@
    "desk": "opinion",
    "published": "2026-12-17T12:16:32+00:00",
    "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ09DWmdOeHd3V1MtbDJPbDFjM29xNEljZjZwYmNuVmlFNjJnY3IwV3BSTWZLSGRlT2hkRDNOZFh6MkgtZ3VvLU50MEd5NzlyQUNuc29TdjNma2tSenJNNVdTTjljNDdjcUl4VXJZUzlnUDZ6cUVCMkxjUXF1VWE0YmdDcjlGelJkZmNnX294RQ?oc=5",
+   "title": "What really goes into a Christmas cracker?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T12:04:24+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2301,6 +2599,18 @@
    "lede": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including to the Great Barrier Reef, according to a new “first-of-its-kind” analysis."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5",
+   "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-16T23:00:45+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON2gzTWUyY2JPc3k4d0JnbENrRHlZR0xzLW8yT0JqOHZWN1lkUTk3UWZ5aV83Uk5hcWxfR2VuWFBlN0EzUUMzRnd3cjVabzBfdUw3ZkFoZTZDelVtTVhRbnFINUNNcDE0TGRTSXpnc1lZck5oaTk2d0Jkb0dFVHZ6Y19la2xQcU5UWmRRM3RUbERyY0VsN01nOXplTU1PVF9XZlRUN042LWhpU2pVX01pTXl1N2Job05NQlF2NERMVHVlMmRlaHpEQmFkSFoxd1FUbngxWUJFTXNzMVJ1?oc=5",
    "title": "A North Dakota airport goes the ‘extra mile’ to reunite a girl with her stuffed otter",
    "source": "Associated Press",
@@ -2360,6 +2670,17 @@
    "desk": "opinion",
    "published": "2026-12-16T21:50:16+00:00",
    "seen": "2026-12-17T00:57:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUHh6TGF3QTBGT3lRbUZTME5RSUhnNkdsU3ZfYlMwalJHZDFFOGwwRGV4NXc0NmZkdkpUUWo3QmNHNVVwb0pFa3VGcW9MRngyMjVlbXVfREtlVUFsbWVBWllZaWR1UTVMOXd6MDRvMWVzd0FLaDFhdUdoenBiOEtVX2lFVW5zNkZlOEF2WEFvZnY2N1JEVzgtVGdDNnFQMkRldkxlV1Bwak5nZERoZVpJY1ZIVE5Edw?oc=5",
+   "title": "America’s Postal Service Faces a Fight for Its Future in 2027",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T21:40:09+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2612,6 +2933,18 @@
    "desk": "reporting",
    "published": "2026-12-16T14:30:00+00:00",
    "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQnB1cUlvMGhjTFltTkRFOGdjSDlIVm0yUzdsQ09zNXhlV2x5SHNXeWp5SV95aVpWdk1aNWFHbzE2emtpUFRKOElsVndsVUhDZXluYlc3dDBpX25aSmZpS3lGOVFjLUJfOHZnZmN3YkVWRkVoYS1PU2EtT1phUUhMWTc4MHlEeFhpWTEzY3Y5RnJnVTZRRVNMX1pIS3NxOEFXdXRmdVM0WldDUThzeHZRRll6SmYyZ3JXdERScUMtcUNFV2JxSTRITHM5M2E?oc=5",
+   "title": "Erdogan says Turkey will see if new Israeli government abandons \"brutality\" in Gaza",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-16T14:24:35+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7239,6 +7572,17 @@
    "lede": "Two discoveries mark the first time life-critical phosphorous compounds and bonds have been identified in space samples."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTnd2V0dWcmlkdjUtSlByeEdRcHBEWGVwcVFHVWJwS012ZkhVQWVENUVneS1mOEdoOWtwb1hDZFJzMEFQYlozZ2tHTk4zMjBoNk90RDhNckgtbnZHVW4ybXp4YjZ3RzFTNWhrSVdhRWlycGFHdHpGMGN5Z1RPM19SckVITVZyRmRxR0tSNGlQOVhKZXBETDRDV2IxMWFVT1A0dGdWU1VHZDRqaHEzM0EyZDFHdw?oc=5",
+   "title": "Florida Braces for Severe Thunderstorms and Possible Tornadoes",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-11T14:58:19+00:00",
+   "seen": "2026-12-18T22:01:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
    "title": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes",
    "source": "Reuters",
@@ -8005,249 +8349,6 @@
    "fetched": true,
    "description": "The Met Office expects global temperatures next year to average 1.7C above preindustrial levels",
    "lede": "The Met Office expects global temperatures next year to average 1.7C above preindustrial levels"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUldvWXBMdUpHcS1hSUg4Rkd2b1Z4OGtidEZnR0I4ZU5IcWtycHFuV2UyNDJWQjZuWUVpTUI5dHFWTG5ZQjNSbTB5aXJmR0hPMElKSDVOZnZ1aURtakdvSVJIUzBFeWtuUGVpSXRLTzJkWGl0NzVVSzl4c2kyY1RxaUxWS1VYaVRPT1c2bHBId3p0clZKX0p1NDNCbEFUNW9zTllicUg1d1ROQ2xoQzN4TDNwaHRDanBEOGswdDYyQ2FoZw?oc=5",
-   "title": "‘Dead Men Walking’ in Austin as Tumbling Apartment Values Sting Investors",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-10T17:30:02+00:00",
-   "seen": "2026-12-13T00:12:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5",
-   "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-10T16:15:48+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFhmcXZSZzBRYzdvMGdRd1hZSENrNXJSUDFOcG83UG9uYmttb1dMWFZOelF2WlF4OS1UM2NUMlBUVVIwTnNsOHlMU3UxMlVEOTlfMEZVMHBnRWhwTU05R3llOHRINzA0YVJrN2hEeFZyWnh0YXlXVWEyS282TUNiVnUzaXZ4RHE2RmZaNWpWOGU5NGE2cVBrbWxn?oc=5",
-   "title": "Essential India newsletter: What ails Indian aviation?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:51:03+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWpOaWc5a2sxdUhuV0RfV1ZwR1RvX0ctRnBWUThuemZHZ2RxTE00N1g5eEZONkZJVDhMOHcxd2xWLVRobDdSeXMwbHFTMUFHYUtETkhxcDc2OElwQ290aktLNWJoS0E5MExOWnhCWE90eTdFREt0ZHhLc0JxbG9GSnV4NkVNT1ZVT1pYNFlZTFZBckIweXVnR2xwNGltaXFV?oc=5",
-   "title": "Why does Congress need to “protect” college sports?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaDZzdUhWUHh6b0V6UGxIR3lBYVk5TTZxWW9uaWJ3SldmX1FRTzRzVXZrUFpwUTRwNWN2Y0JyTU5fdW1PZEVIcHEwMnMwSmhEZkg4YkxicGVuXzFEZjJVb3NObjZKSDZOMmp4NUpMU2h4enJ1bVdnYXdwY2hMV2ZmR3ZuNzZpMjVoZDhvcWR3TDZzMkNmaGdRUlIwa2FnNUo5Rl9F?oc=5",
-   "title": "Hizbullah is refusing to give up its arms",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzVlMncydDJaV3dSZGJzZTRDTGNYTFhHa29yUi1ONTBqVGpJUkdxWU84bTZNQ1lOOXRUYzVfWHFLYVVEYjRuVUxSQjJ4TUozdWNCdlc5X1ZLTEZJWm5DRUEwYl9IN0VvRDV6TVJHT3RHYmF6UnlseHEzb0VsMWQ0bHRfWjNDSkNDM1BRYw?oc=5",
-   "title": "The millionaires v Zohran Mamdani",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGxtb0U3b0k2TDczOUJhcVdQTDFPTTRGNkxzVElZczl6SF9FWGlfVW9WV0lPYXBobEpDNUZWMlFTb24zdGVlMXhITnVYbFR5R25LYklodlBVQnZqcElwdE8tQ2dqT2trVnFBRFkzZWlRM0xoaDl3bnhaRXA4V1dRdXBaZDlVMHZvSnBUR0RyeHlCeWhaeXR0d1hvU0NPcTNfTDdr?oc=5",
-   "title": "The boss of Germany’s warship champion has big ambitions",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUlpzQS04alJoN0RQVm4wOXhzcG82a0Jud3hETFhNQW0tNi13ZTNTaUYtNkJ0MVoyS29IZ3RrZl9nOUxmY2w0N3VpZE1idVI3R3lUbXliaHJLUTZQVVphYnZMbHlPS3lJNmtpZ3RURlo4VmVya3lKdXJncTFaaDBtUWN5VlRmOEVYSURaSzVrU1czbjNKOEE?oc=5",
-   "title": "Is Qatar’s soft power going soft?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-14T05:06:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQenF0dWV6SnBqTFRXQmZLUHdScTFvMmxSZ0xBb3VqQlY4RzFZRE1ZRVhTU3Y0cFgzUGJXRkRXSmxWVHAwUzh6S1RNWkQ5LWtUOXQ2TzVkWTI5d0duVFZ3S3U2Q0VoUV93S2tNd21DbEx6Q2k1bjNTZWNSUGIzazR6RkN1TTg4MGt6UUN0VkdLYlpWZ0Y0SDdxQUk5VWJMdzJYZ1JCaWRrY0JPYUVw?oc=5",
-   "title": "Low-paid migrants save Britain money now but will cost it later",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOFUyVmN1N0xBTHlTa2YzS0N0S1BDeEw3d1FYbmxvRi1RVlZMaVg2c0lfUzlCbjFsUk95NlQzZlFEV3RyOFozZUJwN0NCaGFmWXJPQVNHUDd3MUJBQ0ZubmNIdGp1dUI3TGdNUkY0T21pV0Zoem1wUFJsUlliaE5zaGNXcnh6ZW1IUTFweDlVYXo4Ymx2dDFOUHdGa01kQQ?oc=5",
-   "title": "China may have found a new way to steal American AI",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWF3cHFNR2NXd0U4YXVkS25nRURpWDh3NjAweDRQZ2dzcG42QmFES2Jxc195WHJ1aWdpTE9fV0p5bTNlZTMyeGh6OWFqQ0dJWFFQbXNhbG53d2w2akNiRmFhalBxblhWaGx6VFlDRXpjT0Zka1RpbV9MdVVMZnhNQmNtVTg4SlZPbFRz?oc=5",
-   "title": "Why J.R.R. Tolkien never goes out of date",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-13T00:12:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR085STA2djNORHBMWVlic0g2OWNTQzVQOVJrVWdqeXJuYjBVUURLcW55Y0JFWWJxSFU5eHR6Rmd0czRvczVmT0JRbUpYWHlub2FHSUZFallyUC00VnAxWUR5YXN5WnBYZ3JVZVZyOFo2RmMtY0NyRFJhZVFVRk90bnR1RkpNTjJOTEpsU01meUVZTlh4TWt6SXd2RHlUWDdHejA2YW43aXBQQWdaMjAzTU1vNA?oc=5",
-   "title": "Low-paid migrants are the latest liability on Britain’s balance-sheet",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-13T00:12:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0NiemhBUTdLY0pqNjFPVGFIVWFMUFlCbjZIN1Y4dldxbkROdGVqaE5XNXhDRXlkLUtwcDBHMnh3UnVSZC1CZTQxNlI0ZzZhejEtWWQ5cTFKNUFrOG9aYU1sVWlVaVVQV21Ca1pySUY5TmRSUllPcnZwMENhaHV0WlVCRlUwdkpyaUE?oc=5",
-   "title": "Space: the final frontier of war",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-13T00:12:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWENYZnVPNHFaX3I4Wl9IX2Mydy1VaFZvQ2lOUTNTa0h5TDVlMWVPLWQ1eUY1c1R5bEI3Sk00d21FYXFjMlVjVU91NnJjTDE5NWI1bTZUdFRjcElNRkc1NTJYZWpPZ0Y1LVlWbkFLN2pYZE8zRXpwODZ6YXFMeG9vX1lzSzNGTk1ZYVdyZzZqTmxiT2Z6S3hqWnFxOW5jQjE3QjRqZ3lR?oc=5",
-   "title": "Gavin Newsom is a fighter. Is that what America wants?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSEZkbk9jMWZfRzlIeGxMeGp3SkpkVXBha2JqRTVUUlJJOHd0R25PT0gwOGlBbWw2UE54dTVMbWxMLVlqbjNkcDI3LXQ5NTlCdjJQYUU4cHdlZnFoTjBIRmlQUnk0d2FhTFhRTXAxSDNodWRkVjJ2bG5hVGNmWHlsczV5bjdJR0tqTlBhYmhn?oc=5",
-   "title": "The danger of giving your boss feedback",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdm1ObmtXeDM0RlVMRjVkTG16RHV6MzNsV1VpS191OHBtTzNUSmRHazJ6OC1od2ZKYjRNOV92Z1dJb2lELW53NUdQNUJSRU1wV21icEJCNTZTbjhGaFM0U0VQcjl4czZ2OG1MN09BMXNBdk1EcENReVltRXVxc0ZfbWpjenpzNzZDeHprYlRkU20zNjg1ZHhFZzhB?oc=5",
-   "title": "The Nvidia scandal might be good for South-East Asia",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZzh1X2xRVjlBd0xCSDh5Q2VUbmNGMm1MYVRTdGlHb2hHWTBiZmV1c1N2UXRQNG4tZWVqa3JJT2txNFdkNEpjQUxDbG1mOFhqbUp6T3BKQXZrekMzR1J2bkt1bkk1TkswUFNCdXE2VGdWLVRvcEc0LVNRZ1FoaXhUMXpMc0RoMnR2WTlEWk5n?oc=5",
-   "title": "The Irish are turning against immigration",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeWlIYi16NW9oenRoS0R5emIzdXFEWWg4NTRweVl5Q2JQc3d5TlMzbFd0NnMxekt4T0U1MHFMaWRtMHl3Y3hsZXZSZnMwTlpmNmxnN0REajJZVHZnZndxa3dLYUFreGpxMDJCUXVYLTB0d3B2RUlsSVVrMFhqZDl3V2JZM1Rxb0pfNnpuWV9nLV83RUN4NktuZmp0aFVnM25BU05xcWRNT04?oc=5",
-   "title": "China shelters its universities and their staff from outsiders",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFVwQXJEOWtSMWhwc0NzcTIydW9zemwzVXVWNTV6WVUydVhSdWtvUEJOVERhSXg0RmdFVS1rMzNOZ3gwWEZzS21nR3VSUmdFRm5zOVdGaU9WS0s2U0hsOGlSeV9LaUFoZG5iV0pYTnRaMmFoOTVvbzREZ2E2SFV3U1d6Nk5YWW1FaV9fWjJGMlpOb3llT0RKNzRLRWJudUU?oc=5",
-   "title": "To escape wartime angst, Ukrainians go mushroom-picking",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWnVuSHg2czF2RGdSaUFheXdFUjR1d0FPSGVUcG5jeTBpSExJWE5pUFg5N0pKWHlHR21nS1luNTR6aHN5NG5QM3RiSHp6M0taanNsZ0VfbmZwMFVVNUdFdFh4anVYQVhJZU5hcjdreWNKVkp1Q3U5SHdscUI5U2hkRkxrQWthdm1VbkNUbUNIZk0?oc=5",
-   "title": "Chinese officials are taking a swing at golf",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUGpjVC1iaXh3R25odmYwXzl6NmRPblJhMFlUcFZqMmsxck4xZE9iM3ZXS21pY0tEM1VFMWNTMjJ0V0NrS2ZBVmpDblZfbEpuVjZyX2RFc3pheFBqX1dWdVRrb1VkTHZrdEZGRVp6VTkyNHZVUzFPZlNYanZMRWdsYlNhNzM5Z3pjMXV4bzdxeGhSM3EwclNnYnBWeG14T2FGcW9xZ3VpMF9aZjAxM3dNWlFUUU0?oc=5",
-   "title": "With the race for 2028 wide open, Gavin Newsom prepares his case",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRnRrWmJpcmp0ZXVMRHRMeWtod2RPOExIOHdRUHh4MDNPbjFNbGl1Wnh6OE9GeTNva2N1dndndUtLSUd5UXlOTks5N3h5RWZOdV9vX0QyNzRqWDJ6T3JmdzBVbnNZdHl3dTVuZUcxcnZ0eE8yQ01ZTzhIQkhhbk0zU1JKTTBFWXpOeEFjZHNtQmplcjV1b0lhaDFjdkhvcVJKWFln?oc=5",
-   "title": "Can a deal with Donald Trump save Canada’s carmakers?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T14:07:35+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [

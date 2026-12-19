@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:30:27+00:00",
+ "updated": "2026-12-19T22:11:59+00:00",
  "briefing": {
   "headline": "Fossil fuels, AI’s power demand and extreme heat",
   "period": "Dec 13–19",
@@ -44,6 +44,90 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkY1SWEyXzRLN2k4TXZjQ2k5R2laTVZ1SDR4cWFIdlZSV3N1a1lhelRxWXNURGszSDVCcjdYalpxSnRyYXhoN3NsWjgyUTJEZFlNRE9HSFplejNmRXUyaEp5a3VNWGtfdGN3Q3FkTGRyMDlfSzNmT1lhSUtGbXNkY1NzMXhUMjJuSUF0RmxIVG5wUGhpYTgtcFZiTkppWjVhMERELWdtQnpmSTg3SFBXOGV4d2JDYlBheW9BMA?oc=5",
+   "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T21:35:03+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/19/climate-change-weekly-600-mortality-and-human-health-the-biggest-false-threat-of-climate-change/",
+   "title": "Climate Change Weekly # 600— Mortality and Human Health: The Biggest False Threat of Climate Change",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-19T21:00:00+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
+   "cats": [
+    "Climate News",
+    "The Heartland Institute"
+   ],
+   "note": "Skeptic blog",
+   "description": "They found that in South Korea, cold deaths were 29 times more frequent than deaths tied to extreme heat.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/ccw600-feature-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "In recent years, a growing number of medical researchers claim that climate change is causing an increase in temperature related deaths. Some have even gone so far as to lobby for climate change to be listed as a specific illness on medical charts and a cause of death on certificates",
+    "However, the data and evidence do not align with this premise. In fact, Climate Realism has debunked the false claim that global warming is causing more deaths as reported by the mainstream media across more than 200 stories over the past few years. Moreover, hard data and large-scale, comprehensive research papers show just the opposite.",
+    "Two new studies, focusing on Asia, confirm what multiple studies examining premature mortality tied to temperatures globally and in specific countries have shown: deaths resulting from non-optimal cold temperatures far outnumber deaths from non-optimal warmth, by 10 to as high as 17 to one. As a result, as the Earth has modestly warmed, deaths from temperatures have declined dramatically.",
+    "The first new study, published in the International Journal of Epidemiology, examined temperature related mortality in South Korea. The researchers examined “nationwide mortality data for 1990–2023... from Statistics Korea, and avoidable mortality was defined based on the OECD/Eurostat lists of preventable and treatable causes of death.” This covered nine million deaths in Korea of which about 655,000 deaths were caused by temperatures.",
+    "They found that in South Korea, cold deaths were 29 times more frequent than deaths tied to extreme heat. The research results were described in the South Korean news site, Hanmiilbo, thusly:",
+    "When converted to an annual average, cold-related deaths amount to approximately 18,600, which is 29 times the heat-related deaths of approximately 650.",
+    "This figure does not count only those who died directly from hypothermia or heatstroke, but is an estimate based on a statistical analysis of the relationship between temperature exposure and the risk of death due to cardiovascular and respiratory diseases.",
+    "Research from Japan produced similar results. A recent study, published in the journal Environmental Research, examined “temperature attributable mortality... using daily mortality and temperature data from 1845 municipalities during 2010–2019,” in Japan. The researchers found, at the municipality level, “annual average mortality attributable to cold was 108.7 deaths per 100,000 population (95% eCI: 103.5–113.7), compared with 2.5 deaths per 100,000 (95% eCI: 2.1–2.9) for heat.” In other words, in Japan, deaths tied to cold were nearly 44 times more frequent than deaths associated with hot temperatures.",
+    "Study after study come to the same conclusion: cold kills more people than heat. And when comprehensive studies examine temperature related death trends over the period of modest warming, they find such deaths are in decline, as deaths related to cold are falling much more steeply than deaths tied to extreme heat are increasing.",
+    "Therefore, one must question the motives of the medical researchers pushing climate change as a vector for disease or death. Perhaps it’s all about increasing public health research funding by jumping on the global warming bandwagon, which has in recent decades seemingly had an endless supply of federal research dollars devoted to it for ivory tower academics feeding at the trough. Perhaps the motive is getting a new billing code recognized on insurance and Medicare and Medicaid forms. Since we certainly can’t control the global thermostat, that would produce a whole new cottage industry for health care."
+   ],
+   "lede": "They found that in South Korea, cold deaths were 29 times more frequent than deaths tied to extreme heat."
+  },
+  {
+   "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+   "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-19T19:00:45+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
+   "cats": [
+    "Environment",
+    "Australia news",
+    "Climate crisis",
+    "Tasmania"
+   ],
+   "description": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase",
+   "image": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=66f23befeb7da072aa38cd186ab8e067",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past.",
+    "Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago.",
+    "By taking slices of the trunks or drilling cores, Allen and her colleagues examined the density of the wood, the size of the rings and even the structure of the cells that, together, give clues to the temperatures when each growth ring was being formed.",
+    "These rings act like nature’s thermometer. Allen has recently led research that used thousands of tree-ring samples to reconstruct 2,000 years of Tasmanian summer temperatures.",
+    "“When you look at the record you see in the last 50 to 70 years a really strong upward trend. It isn’t gentle,” she says.",
+    "“It’s quite sudden and steep. We don’t see anything with that sudden and sustained increase in the past.”",
+    "The reason for the sudden spike, she says, is obvious. It is global heating, caused mostly by burning fossil fuels.",
+    "Australia is looking at another very warm summer. The Bureau of Meteorology’s record of Australia’s temperatures shows that 10 of the 11 warmest years on record have happened since 2013.",
+    "That’s likely to become 11 out of 12 this year, with the current January to November period ranking as the fourth hottest. According to bureau data, every decade since 1950 has been warmer than the one before."
+   ],
+   "lede": "Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVloYUlfRG5sT0xlOXhGdVR2b3E4NUdlaVl3SFZKbG5RLWlfWTlRVzBraTk3M1YyUS1WUUo2TGhnVGROWWhpVDREVDJGVVg1U214WEstbTlLMjZBZG5wcUNibTVlUVRkcGJ0ME1kTXBRNl9vZkl1TEZjTlZlcm9JenNRbnhORVc1dUNqb1YyQ21mNXEtcmswTkFJTU8xOEdaczR1bXExSWFzV3JBbXNWS1JuUQ?oc=5",
+   "title": "Costa Rica extradites suspected drug trafficking ringleader to US",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T18:51:47+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
    "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
@@ -91,6 +175,18 @@
     "Even more personal is the memory of collecting biomass for my grandparents, who lived in a smaller city. As a child I spent hundreds of hours helping my grandmother gather dried bamboo twigs, leaves, and other traditional biofuel. I still remember her pure ecstasy the day she showed me her new gas stove. That was liberation."
    ],
    "lede": "US Energy Secretary Chris Wright’s recent remarks at the G20 Summit stand apart. They are the best I have heard from any energy official: down-to-earth, honest, rooted in facts and physics, with no kowtowing to political correctness."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEZmcERTeF9YTWd0VHVDLWRYdXNONlpBOVFnaUpnTThUYnNfWV9zUXhfWG5jZEhaUFgyN3pkcHkwZWdJVVJRN21EMUZMeGRPc1BxR0VQZU15eUd3MGpOdXBkOHdUbWc3TzRfYzVqQURYZGpWNjlVbGp0RDg1M0NodlFqc0l0Q1duQnRoTDl6RzlRaDlsM0R6Q21hZjViU1NSMFpMenhXLTBJN2tXQTJvYnhFLVk?oc=5",
+   "title": "Ohio Supreme Court upholds ban on gender-transition drugs for minors",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T17:47:52+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNW5nU3d3cmtkb3VjQW9DaWNXR0REclZVRjg2TXF1amFfWVJuLXJrUGdOSklDa0NRdWpQUnA5cE9KenFDSDZObFNaMHNzaEpCWTA1MzJVVVBIZHBmUHY4Yk44dGZiQW5kVFBmd3JjLUpvck1GcGEtRmVlQ1FkNjduSFRPZktiaWFxaEdJdnBvZ2s3eFdSa0hVZldGTXpQMW5O?oc=5",
@@ -311,6 +407,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTmxldFlFMTJLd2JRak5GM1ozUmprVXZXNGdfWWwzdm5SV2gwY25NTzdnUmdlemhsOE5SX21CNWx1LTRaQ2JMcW1JSnB1SjdnVFB2eHk3R0NNMWVoSU5qc2kzNjhyYi1CTGFfQ3dySGhGZVQ0T3Y2VE5TVmh6WG5kSG1QRGF4ZVEzOUZtd2g2MF9UQmhST2JEbUdWajkybnRmYmdHLUpLRndrZTBVM24wWG5XRkJTeEZvSGZ3?oc=5",
+   "title": "A $100 Million Bet Against Rising Seas",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-19T09:00:01+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5",
    "title": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
    "source": "Reuters",
@@ -400,6 +507,18 @@
     "The first obstacle is the grid. Data centre developers have requested connections equal to one and a half times Britain’s peak winter demand. Many of these projects are speculative and will never be built. Even the serious ones face a long wait. The Blair Institute cites typical queues of five to seven years, and in some cases a decade or more. Microsoft abandoned a site in Essex after learning that power would not arrive until the mid-2030s. Ministers are now reported to be pausing the round of connection offers for projects due between 2031 and 2035."
    ],
    "lede": "If Net Zero is allowed to destroy Britain’s competitiveness, the country will fall from third place in the AI race to the third division."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
+   "title": "FAA officials push for AI to take some air traffic control duties, NYT reports",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T05:18:58+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
@@ -617,6 +736,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUmZqVldzS0NodW40SUFoX1BGZXlxTTVXaW9xTDB2bjJMVmRMQkwzMWl2cUdjeF85QjlfNHdHYUV1T0RzWUE4ZHluNFV5ZmRQQmZXZEtkQ0c2bHVNd21NSjNfQ1lQc1lGMzhCNml4RTI1bWpHVTJtcFJ1UWFJMjRxOWk2dlJWbWlqQld2YkdKaERCaWc0YmFqckFOZmo4bWJYbHhPa19TMzl6VXFUN3lEVEl0OA?oc=5",
+   "title": "Sudan seeks automatic 2030 World Cup berth on humanitarian grounds",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T21:42:28+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnVNUHFkeUg0bTBDcEQxY2lCTjFvdlRkbGM1Zm1LUU51R1ZyQjBBNVpESEpNekR2TU9fSXJaVzFjOHl3VVEzTGd1Sm5SNDFCeXZkc1VaSEhOZ3B4WnBhRmx2RFVzV0oydXVQMHRadkFzaXZVUWVpTURyZVZ1T1BuMEU5bEdDY2gwbDFLLVZRdUo2dXB1SWV3?oc=5",
    "title": "The World in Brief: Putin calls for more troops on NATO borders; BoJ raises rates",
    "source": "The Economist",
@@ -732,6 +863,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZDhDNXN0bThNd0huYURmRXZJNS1BeXIxMUxoZHR5cFZuMWFLWjdkZlJYTFRPM2tNbWotcDRnbjBFVTJacGJhSy1XTklVYlR5ajdpVUg1eXZFYnlCSFVxNzVPQ1lUTnhlMTJ6VjlPSEpWQ1VzYk1QRnhnbDJoZ3ZxNURXSm1WaTNWRVhHRVVjWkpXdDdwMUdpVS1MQlZZdkRSSlNsV2VGNThrRmVSR1ZlOElsOTFLZlZjZ1dzVjI5d1RxX2IwaUZzeUN2Z1VYWk40eng1NQ?oc=5",
+   "title": "Los Angeles container port set to break volume record after US-China trade truce",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T19:11:30+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw?oc=5",
    "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
    "source": "Reuters",
@@ -821,6 +964,18 @@
     "Oak Ridge, Tennessee, is the birthplace of America’s nuclear program. The Oak Ridge National Laboratory and the Y-12 National Security Complex both date back to World War II’s work to develop the atomic bomb. Today, ORNL is managing the U.S. contribution to the ITER international fusion facility and Y-12 retrieves and stores nuclear materials, fuels America’s naval reactors, and continues to ensure a safe, effective U.S. nuclear weapons deterrent."
    ],
    "lede": "Nearly 75 years later, lawmakers have reawakened to Eisenhower’s vision and – especially in Texas and Tennessee – working to bring abundant, affordable, efficient nuclear energy to America to enable us to continue to be…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
+   "title": "Iran's economy is under siege, but resisting collapse",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T18:22:31+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/",
@@ -1249,6 +1404,18 @@
    "desk": "reporting",
    "published": "2026-12-18T11:36:37+00:00",
    "seen": "2026-12-18T18:09:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ2lTYUdqaFhnV0p5cE02b3ZiakpDcGxzRm5ud0ZvY05zWlkwOEM3c3dETm91Ti1JOElILWtBZFhsVGNwTDJuWXdtRnUza2huVVpoYWIxdDF0THpPTWVRQWF4SjZmUlB1Rzh4Q0c2RWJDZXRVTWROU3Nua0RQemJncm42RjFjVEUwSjlHVEJ0VHBQTjBCdGlDWGwwRGdKRUhlU1RtZVlHLU1VeWFiRHZzem1fZ0EwbmRxelZ2TkktekVqMzVUOFp4LQ?oc=5",
+   "title": "Sara Duterte's ouster removes frontrunner from Philippine 2028 presidential race, but family remains a force",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T11:20:49+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -2190,12 +2357,34 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVDZaWDRkSS1EaTdDRFMxNndUNk54M2d1a2xLTVVIUEZZUUY4b0dWeVl2aWZ5elRoeURwZlNaOVF1bHU5Y1BfdV9WZHpIWWtwakJ1bFc3Szl1azJod2tWX21IWlJJcm9yQjUxNjExWTVRR2EyYi1adWZVbHoyOEpSNXY1SzRXTDNpaEV4VlVlaVpIdWFhQU04NVJDWDlWQXBmVnJKc19iaFI?oc=5",
+   "title": "What a chimp war reveals about humans",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:06:55+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM1BRZFBiRlU3bGVRbmdHQ1kwVzBNZFhBdXlTZTlKVzJhcjNEVDlKelk0MXR1bzBKSDR1bVZUZ3ByV0R1LTk3em1kSjMweDY3VmtLS2hwbVhOajJMYmRYWmdVQWxDRnExazM2NGdXeE5PU2l3U1UxZG1VdzJPVGVZUXlWY0FHQkMyXzNPbmVNZ181TndtaEswNU5Ib1V6ekJLZG10c1dHZTlwWlVSa2JiaDlCandMdTN5M2s5bXg4dk5rdHpXQ05BOGRDc3FQTkEzOXdEVHNnQQ?oc=5",
    "title": "Treasure island",
    "source": "The Economist",
    "desk": "opinion",
    "published": "2026-12-17T15:06:55+00:00",
    "seen": "2026-12-19T14:14:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY2tzcURqMjdfdEZOVGhIVEJxdU1UY2lFRDRSN2F4N3FUanRRLVM1RnExSE1kM3ozUHVPQ2Iwa2pHVDVienBhd2VOYjhwM25CZC0wRFl5bGtyTUx1U0VSRk5qZHJtaVZDM3NFcm1pTWJvWGxvSVVxTFl5Um1UVW52TkZzSl9UYVd1MHdWVElNS0ZaYjZlUWxvZFBRejBPc3pHVVNyc0ZJVnhaQWtQdFdIZXg4ejdud28?oc=5",
+   "title": "The Record El Niño Is Posing Widening Risks to Bond Portfolios",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T15:06:04+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2888,6 +3077,17 @@
    "lede": "A Florida Keys experiment suggests shade structures can help protect some corals from bleaching."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHdiSDlXaG9fVnZPNmZ6VWZHSlBsa2J4Q2dHeFVpMGNYYzVsSnFSNElGZDF4cThwQ2pFRXdKLVVZSGxBWG1lVzVidTFBSGRkYTlqMFVudVZUVTlNanlCLXFPYldjZEVHcGhXazRsYWFXaDFLZ2FkMUtOQVF4NGluRmY1T3VKTlNXbi1OdndwRnQzaHJiS05Z?oc=5",
+   "title": "Andy Burnham’s big plans for Britain",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T11:43:15+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pb3AzRUpYRmtweV9rWHRiNFlGX0RYSk5tTWxPekVoX2tUSTZkYTEwU1JZNkd5MW5JRi1hdk10c3N1d1BiaERlN2JJQmFvdTZzaEZwV3N4cl9iYkVJRHJSOTFYLVFVYmQtMTNiVmxyT0JPNmc?oc=5",
    "title": "The war on fireworks",
    "source": "The Economist",
@@ -3443,6 +3643,17 @@
    "desk": "reporting",
    "published": "2026-12-17T00:01:00+00:00",
    "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmFkV29UaTFoYlQ1MDItZFRzNEpIdzk1T1g3d19LZW5tdmZzeFdYWDlxTHdTYy12Q2xsV2ZSUGlEcGRHQ29DRW10bGxmZDNER2Y0VWFnZ0lCX3BkNjJGNmpsSVBWOVRZUFZlV2w1SVdvZHRBNWU3cU16TUt0MzR5RVl5S1Y3czJGUVNPcFdXUUJ4MHBhQnY0?oc=5",
+   "title": "The Duterte dynasty faces political oblivion",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T00:00:00+00:00",
+   "seen": "2026-12-19T22:11:59+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7886,283 +8097,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtckJLek1nanJ5TENuSC1YQTltNUpsaFJFYWNQMXZLVzNaN0dIeVRodHhnTWxyVk1HNURVel9LNUhKUXVmUUFyOEhYUlBjREtBMTZVaVhYdGdMV2RwR3JIVllUQ3dPek4zaktqOXRMSHNtVHRUQUVteDRrZ2k?oc=5",
-   "title": "Backstage in Amish Country",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-12T09:00:00+00:00",
-   "seen": "2026-12-14T05:06:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBud0NGZkFRdnRBcEIzdmZfWW45VGJTUm9WRGNNOHdfWEJOTGVvc0dFaUJOX2NJUjYzWkswWUtXdzQ3Z0VFOGJGUFFxcXFYRDF5R3o0MkR3aDJFTUZGdjZCSQ?oc=5",
-   "title": "Landline",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-12T08:00:00+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR0Z1ZjIxMXE3QjUyTDhiNVdGZ08tcFg3V0N0R1ZLN1RUd1BoUk9FdGgwVXdjY09lcl9GQ2FkSDlHeXVnenoxZlRDQ3h2eW5nU2VKOFJWRzhwTEdJWGUwaHZFUUpqY0RnekQ2aHZlZGJaMTd4eXdhNWJZSDBtRENuV3FfYk5fenlXXzVhbEV5WnBXeEJpV0s0?oc=5",
-   "title": "The World in Brief: death toll rises in Serbian explosion; Ukraine confirms holiday truce",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-12T08:00:00+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
-   "title": "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-12T07:00:29+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cats": [
-    "Amazon rainforest",
-    "Deforestation",
-    "Conservation",
-    "Environment",
-    "Trees and forests",
-    "Wildfires",
-    "Climate crisis",
-    "Brazil"
-   ],
-   "description": "A volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest",
-   "image": "https://i.guim.co.uk/img/media/7960bc87a60f6d50813b4abf129a81590ee06299/598_0_2835_2268/master/2835.jpg?width=140&quality=85&auto=format&fit=max&s=e786873f06c1cbe46e2744b97932b496",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "“This is no longer just a climate emergency, now it’s a climate war,” says the Amazonian firefighter Daniel Gutierrez Govino after more than two months on the smoke-choked frontline.",
-    "He and other volunteers in the forest fire brigade are battling a giant blaze, stretching across 3 miles (5km) of the Alter de Chão environmental protection area in the Brazilian state of Pará.",
-    "With shovels, hoes, machetes and chainsaws they open up control areas free of vegetation to prevent the spread of the flames, or attack the fire head-on with swatters and leaf blowers.",
-    "The prevention of carbon dioxide emissions does not get any more direct or dangerous. As well as the risks of being surrounded and burned, there are threats from falling trees, panicked snakes and toxic fumes. The haze from the fires was so intense recently that the nearby city of Santarém had to declare a health emergency.",
-    "Yet, despite these dangers, the volunteer firefighting movement – which will be supported by the Global Greengrants Fund, a recipient of this year’s Guardian charity appeal – is growing throughout the Amazon as Indigenous and riverine communities defend their rainforest territories against the rising threat of drought and fire.",
-    "That would have been unimaginable 50 years ago. “It’s crazy. The humid forest should not be burning,” says Erika Berenguer, a forest expert at Oxford University and Lancaster University and author of a book on how to deal with rainforest fires.",
-    "The change has been brought by humans, both on the ground, where land grabbers open up areas for agriculture, and at a global level, where the burning of oil, gas and coal has warmed the planet. The cumulative effects – prolonged dry seasons, reduced rainfall and low river levels – have been supercharged by this year’s record-breaking El Niño.",
-    "This is by far the worst year in terms of the number of fire hotspots and the smoke, says Govino. “We’ve dealt with smoke before, but it never lasted this long – partly because, in the past, we’d get some rain. But this year, we haven’t had any rain since July.”",
-    "The forest fire brigade, which was formed in 2019, has become an important part of the response. Its core group comprises 21 volunteers, including a teacher, cook, academic, petrol station attendant and tourist agent who work alongside government firefighters and rangers to defend an area of 1.2m hectares, roughly seven times the size of Greater London."
-   ],
-   "lede": "“This is no longer just a climate emergency, now it’s a climate war,” says the Amazonian firefighter Daniel Gutierrez Govino after more than two months on the smoke-choked frontline."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZE4xakVZLXZFOW5wYmlETDJCUjFrQktnc1RxZEZQdDBWYUgxTktjY1JXaTlWcmJhRjNoMGRLaE5nelkzeXdHWmxRckdsa2VqcHNLdEpTeDdFeXVzZGg3Ul9MU3B2bGtuTjZiNDg4M3NzWkJ5Q0dLamNIU1U1WmRud0tMbEpBc0RuRnNOTm12SmxSUUxyVThlc05jTlZXbnk4RDR1R1IwXzQwRHZwYUE3R0ltRQ?oc=5",
-   "title": "Burnham’s Plan for Next Decade Overshadowed by Crises of Today",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-12T06:32:37+00:00",
-   "seen": "2026-12-15T16:49:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
-   "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-12T06:00:33+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cats": [
-    "World Cup 2034",
-    "Saudi Arabia",
-    "Climate crisis",
-    "World Cup",
-    "Football",
-    "Environment",
-    "Sport",
-    "Saudi Arabia and sport"
-   ],
-   "description": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium",
-   "image": "https://i.guim.co.uk/img/media/c8933c913644e412c3817e6111d64059e4db5142/0_0_3543_2835/master/3543.jpg?width=140&quality=85&auto=format&fit=max&s=0e186519b84628b7665b1cc33fff704d",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "H ave you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called “sir”. My advice is try not to be called “sir” ever, particularly in the US, where this basically means you’re about to be Tasered in the head while someone films you and puts it on YouTube.",
-    "You might be in a hospital bed and suddenly a strangely formal language is being used. The doctor is explaining in a soft voice that you’re getting tired now, and you think, yeah, fine, I can just have a nap and watch Super Sunday, until slowly you start to realise he’s just told you you’re going to die, that the figure at the back of the room isn’t here to give you a blancmange, he’s holding a scythe and doing the “cut” gesture with his horrible bony hand. You know those times? Great times.",
-    "A similar thing happened to language during the peak years of the cold war. Suddenly there were casual references to megadeath, overkill and decapitation strikes, a soft way of approaching the basic idea of everyone on Earth being fried instantly. And for a while now it has been clear something similar has happened with the climate emergency.",
-    "Look around and you’ll find stuff about the tipping cascade, Hothouse Earth and the Clathrate Gun Hypothesis. Does this sound like a reassuring hypothesis? How about thermal uninhabitability? Or inland desert amplification, which is one reason the Gulf region is warming quicker than most of the rest of the world, and why the decade just past is the warmest in Saudi Arabia’s recorded history.",
-    "Then there’s the wet-bulb temperature, the bit where heat becomes too much for humans to process. Another recent example: the Saudi city of Al-Ahsa logged 50C on five consecutive days in August, a point where we get into more technical vocabulary, things such as organ strain, cellular breakdown, denaturing.",
-    "There is at least some good news here. This week it was announced that the first from-scratch 2034 World Cup venue has been completed. The Aramco Stadium in Al Khobar is also the nearest one to Al-Ahsa, a full hour and a half by car. But don’t worry. It didn’t hit 50C in Al Khobar this summer. It only got to 49. Plus we still have options for the World Cup. Do it in winter. Or just air-condition the world, shoot processed air at the sun, crank the thermostat. Look: fireworks! Here comes Dua Lipa or similar!",
-    "The stadium announcement is also timely, given 13 of them are still to be completed, the designs all based around the familiar futuristic shapes: lighted space omelette, giant weeping bedsore, floating intergalactic death camp. Meanwhile, but still hugely connected to the same process, it has been a significant few weeks for Saudi Arabia in other ways.",
-    "The Cop31 UN climate change conference came to a delayed and exhausted end on 22 November. The Saudi energy minister, Prince Abdulaziz bin Salman, has since publicly rejected claims the kingdom tried to derail the talks. Hmm. Does this sound (a) more reassuring; or (b) less reassuring?"
-   ],
-   "lede": "H ave you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called “sir”."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/11/fredo-of-the-free-world-how-is-europe-doing-after-four-years-of-tightening-sanctions-on-russia/",
-   "title": "“Fredo of the Free World”: How is Europe Doing After Four Years of Tightening Sanctions on Russia?",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-12T06:00:00+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cats": [
-    "Climate Politics",
-    "Commentary",
-    "Energy",
-    "Oil and Gas",
-    "European Union",
-    "Germany",
-    "Russia",
-    "Tilak Doshi"
-   ],
-   "note": "Skeptic blog",
-   "description": "The boomerang effects of the sanctions – something I first wrote about in 2022 – have played out in full.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/real-gdp-since-2009-us-germany-uk-russia-feature-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Larry Johnson, an ex-CIA analyst and geopolitics commentator, called Europe the “Fredo of the free world”, with reference to The Godfather Part II character. In his frustration at being passed over in the family hierarchy, Fredo says “I can handle things. I’m smart! Not like everybody says, like dumb. I’m smart and I want respect!”",
-    "It might seem odd to ask how the European Union – enthusiastic proponent of anti-Russia sanctions, with the latest being the 22nd package proposed on November 23rd – is doing when the target of those sanctions is Russia. Surely the question should be about how Russia and President Putin’s Government is doing.",
-    "As the Russia-Ukraine war approaches its fifth anniversary, here we are. The boomerang effects of the sanctions – something I first wrote about in 2022 – have played out in full. Europe and the UK are de-industrialising at a quickening pace, their economies prostrate with recession or anaemic growth at best. If Europe – and its economic powerhouse Germany – remains on its current trajectory, its future, Politico reported in December 2024, will be that of “a decaying, if beautiful, debt-ridden, open-air museum” for American and Chinese tourists. I cited the warning of the CEO of Commerzbank, Germany’s third largest bank, that a “tsunami of bankruptcies” could batter Europe’s largest manufacturing hub. He was not wrong.",
-    "In the UK, ExxonMobil announced it would shut its Fife ethylene plant in February 2026, citing high supply costs and the UK’s policy environment. A US industrial executive warned that it could be forced to shut down its Teesside plant of one of Britain’s last major chemical facilities, citing soaring energy costs. These are only two examples of a range of energy-intensive manufacturing plants that have been forced out of business due to high energy costs and the UK’s policy environment.",
-    "Ofgem, the UK energy regulator, has confirmed a 26% rise in the energy price cap from January 1st, which takes a typical household bill up £443 to £2,166 a year. This week the chief executive of the National Energy System Operator, Fintan Slye, resigned with immediate effect, following a summer in which the grid operator issued its first-ever margin notice and whistleblowers claimed that blackout risks were being played down. An independent probe found no cover-up but was critical of the organisation’s culture and governance.",
-    "In France, the dire economic statistics include the official poverty rate, which stood at 15.4% in 2024, the highest since the national statistics institute’s series began in 1996. A separate report by the Observatory of Inequalities counts 5.6 million people below the stricter threshold of 50% of median income, the most in 20 years. INSEE also finds that spells of poverty have become longer lasting.",
-    "The immediate trigger to lower gas stocks was the disruption to Qatari LNG from the Gulf conflict. But this was merely the most proximate cause. The energy crisis in Europe and the UK has persisted since Europe largely severed its ties with Russian pipeline gas, available at its doorstep. Not only has Europe become a price-taker in global LNG markets, but it remains the largest importer of both Russian LNG and its remaining piped gas supplies. In 2024, the EU spent €21.9 billion on Russian oil and gas, more than the €18.7 billion it allocated in financial aid to Ukraine."
-   ],
-   "lede": "The boomerang effects of the sanctions – something I first wrote about in 2022 – have played out in full."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlVxOFE5UnZqZ19jVVhBTFZJX3dseTMtY0VvNHRRaVMyVUNOdVhUSWhQN21CeUlCMHFVQ185MDRBUHQ5eWtqaUJ2cW5VS2NUcklOTzQ2OUdTWFJ0TGdJWGlrNjdCQllYODZBVW1Hd0U2YmI2SmlPUzBQTVA0UHB1U1pEUDFyT0F2XzJlTlVxV0JXQkZxSWM3NUNnblJfMTZVS2t6a1U5Uk5KQlFnUFVJ?oc=5",
-   "title": "For angry Gen Z, only one thing seems certain: more trouble ahead",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-12T05:44:55+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjFyaTR1aE51WjMzc2lvVU5FUGt5dmRadTVsSVMxM2RLeDk3d1NLTUtqY3BoblNmLW4yQ3VVckZtUFJzdkpDYWlQeGJkaEFkWEVwVVNkSHlVWHJkSHJKb0hmeHlfTGI2Q2RERkVTVUlUSXpTUnJrMk9vZkRfZjM3alAxLWUtSmhaRFNzYk1ZSGlfU2V5Z1VEdEYxLU9OM042aGZ1b3k5dmZkMnZ3WnJOVTY4eEFyY1ltdGhtYXNHTWlsUGdiYWJWdEpucmc?oc=5",
-   "title": "US Senate passes funding bill that also gives Trump control over Copyright Office",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-12T05:40:44+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV3JMbmZQamw1eXpka3phRkMzNkpPb1F3dkYya01GUENHd1JjSXZOcGltdXVOTHF1QU5jM3BzVmc5THlOcHRQcXVUR2dXdmJ4ejdkMUdmQ3BLcTZaRFRCWkphTGFJSGxGNWhWbjBVVkFISjFsSU81Nnk3RUR0dUV3QUdCWjNoR2pDbnZMazJGVVdFTHpuQTJyLU1KM0s0akRKR0h3QkZiTHFVN2FK?oc=5",
-   "title": "Putin Will Loom Over Trump’s Miami G20 Summit From Moscow",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-12T05:00:00+00:00",
-   "seen": "2026-12-13T00:12:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5",
-   "title": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-12T04:04:00+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/11/the-courthouse-news-service-should-stick-to-courthouse-news-instead-of-exaggerating-climate-health-risks/",
-   "title": "The Courthouse News Service Should Stick to Courthouse News Instead of Exaggerating Climate Health Risks",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-12T02:05:00+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cats": [
-    "Alarmism",
-    "Bad science journalism",
-    "Climate mortality",
-    "Jonathan Patz",
-    "Linnea Lueken",
-    "University of Wisconsin–Madison"
-   ],
-   "note": "Skeptic blog",
-   "description": "Not only are weather disasters not worsening, but temperature related illnesses and deaths are falling, and abandoning fossil fuels, the researchers solution to the problem, will only worsen the cost and impact of natural extreme weather when it does strike.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2025/12/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "A recent post from the Courthouse News Service (CNS) claims that climate-derived public health risks have worsened in the United States, referencing a study by University of Wisconsin-Madison researchers who claim that heat-related illness and injury will soon cost the country hundreds of billions of dollars per year, in part due to weather disasters that are worsening. This is false. Not only are weather disasters not worsening, but temperature related illnesses and deaths are falling, and abandoning fossil fuels, the researchers solution to the problem, will only worsen the cost and impact of natural extreme weather when it does strike.",
-    "The article, “ As climate change worsens, experts urge US government to accept scientific consensus ,” begins by describing how the Trump EPA has abandoned “long established” conclusions like the 2009 Greenhouse Gas Endangerment Finding’s claim that greenhouse gasses are a threat to human wellbeing. It then introduces research by a Wisconsin-Madison team, who “compiled existing evidence of health risks caused by climate change and examined how those dangers have increased since the EPA’s 2009 finding.”",
-    "The report is a literature review of other studies claiming that climate change is threatening human health, and suggests that mental health, occupational health, displacement, and violence should also be added to the health threats posed by climate change. It is all very tenuous. For example, in the section summarising the supposed strength of evidence since the Endangerment Finding, looking at “extreme events” the researchers claim these weather events have become worse and impact human health. Their evidence? Attribution studies, of course, which as Climate Realism has discussed in dozens of posts, are not actually evidence of anything other than the fact that computer models can be tuned to “prove” anything. Attribution groups analyse individual weather events under the assumption that they could not have occurred if not for human-caused warming, assuming what they supposedly are setting out to prove. To be clear the researchers cite model outputs not actual data showing weather trends.",
-    "The paper asserts that climate change increases the frequency and intensity of a variety of weather events, but points to no historical data showing as much. An example of a particularly egregious “evidence” these researchers point to is the infamous “billion dollar weather and climate disaster” metric.",
-    "The cost of weather impacts is a terrible metric for judging the severity of a storm, because the population and overall wealth in many disaster-prone regions has exponentially increased over the past few decades, making storms more expensive regardless of how strong they are. As NOAA physicist and oceanographer D. James Baker pointed out regarding the billion dollar disaster dataset in a Washington Post story two years ago, “people use it as a way of saying that climate change is already influencing what we see. And yet, unless you get the economics right, you can’t really justify that.”"
-   ],
-   "lede": "Not only are weather disasters not worsening, but temperature related illnesses and deaths are falling, and abandoning fossil fuels, the researchers solution to the problem, will only worsen the cost and impact of…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeXNXVXBORmVUbkhiX19MMDBuNmdwTTBXMFAzMWhSQV90YUE2allocjIwY05CdG5XSTU2UWw2R0Zyal8xVmFlT0VucmROVFo3bkExa2VUM3R1LWwxbTFLVFZlRDl3N3JRZWNnUWU0ZnJ0OEtkMWVtb2tfR2gtWWtYM2R2c1Q0UU5BQ3pFTjcyRHE3Z2U1Rkk4X1JqSlRZNzVvZU52UExTZXJqNlJ2VVltRzhkMkt1Zw?oc=5",
-   "title": "EU Member States Have Failed to Reach Agreement on Carbon Reform",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-12T00:24:00+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaFpDbGljSDdDejVVdk1pdVZyeFN5eTk1QVp5TVd2RURWRGNERHBhOENLdVdWQ3pkM1JXT2lmcjctQUdia0xkVGVEYVZSRHVma0xmUC1mZGxXckdCNWJTT1Iya1NjVGdxR2N4ajRQTzdsZmFQY25JMkxqS01YRXlSMWx2bGlDX3FJMC1ZNTJCQW93THpFcnZzMDRsQXVhdzVPT0ZJVjh1N0pvSzA3QXRmYjBlNUdSZw?oc=5",
-   "title": "BC Updates Resource Tax With Hopes to Capitalize on Gas Boom",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T23:20:45+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/",
-   "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-11T22:24:30+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cats": [
-    "Fossil Fuels",
-    "fracking wastewater",
-    "gas wastewater",
-    "oil wastewater",
-    "Oilfield Waste Disposal",
-    "oilfield wastewater",
-    "Pecos River",
-    "produced water"
-   ],
-   "description": "Three draft permits were released this week for companies to treat produced water and discharge millions of gallons a day into the Pecos River watershed.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1242669574-1024x682.jpg",
-   "paragraphs": [
-    "Texas regulators released draft permits this week to treat oilfield wastewater, known as produced water, for discharge into the Pecos River watershed.",
-    "The draft permits were issued to two Texas-based companies, Texas Pacific Water Resources and Western Midstream, and one Colorado-based operator, NGL Water Solutions. This opens a 30-day public comment period. Texas regulators will also host a public meeting for each of the draft permits in January.",
-    "The draft permits are the first of their kind in Texas, which to date has only permitted small-scale discharges from conventional wells. They represent the culmination of years of work by the oil industry and Texas regulators to provide a pathway for the treated wastewater to be released into the environment instead of injected underground. Their issuance was first reported by The New York Times.",
-    "Injecting billions of gallons of produced water underground every month has been linked to earthquakes and blowouts in the Permian Basin. Just this week, the National Petroleum Council warned that, without viable alternatives to underground disposal, the oil industry could be forced to cut production. Only a handful of states have allowed discharges of produced water, including Wyoming and Pennsylvania. Neighboring New Mexico does not allow re-use of treated produced water but a group with support from the oil industry has sought to open a rule-making.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "Produced water refers to both the drilling fluids injected underground during the fracking process and the water that flows back to the surface from the oil and gas formation. The toxic, highly saline wastewater can contain hundreds of analytes, including radionuclides, benzene, a carcinogen, and toxic per- and polyfluoroalkyl substances, or PFAS. The permits detail the treatment, desalination and polishing processes that each company will employ before discharging the water.",
-    "The three companies that received their draft permits submitted applications to regulators in 2023 and 2024. Companies that submitted applications to the Texas Commission on Environmental Quality at a later date are still awaiting draft permits."
-   ],
-   "lede": "Three draft permits were released this week for companies to treat produced water and discharge millions of gallons a day into the Pecos River watershed."
   }
  ],
  "dropped": [

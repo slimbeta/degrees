@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:14:08+00:00",
+ "updated": "2026-12-19T18:30:27+00:00",
  "briefing": {
   "headline": "Fossil fuels, AI’s power demand and extreme heat",
   "period": "Dec 13–19",
@@ -45,6 +45,101 @@
  },
  "articles": [
   {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
+   "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T18:13:58+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/19/secretary-chris-wright-the-energy-humanist-the-world-needs/",
+   "title": "Secretary Chris Wright: The Energy Humanist the World Needs",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-19T18:00:00+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
+   "cats": [
+    "Climate Politics",
+    "Energy",
+    "Africa",
+    "Chris Wright",
+    "Energiewende",
+    "energy poverty",
+    "G20",
+    "Luxury Beliefs"
+   ],
+   "note": "Skeptic blog",
+   "description": "US Energy Secretary Chris Wright’s recent remarks at the G20 Summit stand apart. They are the best I have heard from any energy official: down-to-earth, honest, rooted in facts and physics, with no kowtowing to political correctness.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/chris-wright-energy-secretary-speaking-dow-jones.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Why facts, physics, and human dignity matter more than net-zero ideology — from a climate realist who once sat at the NGO table",
+    "As someone who has worked on energy security and food security for more than two decades and who has followed the climate COPs since Copenhagen 2009, I have heard dozens of speeches by energy ministers and secretaries. Most are thick with political correctness, abstract targets, and careful avoidance of uncomfortable physical realities.",
+    "US Energy Secretary Chris Wright’s recent remarks at the G20 Summit stand apart. They are the best I have heard from any energy official: down-to-earth, honest, rooted in facts and physics, with no kowtowing to political correctness.",
+    "He stated a simple truth the climate establishment prefers to obscure: globally, coal remains by far the largest source of electricity and has been for 125 years. Facts matter more than fictional climate goals and arbitrary deadlines.",
+    "With his deep experience in the energy sector, Secretary Wright is doing the world a genuine service. He is an energy humanist — someone who understands that energy is not primarily about emissions accounting or moral signaling, but about human flourishing.",
+    "Industrialization is the most important liberation factor for humanity over the last 10,000 years. Fossil fuels made it possible. Without better alternatives at scale, a culture war against fossil fuels is effectively a culture war against industrialization and progress.",
+    "Unfortunately, this is exactly what the net-zero frenzy has degenerated into: a culture war against industrialization, combined with a grotesque technology phobia (especially toward nuclear) and a technology fetishism for unreliable wind and solar.",
+    "I was born and grew up in a large Chinese city. China’s urbanization rate was less than 20 percent in the 1970s, so my family was already among the relatively privileged. Yet we only gained access to indoor plumbing in 1981, when my family moved into an apartment that shared a toilet and kitchen with another family. Before that we lived in single-story courtyard dwellings. Running water consisted of three outdoor faucets and sinks shared by 30–40 families, plus a community outhouse.",
+    "When I say industrialization is the most important liberation of the last 10,000 years, I am referring to lived experiences like this.",
+    "Even more personal is the memory of collecting biomass for my grandparents, who lived in a smaller city. As a child I spent hundreds of hours helping my grandmother gather dried bamboo twigs, leaves, and other traditional biofuel. I still remember her pure ecstasy the day she showed me her new gas stove. That was liberation."
+   ],
+   "lede": "US Energy Secretary Chris Wright’s recent remarks at the G20 Summit stand apart. They are the best I have heard from any energy official: down-to-earth, honest, rooted in facts and physics, with no kowtowing to political correctness."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNW5nU3d3cmtkb3VjQW9DaWNXR0REclZVRjg2TXF1amFfWVJuLXJrUGdOSklDa0NRdWpQUnA5cE9KenFDSDZObFNaMHNzaEpCWTA1MzJVVVBIZHBmUHY4Yk44dGZiQW5kVFBmd3JjLUpvck1GcGEtRmVlQ1FkNjduSFRPZktiaWFxaEdJdnBvZ2s3eFdSa0hVZldGTXpQMW5O?oc=5",
+   "title": "A 2027 Vacation Plan for Every Type of Traveler",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-19T17:01:27+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+   "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T16:50:09+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5",
+   "title": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T16:34:17+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
+   "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T16:03:15+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/19/ai-sniffs-out-hundreds-of-science-papers-with-fake-data/",
    "title": "AI Sniffs Out Hundreds of Science Papers with Fake Data",
    "source": "Watts Up With That",
@@ -84,6 +179,30 @@
    "desk": "opinion",
    "published": "2026-12-19T13:38:04+00:00",
    "seen": "2026-12-19T14:14:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWDgxY1NPLUlIWVZMcjFBQ1duVWNiSVFDYUdPN1poWFRjT1Nfbm1leDBkOVlVUHN6cEdNRm5QcmtGR0J2Z2dEOFE4TTVmTmlOWEFSdlB1OWNSWHlCbncwTUphWXdNN01Ibm5YN0VxVXVfaDBPNGFtcENMdzBiR3lmT244NVdEcnNUMXp0cFZ1QmtpYVQ0eEdKV2tQX3daZEZrSkItYjZQR3N1LTBMRzlqMQ?oc=5",
+   "title": "Taiwan to investigate companies named in new US tech blacklist",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T13:30:09+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlNVWlJ2RlV5dW81b0pZYTJKS2FxblM4ak96S2dQdVVuN0liNGhGSXZmTjBwRG00SUdKakNwdWtUcFUwRWd4ajJJZm51X211OFVmV1dadXhmNFBKendPem1oQjU0NDhhRzQwMDlDLXRlN1EzaFd4UURBUl9sMGw4cVZiWVNlckQ2dE9ORmY5RnFkWVVMaDNyZEtUYXJRUlRSOTNpOHR3?oc=5",
+   "title": "India coal mine death toll rises to 50, eight still missing",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T13:07:43+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -773,6 +892,18 @@
     "Join The Heartland Institute’s Anthony Watts, Sterling Burnett, Linnea Lueken, and Jim Lakely for another weekly 90-minute dose of fun and spirited discussion on Friday, December 18 at 1 p.m. ET on YouTube, Rumble, X, and Facebook."
    ],
    "lede": "We will come bearing gifts with our picks for the Craziest Climate News of the Year."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5",
+   "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T17:10:31+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFduREtlOUc3N3FiWjJ4V0Q0cl95QmlWd0EzQXZmVjVRaFdTY3BJQ0l0X2Y5Q2IweHdmd0pscFhoMUJUbnFoYzM2NGxlYUdPT0tJVElCSDZPNmhKRjdxaFZVWVkwSWI1TDNWNUQwdnljM2JJclhOaFZvSUNmTFR5Q3ZyNXM1a2h3Q3Y4dzc5c2gxM2E5SDhXd1Q3TS1ueXh0Q3Vham5pcFh5LS0wUkM4LXZ2NzNkQWozMG9JZThCZXFjMmY5NXM4Zg?oc=5",
@@ -2025,6 +2156,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOejAzai11S3dXWU1ERThNclp0TU9uVzNxZzJmZHVYc3JWQjZiWmppVE9feW5KVjg3QVo4NmlsMS1IN3JnM1d2dFlJY1R3WTVaazMyTVYxbE5hNl9jeDd5a2tQREU1OWNqV0VzR3Nremd2TGxmVm1BbFhybXNES25iQl9zNE1XUm5TMmhJZ3Z3SkhjZ2Fqc1JfUkZ1M29DRWxrc3ZTa3NDSnFVazI4cUw1bUJ3?oc=5",
+   "title": "The rocky geopolitics of Himalayan pink salt",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:42:16+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVNQS0YzV3J0S3F0cUV6S3cyWFFfcUpIUUN4ZE14S3o2YTZ3Q0c0T0FoZk9wc0E3WWQzYXpmLUhVY3VlTzBfSXR2bFcxNlA1T3FQbDdEYWFMdmxydjVRa0xjSkRMb19JVWpqLTJqdS01aEJoQnVIWWhoRzZpbHhkbEhuRzM2R20zajR6bHhYZGF0VGFvOExj?oc=5",
    "title": "Welcome to the mesopelagic: the biggest chunk of life on the planet—and the least understood",
    "source": "The Economist",
@@ -2054,6 +2196,17 @@
    "desk": "opinion",
    "published": "2026-12-17T15:06:55+00:00",
    "seen": "2026-12-19T14:14:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN3NONGlCb25OQ2JidVlkX2txd1VvQnhreERHV1g0UXVEc0FhTGhKbjVYV2pXYTZnY3VYTUhyc1VGZ2d0X2taS1JQTFZ1djBqd1NBcGNWcWYxWnZwTjVFTDlxQzlsY3NlS2tsYlhuRFVhbUVBTHctTUc3d0NZZEZTQU12d3c2bktCRHhvUjkwWkh6cGxHamxKWXQydGZRdDZfTm8w?oc=5",
+   "title": "The significance of 19th-century postal scams",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2582,6 +2735,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaFA1bzF0MHF1UW1FWTFPeWJBYjlsdXpBSVJBU0JudUhYajRQbjVyeFpvWEhxNHEyd1FOWWJTRlRFeHA3akRUYTQ3QmhxXy1qUWdzZnAwbXdyR3BSWkg5WW5KSTlfVXhJYVFqOGZ5RDVWOWQwUVRIbVo1X1QyTTFrNHZaWEZWS2MwS3ZRem9ZeUxCSGtCSnJMZ1pnaVpEamxsWDE3aE1jcnZ3ZVZYV3lxT29wWkRScElaeFlOZVNoNkd2Z0lSby0yVlV3aWNvU1E?oc=5",
+   "title": "The foulest fair",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T12:42:18+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV3ZTb2xRQ3YzRGlMU0FEQVk4TDgzRUhZVWlaVUtzMkRfeEhMbnNnQ294OEZxcnlmWHZqN2U3d2pLNlJzRklmQjZ1NnBYUDZxeEJPbVBLNUhxVzVfdlkyYlJpLVIyRExxVkNGUWhST1Q2UFkwVEFjNmZLeHNwcW0yZVNrTEQ3Q0dwRjBjS3FORENIcm9WTTQtT1NkOWgwSFNrRF9WeUswd2V2bEU1MlVyUzlFblY?oc=5",
    "title": "Why eating reindeer could help save the planet",
    "source": "The Economist",
@@ -2741,6 +2905,18 @@
    "desk": "reporting",
    "published": "2026-12-17T11:27:45+00:00",
    "seen": "2026-12-17T19:45:24+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmRtQlg3ZV9wT2d2ZUdKVXhucVVNWE9iOWxfc1luWlgwX3R0bmNadk5ibDhoR2hRQ0l5LTBGdUI0d3pVMUJVYzNLSmd4TFFRTTBOUzNKNVRLc0p6NzdZOFZFay1uOWxjam5DRnduT2ZlRzU5MUZReVV6d3lHOThWYXB0d0NuVXlJYkplbkVoUzdJMEwzVzNJbXdDWmh2OHNlMUswRWFxN1F5MDh1S0tKRXZwak5HbVBhcWNIbVQ2Y1B4MW8?oc=5",
+   "title": "AP photographer shares how he captured a wounded veteran in Ukraine",
+   "source": "Associated Press",
+   "desk": "reporting",
+   "published": "2026-12-17T11:07:00+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -5040,6 +5216,17 @@
     "But is the fault from “disinformation” from those who reject climate alarm as an ‘existential threat’ and reject forced energy transformation (from flow-to-stock energies) as the ‘solution’? No. The all pain-no gain argument from the realists is persuasive. No ‘speed limit’ climate policy will affect global or regional climate for decades, if ever. That’s a fact that the IPCC models can substantiate."
    ],
    "lede": "The public in free countries have had enough of “green” energies and exaggeration of a negative future."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVUt1X2NNNmxHaWt3OUVzVWtlUE1idVJfQ2xKcjgxVV83TnlxVXZEVTJnd1hvY0tybnhxWDRwVllPQkxsejkyb1ZTZUFfSEtoQXhYRWNBWElxUUZla1ZWSmpzNVg1LS00SWFibnlEMkg4LVFyY2drd24yZDM4UVdXam9pVHVWWENOaksxbWZubWVfSWJUZ1Z3NU1Rd0hBQktiZ2FMUjF1WnVFa1I2MHc?oc=5",
+   "title": "The US Is Primed to Extend a Boom in Plug-In Home Solar",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-15T13:52:16+00:00",
+   "seen": "2026-12-19T18:30:27+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUTQwVnZrS3plVHVuc2NmWVQ1Qk1ISkJwZE5SZlZPVXgzNkRySlNLZHJkWk54NnE2dEYtZ3dTeHR1NC12U2R3YnIzNWFwTnpRVXdwRHZqbUViWEpRTGRkb2NkNElLaXhCZ1h1Q2NnU29PQS04S1BORENYZHd4Vl9wai16QnhNb1B3bUlwQTc3a1NxSkpVbmNDM1hHaTB0ZWM?oc=5",
@@ -7976,221 +8163,6 @@
     "The three companies that received their draft permits submitted applications to regulators in 2023 and 2024. Companies that submitted applications to the Texas Commission on Environmental Quality at a later date are still awaiting draft permits."
    ],
    "lede": "Three draft permits were released this week for companies to treat produced water and discharge millions of gallons a day into the Pecos River watershed."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/11/grist-big-oil-is-bad-for-the-american-way/",
-   "title": "Grist: Big Oil is Bad for the American Way",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-11T22:04:00+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cats": [
-    "Climate Propaganda",
-    "Energy",
-    "Oil and Gas",
-    "Grist",
-    "Robert Bradley Jr.",
-    "Vaclav Smil"
-   ],
-   "note": "Skeptic blog",
-   "description": "“Grist–try again. Your bad news is good news if human betterment is the standard.”",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2025/12/oil-752566_1280.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "In their recent study “ The Hidden History of How Big Oil Invented the American Dream,” Grist documents the rise of the modern petroleum industry in all of its commercial glory. “From the family car to the dream kitchen,” the study begins, “fossil fuel companies sold a vision of prosperity that depended on their own products.”",
-    "Grist proudly states that its authors “dug up a century of evidence that shows how they did it.” Well, consumers voluntarily bought petroleum products–thousands of them–while faux technologies fell out of favour or never took hold. No coercion was required.",
-    "A four-year-old commercial by Energy Transfer, with 7.4 million views to date, is a particular target. Grist somehow sees this as propaganda.",
-    "The commercial … taps into the fact that fossil fuels have become embedded in American life (what’s more American than football?). Oil and gas not only influence how people get around town, but also where they live, how they dress, and how they cook food in their kitchens. This all feels so ordinary that most people don’t notice how pervasive petroleum is, powering our lives while hiding in plain sight. Though it might seem inevitable that we live this way, a Grist investigation found that this idea of what’s “normal” was shaped by decades of advertising, public relations propaganda, and broader efforts to sway American culture, from radio programs to Hollywood films.",
-    "Competition in a generally free market resulted in fossil fueling in transportation and in electrical generation. Experiments with wind and solar power came and went, failures all. Electric vehicles went from prominent in 1900 to a curiosity by 1920. “Fossil fuels did that” is a moniker for the modern age.",
-    "How is “Big Oil” bad because they championed its products and increased demand and consumer satisfaction? If human betterment is the standard, the Great Energy Transformation from flow-energies (from the sun) to stock-energies is to be celebrated. Some quotations from Progressive Left energy analysts, as well as polymath Vaclav Smil, follow to make the point that Grist somehow missed.",
-    "“Let’s be clear: the frequent comparison of the fossil fuel and tobacco industries is nonsense. Fossil fuels are a valuable energy source that has done yeomen service for humankind.” – James Hansen",
-    "“When energy is scarce or expensive, people can suffer material deprivation and economic hardship.” – John Holdren, “Population and the Energy Problem,” Population and Environment: A Journal of Interdisciplinary Studies, Spring 1991, p. 231.",
-    "“A reliable and affordable supply of energy is absolutely critical to maintaining and expanding economic prosperity where such prosperity already exists and to creating it where it does not.” – John Holdren, “Memorandum to the President: The Energy-Climate Challenge,” in Donald Kennedy and John Riggs, eds., U.S. Policy and the Global Environment: Memos to the President (Washington, D.C.: The Aspen Institute, 2000), p. 21.",
-    "“Affordable energy in ample quantities is the lifeblood of the industrial societies and a prerequisite for the economic development of the others.” – John Holdren, “Meeting the Energy Challenge,” Science, February 9, 2001, p. 945."
-   ],
-   "lede": "Your bad news is good news if human betterment is the standard.”"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFVoUTluQ0NvVExTUkp1Y3NtZzBZckFucEJxcmZYb3p3M2VVQ0xUM0VxUHgzekNIZlFDUXdNb0lYbkt4Y2VaUkMyQ1lMaDg5NXV6RW8td0djbzcwZEFXVEtidC1PemRLQmRkTXdXdl9SaWc5Z2lkNV9SS2UzSmJteUlCemdHck9mT0dCU3h5X2RQWWhCQ180SndPZndZSno4MTdHMXl1MFEtY2sxNEh1WTJBWHcyTzQtMkhvcGk3TlpaTjdz?oc=5",
-   "title": "School bus deaths of two boys in Canada fuel calls to bring back winter clock change",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-11T21:59:54+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/09/opinion/andreas-malm-sweden-france.html",
-   "title": "Swedish Academic Andreas Malm Was Expelled From France. Why?",
-   "source": "The New York Times",
-   "desk": "opinion",
-   "published": "2026-12-11T21:57:32+00:00",
-   "seen": "2026-12-18T18:09:00+00:00",
-   "cats": [
-    "Malm, Andreas",
-    "Global Warming",
-    "Freedom of Speech and Expression",
-    "Demonstrations, Protests and Riots",
-    "Vandalism",
-    "France",
-    "European Union",
-    "Gaza Strip"
-   ],
-   "byline": "David Wallace-Wells",
-   "description": "The academic and activist Andreas Malm was expelled by France, the latest in a string of actions seemingly intended to silence him.",
-   "ftries": 1,
-   "lede": "The academic and activist Andreas Malm was expelled by France, the latest in a string of actions seemingly intended to silence him."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1RpMUpreWI0N28tWWJDLWNucGNiQTFIT2prTHllZ29KYm1fZ0hPa25iYjRjcEtjcVRieU5CanRzME02TFI1dzdLczNFQVRzMkFrVERHWUo0U0lZU0p0VmdCSzlzWF9qVkxrUlAtNGdDQzhYSm5lcWRBaEp6T1lubkkxRElHcDg0OG51OGNDZEFrMXJaTS1oMmFnaV9BNzhNaW1DNGlhYUFsQkMxNmVRdTItU0Y3eFY4LUl0QTQwbHk?oc=5",
-   "title": "US Democrats seek KPMG records on Trump administration and Venezuela oil funds",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-11T21:15:14+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTGkxcGdxSmUxZnp2b3hZMXN4THM2aHN4bTRZSF9BaGY3S0JONUtpaUxMa1dYQktBSzlJdWR4Y2Q3SnAtV0JLQWoxbkZncFVLcjRQVjV0dmo4eUtvRHVEbmlpUkxEUzR0STRuMXY4bkZhYWVFOTZQbGZleUlZYjZmTW1zZGRFOGNCN25GT0dNdnBnamxpUmNfdTU2LVlPUGFUWEpqZw?oc=5",
-   "title": "British royals gather for Princess Kate's annual carol service",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-11T21:02:44+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejE4VFdyQWZIMHhnTEhqUzdJd0lISTNIWU4tVDZINXpjdGpMUkZONVEzaF9GZldRVlctaEpvRDBYOC0zQlN0aXY3X1VkM3dQQ2hkTU54MEs0R1FDM3FtdXQwc2x1Mk9iVkZwSm1pX01kT1pkX2JlVE5vV3d5Vy1jc1FNSkwtSjk2RDJzb19Ca0xTX2dqbGpELVgxMmtHRDBreksxOE9Qb3FQNXRNbUJ2aDVvMzI?oc=5",
-   "title": "Texas Advances Plan to Release Treated Frack Water in Rivers",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T20:53:18+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSUk4OXFITVZYMUtHaXdLQm5JSUtBaHBDRG1mSW5vZWxBTUFEM2F2SUdjTWxsQTVldWh4d0xSRlBHcGUzRkpjZkN2RER6aEtNNEVBNmpaa2tYY0Q2R1JPV0lsTG1YSFo0anIwY3FGNk52TVREUy0zeElsOHRQUnRjWUt1QVZZX05aYzJTREJHS1BKeEk?oc=5",
-   "title": "Watch Power On: Amazon’s Bet on Humanoid Robots",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T20:36:36+00:00",
-   "seen": "2026-12-18T05:27:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTldTdnJkS1lfREhFOVhwaTV1cjJEbERsX29EMlc4X2JRSTlOY2VvM2gwZmtUUVlvNmR3SjdBQjQwaVFwb2JlYmN1eGh5QUhCS2FJMVliYU1KaFdpR3FFVWgwcV8yT0o0WGlmWUEzYkRudG9nRS02Z1hQbGRSenhidWY5czJwWXRCVGFhMUlyVmMzRWFMYUZXTXNPOGVsd0U5VEI3UDUyNXhNMFNSWkhsS1N5TXZ2Zw?oc=5",
-   "title": "'Lock the clock' effort to make daylight saving time permanent slows passage of US government funding bill",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-11T19:58:07+00:00",
-   "seen": "2026-12-13T00:12:30+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/11122026/global-lakes-warming-at-unprecedented-rate/",
-   "title": "Lakes Across the Globe Face an ‘Unprecedented’ Rate of Warming",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-11T19:35:43+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cats": [
-    "Science",
-    "China",
-    "Climate Change",
-    "global warming",
-    "lakes",
-    "warming"
-   ],
-   "description": "The speed of rising temperatures poses an added climate threat for freshwater ecosystems, new research finds.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2207848696.jpg",
-   "paragraphs": [
-    "Lakes worldwide are warming at a rate approximately 10 times faster now than average warming over the last 20,000 years, a study published Friday in the journal Science Advances concludes. The findings provide key context from past geologic history for current water temperature changes and highlight an often-overlooked climate concern: The speed of warming may be as detrimental as the total temperature change.",
-    "“Changes in lake surface temperature that once typically unfolded over millennia can now occur within decades,” lead author Can Zhang, an assistant researcher at the Chinese Academy of Sciences’ Nanjing Institute of Geography and Limnology, wrote in an email. “Faster warming can leave aquatic organisms less time to adjust and lake ecosystems less time to recover between disturbances.”",
-    "Prior research using thermometers, satellites and other instruments provided a good understanding of how lakes have warmed over the last century. Zhang and his colleagues wanted to know how this warming compared to what came before. To find out, the researchers analyzed sediment layers from lake bottoms, including lipids left behind by microorganisms, to determine past water temperatures.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "The researchers analyzed temperature data and sediment samples to compare past and present surface water temperatures from hundreds of lakes around the world over the past 20,000 years. The results show that global mean lake surface water temperature has increased by approximately 1.2 degrees Celsius over the past century. This compares to 3.6 C of warming during the Last Deglaciation, a period of approximately 8,400 years. The study described the current warming as a “fast-forward” temperature period.",
-    "The study included previously collected data from more than 300 lakes worldwide, along with 58 lakes in China that were sampled as part of the current study. Final comparisons were based on a subset of records from 73 lakes spanning the past 20,000 years and 50 lakes covering the past century. Researchers noted faster warming at higher latitudes. This aligns with atmospheric observations showing air temperatures in high-­latitude regions warmed nearly four times faster than the global mean air temperatures in recent decades.",
-    "Sampling sites in China ranged from near sea level to more than 13,000 feet. Zhang, who was part of the sampling team, said they encountered extremely unstable weather conditions at high-altitude lakes on the Qinghai–Tibet Plateau, where clear skies could turn to severe thunderstorms within minutes, causing the researchers to temporarily suspend their sampling efforts as they rowed to shore for safety."
-   ],
-   "lede": "The speed of rising temperatures poses an added climate threat for freshwater ecosystems, new research finds."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVFZMWdKNDVXSDRjMmxrV1U3RFJRcUh4Q3dnVk1EeHJuaXhRLUg5NXpDQnBCdEF5UllnQUZzYV9DdklCRF9nNUZ0d25JbEpDczlnZ3BnUXRLOWJmQ3dCM19ud21pODZRVW9QSlNVTzI0RUdZT1hhekxtOXk5VkNCUWMyRlZ4TWl1d2ZjRXJoclFSRHA3bEE?oc=5",
-   "title": "Vladimir Putin’s conflict moves to Kyiv’s streets",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-11T19:28:24+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFV6ajJXdjZOV1ZrbFJ1WlZVOXlnVHdEcUdRSUp4QzFvaGNFbzAwMC1DeVpQNHlDVXBmUEhiZGpmWThsOGtad3FuWkVWMmJzM2RYOUV4Z0pTdVB5Rlcwb19MSFBqdm56OXNIdVUzaWM3REtJT01PXzE5UXk0RXpaNVRxRDhESlpmRVhtTlhkYjQ1NEc5YjZxOFNpSXN6QU5FT2RYejZNV0R1OUxOWl8xYmNZckJURWlLdGo2X3ZQNA?oc=5",
-   "title": "White House to proceed with hearing for Fed's Cook despite lawyer's objections",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-11T18:55:41+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUUNhTFBDLTJ4YTR4SmM0ajNuRk9FVl9zX2Y0bFdjS0ZVaDBELVF3N2VYa1IwRW5fSkRfVk5hdFpuam9tM3hhY1Q5UkFCN3BaSTNReldaUTF4U2taRFMyWERlXzdfOThDbkxaS0NiYm5mbEtLVlJidTgyWTJmNWUxN2p2MHR1V1R3N25UbnE1VS1tTkU3NXBpQ1pDaDEweUx6NXBMalFvb3g2UGYteE9qMTBB?oc=5",
-   "title": "In the Epicenter of the AI Boom, Renters Face a Cutthroat Housing Market",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T18:19:10+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZkZCeVZtVUlCZHd1aXM4Q28xSkNDWGVQM3kydTluSGJZU1RtMUN5U2JFWUNUazEtSDVfZ1Z4NFRFMnZsVFZJN1lFRUNYSmQ1SDhkMnJXVzRoOXlPVkduVFQycVoyVmVGYnlCMFAzNklmM09ZUGwzSlkzX21QNloxRm54QmFwdDRyLVB1TFMzU1BkeXhlT1VUVzZwSEdfQkE0SlRHdXhXSEgzbG1tYy1kSzh2WVV1UQ?oc=5",
-   "title": "Vail Resorts Battles a Hedge Fund and Disgruntled Skiing Fans",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T18:08:37+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX05Cc3BVb2lzaTBGM1BHbW5UVVBiUURqT0dhNkNMbTVsM1RGSlU2Y01tTTJ3R2dFSXhpM3NyRDMxbEpHVVFidDQ2emdMRjVKSTUxVUdEenZ0ZWNIeVU1OG1CTVlvUGxDX2xya095Sl9HM0piR0RNcjl1OWkzQkdtOVluWGEzQTctcWFfV0xoLTNobGVpTWFFN0J0eHFqbUl0TlRPS1c2U0hrLUV3Q2c?oc=5",
-   "title": "Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T17:54:08+00:00",
-   "seen": "2026-12-17T00:57:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [

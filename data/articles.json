@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:20:00+00:00",
+ "updated": "2026-12-19T07:57:07+00:00",
  "briefing": {
   "headline": "Fossil fuels, extreme heat and AI’s power demand",
   "period": "Dec 12–18",
@@ -45,12 +45,157 @@
  },
  "articles": [
   {
+   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-19T06:49:56+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
+   "cats": [
+    "El Niño southern oscillation",
+    "Peru",
+    "Paraguay",
+    "Americas",
+    "Environment",
+    "World news",
+    "Climate crisis",
+    "Flooding"
+   ],
+   "description": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay",
+   "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño.",
+    "The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries, causing devastating floods in some areas and severe droughts, record heat and wildfires in others.",
+    "In Peru’s Andean region of Huancavelica, after days of heavy rain and hail that saturated and destabilised the partly marshy ground, a water pipe high up on Aparinacu hill burst on Wednesday night.",
+    "A mass of mud, water and rocks rushed downhill, devastating homes up to three storeys high in the region, which is located 240km (149 miles) south-east of the capital, Lima.",
+    "The latest official figures put the death toll at 21, including children and teenagers, with about 10 people injured and 11 still missing. The deputy defence minister, Edwin Zegarra, said “we will keep searching until we find all the bodies”.",
+    "Police officers, firefighters and civil defence workers used shovels and pickaxes to search for the missing and to clear debris, images shared by the local government on Facebook showed. Search teams have struggled to look for those missing because of the unstable ground and the risk of further landslides.",
+    "About 40 homes were destroyed and 48 more damaged, with authorities warning that prolonged exposure to pollutants in the area could cause health problems in the coming days.",
+    "About 350 people have been relocated to shelters set up inside schools in Huancavelica, Zegarra said.",
+    "The president, Keiko Fujimori, expressed her condolences to the families in a social media post and said more than 300 police officers were involved in the search, caring for the injured and assisting affected families."
+   ],
+   "lede": "A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/18/powerless-abroad-powerless-at-home-burnhams-ai-fiasco/",
+   "title": "Powerless Abroad, Powerless at Home: Burnham’s AI Fiasco",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-19T06:00:00+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
+   "cats": [
+    "Artificial Intelligence",
+    "Climate Politics",
+    "Energy",
+    "Net-Zero",
+    "Andy Burnham",
+    "Benny Peiser",
+    "Data Centers",
+    "G20"
+   ],
+   "note": "Skeptic blog",
+   "description": "If Net Zero is allowed to destroy Britain’s competitiveness, the country will fall from third place in the AI race to the third division.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/07/Official_portrait_of_Andy_Burnham_MP_crop_1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "At the G20, Andy Burnham’s hopes of being a leader in AI were swiftly strangled by the US, while at home Net Zero is scuppering any chance of Britain remaining at the cutting edge of the technology, says Benny Peiser.",
+    "Andy Burnham went to the G20 summit in Miami with an ambitious plan. He wanted to unite the nations behind a global agreement on AI safety. Miami would be the start, and Britain’s presidency would do the rest. He came home with the presidency, but no progress on the agreement. And at home he faces a problem that no summit can solve: Britain may struggle to supply the electricity on which AI depends.",
+    "The G20 Doral Declaration, published on December 15th, acknowledges that AI carries risks and names cybersecurity as an example. But it leaves the governance of the technology to each nation and makes international cooperation voluntary. It sets no common safeguard, no deadline and no body to oversee one. Burnham nevertheless claimed that it more or less captured his plans for international “guardrails”. If so, his plans must be very modest: the declaration does not even contain the word.",
+    "The main reason for the failure is not hard to find. Donald Trump told the summit that the United States “ totally rejects any attempt to construct a globalist regime” to restrict the technology. He did not rule out safeguards altogether, but only if China adopts them too. Trump held out the prospect of joint guardrails with China, to be discussed with President Xi over dinner. Xi, for his part, offered dialogue and a joint research centre and is recruiting members for an AI organisation of China’s own. Neither power has committed itself to Burnham’s compact. Of course, they may yet sign it next year – provided it is entirely toothless: nothing is easier to agree to than a lofty agreement that binds nobody.",
+    "Washington was equally blunt about Britain’s part in all this. Asked whether the UK would be a leader on AI, Trump’s trade representative, Jamieson Greer, replied: “I don’t think so.” According to the Times, American officials have expressed similar doubts in private. They also question Burnham’s timetable, since AI is moving too fast to plan a month ahead, let alone a year.",
+    "Influence over AI and AI security depends on having a stake in it. Yet Britain’s position is weakening while international competitors are catching up fast. The UK has about two gigawatts of data centre capacity, and the Government estimates that it will need around six by 2030. A new paper by the Tony Blair Institute shows how far away that goal is. Work has begun on only 13% of the capacity planned for 2030, and the pace of building would have to rise sevenfold to deliver what developers intend.",
+    "The first obstacle is the grid. Data centre developers have requested connections equal to one and a half times Britain’s peak winter demand. Many of these projects are speculative and will never be built. Even the serious ones face a long wait. The Blair Institute cites typical queues of five to seven years, and in some cases a decade or more. Microsoft abandoned a site in Essex after learning that power would not arrive until the mid-2030s. Ministers are now reported to be pausing the round of connection offers for projects due between 2031 and 2035."
+   ],
+   "lede": "If Net Zero is allowed to destroy Britain’s competitiveness, the country will fall from third place in the AI race to the third division."
+  },
+  {
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "title": "APOD: 2026 December 19",
+   "source": "NASA",
+   "desk": "science",
+   "published": "2026-12-19T05:05:00+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
+   "cats": [
+    "APOD"
+   ],
+   "description": "",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=1024&h=1024&fit=clip",
+   "paragraphs": [
+    "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+    "Explanation: The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole projecting an image on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of course, the Sun's track closest to the zenith, centered in the digitized frame, corresponds to the northern summer solstice. The track closest to the horizon is at the solstice that marks the beginning of northern winter. In 2025 and again In 2026 the northern winter solstice will fall on December 21. Tomorrow's picture: a year of sunsets"
+   ],
+   "lede": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
+   "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T02:34:43+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/18/el-nino-is-still-on-vacation-super-jet-stream-heavy-rain-and-substantial-mountain-snow/",
+   "title": "El Nino is Still on Vacation! Super Jet Stream, Heavy Rain, and Substantial Mountain Snow",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-19T02:00:00+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
+   "cats": [
+    "El Nino Basics",
+    "snowfall",
+    "Weather",
+    "Cliff Mass",
+    "El Niño",
+    "Pacific Northwest"
+   ],
+   "note": "Skeptic blog",
+   "description": "This year may well become a prime example of a well-watered, very strong El Nino year.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/el-nino-still-on-vacation-feature-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "As I have discussed in earlier blogs, very strong El Niños are different animals from their more moderate cousins.",
+    "During such “Super” El Nino years, the Pacific Northwest often sees periods of substantial precipitation and mountain snow, resulting in near-normal water resources by the end of spring.",
+    "Not the meteorological end of times suggested in certain media and climate advocacy outlets.",
+    "One of the signs of this happy state is the extremely strong jet stream that will be making landfall on the Northwest coast.",
+    "The map below shows the predicted winds at around 30,000 ft (300 hPa pressure) valid later Thursday.",
+    "Just strong approaching flow is inevitably associated with lots of precipitation over our region, with storm systems driven into our coast. Very different from the typical El Niño upper-level pattern with a deep trough of low pressure off the California coast.",
+    "There will be precipitation! Precipitation that will greatly help fill our reservoirs and snowpack?",
+    "Consider the precipitation over the next 5 days from the UW high-resolution prediction system (below). This forecast is short enough that uncertainty is low. Furthermore, ensembles of many forecasts agree. You can take this forecast to the bank!",
+    "Forecast precipitation is impressive with large amounts in the Cascades and the coastal mountains, and a huge wetting over northern Oregon.",
+    "Very large forecast snow totals in the Washington Cascades for the same period! Over a yard of snow in many locations."
+   ],
+   "lede": "This year may well become a prime example of a well-watered, very strong El Nino year."
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
    "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
    "source": "Reuters",
    "desk": "reporting",
    "published": "2026-12-19T00:00:20+00:00",
    "seen": "2026-12-19T01:20:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjBjWGxkVmJ5ZS1mbVB1WW5CaGVpN29Fc284QkdEQWJ1dG0xOTYyRDI3UXJpOVF3Wlc4dTFER0MxdDBDV3BlREtXczgyN1pTdHh0eW1RaEVIRDR3T0ZFajlVeDRQWnBhczhkTUhib0ljM1N0RE9DZTFhWXgwOGdTcDJ6cGJJVnItaEFVWGRBQUI5TEJiYW5VaXpyZF96ekF4OWNpVmhIanFWalhvRGtKYlBicUxlSnVqY3o5aFR3RUQ0SVFQ?oc=5",
+   "title": "Trump says a meeting with North Korean leader will be arranged next year",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T22:40:24+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -133,6 +278,18 @@
     "Yet YCC moves from those perceptions to the conclusion that climate change is increasing the risk of skin conditions. That’s a substantial leap."
    ],
    "lede": "A survey is not a disease registry. An association is not proof of causation."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMm9nUUVDTWFWVmVUMjVzeG4wMWJJZXVvVUVobEZNOUV6cllqaEU3M09zRW5EeF83SWxnclQ2ejh5Y1RqdDd2Q0Nnd0VabnZFX2hLbF9Ma2g1eURPdmxaNlRLYXBGV295NnEycktpNjhrYmVDLWtXRk1BSHNJOUotTGJZSF9tU2dzWWYybHZvX3A0dmhncEUwQTdFZnc4d2cxeUVmdkw3NU5YU0FfT3c?oc=5",
+   "title": "North Korea says it convened key party plenary meeting",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T21:49:43+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnVNUHFkeUg0bTBDcEQxY2lCTjFvdlRkbGM1Zm1LUU51R1ZyQjBBNVpESEpNekR2TU9fSXJaVzFjOHl3VVEzTGd1Sm5SNDFCeXZkc1VaSEhOZ3B4WnBhRmx2RFVzV0oydXVQMHRadkFzaXZVUWVpTURyZVZ1T1BuMEU5bEdDY2gwbDFLLVZRdUo2dXB1SWV3?oc=5",
@@ -366,6 +523,18 @@
    "cop": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOC13a0NpNjAxcmtyZjFMeXNSNUpnakxCRHVCSHpjS21iaVZUbnpvUS1pQW04SWVDdjBTaUxycDl0ZTd4RG8zTHRGbmZ2SkZ6emtGWjZFMkNvaFpzb3lidl9BbWFiLTJHWG9YOFhqcXZ6eC1DVVh6dEU1QW9XVS1uc2FMcWw4bVFvSUNnMTlXS1M2SUhvRmN6Qk13?oc=5",
+   "title": "Death toll in Serbia's explosives factory blast rises to 16",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T17:55:43+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/18/live-at-1-pm-et-crazy-climate-news-of-2026-the-climate-realism-show-229/",
    "title": "Live at 1 PM ET: Crazy Climate News of 2026",
    "source": "Watts Up With That",
@@ -425,6 +594,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcENaUTNSZFNHWVRNUFBVRmszLWlfYm5MUHdyZC1fdE9iUjJROXZOaElybGlRbXRad0xSNXRzenp5UnM3bUh5TVJUWjJtdmQ5UjlYYi1zSXAzZFo2RGxpeFo1ZUNuSGJRZlFralI3VUdjcmRzRWhZSk1CU1Y0NDh1TzlTczJ5QXVhWTYyMl96clNnSzdHTnFvMGZOeUhXNXdxUjZtejVtNkttSWZFZ21ocjdlT043aEhLTFpaag?oc=5",
+   "title": "Aid groups say Gaza aid curbs persist under new Israeli government",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T16:27:10+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
    "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
    "source": "NASA",
@@ -453,6 +634,28 @@
    "published": "2026-12-18T14:39:09+00:00",
    "seen": "2026-12-18T22:01:28+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jNzJ1NXJUQ2d2Rk05QXBTQjlaRXptTm9uVGFaTXNIV1JhQTBjOUZOUTNGVE92Mng2LW1GWWlYM2t6MWt2OVI4Vmpkbk9KVTJtRy1TMEJoeDhQdW9aZVFvWnkyMUYtMDZXYjE0Wm9icEtjVGpQcDJJ?oc=5",
+   "title": "The best albums of 2026",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-18T14:19:40+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZUEdDRGZoaXBMNjBLUUhIcEg1RTR3QndTT3Zya3RmM09XYjhPLTk2X3Z1M3Z6b1dhTDJlTzBibnJ2SGlENkUzVzFSdzh5SUJkWUhtNTItUnFrTHBtSnpGNmJmamJuV3N1VmZXR3BUSElKUWlWUGIxeDNR?oc=5",
+   "title": "The best podcasts of 2026",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-18T14:16:53+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1059,6 +1262,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5",
+   "title": "US military says strike killed three in Caribbean",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T03:26:48+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
    "title": "US says China inaccurately quoted Trump on Taiwan",
    "source": "Reuters",
@@ -1445,6 +1660,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5",
+   "title": "US appeals court overturns $525 million patent verdict against Amazon",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-17T17:07:55+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbTFmVjVrVHV5S2E5dzdHUXBrTVdnZkdXaC1UOXRUOWNvNWZxdGFvZ2VmSmU3bDQ1NmVSZ2pGYmxLY0dBN0pqUGUyV0hfbmhEUGVybWRqZmNMcHYyc2l2SkZ6U3p1Sy1sRHFBZERWR3BIQ29rMEc0MWZWNUl3aXFJN1F6ZmhjWm5kQTZTS1VuaHdaQWVaUDF4M0JUSlJfMG1GeWg2dEdHTTB6Z2dFUm5oYk16Q1pwX0toUUlIZnlfX1BTZGFiTlR1Qg?oc=5",
    "title": "Blackstone Bet Signals Major Shift for $105 Billion Pension",
    "source": "Bloomberg Green",
@@ -1520,6 +1747,17 @@
    "published": "2026-12-17T15:22:17+00:00",
    "seen": "2026-12-17T23:39:05+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcGFReFNCdHpNaGNScDBHVVZyRHI2Rmk1Z0VLazc5VVQtbWNKNThVbWFCNXJCQ2hxZ1duU2NsM1RHRVJIVDNjUFFHaC0yWGFtT1owRHVabDc1czExRXM3MWhGVDhaYXp4WFo2NHVkam1obHhrTzlPWE5kVnIzekU3bXV0OEVtWEk5M0o3NHE5aGdDTERTNlVVeUEyWDI3ZTEzaFJJRlNCbExpZXZZ?oc=5",
+   "title": "Economic data, commodities and markets",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2186,6 +2424,17 @@
    "desk": "reporting",
    "published": "2026-12-17T10:59:46+00:00",
    "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWExYM2p1VG8waHZRSjUyZTVyczM5aVFzWXAyV1ZnZm9WOFpUcHNtTG5sYm5IRThwdEVsaWhVcWdac3FGVi0yUTFYU1pPSklpNFpDa3d6VHNUMzdyMm9LSmIyMkVtY1VSVlh6OVdORUtReXgxQmF2ZDBQS2t4bldyalBWTkhWVDFBRDdSdnJwUXUzUVZoRHQzb2ZkcjBETTE5emhPUXA2Umk5LVlQRjBIOFpQak9oc2dudFBzUg?oc=5",
+   "title": "If AI takes all the jobs, what will people do all day?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T10:58:47+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3221,6 +3470,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUHZpVThyUkpCS0R2LXRBVW9odzVHOWZ0NFRlQjFCMlgzNkR6MWFld0o3WkxfNDZjVGF3a1Njc21sdVNMalR2NHhHWE00UE9VTXVXYnJ2dWFRT2o3VVgyY3BRbXd0NWtXSERTdURfcmFINlRWaUc5aXdFT2JQcDNsNGJ5Z0xZcmtGcDd3ZmtkZC1qMWpCODZvVmhTLVhFTVRYcjZlcDBVSWRtaFdxLXdHWmlrR2puSldtbEVsd0xnMmhoM3BoWnVhSTByMzNheDVZSThBYnlkdTlibV84NUUtZzFzaTk2RkhVQTZ3WjhWbw?oc=5",
+   "title": "Coalition of countries bets on corporates to fund nature through carbon markets",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-16T13:20:36+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWphNUZ1dnFRRk5kOWRJa2E2UVBGRVBiWWd6ekxESnhjZW4wcjlNTVppRUtYZUpCeTNxUUpCM2FndFFzN1lYeVJGWDBIVkduYVlxd2FHdVlWNHIwaWRJcHpXRVNQdFh6WUxVQlA5TjhmcFpKbmE2ajE3M2FSV3NkRWJMX09jSHF1NHZ4VTJyWFlGRkxSaVZzSkJLeUFtMDZmcTI2TXdLcWliRjQ4WWRLaXJzbw?oc=5",
    "title": "France Lobbies Against Biofuels in EU Climate Reforms for Cars",
    "source": "Bloomberg Green",
@@ -3366,6 +3627,17 @@
    "published": "2026-12-16T10:38:41+00:00",
    "seen": "2026-12-17T07:19:37+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjdJNTlOYWlYXzNXbURpMzBjOHRWRXFYUkE1NkN3TU5tWUxBSllxRDZMNm1mNktCWkx4QjJCQm85SzR6U290RjFoY1RvLVpoTTg3azZJaHBlUlV6LVpYYUE3STcwV2tNdFRoeGp1OHkxbFBuY2ZuWW05aUg4NWdiN2xfeFQ3MUtjcXRBeWNURHlHWDBtMDVmQnNhWGtqSzR6emtHUVF4UFAxeGRCcTM1dEVPMU54QQ?oc=5",
+   "title": "Fujimori Approval Rises as Peruvians Turn More Upbeat on Economy",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-16T10:00:00+00:00",
+   "seen": "2026-12-19T07:57:07+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7977,296 +8249,6 @@
    "published": "2026-12-11T11:45:24+00:00",
    "seen": "2026-12-12T08:13:59+00:00",
    "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92TGppaE01SEZEUWZRdXN0VmRudXdIUEp4cGNBeEwxMHg0UjViZmtMaGpubE5VOXVYYS1rMHdGSGUycnEwOTZ1VVhkQ0pGY2pndS02U29qbGdYTDJ5bXR1dk41Z04tOWhKSWZZN1ZYT0NRVUU2LVJV?oc=5",
-   "title": "What to watch this week",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-11T11:26:52+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWNsTjJ0VXdVeDQxQkVGcTdDVWEzMVhhZi1TMVlpblZ6Ti1KYXpNOWktcUF1SkVyRXNIQ0UyWlE2MnZQMllLTmJVSzcxWUpKMy1FUFJMc2dXLTZpT1ctVkNYWUM1dWxQelE1YkNKSjB3dXhEa1YxUURQb0pCcThrWEdraXVRNUtpVjZ5OHpUV2xCdXRXQk9TMWRxMU85c205MjBXRDI2ZTVZRXRJZm8tM3p2RVFTczI4YnJWSUhobWJjc3M?oc=5",
-   "title": "Doral’s Mayor Faces a Brutal Week as Trump Brings the G20 Summit to Town",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T11:00:01+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzZQbjJ3X3pxd1lHcmJ4eS0wYzlqZmg2NTdCWjdldTFSQ1JyRFBDOW9OaGtrVzlZRGx2UVhZU3pRNHozNU9pX2dmM2ZXbmNNekZ0eEFON2dZeFlCYjlXN05wLTlxWFR5T0YtSGtrcFhLeDFPdlhuaGxEb2tXdEtNRTFyOWpqaUtBd1gyV0ZiY3YxR1BUMHNqTFdTdw?oc=5",
-   "title": "The UN May Be Defanged by Trump and Putin",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T10:59:54+00:00",
-   "seen": "2026-12-15T16:49:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQnRhRGh1Wnk4WmZrb2lpN01IZmdqa29pUWlnbENVV0xTUUk2Tkx3eUdXQXh1Z0h2Vm5DdEVBVV9VaVZiWVQwWW1pcHIzQ2pJR3VnMUU0UHFSRWY3OGlnS3BDeTFJX0ZXelpIcENEVHA1ZXZqaG5HcDVwVlJ5UV83U3U2NTVEUXRLNWVWdUFIMlhyWUpjTXFVOFhB?oc=5",
-   "title": "Hasta la vista, Bibi: Israel gets a new government",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-11T10:53:35+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX3dJTDNTX29pa3hKSmpjSkJBOUxFZ2VOcV9fdndsNXlmbU9HdGRQaDExX2FmV3lhVmliQ3MtUUxNcG9pYXl4Zm9HQWdUMVJVYzRQTjRuZktpWWdoOFl2N1lRLXpHZmZ1MklYazVMTDNzYXVXN2p6aHZyN2tBZWdhTUxDdw?oc=5",
-   "title": "The year in photos 2026",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-11T10:20:53+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV1dadi0yUDdpSWhhTklxeDR6T2JONHlIQ0h0dXdDYS1tZ05ISnBfWHI3ZjJ2ZVVyejEyQUZVUU1renQyTkI5YkVxVGpFN09oTkYxWWR6V0EzSmlFQTF4c2lLZW1xWVpvWGdkQVBVc1JsUzh2Y3k0eTQ1N0RtWm1wMW9lNjJQY2FSN2hEbG9PTERFbmlZTDcwM3lsTENHejJmRGh6UWJQZWUybUMtdWt0U0lXTVM?oc=5",
-   "title": "EU Nations Set to Clash Over Fractious Carbon Reform Deal",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T10:13:56+00:00",
-   "seen": "2026-12-14T05:06:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/11/the-case-for-pumped-storage-does-not-stack-up/",
-   "title": "The Case for Pumped Storage Does Not Stack Up",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-11T10:03:00+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cats": [
-    "Energy",
-    "Hydropower",
-    "Net-Zero",
-    "The Grid",
-    "DESNZ",
-    "Pumped Storage",
-    "Scotland"
-   ],
-   "note": "Skeptic blog",
-   "description": "Yet in their wisdom, DESNZ have decided to spend £6 billion in order to save £12.6 million a year!",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/coire-glas-highland-glen-case-for-phs-feature-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Otherwise known as “How to waste billions of your money and destroy the Scottish Highlands”!",
-    "As I reported yesterday, the Government has given the go-ahead to three pumped storage schemes in the Highlands:",
-    "Capital costs are already estimated at around £6 billion, and will no doubt rise further in due course.",
-    "There will also be the need for miles of pylons and sub-station links to the grid. Coire Glas, for instance, will be connected by a new 16 km 400 kV line to Fort Augustus.",
-    "The capacity of the three schemes is roughly the same as existing OCGT and gas engines. And here is where it gets interesting.",
-    "Last year, OCGTs generated around 180 GWh, according to the REF. Embedded gas engines may have increased this figure a bit.",
-    "According to the BEIS Levelised Costs last year, fuel costs for OCGT are £70/MWh – making a total cost for the year of £12.6 million. Yet in their wisdom, DESNZ have decided to spend £6 billion in order to save £12.6 million a year!",
-    "Long-Duration Electricity Storage (LDES) refers to energy storage systems that can store and release electricity for long periods, defined as eight hours or more. These systems help balance the supply and demand of electricity, especially when using renewable energy sources like wind and solar, which can be unpredictable.",
-    "There is only one reason for this prodigious waste of money – Net Zero. The grid will need all the storage it can get, and more; at the moment, it is gas power, both OCGT and CCGT, which does the heavy lifting. Gas, however, will be a thing of the past by 2050.",
-    "We await full details, but all these schemes will be subsidised via Cap & Floor, according to OFGEM:"
-   ],
-   "lede": "Yet in their wisdom, DESNZ have decided to spend £6 billion in order to save £12.6 million a year!"
-  },
-  {
-   "url": "https://insideclimatenews.org/news/11122026/el-nino-disease-outbreaks/",
-   "title": "El Niños Can Trigger Disease Outbreaks. Can Surveillance Get Ahead of It?",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-11T10:00:00+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cats": [
-    "Justice & Health",
-    "Science",
-    "Africa",
-    "disease",
-    "El Niño",
-    "el nino",
-    "flooding",
-    "floods"
-   ],
-   "description": "Satellite data helped Kenya avert a Rift Valley Fever epidemic in 2016. As this year’s “Super El Niño” breaks temperature records, researchers say the same early-warning model can work, but only where the data exists.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/P4260332.jpg",
-   "paragraphs": [
-    "Rainboots streaked the soggy mud path as Assaf Anyamba and Kenneth Linthicum walked the dirt road on a farm outside the city center in Nairobi, Kenya. They were headed to the dambos—shallow depressions in grassy wetlands that become mosquito breeding grounds when flooded. It was a cool, cloudy day in January 2016, and they were flooded from the previous day’s rains.",
-    "Lying on a green patch, swarmed by a buzzing hum, they photographed an amber-brown mosquito, about half the width of an M&M, that landed on Linthicum’s arm. Then, they found more in the bushes. These mosquitoes are primary vectors of Rift Valley Fever, a viral disease most common in sub-Saharan Africa. Farm livestock go to these dambos to drink water and get infected with the RVF virus, which can wipe out local livestock. Humans can get infected if they consume animal products from the infected animals or get bitten by the mosquitoes.",
-    "Despite swarms of RVF-carrying mosquitoes in 2016, there were no reported outbreaks in livestock or people, said Anyamba, a geospatial scientist at NASA. That’s because his analysis of El Niño and regional weather patterns, five months prior, predicted increased rainfall— conditions ideal for breeding mosquitoes and linked to more cases of RVF. Those findings were passed on as early warnings to Kenya’s ministries of public health and livestock, averting an outbreak through preventative, early vaccination.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "This year, experts recorded the highest rise in sea surface temperatures ever, predicting a “Super El Niño.” It’s an intense warm phase of the El Niño–Southern Oscillation, the climate cycle that alternates between warm (El Niño), cool (La Niña) and neutral phases, when Pacific sea-surface temperatures rise by 3.6 degrees Fahrenheit or more. Super El Niños raise the risk of climate-sensitive diseases, like RVF, malaria and cholera.",
-    "“The areas that are drier, especially in the tropics, say Southeast Asia, Brazil and Central America, those would have outbreaks of chikungunya and dengue,” Anyamba said. “In East Africa, we know that RVF is a big risk, but also an increasing number of malaria cases and other waterborne diseases.”",
-    "Experts say tracking weather can flag elevated risk for some climate-sensitive diseases, giving regions time to act—through interventions such as mass vaccinations—before outbreaks take hold. But how closely a disease follows weather varies by pathogen and by place. Data needed to study climate-disease links is limited, so the field largely relies on modeling studies."
-   ],
-   "lede": "Satellite data helped Kenya avert a Rift Valley Fever epidemic in 2016. As this year’s “Super El Niño” breaks temperature records, researchers say the same early-warning model can work, but only where the data exists."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd0FERS0xdGhqX0FodUczYURKYlF1d2trQnFINFE4a1BlTFlLTERFamM1Ukx0UGlBOWpkSzA2ZkFLNDZiQXBQeGU4Mld2SkktbXdLZFNHMG9Hd0I3MEdVZDVTSEVZU0drZFNrOXFFQzVJbVdwRFZfc0pNU3FTN0t4SzdOUjBRWGhDaUV6MWdES0tHSVkxLXRZ?oc=5",
-   "title": "Donald Trump threatens Ukraine, again",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-11T08:00:08+00:00",
-   "seen": "2026-12-13T00:12:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/10/the-2027-josh-calendar-is-now-available/",
-   "title": "The 2027 Josh Calendar is Now Available",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-11T06:02:00+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cats": [
-    "Climate News",
-    "Humor",
-    "cartoons by josh",
-    "Josh"
-   ],
-   "note": "Skeptic blog",
-   "description": "The Cartoons by Josh Calendar 2027 is now available.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/cartoons-by-josh-2027-calendar-featured.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Why on earth would I support some joker who claims he is advocating for saving the planet?"
-   ],
-   "lede": "The Cartoons by Josh Calendar 2027 is now available."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbm8yOUEwMVI2MlBERFVMQXBjblduNTBQNmdrQ3gwUDFINDcxU1BpLUJ2dnFJTUJZSTN3ckExTzZBVF9xOVNHcXhYeUZCWDdkZVI3RV92LVdpdXdzNU42MUhZLTVmVTdrcUR1alA0UFdMSWw3VTFLREVTTWp4NVNrb2RsSXByeXVjcnZqWmNJTUE1cl9BbzFR?oc=5",
-   "title": "World in Brief: Gadi Eisenkot ousts Bibi Netanyahu; Nvidia to rent its chips to limit smuggling",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-11T05:32:02+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society",
-   "title": "Figs and night-time gardening in vogue as climate heats up, says RHS",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-11T05:01:47+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cats": [
-    "Climate crisis",
-    "Gardens",
-    "Plants",
-    "Environment",
-    "Life and style",
-    "UK news"
-   ],
-   "description": "Annual report by Royal Horticultural Society predicts trend to continue as temperatures rise",
-   "image": "https://i.guim.co.uk/img/media/0c6bd8e951cc274dbcbc7bbb79112981c7cb10db/0_217_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=43a2d28c313454d088e77bad0c9192df",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Traditional English orchards generally contain apples and pears, but now fig trees are all the rage as the climate heats up, making it easier to grow the jammy fruit.",
-    "Gardening for night-time, with flowers whose sweet scent carries better in the evening, is also predicted to become a major trend for 2027, the Royal Horticultural Society (RHS) has said in its annual report. This is because hot summer evenings caused many to spill into their gardens into the late hours.",
-    "Apples and pears struggled this year as the country faced record summer heat and prolonged drought. Figs, however, thrive with less water and in hot conditions, as they are originally from hotter Mediterranean climates. Sales of fig trees across RHS retail are already up 17% year on year, and the charity expects this growth to continue.",
-    "Guy Barter, the charity’s chief horticulturist, said: “Figs might be considered an exotic festive treat but are easy enough to grow and mostly look after themselves but you have to be wary of very cold weather as you go north.",
-    "“We have noticed a strong and rising interest for figs over many years as the climate has warmed and people find that the plant they remember from their holidays grows more and more reliably. This year the very hot summer led to excellent and succulent ripening with, in some cases, a second crop. Normally you would only get a second crop in greenhouses.”",
-    "One doesn’t have to have vast grounds to grow a fig, he added, because they can be grown quite easily in pots, and make a pretty addition to a patio garden.",
-    "Barter explained: “Figs are one of the very best trees and fruit crops for containers (and you can keep the container indoors in a shed in winter after leaf fall) as it restricts their roots and potential for getting rather large.”",
-    "Long, warm nights in the garden had growers dreaming of orange blossom and evening primrose, and sales of night-scented blooms are expected to increase into 2027.",
-    "Barter added: “Night flowering/scented plants for dusky gardening can be planted to make a garden in twilight more attractive: Nicotiana, Lilium, sweet rocket, night scented stock, miracle of Peru, evening primrose, Zaluzianskya ovata to name some prominent ones. With more inclination to work and enjoy the garden at this magical time we should start to see them in abundance.”"
-   ],
-   "lede": "Traditional English orchards generally contain apples and pears, but now fig trees are all the rage as the climate heats up, making it easier to grow the jammy fruit."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOUFCRVlRVVpuRjN1NVVpRS02WWE4TmYwazRjem12YVp6YkgyLUI4am1XOWI0emN1YmNMbkU2SHFwckpWcHl2OW9MYUlLRHJLekhaX2NQenZpZGJ2TnY2a3YxTC03NTAyTmpxSk5KaFV4RXRXd3J4aHJXRlVJcmpGSHBrTDVDc1BvSlFlRXhsbXpiVDNrVEdJY3g1N05hM09CMkJLa1FWVVNWc2Vo?oc=5",
-   "title": "South Korea’s Lee Seeks to Reset US Ties, Woo Trump at G20",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T02:24:00+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/10/enough-is-enough-with-rggi/",
-   "title": "Enough is Enough with RGGI",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-11T02:03:00+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cats": [
-    "Climate Economics",
-    "Climate Lawsuits",
-    "DEC",
-    "Francis Menton",
-    "NYSERDA",
-    "rggi",
-    "Richard Ellenbogen",
-    "Roger Caiazza"
-   ],
-   "note": "Skeptic blog",
-   "description": "The petition does not ask the court to decide whether RGGI is good policy. It asks the court to make the agencies follow the law and do an honest environmental review before locking in the next decade.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/albany-county-courthouse-feature.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Regular readers know I have spent this year documenting how New York regulators sell the Regional Greenhouse Gas Initiative (RGGI) as a successful cap-and-invest program despite worrisome warning signs. Despite these problems, the New York State Department of Environmental Conservation (DEC) and the New York State Energy Research & Development Authority (NYSERDA) went ahead and promulgated regulations consistent with the RGGI Third Program Review. After years of stakeholder participation in all aspects of the RGGI rulemaking process with no changes to the RGGI regulations to address the concerns, I joined other like-minded individuals in an Article 78 lawsuit ( summary ). This time they will have to be accountable.",
-    "There are five petitioners: four New York electric customers, Roger Caiazza, Richard Ellenbogen, Francis Menton, and Alexandra Fasulo, plus Fasulo’s nonprofit, the American Land Rescue Fund. Our attorney is Amy Lavine of Liberty Street Legal PLLC.",
-    "All of us pay electric bills that include the cost of RGGI allowances. That matters, but courts generally do not accept a higher bill alone as grounds to challenge an environmental review. Over the years agency proceedings have become formulaic and sloppy. Our petition argues that NYSERDA and DEC did not follow state regulations. The petition also describes how emissions leakage, the shift of generation and pollution to uncapped plants outside RGGI, harms the air and natural resources we use.",
-    "An Article 78 proceeding is a special proceeding filed in New York Supreme Court under CPLR Article 78. It asks the court to review an administrative agency’s final action, or its failure to act. On November 23, 2026 we filed litigation ( petition and complaint) and on December 7 we served it to the parties. The case is a combined Article 78 petition and declaratory judgment complaint in State Supreme Court, Albany County. The respondents are NYSERDA, DEC, NYSERDA President and CEO Doreen Harris, and DEC Commissioner Amanda Lefton, the last two in their official capacities. Our attorney is Amy Lavine of Liberty Street Legal PLLC in Newburgh.",
-    "The agencies must respond in January but I expect that there will be delays before there is a hearing. Much of the case rests on records our attorney obtained from both agencies through Freedom of Information Law requests filed August 18.",
-    "RGGI is an 11-state program to cut carbon dioxide from power plants using a “cap-and-invest” approach. The states set a declining limit, or cap, on total emissions and issue one allowance for each ton allowed under it, mostly sold at quarterly auctions. Each power plant must turn in one allowance for every ton it emits, and the states spend the auction money on energy-efficiency and clean-energy programs.",
-    "The petition challenges NYSERDA’s amendments to its auction rule (21 NYCRR Part 507), adopted by Board resolution on June 23, 2026, and DEC’s amendments to 6 NYCRR Parts 200 and 242. The amendments cut New York’s annual allowance budget about 89%, from 21.9 million tons in 2027 to 2.3 million tons in 2037."
-   ],
-   "lede": "The petition does not ask the court to decide whether RGGI is good policy. It asks the court to make the agencies follow the law and do an honest environmental review before locking in the next decade."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcHFNT1FURUp4aXVYV3pfQ1FqSEgxRXo1c2pJM1JUdDJ4em1ZMzMwYTdELWNtMTYwaWR1QXhzQW95TVYxd184TkdiRzRkWGdOUmhWNVJISnFvNnlSYTFEZURPTFB5bFZWdFNCZjRUUUE3NklVRFFjdElkM0VjV3FvWFZRZ3FHR2N1OWx0YjJkVDRBZGNCLWRNMWw3OXh6S19XcWprUHI5dUxLbTlyQ0VtWXdRVWlqRE11bUF3NmpSYlBidw?oc=5",
-   "title": "Australia’s NSW to Make Data Centers Bring Renewable Power, Pay Grid Costs",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T01:47:00+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWGF3Z0J3cDd2ZENxblZwNHhrNTZua05vcUYtc014MUxzSmJHdzc1emkxcTJZMmxWLU80d3pySmJDZEV6RldCdElZLTZPTzVGa2tvU0ZOUGx6cjhLcHBIaUxCR052eEptZUpELUlnWEJXazl1RF9QaUtScnVSZXJDZW5VMHppMXFjTjhGY0RWVFRxbk9rSE94c01Xb1F2Uk1MNi1Qdk9BYm1xREV0T1o3bzd3?oc=5",
-   "title": "Saudi Crown Prince Cancels G20 Plans Amid Strife With Houthis",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T00:51:00+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazdoVEtDLXBUZUVaR0JYWWRUQVhYY3dNSTEwcHhhUXBEVjF2SzQzLWNOc3dIaVVCWTJoLUdscFNxOGJaRGxYRmR3SnhHOWpEeTV0ODRJY2hzYlVWQWtFWThPMUltemJSS014ek5JdUd4T0FWM19sei1GZWJFeVZsQ0JvT295bE9TdmdWQkhGUjdXTVpubWc2VURGS0pTQ3NGN29rdkRmTnBGdXZ6QW1YTw?oc=5",
-   "title": "Australian Court Rejects Bid to Block Woodside LNG Extension",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T00:03:00+00:00",
-   "seen": "2026-12-13T00:12:30+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true

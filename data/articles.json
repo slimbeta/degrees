@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T07:57:07+00:00",
+ "updated": "2026-12-19T14:14:08+00:00",
  "briefing": {
-  "headline": "Fossil fuels, extreme heat and AI’s power demand",
-  "period": "Dec 12–18",
-  "made": "2026-12-18T12:50:23+00:00",
+  "headline": "Fossil fuels, AI’s power demand and extreme heat",
+  "period": "Dec 13–19",
+  "made": "2026-12-19T14:14:08+00:00",
   "bullets": [
    {
     "text": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
@@ -12,16 +12,16 @@
     "theme": "fossil fuels"
    },
    {
-    "text": "The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis…",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-    "theme": "extreme heat"
-   },
-   {
     "text": "Here are three ways the industry is boosting heat-trapping emissions.",
     "source": "Yale Climate Connections",
     "url": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/",
     "theme": "AI’s power demand"
+   },
+   {
+    "text": "The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis…",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+    "theme": "extreme heat"
    },
    {
     "text": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
@@ -36,14 +36,185 @@
     "theme": "record warmth"
    },
    {
-    "text": "The administration hopes to end a decade-long battle over emissions from oilfield infrastructure, but political upset in Texas raises fresh uncertainty.",
-    "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-    "theme": "Washington"
+    "text": "A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+    "theme": "El Niño"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://wattsupwiththat.com/2026/12/19/ai-sniffs-out-hundreds-of-science-papers-with-fake-data/",
+   "title": "AI Sniffs Out Hundreds of Science Papers with Fake Data",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-19T14:00:00+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "cats": [
+    "Artificial Intelligence",
+    "Science",
+    "AI",
+    "Nature (journal)",
+    "scientific fraud"
+   ],
+   "note": "Skeptic blog",
+   "description": "Blacklight, one of the two firms conducting the review, says these findings are only the “tip of the iceberg”.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/laboratory-test-tubes-blue-liquid-pexels-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Two independent firms used AI to screen more than 1 million papers, and the fabricated data they found is likely only the “tip of the iceberg.”",
+    "Regular readers know I have written before about paper mills and science fraud, and the amount of fabricated research I’ve found there is chilling for those of us who love science.",
+    "A major study published by Northwestern University this August, entitled “ The entities enabling scientific fraud at scale are large, resilient, and growing rapidly ,” revealed that organized science fraud networks are extensive, resilient, and growing rapidly. The investigation analyzed retracted publications, image manipulation, and metadata across databases such as PubMed, Scopus, and Web of Science, revealing coordinated global efforts to flood the literature with fake research.",
+    "The scale of the problem is staggering and is perhaps the biggest crisis facing real science today.",
+    "Artificial intelligence now makes this easier to do, and it also makes it easier to catch. Two independent companies have just used AI-assisted screening of more than 1 million papers to flag over 700 that appear to contain computer-generated random numbers in place of real data.",
+    "Two data sleuths have independently used artificial intelligence (AI) to identify hundreds of papers that contain purported data that appear to have come not from measurements, but from so-called random number generators, computer programs that generate seemingly random strings of numbers.",
+    "Posted online last week, the results demonstrate the power of AI to police the literature, although the sleuths acknowledge they were able to spot problematic papers only because authors were careless.",
+    "The questionable papers, some in high-profile journals, were found in two separate trawls of Europe PubMed Central (Europe PMC), an open-access database containing millions of biomedical and life sciences papers. The sleuths, Derik Kauffman of Blacklight Science, a firm developing AI tools to protect scientific integrity, and Dan Elton of the Metascience Observatory, a nonprofit that does similar work, flagged a total of about 750 suspect papers.",
+    "“I’m surprised it’s not higher,” says Stuart Buck, executive director of the Good Science Project who sits on Metascience Observatory’s advisory board but was not involved in either effort. “I would expect that this is the floor and not the ceiling.”",
+    "One of the flagged papers was from Nobel laureate Dr. David Baker, a biochemist at the University of Washington."
+   ],
+   "lede": "Blacklight, one of the two firms conducting the review, says these findings are only the “tip of the iceberg”."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54QUVhOXl1RUlXa2hGNTZrdnp5c1p3ZFdqWnhRQmZ3RExKT2RvcUZfUmhlM0ZabWVaRWlCVE1yNk5JeDJYWEhNUHQtekNLWmIybXc2clcxRXQ0aHFYcUZz?oc=5",
+   "title": "Holiday double issue",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-19T13:38:04+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5",
+   "title": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T12:52:02+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEFUckRLM0JUS1ZwWkEwSm82MmpDSUdXVmlGUXZJM3dCY3hRSGxEakx5RHhZTi1tV1NXLUR6V3VXakRKMk9kQ1NZRzk0Tms5OS11WkNzUnFBZkI2eWtNbU5jVWtzS1J2WUNteGQ3RktTOWg0Nk9uOHE3UlRQZ2VQWFZfQ3IxbEJKaTJ3NGlDSDdTUFh1c19r?oc=5",
+   "title": "World in Brief: Mangione sentenced in federal trial; France manages to push through a budget",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-19T10:43:47+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/19122026/alabama-attorney-general-utility-advocate-funding/",
+   "title": "Alabama’s Attorney General Is the State’s Utility Ratepayer Advocate—but the State Hasn’t Delivered Required Funding for 13 Years",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-19T10:00:00+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "cats": [
+    "Politics",
+    "Alabama",
+    "Alabama Public Service Commission",
+    "utilities",
+    "utility bills"
+   ],
+   "description": "A filing from the attorney general’s office says it hasn’t received legally required state funding to serve as the consumer advocate for utility customers since 2013, a deficit of $3.25 million.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-564100435-1024x683.jpg",
+   "paragraphs": [
+    "Wired for Profit: Eighth in a series about Alabama Power’s influence over electric rates, renewable energy, pollution and politics in the Yellowhammer State.",
+    "George S. Ford, an economist and expert in utility ratemaking, testified that in his opinion a request from Spire Energy to increase profits at its Alabama affiliates wasn’t justified, and in fact, Ford and the AG’s office argued in an August hearing at the PSC that the company’s returns should be decreased instead.",
+    "Spire hired its own expert witness to argue for higher returns, and multiple executives testified touting the company’s service record and arguing that a cut to its returns would hurt the company’s ability to raise capital for system improvements.",
+    "The PSC ultimately sided with Ford, saying it found his recommendations to be “the most reasonable,” and voted to cut Spire’s returns beginning next year, though not by as much as Ford recommended.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Energy Alabama executive director Daniel Tait said the attorney general’s office deserves much of the credit for lowering customers’ gas bills.",
+    "Outside observers say that’s how the role of a ratepayer advocate is supposed to work: A utility company argues for why it needs or deserves more money. A consumer advocate contests the claims made by the utility on behalf of the people who would have to pay higher bills. Outside groups are also allowed to intervene and present their arguments, as Energy Alabama did in this case. Then, the state’s utility commission weighs the arguments on all sides and sets the actual rates."
+   ],
+   "lede": "A filing from the attorney general’s office says it hasn’t received legally required state funding to serve as the consumer advocate for utility customers since 2013, a deficit of $3.25 million."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/19/what-is-the-carbon-footprint-of-pumped-storage/",
+   "title": "What Is The Carbon Footprint of Pumped Storage?",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-19T10:00:00+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "cats": [
+    "Energy",
+    "Hydropower",
+    "Net-Zero",
+    "The Grid",
+    "Carbon footprint",
+    "DESNZ",
+    "Pumped Storage",
+    "Scotland"
+   ],
+   "note": "Skeptic blog",
+   "description": "This is pretty good evidence that these schemes have nothing to do with cutting carbon emissions; if they were, the Government would not be giving the go-ahead before knowing whether they actually helped to cut emissions in overall terms.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2025/05/Survey_column_at_west_end_of_Cruachan_dam_-_geograph.org_.uk_-_5409360.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "As I reported the other day, DESNZ have given the go-ahead to three new pumped hydro schemes in the Scottish Highlands:",
+    "These are huge projects, as well as being hugely expensive, maybe £6 billion, not to mention miles of totally unnecessary pylons.",
+    "This is pretty good evidence that these schemes have nothing to do with cutting carbon emissions; if they were, the Government would not be giving the go-ahead before knowing whether they actually helped to cut emissions in overall terms.",
+    "Back in te day I visited a pumped storage plant – one of the first built. Later on I talked to CEGB engineers. The mathematics was simple. At the time they were built, a pumped storage station that could cover the evening peak demand was cheaper than building another (nuclear) power station, And North Wales, where they built Dinorwig, was not far from the population centres of Liverpool and Manchester. Scottish sites were looked at, but they were a long way from where they were needed. Now they built big grid extensions to Scotland to carry wind, they make a little more sense. Pumped storage sits with hydro between ‘spinning mass’ and batteries, and slower startup Diesel and gas generation in terms of how fast it can be got online. It’s seconds really. A very handy thing to have. Irrespective of the renewable energy fraud.",
+    "Scottish pumped was always marginal on cost benefit, but now the grid up there is transmission rather than balancing, its almost worthwhile.",
+    "If they suddenly had a common sensical Damascene conversion there is a lead time of 7 to 8 years for a real turbine. Things are not looking good, in fact the worse it gets the more expensive it gets.",
+    "Hydro is the only green way that actually performs within certain reliable standards and in a country with thousands lakes like Finland it may work out well for cheap if 2 lakes with difference in altitude are close together.",
+    "But the real interesting question about storage is: The carbon footprint of those co2 storage facilities. I wouldn’t be surprised if the co2 released to build and maintain them is higher than the co2 they can store.",
+    "Pumped storage is assumed to be “green” by default, so don’t worry about its CO2 emissions during construction. Don’t worry about losing 25% of the roundtrip energy from mechanical, transmission and transformer inefficiencies. Don’t worry about methane emissions from the storage pools.",
+    "What about all the fish that get ground up when the stored water goes through a turbine?….eh?"
+   ],
+   "lede": "This is pretty good evidence that these schemes have nothing to do with cutting carbon emissions; if they were, the Government would not be giving the go-ahead before knowing whether they actually helped to cut…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+   "title": "US Treasury lifts sanctions on six companies and nine tankers",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T09:17:43+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5",
+   "title": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T08:52:44+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaEZ3X0tPRXBkejh0UEZxUWE3TXp0SVJBMXhxVWFLR0ljcDJsZ3NRbW9FelZlakZBbHdISmdJUW1vUkR4a3NkUVdkTVl5U0t1X3JYbWtaOEJxOVNQb2MwQUxFQi1QQnZlQThDTFRsYWRxWVZQLWNscW1oLUV2ZjdjSUtGOG42NlZGZG4xRHpMUXN4RlQ2UFV0QlFDM3RkcWgtbHdhVzNnVDZGTDVKU0pkWkpsa3VMbHc?oc=5",
+   "title": "China summons city officials over alleged sale of sick pig meat",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T07:21:33+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
    "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
@@ -178,6 +349,18 @@
    "lede": "This year may well become a prime example of a well-watered, very strong El Nino year."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
+   "title": "Russia accuses Ukraine of Black Sea escalation",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T00:33:43+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
    "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
    "source": "Reuters",
@@ -185,6 +368,29 @@
    "published": "2026-12-19T00:00:20+00:00",
    "seen": "2026-12-19T01:20:00+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTHBFY1hCSDJZdXl3THIxTW51eXJBbE14ZDFVLXVFQzgzTTF2UndvUGNPWmpXbGdXNG9mYnhZdVJmYjhOWEFsX2hLUTdWM1B4RzRFblAtQVd3Y1NkSXVSQ1JsZnI0azhGVjJ2ZjBYU1psVk9PMzk4WXFMNGFodVkwZGZuOHkzV0JnVjRUa0hfUU0wcEMzd0E1eTViWXpVNHBIUF9BWjA5UU9BVURhUUhvckZVMHkyNmdLRE9iMUJpMA?oc=5",
+   "title": "Former Ukrainian commander Zaluzhnyi resigns as ambassador to Britain",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T23:12:34+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWlhwVmlvdEFyZlk1V3d4YUh1Q1p2Yk5EODZZeGM2cWZGNUNJTHpHeDVPTU9vd2I0S1Y3TGZyUWR6SU93QkFwUXNJWFZUM3cwc082RTZWXzY1ek9qQW1PUEpubGZuNWVDeTBORmZuTV92QTR6WnktNlJGdk1YOUU1cUZFdm15Q2tMTU0xU3k2bGtOaFVucGcwb2R4M1VvM0w3aUFuWkxlTkZzaGFXYWxlMm95ZVQ?oc=5",
+   "title": "United Nations Expected to Name Guyanese Diplomat Interim Chief",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T22:45:52+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -310,6 +516,17 @@
    "published": "2026-12-18T21:18:18+00:00",
    "seen": "2026-12-19T01:20:00+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeW9mbzZ3UXRvZHJIc2txajZYRVE4Q2hJM2FIUExvUXF4aW0zbWxlZGllY0NZcmF1VVFPUXVSU2hmUzJyLXg5TC1rdS1vb1lMLS1ldHlVajltNU1HaF9MblRxUEtCakxtY1J3TDhxREQ0ak95NDVMX3BBTFkyYTJuTl9DTl9NZ0k5OTZ1aE51UjJRcmZ3VG5zc2RqNG5UTkFWOThMQWV0SVM3bGJDTHVvNjQ4aw?oc=5",
+   "title": "Trump EPA Eases Pollution Standards for New Trucks, Buses, Semis",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T20:52:47+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -600,6 +817,18 @@
    "desk": "reporting",
    "published": "2026-12-18T16:27:10+00:00",
    "seen": "2026-12-19T07:57:07+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYUVGdVl6WkREWklUejJjRVNSWFBEY3IzS2tqczBtWHZCQmVnRndxaUNjMjZ4VHl5NVFheVZ6Q3EyU1FlV2dYbnlkQklQd3pyUFl5Y2w3b0E2ZzRLcm9PMTJ2Z2Ytd1VzNGdSZmpPd1ZtNnNyRDJNQ2dCdDdqc0RiU0FvdUFTazFvLTdOMzNtNkQ?oc=5",
+   "title": "China's Geely takes over two Volvo Cars factories, expanding European production",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T15:56:54+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -1021,6 +1250,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSU1kcnJWajdnNWVxM0tNS05SOUJpLUhSNjRDMHhDYTA5VnQ2WmdBSkNTSVJyS0c3Z3luUllPSlpGUVdqbjVibXFITkhGeURnT0s5WXFMczl3TC1PUGZ1ZUJORTI2TmxaUERQVUdlT1lLTDV6aUl3QS0yZGozZDNOQ281SUtFbWdET2c0bnRnT3Z2M3pfWG9PV1prak1OUHNtUjlfZ1BRR0RhUQ?oc=5",
+   "title": "China unconditionally approves Mercedes-Benz's new China JV",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T09:23:14+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzJlT2lmUTR2bkZMcUxhV0RpNHJNZHpVblJpVTVBM0RYZGsteml5dmJ0U3o1LW5fUkV0WUpxYVEtVHY4MnNFaGU0UmZoWlNnRF9aQ3Bsc1p6bzR2czBmX2pfWVpjeDZmUDM2QUNXRFRmbHZfdWt1eWkxM25QbzI0Q3FDOXJCWVZVenRMczNpb2E5X3I5REhDYzlGbzdlTDZlajVPUXk1SVFDbU92cHhnSEFxSzcyamFZclRnbWRBbkxKUQ?oc=5",
    "title": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says",
    "source": "Reuters",
@@ -1274,6 +1515,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGpPeTBjUkVOTW1UQkM2ZFFpYTNuc0tLUUp2ZGhoY1V2Tkx3cmtaYzFza2p1ZTVObkZrb1o3Yjc4YnFmVTNTVldaOEJOY1pMQ1Z6OU5ESlZhU2VucjZHbVhvTEJvVU5Bb2xHajVpcGJzNEE0a3VBcHU1TjVpQmNSTWZVM3dwbUJ6Z3c?oc=5",
+   "title": "Is Hope a Political Strategy? We’ll Soon Find Out",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T03:26:18+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
    "title": "US says China inaccurately quoted Trump on Taiwan",
    "source": "Reuters",
@@ -1414,6 +1666,17 @@
    "lede": "A recent utility commission vote and a moratorium pledge from the incoming governor signal growing scrutiny of the industry’s rapid expansion."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaDA2ay15OGFEdEVxYldaUmRjczVQZmVjRGhMb2k2R2pKM0JLUThlZTREMDhTN1RYQkFHekNOWlZHckRUSlF6RUhlYjhmRC11aWRzQzJLWERKUU9ULUFzbDlQcmU5dm5MNVE0QVlpQmRCcG1uM1NUZHVkakRGa09DMXhkUThRSXBoNnZLVHIxdnFvS3AxOFB5Rnp6MXVNUlo1N0FJNE9CQnk4X0NPSmVJNmtB?oc=5",
+   "title": "Trump’s FEMA Freezes $125 Million in Disaster Aid to Minnesota",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T22:17:14+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
    "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
    "source": "Reuters",
@@ -1421,6 +1684,17 @@
    "published": "2026-12-17T22:05:56+00:00",
    "seen": "2026-12-18T05:27:09+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWmo0eF9WYUdhWnVSODltZEYwN2JfYUtqYl9NZU1ydTIxUFVzQUtTR29WaFFXeDZ2TzQtNEhnd1BBMFdTSTNnQXd0dm1jSThTZ2U0bGJpM05tMW1DMzZ6U2sxOS1qV2NGc0NPZVVGUmtBbEFaRW5ZZUpsU1BhUmFtbzMtQU4zb2g4ZU5WTGY0VE1wdFZDUV8zbk41UEZ2aGJmRE9PSklncHozWTJyb243NA?oc=5",
+   "title": "Uncomfortable Conversations After a Record Rout in Crypto",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T22:00:01+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1557,6 +1831,17 @@
    "lede": "It is never too late for a national leader to learn basic science, engineering and economics."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzh6ZHFRaG53MHVqVnczMWQzWFQ1VXd4UldERE5yY0RJMmpnbjNtNUMwd2V0Zko0OEtfV2VldDNiWm9WcnVwNkZBYzlSaGdxT3RraVptbDBxU2lIZl85T1dXZW1TdGJGTE5sb216UnNhUW0wM2R0WWgwWHFaWlZWRUtsSWYwSEwwellIY0lLUmV1YXVLMm54bTN5NHZ6TTNBTGVFdks5T3ZocGRSSGtmYldLZw?oc=5",
+   "title": "UK Rolls Back Net Zero With Carbon Capture Cut to Fund Homes",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T17:59:59+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUI1SnNnNl90SEJRNlFHcHBlS1pMTE5ET3pyT0toYWZBV1loY3FuV21oaGUzdFRLVlctMEFTcXhkMjBnYzFIQW1aQ3R6SkJranFDYmV4clJhaGExOXpHLVpJSzlxVTE2dkhVVUFqTmxVVVZrbTRHZEVFZlRwcXNyS2ZTdXNoemxmdzkxQ0R0U1h4U1hpMDVHR29uQkhPN2d1b3VZVHZSNWd5ZlB1Vm1ybjVyN3RRTjR0T3kwag?oc=5",
    "title": "Ageing populations could push 75% of sovereigns into 'junk' territory, S&P warns",
    "source": "Reuters",
@@ -1632,6 +1917,17 @@
    "published": "2026-12-17T17:48:00+00:00",
    "seen": "2026-12-18T18:09:00+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeEtEdjJvNm9xMEV5ekdZTEJMLTI2MjRlQm1aRV9CVS01Nm5QTDdJeXBITzVUei1JenYySnJFcVM4UlRiS09jMmNWM1BERXIwQ2k5eU1jMDlNNEt6TjFTSjVWd3BfX0oyeEhzSDVMZ0Jocy1GSmM5MHY4bXprNzRPV3lCSm1rUlF5Y3lVWkNuUEs3SUJER1dBemVFaWFuazFFQllGSnE0N2ZTdGM?oc=5",
+   "title": "Alberta Relaxes Water Disposal Rules for Oil Sands Wells",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T17:13:57+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1747,6 +2043,17 @@
    "published": "2026-12-17T15:22:17+00:00",
    "seen": "2026-12-17T23:39:05+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM1BRZFBiRlU3bGVRbmdHQ1kwVzBNZFhBdXlTZTlKVzJhcjNEVDlKelk0MXR1bzBKSDR1bVZUZ3ByV0R1LTk3em1kSjMweDY3VmtLS2hwbVhOajJMYmRYWmdVQWxDRnExazM2NGdXeE5PU2l3U1UxZG1VdzJPVGVZUXlWY0FHQkMyXzNPbmVNZ181TndtaEswNU5Ib1V6ekJLZG10c1dHZTlwWlVSa2JiaDlCandMdTN5M2s5bXg4dk5rdHpXQ05BOGRDc3FQTkEzOXdEVHNnQQ?oc=5",
+   "title": "Treasure island",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:06:55+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2297,6 +2604,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVB4WlExTHdLWUtvVGltQjJLVEdMNDVSdk5NamJSLXEzeEN5RHktQ3VXUlNjenZiV2hxTkRQNHBkbjVPRk1LY3ZtbUg2SVZQX1k0V0hNNzVkVVBENzJucHZ1OXRlSXFMeFhDN0JrM2FGUV9tTEZmRGlrLW03TFFHZkxHU09vNnhuQ1pVcW9mUlRUQ3QyWkw2ZE14M3p6dzJjcWw4OVpPdURXQktzenAtU0hxbUo0UQ?oc=5",
+   "title": "El Niño-Fueled Drought Sends Colombia’s Gas Crunch Into Tailspin",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T12:30:00+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVHZVUDJ0VmJVelhmMmNySWt3RkRCMEZkRll1MG9VTmVlWndZTGd1VWxvWWZtckZEdElDRlZ4OWVFcG9nTzEtT2lnTW0ycENvTHhfUkwwbERJNHNnQmliY19YWDNHUFNjVjl2YkFFdXNPVTVZRVhGZ09lMElGQjRIT1pUR19qMGxjUHYzYlVtcmZhWEJGV2ExZ1JoRnA4WkQzYTBQQ2ZPTHRjRFpOdzZFbEFTRUZnZGliTTU4?oc=5",
    "title": "Japan solar use drops due to record wasted output, bucking global surge",
    "source": "Reuters",
@@ -2404,6 +2722,17 @@
     "But Neely says shades can buy time for priority corals while nations work to limit global warming and protect reefs."
    ],
    "lede": "A Florida Keys experiment suggests shade structures can help protect some corals from bleaching."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pb3AzRUpYRmtweV9rWHRiNFlGX0RYSk5tTWxPekVoX2tUSTZkYTEwU1JZNkd5MW5JRi1hdk10c3N1d1BiaERlN2JJQmFvdTZzaEZwV3N4cl9iYkVJRHJSOTFYLVFVYmQtMTNiVmxyT0JPNmc?oc=5",
+   "title": "The war on fireworks",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T11:35:37+00:00",
+   "seen": "2026-12-19T14:14:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWVcyWWh1OEh5OU1OYkRMMHduYVRHMXprRF9nVnR2ZWx3NDBrZERvTXZEYkdGQmM0U0NUbXJZRmt0LWxFcmVpRkI5QzI4c2JTeW8zQ01oeU1LY2RpNldtcWUtbW5iX3NHWnhScGN2Y1hHMjVMSDFmNnpxQnpaMTIyaHJRdWQ4OEJTOGUzVERudVkwMVkwNHpMbmlZb3FmOGpxdl9GWUlRWGFVRXI3TXE1YzhKSkZEOGFGeEhnNXlkSQ?oc=5",
@@ -7859,396 +8188,6 @@
    "desk": "reporting",
    "published": "2026-12-11T17:54:08+00:00",
    "seen": "2026-12-17T00:57:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/11/live-at-1-pm-et-no-state-gets-an-a-on-energy-and-blue-states-flunk-the-climate-realism-show-228/",
-   "title": "Live at 1 PM ET: No State Gets an A on Energy, and Blue States Flunk",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-11T17:35:00+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cats": [
-    "ClimateTV",
-    "The Climate Realism Show",
-    "The Heartland Institute"
-   ],
-   "note": "Skeptic blog",
-   "description": "No one will be surprised to learn that the worst grades go to the bluest states.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/crs228.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "The midterm elections apparently hinged on which party was doing more on “affordability.” And the best way to thwart affordability is to keep the cost of energy high. Energy is the master resource that controls everything, and when it’s more expensive, everything is more expensive. The Heartland Institute’s new State Energy Policy Report Card grades all 50 states on 20 policies that drive the cost and reliability of energy. Sadly, not one state earned an A” but several got solid Bs. The report shows, however, how badly many states are doing on energy policy. No one will be surprised to learn that the worst grades go to the bluest states.",
-    "On Episode #228 of The Climate Realism Show, we will break down this report and let you know what it means for where you live in America. We will also cover some of the Crazy Climate News of the Week, including the Apple heiress’ curious choice to help her spend billions to “fight climate change,” climate change is going to make your coffee taste worse, and how the world is sending the United Nations’ global shipping tax overboard.",
-    "Join The Heartland Institute’s Anthony Watts, Sterling Burnett, Linnea Lueken, Jim Lakely and special guest Tim Benson for another weekly 90-minute dose of fun and spirited discussion on Friday, December 11 at 1 p.m. ET on YouTube, Rumble, X, and Facebook. Participate in the show by leaving your comments and questions in the live chat.",
-    "A startling Claim. Only about 2.5 Gt per year and not the 18 Gt per year normally claimed of our CO2 emissions actually accumulate in the atmosphere.",
-    "Thus, wind and solar energy is expensive and does almost nothing to reduced atmospheric CO2. We should be building many more coal power plants. That is not a guess. That is a process engineering solution based on IPCC’s own data.",
-    "Watch this brief video to understand why this startling claim is real in spite of what has been believed for decades.",
-    "The consensus claim is 19 Gt per year. That is the total accumulation but only about 2.5 is due to human emissions."
-   ],
-   "lede": "No one will be surprised to learn that the worst grades go to the bluest states."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHNGSy1vUXQ2cWFXdVFnNi1QUjZNeUlqZUNaa3ZSM3Y5TnU2SVcwMUhQY01KWkszZUk1dnVDdExFZnAtVDZpTnpNMGoxVGVJVXBjaWVrbG15enQwbHhvbDhlYm9LN1pzMnpnTmJZenNDZ2ZEbU4zaDVsczVGYWhOVGpVbDlDN0w1RjBOOUZHZ0NKSFlQbDlwcE5OcUFSeG1sRWQzeFBB?oc=5",
-   "title": "How long should you leave food on the table?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-11T17:34:34+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOWdCSGpmTzNSbW5mLUZrY3lXcDNRbVc4ZWxmN0o2YThJNHkxOVNZWU1ocUZWQU0zWUFSTERiMFBzVzdkVzhCZzJLN3dnZkRPVVB0em9GdFlFVUt1NmJ5dnE5cnpFZ1BqY05QTWZCbXBMRnh2aC1NeXJMM0NTWWZGOTIzQjBEQzFER3lnUUhHV1FfSHRsQXE0QVZ4Y0dGYU1QcEllQlRma19LakhhNkxkbmxjZGtEa1FKYlJVUXdR?oc=5",
-   "title": "Thirteen people die in Somalia after helicopter crash, defence ministry says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-11T17:25:39+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/11/secret-consultations-washington-free-beacon-reports-aaas-planned-encrypted-chats-between-judges-and-vetted-scientists/",
-   "title": "BREAKING! Secret Consultations. Washington Free Beacon Reports AAAS Planned Encrypted Chats Between Judges and “Vetted” Scientists",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-11T17:09:00+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cats": [
-    "Climate Lawsuits",
-    "Climate Politics",
-    "AAAS",
-    "Climate Judiciary Project",
-    "Climate Lawfare",
-    "National Judicial College",
-    "Washington Free Beacon"
-   ],
-   "note": "Skeptic blog",
-   "description": "The Washington Free Beacon reports that AAAS was developing SciJustice, a program that in one version offered judges one-on-one encrypted consultations with \"vetted\" scientists about environmental cases they were overseeing.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://wattsupwiththat.com/wp-content/uploads/2026/12/ajay-suresh-richard-c-lee-courthouse-1024x512-1.webp",
-   "paragraphs": [
-    "The Washington Free Beacon, in a December 10 report by Thomas Catenacci, says the American Association for the Advancement of Science was developing a program that, in one version, offered to arrange one-on-one “encrypted” consultations between judges and “vetted” scientists about environmental cases the judges were overseeing. The reporting rests on internal documents and communications obtained through public records requests.",
-    "The American Association for the Advancement of Science, a major scientific society that has long pushed left-wing climate causes, is quietly developing a program that, in one iteration, offered to arrange one-on-one “encrypted” consultations between judges and “vetted” scientists to anonymously discuss environmental cases the judges are overseeing, according to internal documents and communications reviewed by the Washington Free Beacon. When contacted this week by the Free Beacon, the AAAS claimed that the program, known as SciJustice, has been scaled back.",
-    "“This program will comply with judicial ethics rules and at every stage of development has had the direct input of state and federal judges,” an AAAS spokeswoman said in a statement. “Judges will not consult experts anonymously nor will the program tackle specific cases.”",
-    "The Free Beacon says the documents show the earlier version was close to implementation as recently as May 2026, and that AAAS declined to elaborate on the revised program or to explain its claim that SciJustice “was a concept conceived outside of AAAS.” The program’s architect, Heidi Weiskel, is still listed as an AAAS project director.",
-    "According to the Free Beacon, SciJustice was pitched in March to judges in the National Judicial College’s Dividing the Waters water law program as a “tool to give judges access to a list of vetted scientists.” A week later, AAAS director Theresa Harris presented those judges with a slide deck.",
-    "The slide deck describes SciJustice as a “rapid response service for judges” that links judges with questions about scientific matters to “vetted scientists.” The deck promised “anonymous, secure consultations” with “complete confidentiality.” While the presentation employs lawyerly language saying that scientist-judge consultations would take place with safeguards to “preserve fair trials” and “prevent conflicts of interest,” those safeguards are never outlined and the slides fail to address whether participating judges must notify parties in cases they handle that they have engaged with outside experts.",
-    "The SciJustice website, preserved by the Wayback Machine after it was taken down, called the project “A Secure Bridge Between Law and Science” and promised judges “anonymous, secure consultations” with “verified scientific experts.” It told experts they could “connect with legal professionals who need your specialized knowledge for their cases,” and said “Personal identities are never disclosed to the other party.” The AAAS SciJustice page, archived on October 27, carried the title “SciJustice: Informing Judicial Decisions, Protecting Lives.”"
-   ],
-   "lede": "The Washington Free Beacon reports that AAAS was developing SciJustice, a program that in one version offered judges one-on-one encrypted consultations with \"vetted\" scientists about environmental cases they were overseeing."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRUlUVFhxZlR6bzZTUGRNUTdjUWdyTG5vWW5qQTk3Skt1RnVDTWtDYXJNTXA3OFR4X21pUENaZVBDcmJuRHdLN0o2YWhnaWVBYk9SRlZHbGpXYW00aW95VmRXSm1UNDh6eTJjUE9QV1E1MXpCY0NSRS1MYUFraWR6OFNIM0RobWZNa3hzN3JMT3VCaFowZmRjamVFQnprZWxLSjlZMWdhWmt4MEFBVGw2dnFZQzRkamdaTjZlUw?oc=5",
-   "title": "Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-11T16:08:32+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUnJ4UzRjc0RXRnpBX0pqcExfVkgyQzQ1ZzZKMlZ6aElDejd5QmNIRkc5SzBMMXhFTXBBSHBEZ29sb0lTaTdvMkEyZzhLcmUyNVVqUDhWM05abFdzWVFpUGppdWlydDZ1UU9QUGpFWEtPQTVGY1FKcFZCbVJ5WXJFNkd1dkJmdFVRY2tJVEN6WUlIVG5ud3JSb2ZveDc1ZTU2UEdEamlkdS1pU0FuODdBaTA1aWxyWkVLcURF?oc=5",
-   "title": "A Key Assessment of Health Risks From US Pollution Has Gone Quiet",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T15:46:39+00:00",
-   "seen": "2026-12-16T18:57:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN2Q0NlFPeTU0d3NiZGpWbnRFbm51OU51alcyQjNTZXZhbDZGMEF6WlhNdzRMTkd5ZmlYb0E0WmxXa1pZZmRUMl9RWm4zWFJqQWpSOF9Gc2Mza1Z6ZzdmSlJ1STMyaFNCSTc5UWtmTHZyZExRSlZPb0RaV3o4NU0yUzVTQWpBU2RORGgwYlZpVW1BWXdwdFBXRXNsQm9xNjhtTEV2bklhanktNUd3X3kwSzB1cmhuRGItYWoteW9JZWMzNGd0U0ZwYnkyVVV1d2d2b0x6MjQ5RmhGQQ?oc=5",
-   "title": "MMG may sell up to a third of Anglo's Brazilian nickel business, source says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-11T15:31:57+00:00",
-   "seen": "2026-12-13T00:12:30+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONFlvLXZpQS1kVXNlR3RBbF9GMzNGTzRjYmU4clJXaDhNSWpaZjNpNU1uVG5xQWYzMzRacVZBTk15Q0RtTjczOGRjWXFBZEZRcWJlNzZDc0ZvTWhMQVhUNm94Rk9xWGtJRnJPVWtsRHdSSE43TGlaLXRtUDlQeVVFY3FBb0lHVS12Z2lMMUU2LUNSZG8zcVhnbm0xaERaSVZfUVhwcWU5emhkZjZtNW9CTXVQZGk5UQ?oc=5",
-   "title": "Behind the Scenes at Trump’s White House as Covid-19 Took Hold",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T15:30:01+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdlJ4cENmZXhORHVycnY5eDRhOUZHMm5CbHhXcWU3TFVHaUNSMVZIUVp4QV9FaFU0YkpPUHJOZldEVmw3TzRHNUk1OTJnejdKVlptbm94blFuckZMWmhmdGVsejJNektpMjMxLXhVNUFwREFIT291dEtrWGVXU1VCY3BkNTBnRnNUX2VLWnJDQVlJa0tTZlVwcHpBSjliR2NpRmhtNFp6VktjaFdaeGpwLWtkRQ?oc=5",
-   "title": "Erdogan Seeking Wins on Fighter Jets, Auto Industry on G20 Trip",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T15:19:14+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS3dnQU01T0pVeFgzRU5hVGZ5aXdLYjBkcE9UNGhMYXFOLXJtamVVNXlyZWlIWEVfZkZ3a0RhYXJCRklDWWxULTFuQTE3cC13OFdzb05tR1dXaHNmMGZqMGw0UE03dFNtRWc4TVpuY1l1aXpnNWVOUGVrQjh4dVFjb1VVd05SU01BOURaMXd6eEYtY3VVREVSNlBkYTZVejZaUEYxNjROajBnX1UtTF9DNjNRbVdNTnc?oc=5",
-   "title": "Environmentalists Deploy New Permitting Law to Challenge Meta Project",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T15:07:30+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
-   "title": "NASA’s Asteroid Bennu Sample Yields Phosphorous Critical for Life",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-12-11T15:05:28+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cats": [
-    "OSIRIS-REx (Origins, Spectral Interpretation, Resource Identification, Security-Regolith Explorer)",
-    "Asteroids",
-    "Astrobiology",
-    "Bennu",
-    "Goddard Space Flight Center",
-    "Missions",
-    "NASA Centers & Facilities",
-    "NASA Directorates"
-   ],
-   "description": "Two discoveries mark the first time life-critical phosphorous compounds and bonds have been identified in space samples.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015124/OREX-800023-0-Bennu-Sample-12K-Copy.jpeg?w=1024&fit=clip",
-   "paragraphs": [
-    "Two teams, led by researchers in Japan, have detected key molecular building blocks of life in samples of asteroid Bennu, which were delivered to Earth by NASA’s OSIRIS-REx (Origins, Spectral Interpretation, Resource Identification, and Security – Regolith Explorer) spacecraft on Sept. 24, 2023.",
-    "Along with previous groundbreaking discoveries gleaned from Bennu samples, the detections do not indicate that life itself is, or was, present on Bennu. Instead, they show that many of life's essential ingredients can form naturally in space before life enters the picture.",
-    "Reporting in Nature Astronomy on Friday, Dec. 11, scientists say they found triphosphate, the three-phosphate chain at the heart of adenine triphosphate (ATP), the currency used by all cells on Earth to store energy. Additionally, in a Nature paper published Dec. 2, scientists reported they discovered organic compounds with carbon-oxygen-phosphorus bonds that are found both in ATP and in the structural spines of DNA and RNA.",
-    "The discoveries mark the first time these phosphorous compounds and bonds have been identified in extraterrestrial samples.",
-    "“The fact that all of life’s building blocks were widely distributed throughout the early solar system makes me more optimistic that we might eventually find evidence of life beyond Earth,” said Danny Glavin, senior scientist for sample return at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, who served as the global lead of the OSIRIS-REx organic-analysis team.",
-    "The asteroid sample analyzed for these two studies reached Earth via OSIRIS-REx’s capsule, the size of a large truck tire, which sailed down into the Utah desert. Inside was a pristine collection of dust and rocks the NASA spacecraft had collected from the surface of asteroid Bennu, which is a cast-off fragment of a larger, ancient world.",
-    "Divided among scientists in dozens of labs around the world, the sample from 4.5-billion-year-old Bennu has revealed a suite of organic molecules, including 14 of the 20 amino acids Earth life uses to make proteins, and all five nucleobases for DNA and RNA, life’s genetic code. Magnesium and phosphorus minerals in Bennu grains also indicated an ideal environment — a wet, salty “broth” — in Bennu’s long-destroyed parent body that helped those organic compounds form.",
-    "The lead authors of the two new papers, Hiroshi Naraoka, a researcher in the Astromaterials Science Research Group at JAXA (Japan Aerospace and Exploration Agency) and Yuta Hirakawa at the Biogeochemistry Research Center within the Japan Agency for Marine-Earth Science and Technology, had seen evidence of phosphorus in the light veins of mottled rock in photographs of the sample.",
-    "Hirakawa said he had spent years studying organic phosphorus compounds because of their importance to life. He wondered whether the Bennu sample contained those compounds. If they were there, they would be harder to detect than the more obvious salts.",
-    "Working with the sample, Hirakawa’s team used water to extract the molecules from the Bennu powder, which they call making “Bennu tea.” In that tea they found the compounds they suspected could be there: bonds of carbon, oxygen, and phosphorus atoms."
-   ],
-   "lede": "Two discoveries mark the first time life-critical phosphorous compounds and bonds have been identified in space samples."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTnd2V0dWcmlkdjUtSlByeEdRcHBEWGVwcVFHVWJwS012ZkhVQWVENUVneS1mOEdoOWtwb1hDZFJzMEFQYlozZ2tHTk4zMjBoNk90RDhNckgtbnZHVW4ybXp4YjZ3RzFTNWhrSVdhRWlycGFHdHpGMGN5Z1RPM19SckVITVZyRmRxR0tSNGlQOVhKZXBETDRDV2IxMWFVT1A0dGdWU1VHZDRqaHEzM0EyZDFHdw?oc=5",
-   "title": "Florida Braces for Severe Thunderstorms and Possible Tornadoes",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T14:58:19+00:00",
-   "seen": "2026-12-18T22:01:28+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
-   "title": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-11T14:36:52+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtdFFwUm9DY3pudzlCaHhMUFdBbVR1YjJHalc4WXlZTDBEalRUV0ZyX2NUdF96UkZScTV4V3A3bXQ3dDNKWjI2dkJJNHRYQVgtc1dPU1I5ODl2N0s0YkxlR0YzQ1pmUDV3ZXR6eFNZY0RnMUpObXh0M09ESWV2R3I1UUFBazZla2FRbUswMGRMZnUwbVVwcVB3WDlldDcxOXZBTGc3R3BZWS1VQlpJMlZZM2kxbzVyZw?oc=5",
-   "title": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-11T14:35:16+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNllFdWpKU0RHQUdhVDRrSEVmbTBXUktScDJjY2dudm9MVmwtbnNYQmVzQmJlR09iNTk0SW05WkszVE05TWdoOHFyOGFkVlBMNTNhdHhwMVo4TDdGdnZ3VlFRdzNpS0VlWHlhSlQxZmdtdWRXM0lqYzM5cWdiVjl6b1gwQ1p5b1dRelQ2d1pWWWVfZWpmUzNLOWpyaFMxNkVSSmcxeTJyS3EtWFFSZms2bnpNRXQtT1dLNzZxd1dWaEt2eU0?oc=5",
-   "title": "Lululemon to Phase Out Shoes as the Category Tests a Range of Companies",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T14:16:08+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/11/climate-summit-failure-is-a-win-for-people-with-no-electricity/",
-   "title": "Climate Summit Failure Is a Win for People with No Electricity",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-11T14:04:00+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cats": [
-    "Climate Politics",
-    "COP conferences",
-    "Energy",
-    "Antalya",
-    "Co2 coalition",
-    "COP31",
-    "energy poverty",
-    "India"
-   ],
-   "note": "Skeptic blog",
-   "description": "No farmer in Bihar and no trader in Kano lost a single unit of electricity when the gavel fell. What developing nations gained is room to keep building power with coal, oil, and natural gas.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/smuldur-galata-4043037-pixabay.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "The United Nations climate summit in Antalya, Turkey, ended November 22 without the headline deal its hosts had promised. The talks ran more than 44 hours past their scheduled close before the European Union and other delegations rejected the final text. No farmer in Bihar and no trader in Kano lost a single unit of electricity when the gavel fell. What developing nations gained is room to keep building power with coal, oil, and natural gas.",
-    "The Independent called COP31 the longest climate summit ever. It is also the first such gathering since Copenhagen in 2009 to close without a formal agreement. The EU and some small island states refused a text that left out language to abandon fossil fuels, while Saudi Arabia and other oil producers stood in opposition to a hydrocarbon ban.",
-    "In 2024, 655 million people worldwide lived without electricity, 563 million of them in sub-Saharan Africa, according to the Tracking SDG7 report of 2026. Those families do not need a vacuous climate pact. They need a power station that runs.",
-    "Nigeria learned that lesson again this year. In January, its national grid collapsed, with generation falling from 4,500 megawatts to 24 megawatts by early afternoon, ThisDay reported.",
-    "India chose the use of fossil fuels before Antalya. Last March, the country crossed 1 billion metric tons of coal production for a second year, and 12 new coal blocks won permission to open, adding more than 86 million metric tons of yearly capacity. In May, Union Minister Pralhad Joshi said the grid met a record peak demand of 256.4 gigawatts. Coal carried that load through a summer of air conditioners, irrigation pumps, and factory shifts.",
-    "The COP31’s presidency wanted electricity to supply 35% of global energy consumption by 2035, up from around 23% today. It also proposed capturing and storing 1 billion metric tons of carbon, a technologically dubious objective few poor countries could afford even if it were useful. Environment Minister Bhupender Yadav told reporters India would not sign the presidency’s electrification pledge. Inside the negotiations, the Like-Minded Developing Countries bloc, which includes China and India, refused formal recognition of the pledge.",
-    "After three decades of summits, the energy-transition record is dismal. Global consumption of fossil fuels reached a new high of about 518 exajoules in 2025, supplying about 86% of the world’s energy. Over roughly the same stretch, the number of people without electricity fell from 1.14 billion in 2010 to 655 million in 2024. Coal, oil, and gas powered that progress.",
-    "Campaigners offer one reply. A hotter world will strike the poor first, so any deal beats no deal. The World Meteorological Organization puts the January-to-September 2026 average at about 1.47 degrees Celsius above preindustrial levels and atmospheric CO2 at 426.8 parts per million. Take those figures at face value and the fact remains that heat most harms families lacking fans, refrigerators, and water pumps. India’s record demand arrived during a heatwave, and reliable power met it."
-   ],
-   "lede": "No farmer in Bihar and no trader in Kano lost a single unit of electricity when the gavel fell. What developing nations gained is room to keep building power with coal, oil, and natural gas.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUmRyLWJqTWxVY2NlaU82X2hmcno1czlVTFVCbjRKTGtfcVlkSGJlVS1qNmJLS3MySHlsTW9fb3ZkalY5QXJrRW56c3FrRDNSdW5DdmhHWF9MUnUtTDVNS05RMXFUc3EtcUowMHlDTy1lVFRfQko5MnVTV0lfZ0lwUnJscmptaVJTNVh6TlB0M25IMklrS2tXci1EODBkSjZlcGtycURKcmowRlBkbHd5N3gxZExEMTVoZE1lVTZwX2pGMEtmUUhwcA?oc=5",
-   "title": "Australia's David Jones reports cyber leak of customer data",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-11T12:47:54+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU2gtRE9OMEpSNHV1enZyaFg2T3RhMzRHc2lqa2NMRFJTeGhQR3p4ZElBR1JDUVdxWUNFTEJCLVd2R2g3MVJhUkI1YnVTV1pYajFEZTlPWl9OeXcxbjlZSndBNFNKSDVYcEN0enEyWlhqSS1DYmxSYWZ6cGNIMW1SMkg2VE1fc1BjLXRhcUZBTURobG5XcHpPak0tVUtaSWdjNUJrN084ZWJIcnprTXhBR093?oc=5",
-   "title": "EXCLUSIVE: Burnham will use G20 presidency to tell Moscow hard truths",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-11T12:42:43+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
-   "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
-   "source": "Carbon Brief",
-   "desk": "politics",
-   "published": "2026-12-11T12:36:10+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cats": [
-    "Uncategorized",
-    "Antalya",
-    "climate policy",
-    "COP31",
-    "Fossil fuel",
-    "fossil fuel emissions",
-    "IMO",
-    "internation climate policy"
-   ],
-   "description": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit. …",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3G5GA2A.jpg",
-   "paragraphs": [
-    "Yet, just two weeks later, his nation drew condemnation for blocking efforts to curb fossil fuels at UN shipping negotiations.",
-    "Experts tell Carbon Brief this contradiction stems from a mix of US pressure, concerns about the loss of shipping revenues and severe climate threats.",
-    "They also highlight Panama’s plan to build a pipeline that would boost its revenues from trading in gas, despite championing a global “cap on oil production” at COP31.",
-    "Panama has a population smaller than Washington DC, but an outsized global influence, largely due to its canal. It is also one of the biggest “ flag states” for shipping – meaning many ships pay fees to register there.",
-    "The nation is led by the conservative administration of president José Raúl Mulino, which has prioritised improving the economy and curbing immigration, rather than the environment.",
-    "Nevertheless, the nation is also dealing with escalating climate-related disasters, including droughts that seriously curtail traffic on the Panama canal.",
-    "Ana Aguilar, Panama’s lead climate negotiator, told a COP31 press conference how climate change was threatening “our biggest source of income”. She said:",
-    "“We have [taken] every possible adaptation measure…to be able to keep the Panama canal working – and that’s still not enough.”",
-    "This was the context in which Navarro – a former Panama City mayor and presidential candidate with a background in solar energy – made his entrance at the summit in Antalya, Turkey."
-   ],
-   "lede": "Yet, just two weeks later, his nation drew condemnation for blocking efforts to curb fossil fuels at UN shipping negotiations.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc3Z4RnlPazhod0tyVGd0c1dlZk1hUVBwbm5LWUNiSy0tRkRrOGdUVG0yQkFaUWhONUxoTkVBT2dKUUdtNGtwQXN6QUtEZlJfalBiSEE3QWhUclFhSjZ6eWFnZmNncVk1OUw0U2UxamIyejdNcmJiOFVQaUlZQ1BhbV9DNU5zWHg4NlNHSmZoclNKUGZPVzVXNlp4WTcwMVhVOFhCbmVXdmdYTVliNFdhaW9QaXg?oc=5",
-   "title": "China’s Solar Panel Makers Learn to Live With Supply Glut",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T12:15:00+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSi01WEs2Ym1UbDlLbjNlb1RKeXJLdEc1RHpUeG9od3MwQ0RRTmVMSmpxYmtPdGFZTzRleEZNYjVFXzZ4UjFkUzhIekhJNHVQcWtpZklfSDJCNUFHMnJ5QmlaeE5BX3VFOXZBMmYzWFFna3VvOGRNSkg4M0l5Rk1tajhmeUxlbjBaOUFvSXRqdGxHYVlQOGZEeE1hR0ZsWFhXSDBCMFlKajd3Sk1fQVE0?oc=5",
-   "title": "What’s in Your Suitcase? UK Cracks Down on Sausage Smuggling",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-11T12:00:01+00:00",
-   "seen": "2026-12-16T18:57:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/tree-planting-offers-a-way-to-reduce-flooding-in-the-mississippi-delta/",
-   "title": "Tree planting offers a way to reduce flooding in the Mississippi Delta",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-11T11:59:00+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "cats": [
-    "Adaptation",
-    "Audio",
-    "Species & Ecosystems",
-    "Weather Extremes",
-    "drought",
-    "flood",
-    "United States"
-   ],
-   "description": "Conservation programs pay landowners to convert flood-prone farmland back into forests and other natural vegetation.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/121126_flood_1600.jpg?fit=1600%2C900&ssl=1",
-   "paragraphs": [
-    "Historically, much of the lower Mississippi River Valley was blanketed by forested wetlands – natural buffers that absorb floodwater, slow run-off, and replenish groundwater.",
-    "But in the 1800s and 1900s, people converted much of this land to farm fields and built levees that altered the river’s natural flow, so the landscape no longer provides the same protections.",
-    "Milks: “There was a flood back in 2019 out of the Yazoo Basin that put hundreds of thousands of acres of farmland underwater for nearly nine months. That didn’t used to happen very often.”",
-    "Jason Milks of The Nature Conservancy says the region is also experiencing hotter, drier spells, so farmers need to irrigate more, which depletes groundwater.",
-    "Restoring some wetland forests can reduce the risk of flooding and help recharge dwindling groundwater.",
-    "Programs such as the Federal Conservation Reserve Program pay landowners to remove flood-prone fields from crop production and plant trees, native grasses, and other vegetation instead."
-   ],
-   "lede": "Conservation programs pay landowners to convert flood-prone farmland back into forests and other natural vegetation."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXdTbDFPRW0zQXo0Zkc0TEJYdTItemVYSjJ3QnB4X1U3dnlNczh1N0V2bFU0Y0thZ0prMk5rQmtrOVJLNkhOTUNEaWoxdGtWQ3hPUThjWmVhSlRIMmpoczQ3ODR6LW5xX0M1dk5MbjdrdExUUnFNXzhaYUZjTVRrS0lraXd3aVZfZVBKRkxoQzNyZ3czMVJJel9lbjBUaGRjNkRSWGRWRWNXdHRXbDNFeQ?oc=5",
-   "title": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-11T11:45:24+00:00",
-   "seen": "2026-12-12T08:13:59+00:00",
-   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true

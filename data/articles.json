@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:01:28+00:00",
+ "updated": "2026-12-19T01:20:00+00:00",
  "briefing": {
   "headline": "Fossil fuels, extreme heat and AI’s power demand",
   "period": "Dec 12–18",
@@ -45,12 +45,114 @@
  },
  "articles": [
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
+   "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T00:00:20+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRDRiMFFrT3dBb2Y1dGlLbHpDWTUtTEdmNFZ1RzV6WGx3UTB2NUpUZnA5NlNaS0RSZHB5dlVmN1Vhbk1CY2oyTnlKekZxQXZjRVkzRnZLVGFRVHUxVnZEVkdrc0hjNjNYMXE4OUtaR3NfV1pRWGF5RzFQdDJubTNPRmF6MXpzNDZoMlRlcnhndjhPRVRwZkNxSTdyZFJ5WUlINDNnUlotZWJSYzhfbUFobnZac2swTkEyZ0NkZ1pGb1lNZw?oc=5",
+   "title": "Nike to limit hiring, travel in cost-cutting push as sales plunge",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T22:25:43+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/",
+   "title": "Divided Arizona Utility Regulators Pass Major Rate Increase Requested by Arizona Public Service",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-18T22:11:38+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
+   "cats": [
+    "Politics",
+    "Arizona",
+    "Arizona Corporation Commission",
+    "Arizona Public Service",
+    "electric",
+    "electric bills",
+    "electricity rates",
+    "utilities"
+   ],
+   "description": "After 14 hours of public comment and debate, the Arizona Corporation Commission also established formula rates going forward for the state’s largest utility.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1546717672.jpg",
+   "paragraphs": [
+    "PHOENIX—The Arizona Corporation Commission voted Thursday to allow Arizona Public Service to raise the rates it charges its roughly 1.4 million customers and granted the utility the ability to annually raise rates without as much input from the public.",
+    "Starting in the new year, APS will be able to raise its rates for residential users by roughly 11 percent. How the increases will break down for customers is still being determined, due to last-minute amendments to the plan.",
+    "The commission, which regulates the state’s utilities and whose seats are currently all held by Republicans, voted 3-2 to approve the rate hike after a marathon 14-hour session that involved hours of public comment, feedback from groups intervening in the case and debate over amendments to the proposal to increase electricity prices.",
+    "APS’ rate case has been one of the biggest issues this year in the state, with the rising cost of electricity a growing frustration for voters. The increase is the third of its kind in the last five years for APS.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Democrats won two seats on the commission in November amid a focus by the party on affordability. But they won’t take office until January.",
+    "During Thursday’s session, the commission also gave the utility a greenlight to use formula-based rates, which allow companies to come back every year for rate increases to more quickly adjust to inflation and expand energy resources without a formal hearing and rate process."
+   ],
+   "lede": "After 14 hours of public comment and debate, the Arizona Corporation Commission also established formula rates going forward for the state’s largest utility."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/18/wrong-yale-climate-connections-climate-change-isnt-causing-skin-disease-despite-what-an-opinion-survey-may-say/",
+   "title": "Wrong, Yale Climate Connections, Climate Change Isn’t Causing Skin Disease, Despite What an Opinion Survey May Say",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-18T22:06:00+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
+   "cats": [
+    "Alarmism",
+    "Bad science journalism",
+    "Surveys",
+    "climate realism",
+    "Yale Climate Connections"
+   ],
+   "note": "Skeptic blog",
+   "description": "A survey is not a disease registry. An association is not proof of causation.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/ycc-skin-health-screenshot-featured-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "In its December 15 article, “ Dermatologist warns of climate change’s effects on skin health ,” Yale Climate Connections (YCC) reports that a global survey of dermatology professionals found they were concerned that climate change was causing increases in skin conditions, including rashes, inflammatory diseases, and infections. The article presents these concerns as evidence that climate change is already threatening skin health, despite offering no data or research evidence that there has been any global increase in skin disease, much less an increase attributable to human caused warming. This story falsely presents a collection of familiar medical conditions and environmental exposures as if climate change were making them worse, despite presenting no evidence of that – opinion surveys aren’t substitutes for real world data.",
+    "The article features Dr. Esther Freeman of Massachusetts General Hospital, who explains that heat and wildfire smoke can aggravate eczema and psoriasis, flooding can promote fungal infections, and changes in mosquito and tick populations can affect diseases that sometimes produce skin symptoms.",
+    "None of those observations is surprising or new. Heat rash has existed for centuries. Fungal infections thrive in damp environments. Smoke can irritate skin, and mosquitoes and ticks have transmitted diseases throughout recorded history. While all that is true, there is no evidence climate change is making any of the underlying irritants – wildfires, humidity, insects, etc, worse.",
+    "The research behind Yale’s report was presented at the 2026 European Academy of Dermatology and Venereology Congress. According to the research announcement, representatives from 136 countries provided information about perceived changes in skin disease associated with climate change. The headline finding was that 42.6 percent reported changes in prevalence or severity that they attributed to climate change. Notice the word “attributed.” Opinion isn’t science and attribution is not evidence or data: that’s the distinction.",
+    "The survey asked health care representatives about changes they believed were related to climate change. It did not establish, through an thorough examination of long-term medical records and climate measurements, that those changes were caused by supposed man-made warming.",
+    "Nor did the findings establish how much of any change resulted from temperature, pollution, population growth, improved diagnosis, changing healthcare access, or other factors. Among respondents from the African region, 42.9 percent were uncertain about climate change’s effects on skin disease. That’s hardly the picture of an established worldwide medical trend.",
+    "The study may help identify concerns worth investigating, but professional impressions cannot substitute for rigorous analysis of disease incidence and causation. Asking people whether they think climate change is affecting skin disease is not the same as demonstrating that it is.",
+    "Yet YCC moves from those perceptions to the conclusion that climate change is increasing the risk of skin conditions. That’s a substantial leap."
+   ],
+   "lede": "A survey is not a disease registry. An association is not proof of causation."
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnVNUHFkeUg0bTBDcEQxY2lCTjFvdlRkbGM1Zm1LUU51R1ZyQjBBNVpESEpNekR2TU9fSXJaVzFjOHl3VVEzTGd1Sm5SNDFCeXZkc1VaSEhOZ3B4WnBhRmx2RFVzV0oydXVQMHRadkFzaXZVUWVpTURyZVZ1T1BuMEU5bEdDY2gwbDFLLVZRdUo2dXB1SWV3?oc=5",
    "title": "The World in Brief: Putin calls for more troops on NATO borders; BoJ raises rates",
    "source": "The Economist",
    "desk": "opinion",
    "published": "2026-12-18T21:25:40+00:00",
    "seen": "2026-12-18T22:01:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5",
+   "title": "France passes 2027 budget, Macron's last, ahead of presidential vote",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T21:18:18+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -91,12 +193,70 @@
    "lede": "The Trump administration has certified an application to explore and recover polymetallic nodules in the Pacific Ocean."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS1RlcFFYTVY0azd3am0xd29vODA0aGpaN09aeWp0VXd3ZGZmazFpY3RkWElPeUhFUW15MzJvV3dqSHVOM2Z5RU1zeWhRSEsyMXF1Yld1VEdPdVFSS2pSSGhKb0s3Z214SnFBYjNSTzR0Z2ZaOThZcmhCRjRDSlRsZGVmTElmOXdleU1Cc0ZVV1lKZHRwT0lTQWZxRVQtV0RkLWthU0w2NjBaZnNKU3lEdGJEeklwUQ?oc=5",
+   "title": "Lula to Tap Close Adviser as Foreign Minister Amid Trump Dispute",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T20:11:04+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
+   "title": "Iraq militia rejects weapons confiscations, defying prime minister",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T20:04:18+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTG8zYnBPMWlxVU1PelVDN3dfNmExeEJDa2MyT1E5UnZoZE9kQ29tQ1BBMEd1S0VFemVPM2NGODdNMHdUeDYzM2UyX1lVZGRIRmNpeUxOV205UlRQbGhBd2hOY2o3V2EzTVZxMExLZUwxMTlla2RrazNzUGdyM25OM2pCWFVwYVd5MVZONzBoa3diVnZ4MHFFQ2xiSjc?oc=5",
+   "title": "Donald Trump’s Epstein problem isn’t going away",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-18T19:50:32+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
    "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
    "source": "Reuters",
    "desk": "reporting",
    "published": "2026-12-18T19:21:40+00:00",
    "seen": "2026-12-18T22:01:28+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw?oc=5",
+   "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T19:10:09+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGNFMUs1MF9abDZwSVZXaWxpd2FLVHJmOGczZDFnb2pESW9hMjBYQmRrOUcyckFXRFhuWW5OOWVlVld3V05Mdjhtak1lQThiUkx5akxwaTkyNWRCT0dOZmRzV3owVTdUQ25BY09GNWJKd1lFNm5hRTlfdWpIX0N5TGwzRlJjMUh5eXpLaEt1b0ljanF0WTc3Qi1wMEMzRGRZQWlLbWhuQll4SXROUzJPclE1d1U1amRpLTlYT2NNTWFKUFI0c0E?oc=5",
+   "title": "Spanish judge drops Betancourt investigation for now over missing US testimony",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T19:04:34+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -227,6 +387,30 @@
     "Join The Heartland Institute’s Anthony Watts, Sterling Burnett, Linnea Lueken, and Jim Lakely for another weekly 90-minute dose of fun and spirited discussion on Friday, December 18 at 1 p.m. ET on YouTube, Rumble, X, and Facebook."
    ],
    "lede": "We will come bearing gifts with our picks for the Craziest Climate News of the Year."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFduREtlOUc3N3FiWjJ4V0Q0cl95QmlWd0EzQXZmVjVRaFdTY3BJQ0l0X2Y5Q2IweHdmd0pscFhoMUJUbnFoYzM2NGxlYUdPT0tJVElCSDZPNmhKRjdxaFZVWVkwSWI1TDNWNUQwdnljM2JJclhOaFZvSUNmTFR5Q3ZyNXM1a2h3Q3Y4dzc5c2gxM2E5SDhXd1Q3TS1ueXh0Q3Vham5pcFh5LS0wUkM4LXZ2NzNkQWozMG9JZThCZXFjMmY5NXM4Zg?oc=5",
+   "title": "Ford recalls more than 343,100 Mustangs in the US over airbag deployment issue, NHTSA says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T16:50:09+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw?oc=5",
+   "title": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T16:36:29+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYWNMRG50LTZ1Tm1yRGgtZGJiOHNkbFZGUWlKZHViMGRPOUI3M2NtanNtdFhabVZ0bVNOaEFHRnJ4c3Y2bWE0LV9MZ3ppZHRocmZGcU1JeUFiYnZVUHNWR3RHOXlvZ2RMcHppTGxjN2lVaW5DelU1ZXZWTE94Q3NuWWZGOWg3MnprOHh4czVITEdTREg3N2tkR2RBZ2FvWDFjOExDeUNhM3UzY1FXNWhnek1qTGVnY05sVExYVWlB?oc=5",
@@ -1250,6 +1434,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVkZSdjJTekpPcl9mQVplX2N1NkVETzZJUjhBaUVMZzdFOUREQTlLUWZ2M3pmTW5zajRYenMxZUxWWnZ1c2dSNW10ZEVjNER6UXJ4WVJrNnBLMDR4WExXcVIyZEEwS2Nhb042MFA3Z1dqUEc3RVN4Rld3XzZCT2RfNDNCVWRTWjBsUHBnMVB3?oc=5",
+   "title": "Why 2026 didn’t crush the global economy",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T17:09:05+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbTFmVjVrVHV5S2E5dzdHUXBrTVdnZkdXaC1UOXRUOWNvNWZxdGFvZ2VmSmU3bDQ1NmVSZ2pGYmxLY0dBN0pqUGUyV0hfbmhEUGVybWRqZmNMcHYyc2l2SkZ6U3p1Sy1sRHFBZERWR3BIQ29rMEc0MWZWNUl3aXFJN1F6ZmhjWm5kQTZTS1VuaHdaQWVaUDF4M0JUSlJfMG1GeWg2dEdHTTB6Z2dFUm5oYk16Q1pwX0toUUlIZnlfX1BTZGFiTlR1Qg?oc=5",
    "title": "Blackstone Bet Signals Major Shift for $105 Billion Pension",
    "source": "Bloomberg Green",
@@ -2035,6 +2230,17 @@
    "desk": "reporting",
    "published": "2026-12-17T10:23:12+00:00",
    "seen": "2026-12-17T15:07:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOekhRMDJocUVoSmVENWZpelVqVGFHc0pueGlCZFI2ZlJxN0E5akswMi1CVDAwV1M2OVVYQjFFNUJleU9kMC03Y2p1QkFRb0huXzFXX2JrWnhucEtheHNpMnpPZUFYejF3QTN2LU1ydi1YYUNqVVpGbnpiekNMOTR0dEJoS19NR2FPRkR6ZFpUUzR4eDVINUltdTRFUmtMaHByeVlXQQ?oc=5",
+   "title": "Plot Twist newsletter: The real mystery of Agatha Christie",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T10:21:08+00:00",
+   "seen": "2026-12-19T01:20:00+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -8064,291 +8270,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts/",
-   "title": "Southern California Will Make 90 Percent of Water Cuts State Needs to Meet Colorado River Plan",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-10T22:44:27+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "cats": [
-    "Politics",
-    "Arizona",
-    "California",
-    "Colorado River",
-    "Colorado River Basin",
-    "Nevada",
-    "water rights",
-    "water shortages"
-   ],
-   "description": "The cuts announced Wednesday will help stabilize water supplies for two years; the federal government moved to dismiss part of a Nevada lawsuit over management of the river after that.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/ARV02570-2-1024x683.jpg",
-   "paragraphs": [
-    "LAS VEGAS—The Metropolitan Water District of Southern California announced Wednesday it will shoulder more than 90 percent of California’s cuts in water allocations from the Colorado River over the next two years.",
-    "The announcement at the annual Colorado River Users Association Conference in Las Vegas represented the final major piece of the puzzle needed for Arizona, California and Nevada, which make up the Lower Colorado River Basin, to reduce the amount of water they use from the river in line with what the states initially proposed this May. The Lower Basin states’ proposed cuts are now part of the federal government’s plan to manage the Colorado River for the next two years.",
-    "But while Wednesday’s announcement from California helped flesh out what the next two years of water allocations from the river will look like, the two other Lower Basin states saw the Justice Department move to dismiss part of their lawsuit challenging the federal government’s plan for the river beyond 2028.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "In August, Nevada sued the federal government over its plan to manage the river, and Arizona later intervened in the case. Although the two states still plan to follow the first two years of the federal government’s plan cutting the Lower Basin’s water allocations, they argue the Department of Interior’s cuts after 2028 violate federal laws and the agreements that govern how the river is apportioned, also known as the “Law of the River.” On Wednesday, the Department of Justice filed a partial motion to dismiss the two states’ Law of the River claims.",
-    "Decades of overconsumption and climate-fueled drought have depleted the Colorado River to historic and dangerous lows, imperiling some of the country’s most famous landscapes, largest cities and most productive agricultural land. The river supplies 40 million people, 30 tribes, seven states and Mexico with water.",
-    "The Metropolitan Water District of Southern California will leave 818,000 acre-feet of water in the Colorado River over the next two years. The contribution equals what the agency receives from the river on an annual basis. Tuesday’s agreement will likely be finalized in about a month, MET officials said."
-   ],
-   "lede": "The cuts announced Wednesday will help stabilize water supplies for two years; the federal government moved to dismiss part of a Nevada lawsuit over management of the river after that."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/10/new-sokal-hoax-drops-a-criminology-journal-publishes-knot-criminology/",
-   "title": "New (Alleged) Sokal Hoax Drops. A Criminology Journal Publishes “Knot Criminology”",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-10T22:00:00+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "cats": [
-    "Bad science",
-    "Peer review",
-    "Sokal hoax",
-    "Springer Nature"
-   ],
-   "note": "Skeptic blog",
-   "description": "Critical Criminology has published a paper arguing that ghost, fat, green and space criminology are all knots. It cites Sokal's 1996 hoax as a serious source, offers no data, and went through peer review.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/2026-12-10-knot-criminology-feature.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "The Springer journal Critical Criminology published “ Knot Criminology: Towards a Topological Turn” on December 7, by Ian T. Adams of the University of South Carolina and Matt Logan of Texas State University. The paper says that ghost criminology, fat criminology, green criminology and space criminology are, on close inspection, all knots. I found it through a post by Kath Murray on December 8 that reads “Can’t believe that Reviewer 2 fell for it.” She was quoting Professor Alice Sullivan, who wrote:",
-    "That is a reference to Alan Sokal’s 1996 paper in Social Text, which he later explained was a parody he had submitted to see whether the journal would print it, and to the 2018 Grievance Studies affair, in which Helen Pluckrose, Peter Boghossian and James Lindsay got a string of fake papers into gender and cultural studies journals. Whether this one is a hoax is not settled. Adams, replying to a critic on X on December 8, wrote:",
-    "Finally, I reject the notion of a “hoax.” Knot Criminology approximates the same level of prediction that award winning “Ghost Criminology,” but has the additional benefit of being rooted in maritime tradition and mathematical knot theory, both of which are an advancement on Ghost Criminology and “hauntology.” If it’s good enough to win article of the year at the British Journal of Criminology, it’s good enough for Knot Criminology, no?",
-    "He has also posted a “Knot of the day” that finds a knot in another journal article. The paper’s own reference list includes Sokal’s 1996 article, cited in the text as an example of “bridging of quantum physics and the implications of a postmodern liberatory science.” There is an archived copy of the journal page in case the original goes missing.",
-    "Knot Criminology responds with a portable framework that places criminology’s proliferating critical turns into relation by treating crime as a knot—one continuous loop whose crossings bind structural forces, cultural narratives, and embodied lives. […] We reimagine the Gordian knot as an Andean quipu, and show how coordinated re-spacing of crossings creates slack and reorients desistance work.",
-    "The method is to pair each of the four criminologies with a rope knot. Ghost criminology gets the trefoil, the simplest knot there is, because it has three crossings and ghost criminology has three themes:",
-    "Ghost Criminology identifies three spectral strands whose convergences produce precisely such entanglements: (1) apparitions and the (in)visible, (2) the necrotic and (in)corporeal, and (3) dead or haunted spaces. […] Within Knot Criminology these three provisional motifs intersect in the trefoil, the simplest non-trivial knot, whose minimal diagram has three crossings.",
-    "A trefoil is a one-component knot whose minimal diagram has three crossings; those crossings do not mathematically require three distinct causal forces. Here we use them as an illustrative convention for placing three provisional motifs into relation. Other motifs or mappings could be substituted; the analytic question is what the chosen configuration makes visible and what it leaves out."
-   ],
-   "lede": "Critical Criminology has published a paper arguing that ghost, fat, green and space criminology are all knots. It cites Sokal's 1996 hoax as a serious source, offers no data, and went through peer review."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSFgxdXI5cEZBZmxuc2FPXzVVX05QdjZidmc4bXZOU1F0dGE2ZkhhRkowZHlaV2pkbkhmck1SV2tCLWE2Y0IyRGRYQ3hXdGIyUFJnd2EzWHZPd1ZWa2VldDJzRXRKbDZ4QTlXci1XbE05ME5BUldoUjVVSnl5bFNPTHlES21rMDQ0d2JEU3RpSHpXRmU2aXJISGg2c196YnVueDlLVXQxVzFfekg3RVJuanROY1FJaFNGWFlQYmdYVlNrOERUeHRiVmY0dmZYTkdjcTZ6OVlFZUFtdU92VEVha21DQQ?oc=5",
-   "title": "Mercedes board approves labour deal including cuts to executive bonuses",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-10T21:28:29+00:00",
-   "seen": "2026-12-13T00:12:30+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/",
-   "title": "Rock Patterns on Moon Reveal Hidden History, NASA Scientists Find",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-12-10T21:11:31+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "cats": [
-    "Artemis",
-    "Earth's Moon",
-    "Goddard Space Flight Center",
-    "Lunar Reconnaissance Orbiter (LRO)",
-    "Missions",
-    "NASA Centers & Facilities",
-    "NASA Directorates",
-    "Planetary Geosciences & Geophysics"
-   ],
-   "description": "The pattern of rock distribution across the Moon could reveal clues about a region’s geologic history.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/M170605553LR_thumb.png?w=1000&h=1000&fit=clip",
-   "paragraphs": [
-    "Boulders of various sizes, up to about 65 feet wide, are scattered across the Moon’s surface. These boulders were ejected from the site of an impact in an ancient lava flow. The image was captured in 2013 by NASA’s Lunar Reconnaissance Orbiter’s Narrow-Angle Camera and covers an area about a third of a mile across. NASA/GSFC/Arizona State University",
-    "NASA scientists studied how rocks are distributed across the Moon’s nearside lava plains to figure out what that pattern could reveal about a region’s geologic history. Using estimates of how rocky the surface is, based on surface temperature measurements from NASA’s LRO ( Lunar Reconnaissance Orbiter ), and referencing existing maps that estimate surface ages by counting craters in LRO images, a new study found that rock abundance gradually decreases as surface age increases. This is because the longer rocks sit on the Moon, the more time there is for them to be shattered into dust, called regolith, by asteroids, meteoroids, and other objects colliding with the Moon. Another option is that a thicker blanket of regolith in these areas may cushion impacts causing fewer rocks to spew from deep below the subsurface. Notably, scientists reported in Geophysical Research Letters on Dec. 7, that rock abundances decline significantly on surfaces that are about 3.5 billion years old or older. This could be a clue that a period of solar system history marked by heavy asteroid bombardment may have tapered off around this time, allowing more rocks to accumulate once the stream of collisions subsided. The study also found that rocky areas tend to be clustered around small impact craters, groups of secondary craters (made by debris thrown from a large impact), and tectonic faults. For future Artemis crews, the Moon’s rocks could be more than obstacles underfoot. Samples from clusters of rocks could help scientists piece together how impacts reshaped the lunar surface and what that record reveals about the Moon’s early history."
-   ],
-   "lede": "The pattern of rock distribution across the Moon could reveal clues about a region’s geologic history."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGJQWjRjN2hmTkZ6ZXAyZ1lZUW1jS3NBSEhHdDBLYXFMVWUzRWhuWHF0QzRoRUw2MVBPS3RQZTFNcjA1S2UxQXM2dEtlTmlMVFJOTTdmMThNOFNMeGxDRXdHNGNuYUpSVFRrSTRReVRKU050VTh2TE11dWVlazg0RXpfbUJScHc3RW94ajNRQThxVURwX1ByNDdWMWNReG8wd3VsZ3dIcjFJUUhseEhvcjdXR1Q?oc=5",
-   "title": "Trump Administration Stalls Release of Toxic Pollution Analysis",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-10T21:07:01+00:00",
-   "seen": "2026-12-11T15:18:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR0pQemZPUnZPYl9nVUJJbktHb1VINWoyYWVQNTE0NG5oeVpTeWcwSlhyUHJnZVdZSllWaFZ1bEZCbWp0ckhxYnpWVkFWYjlMZkRReUJwYUQ3Mzh2bnhCWTZYWEtzWkptZGdzQ1BNcERmTkxtVDY0LXhiZ2xaX2tWUW41Qk1DZDhNNmppTzRNRWV5Nml5RUpyeFJQRTd2elVnNVdSTUJrRjByS05BYVpsRDI1UElFYjRPZnlrY2VTZ1M5ai1lSHE4dXRramI?oc=5",
-   "title": "Mercedes labour pact clears final hurdle after managers accept bonus cuts",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-10T19:49:07+00:00",
-   "seen": "2026-12-14T05:06:32+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BQmxXbklCazBFNUFhalpVY3NBUExLX1cyRmxDQWpHelNJNDg1REp3cFRINEZhWlB3OUc2R25wd2hzelpsSHZvRmplM1dtVkFVbk5zMlJnYkY?oc=5",
-   "title": "Will 2027 be the UK's hottest year on record?",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-12-10T18:53:33+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPazg2b1VLOFJZZ2RUcXN2NFhtaGpiSUJMaTQ5T1VpemlTT0hfMEgtTFJINGNNTDVCWENtYUVNN1pVSk9XSGtWcUozZlI0bzZaVmVfNWZUWkxsTEdhRUpvMXZLRzBMWVFsdTY2d3VWNjJLcUhxYmRWWTB6dzFJMTdQVG95Q1hJMkNTdGJ1RW82ZHJtQmtYdjA0eVZqVERBVm5MSHJnRk81cE01bnJIVjkwQTB5ODUtd0Rm?oc=5",
-   "title": "Bristol Myers strikes more than $1.8 billion Halia deal in blood disorder push",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-10T18:49:11+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/rising-seas-could-cause-a-mass-exodus-from-new-jerseys-coast/",
-   "title": "Rising seas could cause a mass exodus from New Jersey’s coast",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-10T18:37:11+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "cats": [
-    "Eye on the Storm",
-    "Feature Article",
-    "Weather Extremes",
-    "flood",
-    "Jeff Masters",
-    "New Jersey",
-    "United States"
-   ],
-   "description": "Two coastal counties could lose a third of their population by 2055 as flooding, insurance costs, and declining property values take their toll.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/12/usace-beach-nourish-nj.jpg",
-   "paragraphs": [
-    "The Thanksgiving nor’easter that drenched portions of the East Coast is just a preview: Flooding is set to become an almost daily problem along portions of the New Jersey coast, driving down property values and causing some counties to lose a third of their population by 2055, according to a projection from the First Street Foundation.",
-    "New Jersey’s predicament is just one example of the wrenching challenges faced by coastal communities as they grapple with accelerating sea level rise, driven in part by human-caused climate change. In the coming decades, the costs of beach renourishment programs and sea walls will likely rise out of reach for many communities. The state’s pioneering buyout program has helped residents retreat from the shore – but it’s serving only a tiny fraction of the number who will likely need to move.",
-    "Under NASA’s intermediate-high scenario for sea level rise, within 30 years, the number of coastal flood days in Atlantic City, New Jersey, will approach 300 days per year – nearly every day.",
-    "Chronic flooding disrupts people’s routines, livelihoods, and homes even if their own properties aren’t directly affected. In fact, the population isolated by chronic flooding can be more than twice as large as the number of people actually inundated. For example, a two-foot rise in sea level would inundate about 48,000 people in New Jersey – but isolate about 115,000, according to a 2023 paper (and companion website) in the journal Nature Climate Change.",
-    "And long before a region becomes permanently inundated by rising waters, coastal property is likely to suffer a significant loss of value and partial abandonment as roads, power plants, water facilities, schools, and fire stations are affected. Even properties on high ground can be devalued if served by a main road or infrastructure that floods.",
-    "In New Jersey, infrastructure at risk of flooding at least twice yearly by 2050 includes 23 wastewater treatment plants, 48 EPA Superfund or other toxic waste sites, and many fire stations, police stations, schools, post offices, electrical substations, and public housing facilities, according to the Union of Concerned Scientists.",
-    "A 2025 study by climate risk modeling firm First Street Foundation found that one-quarter of U.S. census tracts fall into its “climate abandonment” category: high-risk areas experiencing population decline and insurance premium spikes that could lead to a sustained exodus of residents by 2055. Two of the firm’s top three U.S. counties at risk of climate abandonment were in central coastal New Jersey: Ocean and Monmouth counties, which have a potential net population loss of about 33% by 2055.",
-    "First Street’s flood model is proprietary and has been criticized as a black box that outside experts can’t fully analyze. Nevertheless, any drop in population approaching 33% by just 30 years from now would be a radical change: Ocean County was the fastest-growing county in New Jersey between 2016 and 2025, with a 14% gain in population. Monmouth County grew by 4% during that period."
-   ],
-   "lede": "Two coastal counties could lose a third of their population by 2055 as flooding, insurance costs, and declining property values take their toll."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbFR5TmtFVXllNU1sTlhnLXpxQlQ1dXpJVnd2MGRRcUZTUmhFYkpLbVpNdWNxVGEtRUp4WjRyWDNwZTZydUJzMEZvOTBKejROVUV1NXVqd1JrUnFUWWtSSUczVzJHNU96MWRqTVVUSWhnX2ZzSE9Id2dkYnk0aTJUWWZqZ3V0R0dGTy1uN2NVODdVdkxfUGc?oc=5",
-   "title": "What the biggest and newest Guggenheim reveals",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T18:32:13+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUR4MWZVaFRvNVdwZmlxR3V2VFVYLW5scEdnV21RNm1LRUhIYTZXYV8xOUxIWXVJb2pNclRPaDBRTlBMSkppMXYzV25lS09WekljY3NZSTBuQlFOQlFpN3kwcFRIYlI0NlRkOUplNlZBSm9Yd0NqWDlYX1BobEg2QWl6UnlzRXBENU9ERHV0eEFFQTdXODgzalEwVFloYVd0Y0RHSl9VOHZWTjQ?oc=5",
-   "title": "The Ukraine war is among the deadliest in two centuries",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-10T18:18:02+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/10/mastering-artificial-intelligence/",
-   "title": "Mastering Artificial Intelligence",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-10T18:04:00+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "cats": [
-    "Artificial Intelligence",
-    "AI",
-    "ChatGPT",
-    "Grok",
-    "Just Facts",
-    "Just Facts Academy",
-    "Large Language Models",
-    "LLMs"
-   ],
-   "note": "Skeptic blog",
-   "description": "AIs are merely tools, not oracles, so you need to treat them with the same skepticism as any other source. Remember these systems are built by corporate empires, not angels.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/just-facts-how-to-use-ai-like-a-jedi.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "The AI revolution is here. The future has arrived. Artificial intelligence is empowering humanity like never before.",
-    "Students use it for homework. Entrepreneurs create agents and start companies. And parents are asking it, “Is it good if my daughter calls me a ‘chud’?”",
-    "In this Just Facts Academy lesson, let’s discuss the type of AI most people use, how it can twist, invent, or ignore facts, and how to wield it like a Jedi.",
-    "Some of the most popular AI systems are chatbots like ChatGPT, Google Gemini, Claude, and Grok. These systems are technically known as “large language models,” or LLMs. [1]",
-    "As explained by one of the world’s largest semiconductor chip manufacturers, [2] LLMs are “typically trained on datasets large enough to include nearly everything that has been written on the internet over a large span of time.” [3]",
-    "As most of us know, LLMs process rocket-loads of data and provide very human-sounding answers.",
-    "AI can write code at warp speed, tell you how to cook a Wookie, and rewrite the latest Taylor Swift song as a rap by Mickey Mouse.",
-    "LLMs can do a lot – fast. However, it’s important to understand that although they “can recognize and interpret human language,” they don’t “truly understand” language “the way humans do.” [4]",
-    "Furthermore, like other computer systems, “the quality of their output depends on the quality of their input — that is, the information used to train them.” [5]",
-    "To use this powerful tool like a genius, it’s important to be fully aware of these four glitches in the matrix."
-   ],
-   "lede": "AIs are merely tools, not oracles, so you need to treat them with the same skepticism as any other source. Remember these systems are built by corporate empires, not angels."
-  },
-  {
-   "url": "https://www.climatechangenews.com/2026/12/10/high-court-rules-new-zealands-climate-plan-is-too-weak/",
-   "title": "High court rules New Zealand’s climate plan is too weak",
-   "source": "Climate Home News",
-   "desk": "politics",
-   "published": "2026-12-10T17:51:20+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "cats": [
-    "Justice",
-    "News",
-    "Politics",
-    "Climate litigation",
-    "New Zealand"
-   ],
-   "description": "The government is considering its response to a judgement that its emissions reduction plan puts at risk the country's legally binding carbon budget",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.climatechangenews.com/wp-content/files/2026/12/NZ-sheep-and-cows.jpg",
-   "paragraphs": [
-    "New Zealand must draw up a new plan to cut national greenhouse gas emissions after its latest version was ruled unlawful by the High Court, in a decision that could influence the formation of the next government.",
-    "This week, the court found that policies and strategies in the country’s second emissions reduction plan (ERP2) do not provide enough confidence that the country will meet its legally binding budget for greenhouse gas emissions which runs to the end of this decade."
-   ],
-   "lede": "New Zealand must draw up a new plan to cut national greenhouse gas emissions after its latest version was ruled unlawful by the High Court, in a decision that could influence the formation of the next government."
-  },
-  {
-   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/10/ben-jennings-forecast-extreme-heat-2027-cartoon",
-   "title": "Ben Jennings on the forecast for extreme heat in 2027",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-10T17:36:42+00:00",
-   "seen": "2026-12-11T00:14:17+00:00",
-   "cats": [
-    "Extreme weather",
-    "Film",
-    "Climate crisis",
-    "World news",
-    "UK news"
-   ],
-   "image": "https://i.guim.co.uk/img/media/42350cdac9c5335c5cf8ad6b854427f20543bd5b/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=01934e8f23899cfb5cd2f2a9e3d008ab",
-   "ftries": 1,
-   "fetched": true,
-   "description": "The Met Office expects global temperatures next year to average 1.7C above preindustrial levels",
-   "lede": "The Met Office expects global temperatures next year to average 1.7C above preindustrial levels"
   }
  ],
  "dropped": [

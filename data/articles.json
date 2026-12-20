@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-20T06:23:44+00:00",
+ "updated": "2026-12-20T13:22:25+00:00",
  "briefing": {
-  "headline": "Fossil fuels, AI’s power demand and extreme heat",
-  "period": "Dec 13–19",
-  "made": "2026-12-19T14:14:08+00:00",
+  "headline": "Extreme heat, fossil fuels and AI’s power demand",
+  "period": "Dec 14–20",
+  "made": "2026-12-20T13:22:25+00:00",
   "bullets": [
+   {
+    "text": "The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis…",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+    "theme": "extreme heat"
+   },
    {
     "text": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
     "source": "Carbon Brief",
@@ -18,22 +24,16 @@
     "theme": "AI’s power demand"
    },
    {
-    "text": "The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis…",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-    "theme": "extreme heat"
+    "text": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
+    "source": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+    "theme": "record warmth"
    },
    {
     "text": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
     "source": "NASA",
     "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
     "theme": "oceans"
-   },
-   {
-    "text": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
-    "source": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-    "theme": "record warmth"
    },
    {
     "text": "A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño.",
@@ -44,6 +44,124 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWhjdHRmTVkzc3VZY3R2d0FHS2h6ZDQxbjJEaEQ2QjJpcnZjYUVvVUMzd083LTZBMzIyM093SnVLQ0RxZEJXNEJoQjduNUkybEhVUkhNS1hnNVY3dFlDdzhFUmxzdUdwTXhQZVlMOFdvZEpiYmZJLXhXUlY5T1hfWG12Qk1NNDFYcXhmelpyZ3dBMXQyZTM4MGtKMXAzWlVWVm9meHl1MFo3YUIzX3NuMWdEZU1TTVRKYTRodWtNQkVabExFTmRn?oc=5",
+   "title": "For some young conservatives, Trump's immigration crackdown hasn't gone far enough",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T12:37:50+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/20122026/federal-regulators-fail-to-enforce-animal-welfare-act/",
+   "title": "The Federal Government Has the Power to Rescue Animals From Abuse. Why Do Officials Rarely Use It?",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-20T10:00:00+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "cats": [
+    "Justice & Health",
+    "Animal Justice",
+    "animal welfare",
+    "Animals",
+    "Department of Agriculture",
+    "Department of Justice",
+    "dogs",
+    "Justice Department"
+   ],
+   "description": "Regulators default to warnings and modest penalties even as animals suffer. It’s a decades-long pattern.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1233947204-1024x682.jpg",
+   "paragraphs": [
+    "The young beluga whale showed signs of distress for several hours in his tank at a Connecticut aquarium: rolling more than 40 times, flipping upside down and floating motionless on his back, according to federal records. By 4 a.m. his breath came in heavy, wet gasps. Then dark trails of blood bloomed in his pool. Yet nobody alerted the attending veterinarian. By sunrise, Havok was dead.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "An Inside Climate News investigation drawing on federal watchdog reports, enforcement records and interviews with animal-law experts and former federal officials found that the government has for decades failed to make full use of its authority to protect captive animals from neglect and abuse.",
+    "Recent figures suggest the government’s response to violations has dwindled further under President Donald Trump, who has gutted the federal workforce. Federal data from fiscal year 2025 shows a sharp shift in how the U.S. Department of Agriculture polices the Animal Welfare Act, with financial penalties plummeting along with some other enforcement actions.",
+    "Kevin Shea, who led USDA’s Animal and Plant Health Inspection Service from 2013 to 2023, reviewed the figures and was struck by the decline.",
+    "“It looks like they almost took most of fiscal year ’25 off from pursuing Animal Welfare Act cases,” he said.",
+    "Asked about staffing and enforcement, the White House referred questions to USDA and the U.S. Department of Justice."
+   ],
+   "lede": "Regulators default to warnings and modest penalties even as animals suffer. It’s a decades-long pattern."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
+   "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-20T09:55:00+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "cats": [
+    "Fossil Fuels",
+    "air pollution",
+    "Corpus Christi",
+    "ExxonMobil",
+    "fossil fuel industry",
+    "Liquefied Natural Gas",
+    "LNG",
+    "oil and gas industry"
+   ],
+   "description": "New analysis found a decline in documented emissions beyond permit limits. But advocates say many releases are not reported.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1930880500.jpg",
+   "paragraphs": [
+    "Oil and gas companies and other industrial plant operators in Texas reported far fewer instances of unpermitted pollution emissions caused by equipment malfunctions or system failures from fiscal year 2023 to 2025, according to a report released this month by the nonprofit Environment Texas.",
+    "It was the first decrease in unpermitted emissions that Environment Texas has logged since it began tracking companies’ emission reports a decade ago, said Luke Metzger, the group’s executive director. He credited citizen lawsuits, public pressure and improved oversight by state regulators for the decline.",
+    "“We’ve seen some improvements,” Metzger said. “All of that is adding up to significant reductions.”",
+    "That doesn’t mean overall air pollution is trending downward in Texas. Companies still emit vast volumes of authorized emissions during regular operations under permits issued by the Texas Commission on Environmental Quality.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Environment Texas analyzed records of unpermitted emissions resulting from accidents, emergencies, power outages and other disruptions, which companies report to the TCEQ, in the last three years. Almost 1,800 such incidents were reported in the most recent fiscal year, less than half the 3,400 logged in 2015.",
+    "“Despite that progress, unauthorized air pollution remains a serious problem in Texas,” the report said. “Being America’s fossil fuel energy capitol means being America’s pollution capitol.”"
+   ],
+   "lede": "New analysis found a decline in documented emissions beyond permit limits. But advocates say many releases are not reported."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+   "title": "US Senate blocks defense policy bill; approves FISA renewal",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T09:17:17+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+   "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T08:14:52+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFctd2NqWUh5Ry0tQlZvNTJoVHhEVW5DUVYxRi02QWlpYURGZTltd01tSFpyWl9DRU1vMGNMY01sMXlzUWlhWU9MR0JTWVF4cDI1RHB2eXdtUHlUc0xKc05HRlRUVUx0YTJ3ZnJEY1hNWU45ek9xSGd3ZEFPYURLYlhDdnU0ZnljXzl3b25jOVU4NGgwcDNIdzBGNXE4dE1Rc20xbGhLZ0RqbkZZU2Nvcw?oc=5",
+   "title": "US Senate defeats Mufarrige to serve on Federal Trade Commission",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T07:23:34+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://wattsupwiththat.com/2026/12/19/hottest-year/",
    "title": "Hottest Year?",
@@ -186,6 +304,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRGxUYjNMZVhZMElFWXdMQU1NME9sTS1GSXNZUzNCMXVMNEF4QXJwQWN2dmRhUk0xQXQzVUxYeWphdldhVnc5MmhJWWJBN3lQS2g5blFZeGkxVVZtNW5pbnNYT0xrZkUtSE40TkhLSGRmRnBJM3loaldqc3pQSV8xRVQxWjZPYkRkd0RsZ0M1d2NKeFpvVUs2QmtvMXhlM2lTTjMxTXBPZm5LdDdSdTR2Q0txcG80cGM?oc=5",
+   "title": "UK's Prince William takes his Earthshot Prize to Australia in 2027",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T23:03:58+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5",
    "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
    "source": "Reuters",
@@ -311,6 +441,18 @@
    "desk": "reporting",
    "published": "2026-12-19T18:51:47+00:00",
    "seen": "2026-12-19T22:11:59+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS21VclNFcjg3ZWh5M21yYi05akFpd3c5YnNDX1dvY3AxaktmRmtockxPRHktUlZtT0lfSzRMb0NEbllnVy1OR3VzaEZfN1BveF9BZ01RWjdGelN4WWpUS25WUlI5Z0VqbENlZ3BfQ0lVTnotMjlSWlRETGR4NUxHV0wzMHF1YWdWLTFJc1BHUlRaMFJmQmdJYWhRSjhQNzBOSVJTd2ExcEZpcFpaazNPZ0tEeFVTRTVlNGc0?oc=5",
+   "title": "Haaland equals Shearer record with double as Man City survive Hull scare",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T18:17:50+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -534,6 +676,28 @@
    "published": "2026-12-19T12:52:02+00:00",
    "seen": "2026-12-19T14:14:08+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYV80bmZYcHVHQU81ckl6eTBoSmFZeWczY2JPMUxNZ21OUGx0NU1zc3lIQ3ZPTG1taWNKY2FIOG5jWktDSG5Ia2FtWXB4bkJRMkxWbjlNRGZndGlCMlJJb2E5dGpZQWVIVVdXa2QwWjJvc2tPYkgzOUpQb3BodzdpZ1NXUThSYjNLUW9wdzhUMWVGeUFCam1sVDJ1UUtPMXhIR1pFUGFOQ1hid3hYbjU5bUppYVl1cy1uYVpsTw?oc=5",
+   "title": "The Jensen Huang China-Flip Scenario Has Precedent",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-19T11:45:01+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkREXzBPNjZaSlMzN0o3U1BfVlJkVnhjZy1uTE9VNHI2cmpNZ2tPdEJfb0hJSUl2RDJnR0gzRm5jT2c3QlpzQzB2XzhqZnFaTXVmUkF5bzBFSHZpd3EtdjdXNUNBSGJmbHViQWgxOGY3RkNsM0hsd3RuVW1vbTVDZ3l6QWtOSWRjRmRjQldCT1EwQk8xWkxEVVNJZHd0dUlqM1hGQWY0RWdITFZQZzlXSQ?oc=5",
+   "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-19T10:57:43+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -875,6 +1039,17 @@
    "published": "2026-12-19T00:33:43+00:00",
    "seen": "2026-12-19T14:14:08+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSjdwWVlDMnZLY2ZmVTRUTlI1NUtnai01UW9PYklfQkZLZ1BDeU4wRXdOb1QwWVJKYm42bTFERW9SLU5tV1MxRmxBM1hqS0Z0MkxtOEdZY29KSU1teU45QzVtYzZoN2pubTNnd0ZodTQxQ1ZNMHd2ODhtQTJOVkxCWGxfOTMxekxOdXZFelZvZzk5LWdlemJCUlJQTVRPRGtJSndoOGpfcGpDTS15S1E?oc=5",
+   "title": "Guggenheim Partners’ Strife Lingers After Probe Pullback",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-19T00:09:21+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1342,6 +1517,29 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT2FhUkdUM1V3UHRhM1AzTjRncFZ1T0oxbE85ZjVOTnpyUUtIQ1J2YUIycm1fVzRHWk1PNEthaU9OX0VMV19qT18ybGlzYlVqU2NtSkZLeVdONkQxV0FQemJzV3JibEF6M0ZlVjFkTENWeXc4ajZPYzExWmtTR0FjQnd2OURGZmg4RWMtdEFsTGkwZHcyeWVsSHdDM05Zc19qSlR5eDVwUmFtRDZuT3E4R0t5RjJxWjFMOWlmNjBPUDZVeU1JQWc?oc=5",
+   "title": "Billionaires Build Bigger, Higher on Miami’s Sinking Waterfront",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T17:48:59+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZG5kUTg5VU5iNTE0X3pQd2ZVUHdHaExnTXNqREx2YkV0eTdtajRieWk2Y3E0YUZISWN4X2NVcFdHMmhkVUVsaVJCdzhfOVYtWmo5U2Rib1o3QWNCVzlDVE1RdjVnLUVLbHlfY1M3QWc1NHRFZDN5ZTJNU2I5cUY0ZHdCMXBveTl3ODBYZDFwaEFyLVlFdjJqQjA2aTNqQkZiU3YtbUxKSUltbmhtWTdMNW01VQ?oc=5",
+   "title": "Iran investigates shooting that killed four at Friday prayers",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T17:36:43+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/18/live-at-1-pm-et-crazy-climate-news-of-2026-the-climate-realism-show-229/",
    "title": "Live at 1 PM ET: Crazy Climate News of 2026",
    "source": "Watts Up With That",
@@ -1461,6 +1659,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GNldwaV9DLVI2MERTOC1uenkxOW52cE9YbDc1RU9jZjBWUEU5OTNiLUpMUENEaFY2bU1yN09ETFJkUEVUcVUwcEs3TEsyN2pIMEs1SEF1VGxWUE9uaERpdy1vMlBGbGEybURjVHE0aFJjZWRiVlkw?oc=5",
+   "title": "The 2026 climate wrap",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T15:51:10+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYkVBSmNxNGxpN0dYbjBEeU13Rm43bjlWa0hQU045bzBjT3lpSEd3TVFlSnd1OTVzTzFTN19BZ0lWWC1POXM5eGcxbFhsM1RxTHg2SmlFcThaZW92UkpodXJSblhRZmxmczJ4ZXBMc0dhSWd0cEVPcDl5ajdyamxDREt6Vmt0Mlh0dFQ3YQ?oc=5",
    "title": "The politics of presidential libraries",
    "source": "The Economist",
@@ -1512,6 +1722,17 @@
    "published": "2026-12-18T14:39:09+00:00",
    "seen": "2026-12-18T22:01:28+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOTRCbGVBSnppZ0JhajhaNHFSTWdFSVJGVmlaNmRTSWk4bVYwTE1lRjZMelpRR0hfRWlQaGVKbG5MMkVldVdSXzBDNlBOYmtCSzRwc3QtQi0wdzdzRG9aSElXWGlYS3BmUEl6MTl0SmNyankwYmJ6V2lseXJWZm9ubVoxMkcxNDJ6bmVGTEJ4bnNNY2RjRl9TSDRlTFQ5aFJjOGJtdFVNck5DUDhsRWNtaFRPZ2JOUWZDYjFERExmMGhwUQ?oc=5",
+   "title": "L’Oréal, P&G Expand Their Beauty Offerings With Latest Acquisitions",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T14:31:33+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1570,6 +1791,17 @@
     "It all comes down to one fundamental cause: a “U.S. oil blockade” is “starving the country of fuel and electricity.”"
    ],
    "lede": "It has to be that either Communism doesn’t work, or wind and solar electricity don’t work."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG9DUVZTQ0JxYTJDeWJLV21ETm5DR1hNODd1cDdPbkR1Rmh3S0hvSGtFd1NjVHRDeGFCWEIwWHl0VnJFNUNvOWhOMldFLXlmWHh1TUFvRlRJekZSZkdyVFA3UkQyY0NacGExNzJSWEExY3V4MmhPTTdmeEo3c2lGRmhiemo5ZmYxeUUxVU5VQ2M5NUlzWFlCREtmSEJ3UzVDQllLREFHeF8wUVVQaTVNQmotVTROUEMzUW9zTjVFWExmampOUVp3ZmZQeWd3Zw?oc=5",
+   "title": "Reindeer Herders Are in the Path of Europe’s Quest for Critical Minerals",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T13:10:21+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHJXOXMtRk44LWRyMnVxNEtyNWRHcnVpRnQ2QW1pd0ZEOFZHdzAtbGdfZWhCSWFMblZTdkVZcUxEcEpxYngtdUpXSEFvVHQzbFhLWVRNeUdkTUUxbHJ1aUFzUzZ0VjM4N2RCT29hbFBkS2dOS0RuaWpSMXgwV01oZFpJQ2w1eEYycUh1RmtEcWZJMk82RkIydmg1N3BycGlpSktUYXh6Q2UtNlJEdHMwU1ZXTHZoRmlaTkFV?oc=5",
@@ -2730,6 +2962,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLVk4YkM4LU9nSFZ6YkZqVGVNWVVfbEZoek83bUpuc3Myck5vNVlndUJQRWtORlNfV0FqTHFOcndNNmZrelBteGRpMktDZENaTE1YXzNyYS1RREtRNWhaVERoVlpDbV84Qk1nTXd3Nl9MVHMweWtjbEZZQ1EyUkVzbU8yc3ZRZWZhd2pFR2V3VUFpcllsaGFXT3dDSXZUX08tREY0T2kyRTVxQ3RXd1RXTE1R?oc=5",
+   "title": "Seeking refuge in the past",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:32:06+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVF9zM216Tk44eDQ2b3E3dnNtTG4tSklDZGdNN041LXY5MVBTbXhRQUF6ZmFSMFNBZGZZRmNHMW1ueGNQTFdDZzROMGVwYVdhYmpzLUFxb3FzVkFNZ2ExdmFhZTdpWmR3R2tsRnJ2THZXSnZNMFFSeTdXMm5fT3FlamVpQzZicGJoWG9QLVZtM3F2YXMzSVhjcGJvQmNrQTAtLUhxVl9YdjY3ajZRNkVJ?oc=5",
    "title": "Stray dogs a growing menace in Egypt as human and canine populations rise",
    "source": "Reuters",
@@ -2737,6 +2980,17 @@
    "published": "2026-12-17T15:22:17+00:00",
    "seen": "2026-12-17T23:39:05+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYV9MaDVvVkJkRThaa2NWbHJabzh5SnpXUFZvLUlFcktOS0dsNHFRTGx4ejRMUlBPUEFoZ2M1enN3TXNvcjU5d2xpTGxBUDVaUmlsWEs5M0xCcUtudFFpTDJaRWxMVmpiZHVkTk1rcWdVSm54YjlLRDlRMHI4ZFBldllkUlR1LVFiYXFRX3pzb0hEdXNZM2NYU1RXbVBNQWt0MVVBOHYzeWZoVG1BVVZwTkp6cm9wUFVDcDYxeElyVQ?oc=5",
+   "title": "The world’s largest wine cellar is not where you’d expect",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:06:55+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3552,6 +3806,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM3NOekNfWnZ6dElScTlGQTRCanhpN1lDaVZKYzFuU19VOERHUFJ0OXVRU3BXSnpJalZURXVDZG04ckpDemxpNDBCeVRWOGw0VlVWc2w5NGJrWEFRZnNhQ2o0aUF0c0VaX0dRSWJKbWFOVGZEMXJJM2J3MjRuMi1TeFhfbFhfcmJjdVE?oc=5",
+   "title": "Head in the sand: where is Saudi’s MBS?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T10:44:24+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZG9VT3BuSzlQeEItTDFXN3I3RzZXcGROZmZzVkZnenNLb3FTM2k4TjhBMVlQZmF3clNmYmp5TFFMUzVxemtpTlVScERreUp0WnRGaXRCX240Rk1GbXRxRnBtUlkyQ2tjT2oxYjYxT01xVXNqNzRNcExnUnR1YV8wOVFyQmJfaUxQbTAtSVYzVkMxZkxyLXc?oc=5",
    "title": "The man who saved savers over $570bn",
    "source": "The Economist",
@@ -3721,6 +3986,17 @@
    "desk": "reporting",
    "published": "2026-12-17T08:41:57+00:00",
    "seen": "2026-12-18T05:27:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORUFfek92RGlLQzZDeXh3dFgyMTQ5MTRLXzNleTMzbUFqUENVSU9ValFKcjFBWUdRQUdDWF9sYmVrTDYzeFRzZi1icV82ZGluQW1za0dMLTBhejZUcG9GcGpiUGFiR0o5SVh4dTd5STMzcUp2Q1c0bFpxdDBkeUlIaG1tT3JLdzl3Ql9BU2MzRnFFRFBQOHY0aTQxVVZ6M2FmTjZQeTJINFhSeUxJak9KcTRzbzROT1pTMTFCSTktdHozVjVxbVJr?oc=5",
+   "title": "Jim Chalmers Has a Sobering Message for Australians Heading Into 2027",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T08:00:00+00:00",
+   "seen": "2026-12-20T13:22:25+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7630,343 +7906,6 @@
    "desk": "reporting",
    "published": "2026-12-13T22:00:17+00:00",
    "seen": "2026-12-14T05:06:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2g3YnYwcTIyMHJ4R080SXNPdlFrM2IyeEFfcnR5Y1NUX3lWTXkwQkcxM2xBb0M1WDdwRWtjWnRuR05HSlNDeEU4WU5WLVhfcm4yUnJyb3Q5T0hsNmstUDJTOEVWdWFPRXRzTkdVQ3cwZjViQXZmYjR1cHk4WmgzQWYxQjAwaFQ4b1lXWmRuNG8wY2J1R3FfZEZxQzd6Zks5UXJtZllzSFYwbGRkazZDa2lxUQ?oc=5",
-   "title": "Ex-Deutsche Bank Exec to Run Rockefeller-Backed Energy Venture",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-13T22:00:00+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oalFDTlY3bWRRY2tPSGNNblRQY0ctT08taU5RcGlJUmN5a25NXzVFVGRzYkhFWTkwN3BzcEdCT3dkSGN5VWhxT2Z5N1dNYTJm?oc=5",
-   "title": "Business Daily | Can China win the AI race without advanced chips?",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-12-13T21:47:45+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1JwNmNNRFI0UFdFTlFWXzFGOHFEOVJVQi1nZ0Q1N1pZeFZGdTI2TGMyRGpXUnBjbF9YMml2ZWlNY2Y1VDNXZXBTRDl3bUMyLV9ORXU4ZDlPSjVTNnFnYy1uSkJ6bzJyWTVLYzJXeVdycHNWOURqSlBBaHFTbGI5UlJaT1piaUl3ME1Pb0NNTHg4VDAtLTllaEZPZ09VN1lPblVvbw?oc=5",
-   "title": "David Lisnard’s surge is upending France’s presidential race",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-13T21:28:34+00:00",
-   "seen": "2026-12-14T05:06:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSkdfRERaQVh0LWxlX0tYMWVJN05GS0NTOVZVZnRhSW15dmhNeHZ3VS03eHItVmFsb3ZwdmdsbGs4M19JWXA1bTBRZHpQSGViQ2lnNXpwZGRacTdxZldHQ3M5S2lWamE1U0hDOVhRU3NtNHVRWlVkV3pENzZReEpWUnpVb1d6N3hMdDAzUDM0SHBDLUg0a0h2TDk2ZzJLcmIySHlpSXRwNzFtWXhzeVQ1VU1uWWQzeUtGYXdFVmgxbTY0QTBESVE?oc=5",
-   "title": "Trump Wanted a G20 Spectacle, But Hope for Big Deals Is Fading",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-13T20:00:00+00:00",
-   "seen": "2026-12-14T05:06:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/13/climate-change-from-offshore-wind-some-issues/",
-   "title": "“Climate Change” from Offshore Wind: Some Issues",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-13T18:07:00+00:00",
-   "seen": "2026-12-14T05:06:32+00:00",
-   "cats": [
-    "Environment",
-    "Intermittent Wind and Solar",
-    "wind power",
-    "Offshore Wind",
-    "Robert Bradley Jr."
-   ],
-   "note": "Skeptic blog",
-   "description": "Lonneke Goddijn-Murphy is conducting research that could be a major challenge to the anti-fossil-fuel narrative.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/burbo-bank-offshore-wind-farm-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "“The deployment of tens of thousands of offshore wind turbines represents a giant experiment in the marine environment, with the potential to produce unintended and far reaching consequences for marine and coastal ecosystems…. This raises an uncomfortable question: if future observations reveal the next environmental disaster, how are we going to fix it?” (below)",
-    "In a recent substack post, Climate Impacts of Large Offshore Wind Farms, physicist/oceanographer Lonneke Goddijn-Murphy, “with a passion for the sea,” presents the “latest research” on the issue of offshore wind turbines and climate change.",
-    "“Offshore wind energy is being promoted as a net-zero technology and a powerful ally to combat climate change by industry, government 1, and environmental activists ,” she begins. “Net-zero means balancing the carbon dioxide (CO₂) released into the atmosphere by human activities, Here, I explore the reverse: how offshore wind farms can themselves change the climate, drawing on the latest scientific research.” Continuing (figures excluded):",
-    "Wind turbines generate electricity by extracting kinetic energy from moving air to convert a part of it in electric energy while another part is dissipated as turbulent kinetic energy. As a result, wind speeds within and downwind of wind farms are reduced, while atmospheric turbulence increases in the wind wake. Large-scale offshore wind farm expansion can reduce surface wind speeds by up to 2–3 m s⁻¹ and persist for over 100 km. The distance over which these wind turbine wakes extend depends on atmospheric stability.",
-    "In summary, large offshore wind farms can reduce wind speeds, dry the air, and warm the sea surface within their wakes. These changes, in turn, could reduce the transfer of atmospheric CO₂ into the underlying Ocean. An important feature of the climate effects of offshore wind farms is the close coupling between the atmosphere and the Ocean: changing one part of the system can trigger responses elsewhere.",
-    "Because offshore wind farms have not yet been deployed at the large spatial scales planned for 2050, estimates of their potential impacts rely on model simulations of future deployment scenarios. As with all modelling studies, these estimates are subject to uncertainties, which may result in either larger or smaller effects than predicted.",
-    "The deployment of tens of thousands of offshore wind turbines represents a giant experiment in the marine environment, with the potential to produce unintended and far reaching consequences for marine and coastal ecosystems. The problem is, we don’t really know what will happen. This raises an uncomfortable question: if future observations reveal the next environmental disaster, how are we going to fix it?",
-    "Lonneke Goddijn-Murphy is conducting research that could be a major challenge to the anti-fossil-fuel narrative. Deep Ecologists are suspicious of massing machinery for any cause, but will mainstream ecologists add their concern? Will offshore wind, already a terrible economic proposition, get a pass? Here’s hoping that a lot more scientists ask the hard questions about offshore wind, an area being pioneered by Dr. Goddijn-Murphy."
-   ],
-   "lede": "Lonneke Goddijn-Murphy is conducting research that could be a major challenge to the anti-fossil-fuel narrative."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVWs3c2xGOGRjcWVnekZpcmJuTlhnUWh3VWc4X2poOXUzTnEtWUd6elVVcW94NjUyMWQxNlpzbzdYTGZJTHlBMkFIeFhFN25ndVgwSzVQY1RONkIwNVlRR3Y5cmVxWF93bEplMzJodE9sUXp3c19yc1dJOWhDUFVrUFBrYW9UMmxIZWw0QnJNbTNpNl83T2dXbDNGcklBU1U3NlVMRkFvQ1BvcndIbUJvWDJsd0U3Z2NiYWhrYnZwQnZ3SGd5Q1dMbg?oc=5",
-   "title": "Meloni torpedoes EU carbon market deal as anti-green push gains momentum",
-   "source": "POLITICO.eu",
-   "desk": "reporting",
-   "published": "2026-12-13T17:36:00+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTN3SFV5ZUpjcERQdjUxbUNvc1gtWDZZTDIzN1U3WlFsNmRYZEhmMG9hdDlDZXZKWmJLd1dJTDBPaXdqNmI2OU1NRmFMLVNKYlplOXFHeHVOU3cwYVlvRXpCaEI3ZkI0bDFJSWRybTZ4Z25jTWRXeEpOdXV2WUZRbUhhTl90eUVPVVVEQWFqZzZYRFY1cG9BTUFVU2lYYTJaaXRSTF9hSmZNaUE?oc=5",
-   "title": "When will AI start improving itself recursively?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-13T15:50:43+00:00",
-   "seen": "2026-12-14T05:06:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeWtCTDBFQmxmTXdTTUtCdzdGRC1zQ1BtWW5NLV9GSmRuRGtKTWk5VHRNMS1vU0FIdGZCVGtxSjBtOFpaOXMzSks4MXhLUGx5YktrV0VXUDZobjE2ZGxqSUZ2d0MyTHFKckVfMlpqUU96X2d1cDFUMTczRk9VSmhSeGxLbDI3dU85TmxEMjJfN05fQmlUR0FFN211NDBFeWJYcnpHMlk4elZlRkRxMHpseU02UlFNazFabEJQOWRrWHJRRllQbHl5eQ?oc=5",
-   "title": "Armani could seal by year-end deal for initial 15% stake sale, sources say",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-13T14:06:09+00:00",
-   "seen": "2026-12-14T05:06:32+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/13/uw-madison-collegian-weighs-in-on-nuclear-safeguards-reform/",
-   "title": "UW-Madison Collegian Weighs In on Nuclear Safeguards Reform",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-13T14:02:00+00:00",
-   "seen": "2026-12-14T05:06:32+00:00",
-   "cats": [
-    "Energy",
-    "nuclear power",
-    "Regulation",
-    "CFACT",
-    "Nuclear Regulatory Commission",
-    "University of Wisconsin–Madison"
-   ],
-   "note": "Skeptic blog",
-   "description": "Focusing ACRS functions on statutory obligations and high-value independent review supports timely nuclear deployment while maintaining strong safety oversight for the common good.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/cfact-collegian-nrc-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Joseph Marsland, a nuclear engineering undergraduate at the University of Wisconsin-Madison and CFACT Collegian, recently submitted a public comment on the U.S. Nuclear Regulatory Commission’s (NRC) proposed rule reforming the Advisory Committee on Reactor Safeguards (ACRS).",
-    "His comment supports realigning ACRS duties more closely with their statutory baseline. This would cut duplicative steps in nuclear licensing that can raise costs and slow the deployment of reliable, affordable energy. At the same time, it would keep independent technical review focused on genuine high-value safety issues. That approach advances CFACT’s commitment to practical energy solutions that serve the public good without unnecessary regulatory layers.",
-    "“I am submitting this comment as a nuclear engineering undergraduate student and CFACT representative regarding the U.S. NRC’s proposed rule reforming the Advisory Committee on Reactor Safeguards (ACRS) (Docket ID NRC-2025-0974, RIN 3150-AL43, 91 FR 73703). Advancing reliable, affordable energy for the public good calls for cutting duplicative steps in nuclear licensing while keeping independent technical review focused where it delivers genuine safety value.",
-    "“Realigning ACRS staffing and duties closer to its statutory baseline under Sections 29 and 182b of the Atomic Energy Act (42 U.S.C. 2039 and 2232) and Executive Order 14300 is a constructive step toward removing redundant layers of review. Routing routine items or matters already thoroughly evaluated by NRC staff through extra committee review can lengthen licensing timelines and raise costs without adding corresponding safety benefits.",
-    "“At the same time, some argue that narrowing ACRS scope could limit broader or integrated safety oversight, especially for complex or multi-technology designs. Rather than treating streamlined review and thorough safety oversight as mutually exclusive, the NRC should publish clear, objective criteria across 10 CFR Parts 50, 52, and 53 defining when a separate ACRS review is triggered versus when staff evaluation and statutory requirements suffice.",
-    "“Clear standards on triggers, such as distinguishing routine or previously settled issues from genuinely novel reactor designs, unfamiliar methods, or high-consequence risks, help prevent ambiguity and unintended delays in licensing schedules. Under the direct final rule framework (91 FR 73703–73704) and the NRC’s request for feedback on plain-language clarity, spelling out concrete criteria and practical effects gives the rule clearer operational certainty rather than leaving boundaries open to guesswork.",
-    "“In conclusion, focusing ACRS functions on statutory obligations and high-value independent review supports timely nuclear deployment while maintaining strong safety oversight for the common good. I encourage the NRC to publish clear criteria for when separate ACRS review is warranted and ensure the final text is clear and unambiguous in application.”",
-    "Good for Joseph to have his head in the game and to speak up. I was an official country representative to the 2005 IAEA Symposium in Vienna, in 2005 (my name is on p. 333 of the Proceedings). I took the opportunity to talk to health and safety experts there (while not involved in the supply side activities), both to develop a company radiation safety program and to understand aspect of selling the idea of a reactor complex in your neighborhood. The engineers all said the safety issues are clear, you need a design that cannot go critical, even under total operating energy failure. Think about that, the fuel rods need to self-extract in the event of power failure and absence of cooling water. The same engineers also said the idea was not popular because the most economic (profitable) design was as large as possible and as simple as possible. I imagine there is now progress toward safe, but still functional, designs."
-   ],
-   "lede": "Focusing ACRS functions on statutory obligations and high-value independent review supports timely nuclear deployment while maintaining strong safety oversight for the common good."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
-   "title": "Death toll from Serbian blasts rises to 13, government seeks cause",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-13T13:08:18+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ2YtaDM4eksta2tWTTgtUTd5ZzFKaXNxX3J2NXdvOXJNVjRONXZ2OWloejN1NkwwQzZBTnZtUlkxWXZYX2F5a1BleFFpaTA3YnZQeW43TnFRNThjcjYyY2Z4eGgwbnJaek9xYkJWVDEzQXdSRkpiWU5mNGQwei1FX0FuMGhVcFQ3SThQb0xVYmh5bk84bUVaQ2dxWWd1TVBjSGVYTVh3NGtrWWIyZEFHc3R0UWZtak1STEZqUHRtN0ZRSllnY2xBVjVNRQ?oc=5",
-   "title": "How a Vacant Italian Landmark Became Europe’s Largest Library",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-13T13:00:01+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
-   "title": "Explainer: What to expect from this week's G20 summit",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-13T12:33:45+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFJhdVA5WERVY3M3SVpjVzQyWU8wQnl5UFl2QzVwUmhKQTB0Vk9yenJSa2JFSzNEX1BFYmNJVGpKMFRYdnJBcnlRMndyQXNlYkpZcWN4SjM2TUV6ZFRNeTdQYnNxejB6cWZHTjI3S05ZdXJ3TXB6NFBUWHJseG5fUndtblVoVURJTVpDRHh1NHNwc2NjSFlTUEV4c2dpTUNBY0E?oc=5",
-   "title": "India is embarrassing itself with its approach to Pakistan",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-13T12:32:05+00:00",
-   "seen": "2026-12-14T05:06:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZlU0dDZJTVZzWDRibXBwZmcyYVhIVjdjdlFrNnN2NFl4VlJmdFN4WXk2aWpfcWxkN1JXX0sxUUlDc2RmNXRROThiX0FmM1UwY2NSTlluMDA5LTQ4dUdOd05GbmdoNE95cFFseUlsNUVZdUZjYXpMNk9nR3FiX0FGRDk5U3Ryd0NFNzhjYmsxQ1M2YW5DR1lmeGVPZlo4OEZLUGZHTnc2RGNadzlQVFZXQ0FVSQ?oc=5",
-   "title": "European banks lack continental scale. Can they bulk up?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-13T11:27:47+00:00",
-   "seen": "2026-12-14T05:06:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/13122026/california-factory-farms-air-pollution/",
-   "title": "Are California Factory Farms Routinely Skirting Air Pollution Laws?",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-13T10:00:00+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "cats": [
-    "Justice & Health",
-    "air monitoring",
-    "air monitors",
-    "air pollution",
-    "air quality",
-    "CAFO",
-    "CAFOs",
-    "California"
-   ],
-   "description": "Regulatory lapses and spotty enforcement are common in the dairy-heavy San Joaquin Valley.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/CAFOs0071w-1024x576.jpg",
-   "paragraphs": [
-    "California is home to more than 1.7 million cows. Ninety percent of them are in the San Joaquin Valley.",
-    "But factory farms pollute the air in ways that monitoring is not capturing, advocates and nearby residents say.",
-    "Feeding the Beast: Fourth in a series about factory farms in America and lax regulation of California’s powerful and heavily polluting dairy industry.",
-    "PIXLEY, Calif.—Guadalupe Lopez says she prays that her youngest son doesn’t one day suffer from chronic bronchitis like his father and brother.",
-    "But with electricity bills increasing this summer, Lopez, 32, realized she couldn’t afford to plug in the humidifier she uses to clear the air indoors for her 8-year-old, Axel Villa. She sighed when asked about it.",
-    "“It smells strong,” the soft-spoken mother, her hair held up in a pink bow, said in Spanish of the air outside. “I try not to go out when it’s like that because I get headaches.”",
-    "Not too far from where Lopez lives, there’s Blue Moon Farms, a concentrated animal feeding operation, or CAFO, which houses on average 3,300 cows. Close by, Circle A Dairy has more than 4,000 cows and calves. A stone’s throw away, there’s Cornerstone Dairy, with upwards of 7,600 cows.",
-    "Those are just three of the dairy farms that pollute the air around Pixley, a town of 4,000 people downwind from roughly 30,000 cows.",
-    "The San Joaquin Valley is failing to meet federal air standards for ozone and fine particulate matter, known as PM2.5, common dairy industry pollutants. Along with volatile organic compounds and ammonia also emitted by dairies, they cause a myriad of respiratory problems, including asthma, bronchitis, chronic obstructive airway disease, lung disease, cancer and premature death.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world."
-   ],
-   "lede": "Regulatory lapses and spotty enforcement are common in the dairy-heavy San Joaquin Valley."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVZJeWo2eDNuZ0xVcUpXWGtqcUxwMElQc0NQeElNZTV5WGl5SktrYVZxaGlYRW1tYTlIU0tjbTFQM0ozVDFYZ3JPWFVOaGMyLUFORWFydVRSc0VhWElMVmNiTmpoSVJBTDAzSE9ncEhWSDBsM2NFRkdYbWlxdkhVMHlVUVRBZGh0OEFBMl9YTDY2T1k4dzA0bENYOGE3aWdNWUMwWkRJVi1MUQ?oc=5",
-   "title": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelining Zelenskyy",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-13T08:08:54+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray",
-   "title": "The four key items in Andy Burnham’s bulging in-tray",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-13T06:00:05+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "cats": [
-    "Andy Burnham",
-    "BBC",
-    "Electric, hybrid and low-emission cars",
-    "Brexit",
-    "Climate crisis",
-    "Greenhouse gas emissions",
-    "European Union",
-    "Environment"
-   ],
-   "description": "The BBC licence fee, net zero, the care system and EU relations top the prime minister’s priority list",
-   "image": "https://i.guim.co.uk/img/media/6c03f3dad9f5238a7fdb4c91eef831ad2dd43e18/7_0_6293_5034/master/6293.jpg?width=140&quality=85&auto=format&fit=max&s=8772d6a37b78678482fa73d7107e7793",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "The run-up to Christmas is always stressful, with too much to do and too little time to do it in. Spare a thought then, for Andy Burnham – whose to-do list is looking increasingly unwieldy in the lead-up to his vaunted 10-year plan, which is due next week. So what are the most pressing files in the prime minister’s in-tray?",
-    "Ministers approved the Jackdaw gasfield in the North Sea in October and government sources said the energy secretary, Miatta Fahnbulleh, would announce the final decision about whether to approve the Rosebank oilfield before Christmas. But amid growing divisions in the Labour party, that can has been kicked into 2027.",
-    "The government is also going to have to make a decision about the zero-emission vehicles mandate. A consultation closed in October and Burnham must decide whether to lower the interim 2030 sales targets, expand compliance flexibility and define which hybrids can be sold between 2030 and 2035.",
-    "The Climate Change Committee – the government’s own adviser – warned that the UK was “likely to miss” its carbon budget if ministers diluted the mandate, which requires 80% of new car sales to be electric from 2030.",
-    "Louise Casey is due to publish the first part of her government-commissioned review into the care system, with the full report including short- and longer-term plans for a national care service expected in summer 2027.",
-    "This is a big moment for Burnham, who told the Labour party conference in September that changing adult social care would be as “significant as the creation of the NHS itself”.",
-    "Even the first steps towards that brighter future look tricky – Casey’s review seems likely to argue that Burnham’s initial plan to provide some free personal care for older people would not be radical enough to fix a broken system.",
-    "Burnham has repeatedly promised to spend his “political capital” on fixing a system that he first tried to overhaul as a health minister in Tony Blair’s government and later as health secretary under Gordon Brown.",
-    "This week saw the first hour-long meeting on the issue between Burnham and the leaders of the Tories, Reform and Liberal Democrats – Badenoch, Nigel Farage and Ed Davey – as well as Ellie Chowns, the leader of the Greens in the Commons"
-   ],
-   "lede": "The run-up to Christmas is always stressful, with too much to do and too little time to do it in."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/12/snowy-hydro-energy-storage-scheme-hits-25-billion/",
-   "title": "Snowy Hydro Energy Storage Scheme Hits $25 Billion",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-13T06:00:00+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "cats": [
-    "Climate Economics",
-    "Government idiocy",
-    "Opinion",
-    "Snowy 2.0",
-    "Snowy Hydro",
-    "Snowy River Hydroelectric Scheme"
-   ],
-   "note": "Skeptic blog",
-   "description": "$7 billion here, $7 billion there, soon you are talking about real money.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2023/10/Lemmings-Snowy-2.0.webp?fit=800%2C400&quality=75&ssl=1",
-   "paragraphs": [
-    "Energy planners consider it a project of national significance because of its ability to back up renewables during prolonged lulls in wind and solar, offering enough storage capacity to power 3 million homes for a week. The project is considered vital to meeting rising electricity demand and helping replace Australia’s ageing, failure-prone coal-fired power stations, most of which are due to close over the coming decade.",
-    "I blame Snowy 2 on the Australian education system’s lack of emphasis on science education.",
-    "Even if this extra tranche of money gets the project across the line, which seems unlikely given its track record to date. The reason Snowy 2 has been such as expensive disaster is the unpredictable and likely unstable mountainous geology on which the entire scheme is built.",
-    "Even proponents suggest storage and retrieval losses mean only 75% of energy can be recovered. My personal view is they will be lucky to get 50%.",
-    "Using proponent’s figure of 75% efficiency, this Boondoggle has to sell power at 33% more than the price of purchased power just to not lose money.",
-    "But of course there would be substantial operating costs. This figure does not include transmission losses, staff, plant maintenance and return on investment. So the real operating margin must be significantly higher for this project to not simply bleed money on operating costs alone. And given the difficult geology, I wouldn’t be surprised if the pipes fracture on a frequent basis.",
-    "All energy intensive manufacturing and likely mining in Australia would cease. It simply wouldn’t make sense for factories to lay idle until energy became cheap enough for them to run, when a much better return on capital could be achieved by investing in a country with reliable and predictable energy supplies.",
-    "Even farming would be severely impacted. One of the main reasons electrification in farming doesn’t make sense, apart from the absurdity of trying to supply half a megawatt of power to each large tractor, is farming activity comes in spurts of activity. The time farmers have to work hardest is when bad weather threatens their crops, when the sky is overcast and solar energy and possibly wind drops to zero.",
-    "My farmer friend in Orange NSW just finished a stint of harvesting where he didn’t sleep for 72 hours – he was in his tractor continuously, night and day, trying to get the crop into his storage shed before the weather broke. Imagine trying to save the crop, if the amount of sunlight or wind dictated when energy became affordable.",
-    "Any way you look at it, this project is a bad deal for Australia. The only question is, how much of our money will be wasted before someone finally finds the courage to defund this disastrous waste of taxpayer’s money."
-   ],
-   "lede": "$7 billion here, $7 billion there, soon you are talking about real money."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
-   "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-13T03:16:52+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEpPN1RlS3FTVE9yZVV2eVlQY1RzWFhSR3FLdVdfNjJBT2hBVG5JeEwyblNKWFhsRHI2c0otYllMTW5sSmVxVkp2cFpVSTV0SFFZakVUb21WOE5GOWI0S3RmbEdlLVRmRVdqWmlfbXA5WXd2VER6dGE3SnM4RFFrbVExeVpSNXVBTjk4T0VSTC1QcHMwam84SDREdTQzWkNoZGJyeA?oc=5",
-   "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-13T02:46:00+00:00",
-   "seen": "2026-12-13T13:31:29+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:26:16+00:00",
+ "updated": "2026-12-20T22:26:18+00:00",
  "briefing": {
   "headline": "Extreme heat, fossil fuels and AI’s power demand",
   "period": "Dec 14–20",
@@ -44,6 +44,75 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://wattsupwiththat.com/2026/12/20/cop31-didnt-work-so-now-lets-do-climate-clubs/",
+   "title": "COP31 Didn’t Work, So Now Let’s Do Climate Clubs",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-20T22:00:00+00:00",
+   "seen": "2026-12-20T22:26:18+00:00",
+   "cats": [
+    "Climate Economics",
+    "Climate Politics",
+    "COP conferences",
+    "United Nations",
+    "CBAM",
+    "COP31",
+    "European Union",
+    "William Nordhaus"
+   ],
+   "note": "Skeptic blog",
+   "description": "Post COP31, climate clubs may be the next big thing on the academic and conference circuits, but in the real world it will be a very small club indeed.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/cop31-antalya-failure-protests-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "COP31 has collapsed. After two weeks of talks and two days of overtime, the climate conference in Antalya broke up with no agreement, the first such failure since Copenhagen in 2009. Saudi Arabia and Russia backed leaving reference to phasing out fossil fuels out of the final text. Big developing economies such as India had from the first week been resisting anything that could limit their development. As I argued at the time, the obstruction came from representatives of a poorer majority who simply want affordable energy. The EU, for its part, rejected the final text because it did not mention fossil fuels.",
+    "For those convinced of a ‘climate crisis’, the lesson is a different one. The destiny of the planet, they say, can no longer be tied to a process where consensus lets the least willing set the pace. The impatient are looking for coalitions of the willing, such as the 57 countries that met at Santa Marta in Colombia in April, at a conference co-hosted by the Netherlands. China, the United States and Russia were not among them.",
+    "Enter the climate club. Professor Carl Rasmussen, a Cambridge computer scientist and machine-learning expert, launched Themis in early 2025, a proposal which starts from the premise that a country cutting emissions alone, Britain included, pays the whole bill for a sliver of the benefit. To be sure, Rasmussen is not critical of Britain’s moralistic folly of climate leadership. But the answer, he says, to not being the only one pursuing unilateral Net Zero policies at great cost to the country’s household bills and industrial competitiveness is to build a climate club.",
+    "Themis adds two things. First, the price is to be found by bidding rather than haggling. Each year every government states what price it would accept, depending on how much of the world joins, and a fixed rule then picks the price and the membership. The principle is ‘I will if you will’. Second, the price is split in two. One part stays at home. The other moves money, per head, from countries that emit more CO 2 (or greenhouse gases more broadly) than the world average to those that emit less, to incentivise poorer nations to join in. Outsiders face a blanket tariff on all their goods whatever their carbon content.",
+    "The most revealing part of the Themis website is its own national benefit calculator. It asks, country by country, whether a government is better off inside the club or outside it. At the settings it opens with – a club covering 75% of world emissions, a price of €50 a tonne and a transfer rate of €20 – the answers for 2027 to 2040 are instructive. All figures are per head per year. The United States is better off staying out, by €237. China is better off staying out by €114. Saudi Arabia is better off staying out by €351. India is better off joining by €56, and Britain by €52.",
+    "Britain’s €52 breaks down as follows. The reduction in climate damage that our own membership would buy is 40 euro cents. A modest transfer brings in about €16. The domestic carbon price costs €28. The largest item by far, €63, is the club tariff that we would escape by joining. Take that away and membership leaves Britain worse off. The same is true of the European Union, which scores a gain of €16 only because it avoids the tariff (€63). India’s case is odder still. Its gain rests on a transfer of €68, and the site is clear that money received must go into green technology. Remove that ringfenced sum and India, too, is worse off. This leaves aside the question as to whether green technology does anything for people who suffer from lack of access to reliable energy. A government with villages still to electrify might prefer to choose for itself how to spend its money. At these opening settings, the club is a bad deal for the world’s two largest emitters, China and the US, and of questionable value to India."
+   ],
+   "lede": "Post COP31, climate clubs may be the next big thing on the academic and conference circuits, but in the real world it will be a very small club indeed.",
+   "cop": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
+   "title": "SpaceX postpones Starship test flight over launchpad glitch",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T21:36:57+00:00",
+   "seen": "2026-12-20T22:26:18+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5",
+   "title": "'Dunesday' movie battle sets Hollywood record",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T20:42:18+00:00",
+   "seen": "2026-12-20T22:26:18+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T19:57:59+00:00",
+   "seen": "2026-12-20T22:26:18+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://wattsupwiththat.com/2026/12/20/australia_doesnt_need_nuclear_subs_to_defend_against_china_we_need_improved_climate_readiness/",
    "title": "Claim: Australia Doesn’t Need Nuclear Subs to Defend Against China, We need Improved Climate Readiness",
@@ -159,6 +228,29 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR1JxU3ZFYi1JQ1ZPYUd5WUJwMlFacnh4ZlhuWDE1NzdrdHJQMXBaRUdZTXY4UGtjaGtVTVdPSmhfVHBob3R5cTRhSU8tb3ZBNmEzQmwtWVg0amVZSmlDV0VyQXNBaXFLaUhXNFptZW5WLWJ1cU5MeG1LREk4ZE4tcm8zSjBUeDg5b2cwLXF3V0puOHNtZzFxRjZ3aG8yV0YzTlVEWXBFSnJrdVd2ajZUc3dBSUtpazZqS2hQUVRMbjh6SWRrRXZnLUE4eEE?oc=5",
+   "title": "Frank Gehry’s Guggenheim Abu Dhabi Brings the Bilbao Effect Full Circle",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-20T14:42:36+00:00",
+   "seen": "2026-12-20T22:26:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc0t2SEVSRWFVcWtodUxWZkJhbGxfekFjZmRFWjAwaWt4OGhPUk9lTDk1bTZ5VFNNcEE1a2hzTFRBOHBMQ2l3VzJ0ZWpLS2ctZG9QZVJDSzRoQWxuci1iQjd2bHVGRk90Z1VidmZsYjBpamlNRndqMWFLSHRyT3FxUEpxbjF3ZjJERGVYN0hlc3hEV0daNGNDZl9Yc1VIYWZXMXNiODRNZDVxbG0xUFpkT1pNeWtkZk9seTZoQl9B?oc=5",
+   "title": "Indian federation owes $5.61 million in unpaid dues from international friendlies, president says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T14:22:01+00:00",
+   "seen": "2026-12-20T22:26:18+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVGF1WWxvZnZ4S3ppMXh4OUJVWnNRVEMxX2NJLXBaSVM5cFZsVEsxV2NJUjE5Vm1rSmZvcWpwMTl5Vm5tMVBEMDRIaVkyVmhXeF9IOXMtcXdMdWtILTVpZXJQSDR3ZnBBZGVCc0lWY3lueDYyZGJ1N016YlVjVktROXdBQXFTTURhbFFWM055YTcyWmhHVmU0b3B1aFczOTRJTzh0WnFwS1ZSTUNRdzIzN2M3TmF0czU1LV9kbHNGUWJQbnc?oc=5",
    "title": "US Senate Republicans cap judge approvals race with Trump's appeals court nominee",
    "source": "Reuters",
@@ -264,6 +356,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
+   "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T11:39:44+00:00",
+   "seen": "2026-12-20T22:26:18+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/20122026/federal-regulators-fail-to-enforce-animal-welfare-act/",
    "title": "The Federal Government Has the Power to Rescue Animals From Abuse. Why Do Officials Rarely Use It?",
    "source": "Inside Climate News",
@@ -332,6 +436,18 @@
     "“Despite that progress, unauthorized air pollution remains a serious problem in Texas,” the report said. “Being America’s fossil fuel energy capitol means being America’s pollution capitol.”"
    ],
    "lede": "New analysis found a decline in documented emissions beyond permit limits. But advocates say many releases are not reported."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWVJeHZ2MmZFc21UZmpoQXd3WlpYdFlfZ2ZyNWIxNlVrQmF2aVQzb2VOZmdPTTM3RURGb2RBUUd2UWdTSWYtV1F2RkcxbXA2TmR3VHJHVG1RbzRIZklnVloxLWlheXphWkpMQnhFLThweVlkT2lDRjJmejVabVR1cXNMX0p3d2diYnFkY0FsRWpTSnpRT1JoM05VZ2RlVzNwNTVwZWtUVTRQdw?oc=5",
+   "title": "China records first shipment of gallium to the US since 2023",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T09:25:43+00:00",
+   "seen": "2026-12-20T22:26:18+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
@@ -621,6 +737,18 @@
     "Therefore, one must question the motives of the medical researchers pushing climate change as a vector for disease or death. Perhaps it’s all about increasing public health research funding by jumping on the global warming bandwagon, which has in recent decades seemingly had an endless supply of federal research dollars devoted to it for ivory tower academics feeding at the trough. Perhaps the motive is getting a new billing code recognized on insurance and Medicare and Medicaid forms. Since we certainly can’t control the global thermostat, that would produce a whole new cottage industry for health care."
    ],
    "lede": "They found that in South Korea, cold deaths were 29 times more frequent than deaths tied to extreme heat."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnpGRWJWVlVmejBiRTdYd0I5cFRZcU9jZ2J1WktoeWtJTHA5ajMtRE5PekplUUpON2syTGVnMUtiRkJWQU5xcUNtZklqNmtVQS1QQlJFS2ZVQnJQdXV1OUFpWnRTaXViaktkRHNMTWg1bDd1TFJicUhRT2dYX2NQMEtIWUxrYWdZd2xicjFGc2lCemY2cGtpQ0lQZmk1R0ItemxSWjRUUUcwSkJrU005WGFySlB3UFRM?oc=5",
+   "title": "Mexican waterways choked with waste from booming tequila industry",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T19:42:26+00:00",
+   "seen": "2026-12-20T22:26:18+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
@@ -1291,6 +1419,18 @@
    "desk": "opinion",
    "published": "2026-12-19T00:00:00+00:00",
    "seen": "2026-12-20T01:00:01+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5",
+   "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-18T23:39:41+00:00",
+   "seen": "2026-12-20T22:26:18+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3153,6 +3293,17 @@
    "desk": "reporting",
    "published": "2026-12-17T16:31:55+00:00",
    "seen": "2026-12-18T12:50:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObThFSmFrdHMtaUJDTVI5UER1X3pkR1ZKV0NJeGRKNFUwVThGWWNYT24taG0xa0N1R25ua1VwT09kMU1vLWtXdlNuWXFObnZjbXJfRWFTNmo2VkFMdlo4ZFpXbFVzSVIta1RVTzVJejl2cVhCdGRfM0xtMDF0TzhEeWNuOGR3Tk5Gc0ZTaFE1UUdYcEtQeXoxekVEaFdIcGdreDhmUUUtbjQ4QlVVUjVQTXJR?oc=5",
+   "title": "White House Dismisses Deputy United Nations Envoy After Feuds",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T16:24:25+00:00",
+   "seen": "2026-12-20T22:26:18+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7564,6 +7715,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
+   "title": "Xi Concedes EU Trade Imbalances as G20 Diplomacy Begins",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-14T12:12:36+00:00",
+   "seen": "2026-12-20T22:26:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3FLUkNzbFpQaWx0TUpmUC12bm5MczJ3RFhDODV2bGdzdzRhV1V0Mm1pNzRQbXBYcHctZF95WEExY0pJTk0wWVdYU2dPM1VjZ1NoNW9PSmpYTmJ2NzQ4dklobDNpVVZSZXVkUjA3RVZnTjVkRkIwbkI4QnlUR01rVTRxWWowVWo2TTJkdmpoal9QR1B5R2xmcllsXzNIcmpjVHQwMVdEcw?oc=5",
    "title": "Europe’s growing hostility to Russians is self-harming",
    "source": "The Economist",
@@ -7675,179 +7837,6 @@
    "desk": "opinion",
    "published": "2026-12-14T11:38:17+00:00",
    "seen": "2026-12-14T22:44:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNjVzUlJJelgxLV9WNlhudnBnVXBWWnNianZZUVEyb1JZeHk1YnZnbmY1dmM5U3ZPUkpGYkVLSFdNTVF3REdfVll0VTNwNVFkRl9iT2Z0SjVUTEsxbVIwSTgyWGNyVnR5Mk1FWndQNDlZSkdnM0VPdmtyZG9xU3d6ZE9IZWJ0RS15R1h4VUZCSlVjalVhR3YwNDdCUFdiMmxiOUhPQjVodXRoTTZ3dzlJdUxxLV9vWEQ4U2hRN0ZqT0h2bTVHTHk0?oc=5",
-   "title": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-14T11:30:10+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRUYxLWJNNzJUaE1feDh2MWZobEE5TmVpN05yTjhzTUc1YjFmblM1LTlCZmhQUXB1RHdndGhJRVhYd2dlTmRMSVpjUVpmUU5udmFYMjZkX1dKMjFsanlJT2EyeUM4bTVtN1JQZDRueHFWN1gxbUs0djRGZEFJWUpteDVCWEVOMjJjb0cyZmhkb2k4Y1FQNEx2d21OU2FMd0F0RjhxLVNzTmJ2dGtVaWQ3R19BelRsM2JDZUFRYWVDMXZlbXc?oc=5",
-   "title": "UK anti-immigration activist Tommy Robinson faces trial next year over terrorism offence",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-14T11:22:54+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
-   "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-14T11:06:00+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYmlvVURQQmxVb1J3dnRSd3NzWGV2bnZ4b2J5RnVTTS04TzdnUGJFMms0UmF1R2szTGhnRFBoSWVQLXY2eTM1M0ZTLS1CU1VGSkNBSkxvcW1oZmlsN0xWYmdOQS1NOVhsbjlOSjl4V195ZmdPMU1sODBHMVc3bktjUjIzeFNfUC03MVFoLTZfT0ZPdkdLMktaMWFlVzFSb2lMTUZXVk1YWVhVeE9iVndBQ0Zn?oc=5",
-   "title": "BP Investors Set Out Wish Lists Before Oil Major’s Strategy Day",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-14T10:57:45+00:00",
-   "seen": "2026-12-16T18:57:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd3pGQkxkZVpzUVVhbEkzeUE4Y1poTXNYSFhNWEcyZ0EzVkQtMmI0YWQyN0ZIOUZUank1SXptUmM4Nlc0a2E1YUU1SHBiYXM3UldsRU90M0tOdUs2UmgwM0tEZkdJcnFValpnSm1MTEx3VlRibFVRTlZaTlVMSEVRWDJKOW9paV9YVmVMZ0s3aFFaN3E2b3NTX0ZnekYwdTByd1dtSWRSUnpKcGxMcHltQzhodjBmQkxVa1hINDRzbDVQUnpBcTJJOGN3?oc=5",
-   "title": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-14T10:02:32+00:00",
-   "seen": "2026-12-16T18:57:35+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/14122026/new-york-thermal-energy-roadblocks/",
-   "title": "High Costs Stall New York’s Thermal Energy Push",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-14T10:00:00+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "cats": [
-    "Clean Energy",
-    "Geothermal",
-    "geothermal energy",
-    "geothermal heating and cooling",
-    "New York",
-    "New York City"
-   ],
-   "description": "Three proposed projects were recently rejected, but advocates say the technology still has a future in the city.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1251350908-1024x683.jpg",
-   "paragraphs": [
-    "New York wants to use thermal energy networks to reduce buildings’ reliance on fossil fuels, but high project costs could stand in the way.",
-    "The networks can heat and cool multiple properties through a shared system of underground water pipes and heat pumps—often using less electricity than conventional methods. New York City leaders think the systems could be a good fit as the densely populated city pursues its ambitious climate goals.",
-    "While the technology is gaining traction among private companies and universities in the United States and Europe, American utilities have been slower to adapt it. Framingham, Massachusetts, has the only operational utility-owned network in the U.S.",
-    "New York started laying groundwork for a network in 2022, when a state law directed the seven largest investor-owned utilities to develop pilot projects under the direction of the Public Service Commission, the state’s utility regulator.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "But in October, the commission selected just two of 11 proposed projects to move toward construction. State regulators rejected most of the thermal energy network proposals submitted by New York utilities, often citing concerns about expenses. None of the three proposals for New York City were selected.",
-    "It was a setback for state and city leaders who have championed the technology as a way to cut building emissions."
-   ],
-   "lede": "Three proposed projects were recently rejected, but advocates say the technology still has a future in the city."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/14/weekly-climate-and-energy-news-roundup-718/",
-   "title": "Weekly Climate and Energy News Roundup #718",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-14T10:00:00+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "cats": [
-    "Climate News Roundup",
-    "twtw"
-   ],
-   "note": "Skeptic blog",
-   "description": "\"The first principle is that you must not fool yourself—and you are the easiest person to fool.\" – Richard Feynman, 1974 commencement address at the California Institute of Technology and later used in his description of “Cargo Cult Science.”",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/twtw-grand-canyon-cape-royal-nps.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Quote of the Week: “The first principle is that you must not fool yourself—and you are the easiest person to fool.” – Richard Feynman, 1974 commencement address at the California Institute of Technology and later used in his description of “Cargo Cult Science.” [H/t William Readdy]",
-    "Scope: This TWTW begins with discussion of environmental non-governmental organizations (ENGO) and their demands which are often disguised. TWTW continues with a paper by Bjorn Lomborg emphasizing that a decline in deaths from cold is as important as an increase in deaths from heat. TWTW discusses a paper published by the American Geophysical Union which supports the claim that carbon dioxide is a pollutant. TWTW concludes with two different views of the residence time of carbon dioxide in the atmosphere.",
-    "The Green Revolutionaries: Last week’s TWTW discussed an essay by Dale Wen in the Daily Sceptic who spent years with international climate groups. She is a policy analyst emphasizing sustainable development with a B.S. in Environmental Science from the University of Science and Technology of China and a Ph.D. in Environmental Science from the California Institute of Technology (Caltech) and was a Special Guest Researcher at the Environment and Development Research Center, Chinese Academy of Social Sciences (CASS). After the collapse of COP31, she wrote in the Daily Sceptic in part [Boldface added]:",
-    "COP31 in Antalya just collapsed without a cover decision. Looking at the successive draft texts, one thing stood out to me. Nuclear did not even make it in. Not as a solution, not as part of the energy mix, not even as a technology worth mentioning alongside the usual renewables’ fetish. Industry groups were still pushing for its recognition in the ‘35-by-35’ electrification pledge, but the NGO side of the process treated it as radioactive in more ways than one.",
-    "This is not surprising if one knows the official positions of the two constituencies that represent environmental NGOs at the UNFCCC. Climate Action Network (CAN) has for years maintained that nuclear has no role in a sustainable energy future and should be phased out and barred from climate finance and carbon markets. Demand Climate Justice (DCJ), the other half of the ENGO constituency, is even more explicit and radical. At COP31 itself, it was out in the Blue Zone with ‘Don’t Nuke the Climate’ actions, demanding a nuclear-free ‘just transition’. These are not fringe voices. They are the institutional face of the climate movement inside the UNFCCC formal process.",
-    "I used to move in those circles. For more than a decade I worked with international climate networks, attending climate COPs and Bonn intersessional. As a China specialist, my role was to provide information and commentary on China to the international NGOs I worked with. Some international NGOs repeatedly offered to help fund an anti-nuclear campaign in China. I normally put them off politely by saying “I will think about it and follow up with you later” and never did. In conversations with my Chinese colleagues, I argued for technology neutrality and openness, emphasizing that technologies should be judged on engineering merits instead of politics. Those discussions stayed relatively straightforward and pragmatic. With Western colleagues, I had to be more careful. I usually limited myself to citing the Chinese Government’s position on nuclear as part of a diversified, secure energy system, avoiding direct commentary on European or American nuclear debates. The goal was to stay at the table without triggering the automatic rejection that any openly pro-nuclear stance would likely provoke. (I wrote more about the China side of this experience, including the repeated funding offers, the effort to ensure technology openness for China, and how China has proved that nuclear is not prohibitively expensive, in my earlier piece ‘Nuclear are affordable’ [sic] .) [Paragraph skip]"
-   ],
-   "lede": "\"The first principle is that you must not fool yourself—and you are the easiest person to fool.\" – Richard Feynman, 1974 commencement address at the California Institute of Technology and later used in his description…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBacUs1bTQweVBJSHRZTEw1SGU1YUlLQVZBSmhYZVpZWDZxZ24zZ1dNa2NGNmRsNUVGSHA5enIzTlh3RWlYYm51QWxQTjlHbkhoZy1ERzl4eHdSWXZUZnN1UXFmUEh2eFhBbzZDc1I2Z3ltTFF1UGcyUg?oc=5",
-   "title": "How Putin wounds Russia",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-14T09:56:17+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa1VFSDRfdFdOSVRNR2lFSElNTUN2Rk1adzFCSEhZQTZ2UU5NMG5Xd2Y5Q2dJekdIblI0VHZPbkR0QzBBbE5lbS1kM0dkbmxiQ2FiWTJuSFUzeUM0bTlLeV9PT0xYRDVkMFdOYVhBT29iUVBBaU12aFR3cGMwT3JGb29TSjhSWGZPczA1Tm1kZTc0OFBuTWVQRC1uYnlvcW43a2lHZkpBLUppX053amptYkFkU0doODQweGNmem9EZU9FZURKQWFUYQ?oc=5",
-   "title": "Europe’s Anti-Migrant Pioneer Isn’t Tough Enough for Voters Now",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-14T09:50:08+00:00",
-   "seen": "2026-12-17T00:57:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRlZlamNfZ2l2clFHWEhrQXg2NDI0SHBudFhZbHE3TW5DWFl3MDN5U1d2QUxJek1HeGEwU0lpQldjYnlUc1VBMXp1enhYQlc1b0ZBWW1YUEYybU4zY2luNGNGaVRkRXpXYmM1VXlpMlhSQ3ZNWF9TdjZZVEZKSm9BbkdLazJZalVTdVJmeFltTFcxY1pqSjNsOUhJZVJPR1ZjVTdITU5mUFFpdElHOXV3?oc=5",
-   "title": "Xi Arrives for G20 as US Shrugs Off China’s Chip Threats",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-14T09:36:15+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnh3RWZDNVRVVXBGRTdFYm9ndTBVemNrRlFDd19OLTl5ZkU2QjBLOUtvQVJ5c3M2OFZtYTBwazlXamtBekRGTHVBd0VaYW15eUFJVGlIaVN5ejBkcXVnMjQ3YVJFenc2SnBqUW1aRGRoT0M1V0x1Vk9xWVlTOGxFOWl2Zk1fOUt4WnZfNld3ZmI2d1FTOHExR1VwWFBhdW1YdFQ1MEY5TkViMC12QU9QcDZQQ2Jhdw?oc=5",
-   "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-14T09:18:47+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY0k2aTRyeWtUdWl5M251cGJlTkMteC1uVzMzdl9kUTQ5WklEN3gzYS1CMHI1TjNHejdmWm1ob0x6TjhURXhsaWkyWUZaaDdCTEhXYzM3ZUFRNEltSkp1TjhRZlRPRE14MWdRWllxOC1GTG1jdjhuQ081d2pkQ0I4bVNQcHBlb3VfenNESUlQbXREbUdUYTZsejYzR3VuTWtzSHA0bTAxWGdzMGlwZWlsWVhQZGEwck5TbkJjWFIwajRPaWRzckhR?oc=5",
-   "title": "EXCLUSIVE: Myanmar's military-backed government prepares new peace plan to engage rebels",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-14T08:44:23+00:00",
-   "seen": "2026-12-17T00:57:03+00:00",
-   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true

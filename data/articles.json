@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:26:18+00:00",
+ "updated": "2026-12-21T02:09:21+00:00",
  "briefing": {
   "headline": "Extreme heat, fossil fuels and AI’s power demand",
   "period": "Dec 14–20",
@@ -45,6 +45,96 @@
  },
  "articles": [
   {
+   "url": "https://wattsupwiththat.com/2026/12/20/money-manpower-and-materials-three-nuclear-renaissance-challenges/",
+   "title": "Money, manpower, and materials",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-21T01:54:00+00:00",
+   "seen": "2026-12-21T02:09:21+00:00",
+   "cats": [
+    "Energy",
+    "nuclear power",
+    "CFACT",
+    "Duggan Flanakin"
+   ],
+   "note": "Skeptic blog",
+   "description": "But the money, manpower, and materials concerns – all due to America’s long-time inability to sustain its nuclear energy industry – may take years, and a consistent commitment across administrations – to fade away.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/10/Barakah_nuclear_power_plant.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Recent analysis from Global Market Insights indicates that, while the world is poised for a doubling of nuclear energy capacity by 2035, high initial costs associated with licensing, engineering, and safety measures remain major challenges. Nuclear power plant construction costs are front-loaded, so completion delays add to financial risk and uncertainty. These factors may pose the greatest challenges to meeting growth projections for nuclear energy.",
+    "While advanced reactor designs, including designs for small modular and micro reactors, are plentiful, many factors may hinder their adoption by industries and utilities. GMI predicts that financing discipline will remain more decisive than reactor differentiation in determining which projects are ultimately brought online.",
+    "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) of 2026 and various Trump administration initiatives hope to reduce the time and cost for new nuclear reactors, advanced reactor designs, domestic production of nuclear fuels, and training to repopulate a depleted domestic nuclear workforce.",
+    "But are these efforts – despite their vigor – sufficient to enable nuclear to meet its share of the nation’s need for additional electric energy?",
+    "James Walker, CEO of NANO Nuclear Energy, said in a recent interview that “one of the peculiarities of the American nuclear industry is that we have historically been good at ensuring that we lose much of the experience we acquire building nuclear power stations. We assemble thousands of highly skilled people, establish supply chains, qualify manufacturers, resolve engineering and construction problems, finish the project – and then disperse everybody.”",
+    "“Years later,” he added, “we decide to build another one and incur much of the same expense of acquiring that capability all over again.”",
+    "The Equation Series points to design changes that continued after construction startup, the 15-year lag time between completion of Watts Bar 1 in 1996 that forced a total rebuild of the supply chain and skilled workforce, the bankruptcy of the fixed-price vendor (Toshiba-owned Westinghouse), and added interest and overhead from construction delays.",
+    "The experience gained by the nuclear industry, and particularly the nuclear workforce, in building the Westinghouse AP1000 reactors at Plant Vogtle may reduce any cost and time overruns pursuant to the recently signed nuclear construction deal with South Korea that promises six new AP1000’s and two similarly designed Korean APR1400 reactors. Bringing other emergent designs to market will likely require an additional learning curve.",
+    "Many nuclear energy companies investing in small modular and micro reactors argue they can achieve economies of scale by manufacturing components of multiple reactors at one factory to be installed at individual sites. This would also allow the entire industrial infrastructure supporting construction to remain employed and productive. The only downside is the risk of replicating an expensive engineering design flaw."
+   ],
+   "lede": "But the money, manpower, and materials concerns – all due to America’s long-time inability to sustain its nuclear energy industry – may take years, and a consistent commitment across administrations – to fade away."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
+   "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-21T01:06:03+00:00",
+   "seen": "2026-12-21T02:09:21+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-21T00:34:20+00:00",
+   "seen": "2026-12-21T02:09:21+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnRwVGZpd0YxZ3dJNm5Td2RtSE5KV3VwR3ZoTmRUT05fRW1YZW92d1lFZUJEZUdOODhaanl3NmhaME1lXzZmNm13NnJDUmEzNkpRQjRGQXQxVW1veS1Ja3Jjc0hsbWRuNWpWb0NlSElYbVNRQXAxRFhtcXVMUU1VeE55QTVOWUJQYzlCT2pvMFJxMFg0?oc=5",
+   "title": "US Senate sends college sports overhaul to Trump",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T23:26:51+00:00",
+   "seen": "2026-12-21T02:09:21+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
+   "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T23:01:14+00:00",
+   "seen": "2026-12-21T02:09:21+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1R0S1I2OHdnXzV3VFo3VWtaQUhqTy1sM2pJSzJzVzF0czlxMlZ3eXZwWFVFWDhLNTIwc1A2ZHA1Y281Uk1oUDQzU2pwNEtudUNCeXFNYlc1THJEM2Z2Y3RaYkxiZzdlbXVoMXRnUEZFUVk2Z1NyNl9EVktBc185U0ZRNzVJMENWaXFDdHFQVE1uZm1FS0k1WE04THdnSlVINXlmcHVuWkc0VE9WTHpZ?oc=5",
+   "title": "China's Winning From a Green Trade Boom That Trump Rejected",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-20T23:00:13+00:00",
+   "seen": "2026-12-21T02:09:21+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/20/cop31-didnt-work-so-now-lets-do-climate-clubs/",
    "title": "COP31 Didn’t Work, So Now Let’s Do Climate Clubs",
    "source": "Watts Up With That",
@@ -84,6 +174,18 @@
    "desk": "reporting",
    "published": "2026-12-20T21:36:57+00:00",
    "seen": "2026-12-20T22:26:18+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFRpWU9nSGdxaG9XOFZjZzNuQ0NjeF9CbUF0aFVVam84LTM4UnBiRTBnM2xqQnFRZ1JMTVpOQUEzY1FhQUZxY3JYY05lS0VLNWlmZ1BKT0E0Uk8xajlSVVVWck4xZmNIczI2VkRTMTJWb0lEYWw5eUw2Rkpybi1PaTNsTW1zLTVYVmVudmh3WDJKOUFIZlBITzJKQW5sdE5wSlhuSVBJV013MDNWcGc?oc=5",
+   "title": "Eurostar reports data security incident involving supplier app",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T21:30:17+00:00",
+   "seen": "2026-12-21T02:09:21+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -479,6 +581,18 @@
    "desk": "reporting",
    "published": "2026-12-20T08:14:52+00:00",
    "seen": "2026-12-20T13:22:25+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWJoZkZBczNadVRMYVhiYmhYTzdsM0hZVlF2OFhYNnZhYjNWS3JnZk1pcXkzMGxHc1BvSXpxWTN5dTB3NWlkZUxwUEpheTBRUzJ5Z0ZxTkpjeFEyU0JaRzdjMGJobmJTV0hkMWRBd0VNQzZ4d1czaGVXc3RHYzhXSXRoTVFieEVEdE4wSTZhNkQ0OWU2Y2FoVFVvWEduU1RV?oc=5",
+   "title": "Senate confirms Trump's CFPB choice Johnson and other nominees",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-20T08:01:14+00:00",
+   "seen": "2026-12-21T02:09:21+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -1003,6 +1117,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+   "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T13:12:12+00:00",
+   "seen": "2026-12-21T02:09:21+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlNVWlJ2RlV5dW81b0pZYTJKS2FxblM4ak96S2dQdVVuN0liNGhGSXZmTjBwRG00SUdKakNwdWtUcFUwRWd4ajJJZm51X211OFVmV1dadXhmNFBKendPem1oQjU0NDhhRzQwMDlDLXRlN1EzaFd4UURBUl9sMGw4cVZiWVNlckQ2dE9ORmY5RnFkWVVMaDNyZEtUYXJRUlRSOTNpOHR3?oc=5",
    "title": "India coal mine death toll rises to 50, eight still missing",
    "source": "Reuters",
@@ -1326,6 +1452,18 @@
    "desk": "reporting",
    "published": "2026-12-19T02:32:00+00:00",
    "seen": "2026-12-20T06:23:44+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+   "title": "Anthropic expands Claude safeguards on AI research",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-19T02:01:00+00:00",
+   "seen": "2026-12-21T02:09:21+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -6326,6 +6464,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVzFsQmU4YlFFWDFqSHAxck1kaVhMUE9Idk51LWQyZHFBQjNGV3JEMTVSOUwyU2dJeEFNXzYzd3pMMlJwQVliLXFNdlJycDZMbUxpazFxY29NZU5EN1VsUHVCQ0dGSHRwZ2UyaXVuR3JRcjZqVXFXNjRTU2pYblBETjZqU2x0Q0VKZ24xY1lnRnFhZ0VXTjJTR3NJY0RabmU4dkptNlpmLXBfRXFXS1JNUnF3?oc=5",
+   "title": "Private School in Rich Tech Enclave Eyes $60 Million Muni Sale",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-15T16:06:05+00:00",
+   "seen": "2026-12-21T02:09:21+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb3VfQzdJSGZiQ0ZwNHBlWWRHRmhBcHZEMXh5dkVMSEhzRjhUVThXY19HZENLV05kNHl3M19wNzQ5SFdOckJwcE1RbThoaUp0ZUpUVXlZX0hWZWktS1lqaU9FaHZtbWR4ajRyUnZKd3J3ZTl5TU5hUXdHVFBaWkJqZ19yem1CVWJCdHF4SGJmRlFMaS1KR3J5Vy1Ndk1YQlRieVRmWUZoQVFJcHFWT0lpS0ItLWI?oc=5",
    "title": "Brazil, Canada and Mexico Launch Group to Curb Trump’s Influence",
    "source": "Bloomberg Green",
@@ -7676,167 +7825,6 @@
    "desk": "reporting",
    "published": "2026-12-14T13:30:54+00:00",
    "seen": "2026-12-17T19:45:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXZtS2dnVExCdWVnYUVTLThlb0drRXpOaldjR3A2cjVRdzRNTDAwbF9DdGtGQWhuT3dvZ3ZFaVhhM0xMYjR4ZllHUEhPSlpvN2RKOUlVSG13cUtmdGFzYWpjcnh3dnpTSnF1b3AwbVBUSkRTbnp5ckI5emExekgzNF8yZWFkU2xieHNZSFRwUjBvZGUwcWxiV2xOekF2OUpBaFJyOTk3MHhBRnpNWlFTOWlCU190QQ?oc=5",
-   "title": "Predictions of a Looming Oil Glut May Once Again Be Premature",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-14T12:45:02+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS0xaYjZHZHZydnVkVlVJRVFPenJ5ckhWcHBoSVp4U3BZQVR1d0NQMDFkTGxCRzFyZkdfUkh2dnJfM3gyYXBQYnZ0ZHQxUEdmZVVwQS10Z0ExdWNyUTJYMWlaT2JYVktaTVVxMjB5ZmhlMmhua056UFpmQWg2VUU0ZFVIUW1SM3JETU03aHpGcFNuSnJodlJmbnp4Zzdmd0huT2tJa3RYcEFreF9FdnZwcnN1SjJtRXg5U2ExSWk0UEhSclpXSS1EMEJaNA?oc=5",
-   "title": "Coal Mine Blast Traps Dozens, Exposes Human Cost of Infrastructure Boom",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-14T12:38:12+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa0RmTUt2MDU3ajVQNVZZbzdLVmEzejRHY1ZJTDlJWEppc3RIRkdmeU0tckpIMUI5ZVpDVmF3d2RaRlJ6blp2MFBuYzBQcFdfYzlkSndYQk9tMnJQazhYSkhJSVZHM2RzVjRySHdDZmVra3lfWGtQRXF0eFkwazVGcWlWVjZ3NGF2N3FEcThhdFB4LVFiR1dPSGJEOVEyUUQ1SUZnZ2J2Z2pXaE5zY3ZmUkxFcXlwQURvR2NjdVkzUVppcVltYUEtSU9UUG9qdm5wUnZlR1RYVS1DaF9qWmYyeXFkZm40UTNqUkV4TEcyaw?oc=5",
-   "title": "Shipping’s net-zero impasse leaves industry navigating uncertain waters",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-14T12:24:40+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDJSMFlxdXp3MzZsal9XSkFEblZUNXdKdVpSQW5ZekI4RjZKWHpsT192NVBrNkpVczlwTnVPT2x3Z2U1RC1rSlJMT2xNSzRfQmQ4ZUJPb21WQVhhSkpTdVZGU09yMVlFN09hWTRNLXVSWFVfYTlTR3lHdWlqbGVnTi1YOGNCeDZWWGJmYTM4R29TTVNwelVYR2JuN1RnN2ZpdDQ2X0dGV0xLTFBZd2ltQ1F2eFM?oc=5",
-   "title": "Xi Concedes EU Trade Imbalances as G20 Diplomacy Begins",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-14T12:12:36+00:00",
-   "seen": "2026-12-20T22:26:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3FLUkNzbFpQaWx0TUpmUC12bm5MczJ3RFhDODV2bGdzdzRhV1V0Mm1pNzRQbXBYcHctZF95WEExY0pJTk0wWVdYU2dPM1VjZ1NoNW9PSmpYTmJ2NzQ4dklobDNpVVZSZXVkUjA3RVZnTjVkRkIwbkI4QnlUR01rVTRxWWowVWo2TTJkdmpoal9QR1B5R2xmcllsXzNIcmpjVHQwMVdEcw?oc=5",
-   "title": "Europe’s growing hostility to Russians is self-harming",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-14T12:09:22+00:00",
-   "seen": "2026-12-15T16:49:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYV9vejgwLWJ6VDdweVFaaktHWXNEQlJicVdQOGYya1RHZHZsS1BiVDJXWk5zcVBvS0JWX2VnSkQ3R2trblIzcGtIdG5yajd0M0xPS2FYV1UzNVA4SS1FTE5BdzhtZ19Zdi05U2NEOUVDR1pRckoyZTZreks3Mmh3Z3NrYUE1S050aVdiNjNEN1dRclBqVjRFOHlSNFRpZmhnY0RuLVVQWjhGTi02UnJhRDk1b3g?oc=5",
-   "title": "Russian Satellite Row Spurs Europe to Strengthen Space Security",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-14T12:07:04+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS3ZlamJVcTl4aEpZSU1UWGFlRzhKOUVVY0VIX3VscGx5RlQ4a1VPbXdDbmJpZXdyYUFFTnhZUjZjVzN6dG5IVWxUWkZ3LTE3ZVRJVGxvYXFYQlF6bF9zWjVZOWxYMzZYTWdCcWhoR2ZGaTdRRzR2aEFQTXdveE1SaV9lWWI2VldrY3hvQ096Vm1ySUFTYWhZeHNKcFFuNEtnUk9UVExuVDU5RXI4dTROTTdPVQ?oc=5",
-   "title": "Power Corp. Raises $503 Million for Second Renewable Energy Fund",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-14T12:03:19+00:00",
-   "seen": "2026-12-15T16:49:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXy1sTGNyT21EamZpcGd2U2FUYkhqV0k1TEE4bjR1cE9ZdXF0b0IxT2czWUZrTS1WUFNjLUVQSTFmUDZuU3pKNDZvY2tibFN1Z0l4SEtfSExGZE91NVI4U0JaeDFKNzM2Mm5Cc2JCeE5SVC1wSTZHRTB4Wjd1aFV1ejk1eWFlZ0hBaEJFYjRaRFpHRUI5aUg1SHFodWE?oc=5",
-   "title": "Eight Risks for the Global Economy in 2027",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-14T12:00:02+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/parts-of-the-u-s-grid-are-now-dirtier-than-chinas/",
-   "title": "Parts of the U.S. grid are now dirtier than China’s",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-14T12:00:00+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "cats": [
-    "Energy",
-    "Feature Article",
-    "China",
-    "Karin Kirk",
-    "United States"
-   ],
-   "description": "See if your region is one of the 12 that have fallen behind.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/202612-china-climate-emissions-grid.jpg?fit=1600%2C900&ssl=1",
-   "paragraphs": [
-    "Talk to almost anyone who’s skeptical about climate action, and you’ll often hear this refrain: “But what about China?”",
-    "In other words, this line of thinking goes, why should the U.S. invest in lowering its climate pollution while China continues to operate the world’s largest coal fleet?",
-    "China emits more climate-warming greenhouse gases than any other country, accounting for nearly 30% of global emissions in 2025. But at the same time, China is building renewable energy faster than anywhere else on Earth. In 2025 alone, China built more solar and wind power than the U.S. has in its entire history.",
-    "China’s grid is already cleaner than some parts of the United States. In July and August 2026, 12 parts of the U.S. grid polluted at rates higher than China’s national average, according to a Yale Climate Connections analysis. That time period was chosen for review because electricity consumption usually peaks during hot summer months.",
-    "The map below shows each of these regions, the energy sources used in those locations, and an estimate of the amount of climate-warming carbon dioxide released per kilowatt-hour.",
-    "Each location on the map is a balancing authority – the entity that makes sure the region has enough electricity from moment to moment. Sometimes a balancing authority includes just a single utility, but often it’s a mix of different utilities, electric co-ops, and independent power producers. There are about 60 balancing authorities across the country. On the map, the size of each symbol represents how much electricity is generated within that balancing authority and how big an area it serves.",
-    "Each of these regions draws on multiple sources of energy to generate electricity. Yale Climate Connections tallied the amount of climate pollution released for each kilowatt-hour of electricity generated – what’s known as a grid’s emissions intensity.",
-    "Fossil fuels – and especially coal – produce far more climate pollution than renewable energy sources such as solar and wind. For example, electricity from coal releases around 75 times the amount of climate-warming pollution per kilowatt-hour than wind energy does.",
-    "1. The U.S. balancing authority with the most climate-polluting electricity production was in Kentucky, specifically the Louisville Gas and Electric Company and Kentucky Utilities Company. This region includes the largest utilities in the state, where a whopping 98% of electricity generation came from fossil fuels in July and August. The remaining 2% came from hydroelectricity and solar.",
-    "The estimated rate of pollution in this region was 725 grams of carbon dioxide per kilowatt-hour in July and August. China’s electricity generation released about 469 grams of CO2 per kilowatt-hour during the same period. In other words, electricity across parts of Kentucky polluted at more than 1.5 times the rate of China’s grid."
-   ],
-   "lede": "See if your region is one of the 12 that have fallen behind."
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/how-a-student-wind-turbine-competition-inspired-a-future-engineer/",
-   "title": "How a student wind turbine competition inspired a future engineer",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-14T11:59:00+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
-   "cats": [
-    "Audio",
-    "Solutions",
-    "Youth",
-    "California",
-    "United States"
-   ],
-   "description": "The KidWind Challenge gives young people hands-on experience designing and testing small wind turbines.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/121426_turbine_1600.jpg?fit=1600%2C900&ssl=1",
-   "paragraphs": [
-    "Some middle schoolers spend their free time playing sports and hanging out with friends. But when Melissa Pérez-Rodríguez of Coachella, California, was a seventh grader, she was also getting hands-on experience with wind energy.",
-    "For six years, she took part in the KidWind challenge. It’s a competition where student teams design and build wind turbines that are just a few feet tall.",
-    "Pérez-Rodríguez: “They can experiment with the number of blades, blade length … different blade materials, overall rotor design, and they also get to work with things like generators and gears.”",
-    "At regional and national events, teams demonstrate their turbines and test them in a wind tunnel to measure how much energy they generate.",
-    "Pérez-Rodríguez: “And throughout KidWind, having the opportunity to design and engineer something myself, test it, figure out what worked and what didn’t … led me to realize that engineering is something that I genuinely loved and was passionate about.”",
-    "And she remains involved with KidWind as a fellow, helping support and mentor students in the program.",
-    "Pérez-Rodríguez: “I really want young people to know that they can play a role in our future of clean energy. There are so many challenges to solve.”"
-   ],
-   "lede": "The KidWind Challenge gives young people hands-on experience designing and testing small wind turbines."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYk1yTWFaVks2YW8yWEtNUzNrSERkR2huX0V0c2tYcDFjVDMtVmNsaV9rVW9TTWkxOUtzSTVVQm92UUtXNnJUbzJ2VHQxaDdzOS1vT25kaHpybkREMVVZaWN2MXpZWUtNcFdRMVlJdFk0RXhjel84RUFhNnZva3hCbzdObjlJUlFBTk1WMkYyZkRJTHdP?oc=5",
-   "title": "Cannes opener: Lisnard’s French-election surge",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-14T11:38:17+00:00",
-   "seen": "2026-12-14T22:44:21+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true

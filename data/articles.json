@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:49:48+00:00",
+ "updated": "2026-12-22T22:00:00+00:00",
  "briefing": {
   "headline": "AI’s power demand, fossil fuels and oceans",
   "period": "Dec 16–22",
@@ -45,6 +45,98 @@
  },
  "articles": [
   {
+   "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+   "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-22T21:41:13+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
+   "cats": [
+    "Australia weather",
+    "New South Wales",
+    "Victoria",
+    "Queensland",
+    "South Australia",
+    "Western Australia",
+    "El Niño southern oscillation",
+    "Climate crisis"
+   ],
+   "description": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected",
+   "image": "https://i.guim.co.uk/img/media/436f73db81401d53ad4e959171eea4c380a946fe/63_0_1890_1512/master/1890.jpg?width=140&quality=85&auto=format&fit=max&s=00040a1ed0d904add488057600daeec7",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous conditions caused bushfires across the south-east of Australia.",
+    "A bushfire burning north-east of Launceston was downgraded on Wednesday, as were grass fires burning near Ballarat in western Victoria and in South Australia’s Riverland.",
+    "Two days of extreme temperatures spurred by a pocket of hot air peaked on Tuesday afternoon for South Australia, Victoria and Tasmania, with capitals hitting close to 40C.",
+    "The temperature was forecast to drop as much as 20C on Wednesday across the south-east, with cool winds, storms and rain expected.",
+    "Brett Dutschke, a senior meteorologist at Weatherzone, told ABC RN on Wednesday morning that the heatwave was typical of a classic El Niño pattern.",
+    "“Yesterday, for example, parts of Tasmania, Victoria, had their most intense fire weather and heat in seven years.”",
+    "The World Meteorological Organization said the El Niño is expected to peak in January, warning the warming phenomenon will remain “very strong” over the next three months.",
+    "Dutschke said the cool change was bringing some relief, but also brought heightened flooding risk for parts of Victoria.",
+    "“Parts of the firegrounds in western Victoria have had 20 millimetres overnight and there’s been 10 to 20 around the Adelaide area as well.”"
+   ],
+   "lede": "Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous conditions caused bushfires across the south-east of Australia."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZzJNRzdIOWpJTUNBZHg4ZlVVazNEaTI0MU5POFNIUjN1S3ZnNzZ5Wl9nbHdMOVM0N1FMSUdDMEFwbGNDckRXYnJHRkUzdlZfMmZRVTZSbWdSMVNXUTJWQXRZcUY3UFg5XzR1N1RjZDA0MFN5UDViV0VBVEpIbWdzMFR3Z3NRS2RXNUI1ajFxR0pVdmxJdUZsMU1nbEctbDNRSy1Lbm9CV2ZBNnlfMDFB?oc=5",
+   "title": "Beirut blast indictment accuses former PM Diab, over 50 officials of murder",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T20:29:19+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/22/clearing-up-the-natural-vs-anthropogenic-co2-source-debate-with-a-simple-demonstration/",
+   "title": "Clearing Up the Natural vs. Anthropogenic CO2 Source Debate with a Simple Demonstration",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-22T18:00:00+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
+   "cats": [
+    "Climate Science",
+    "CO2",
+    "Carbon cycle",
+    "isotope",
+    "Jonathan Cohler",
+    "Roy Spencer",
+    "Willie Soon"
+   ],
+   "note": "Skeptic blog",
+   "description": "All of these arguments make the same fundamental error: They ignore the huge natural two-way exchanges of CO2 between the atmosphere and land and ocean surfaces, which act to “dilute” any isotopic tracer, such as bomb-produced excess 14C, or 13C-depleted CO2 from fossil fuel burning.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/spencer-co2-reservoir-analogy-panel-3-featured-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "For many years there have been a few well-credentialed people with various physics backgrounds who have claimed that the ~50% rise in atmospheric CO 2 concentration compared to pre-Industrial levels has been largely natural, and not from fossil fuel burning (quantitatively known very well) and land use change (known only poorly).",
+    "While there are a few good “skeptical” viewpoints in various aspects of the global warming debate, this is not one of them.",
+    "The issue has bubbled to the surface again in response to a paper by Cohler & Soon (2026), who use the 13 C carbon isotope as a supposed quantitative tracer for the source of the “extra” CO 2 accumulating in the atmosphere. CO 2 produced by fossil fuel burning is depleted in 13 C compared to natural sources, and so (the argument goes) the fact that there has only been a very small change in atmospheric 13 C suggests the anthropogenic source of the “extra” atmospheric CO 2 is very small.",
+    "Other arguments have been made over the years by Edwin Berry, Hermann Harde, along with Murry Salby, who rely on either the known small anthropogenic source compared to natural CO 2 sources (which are 16-17 times larger) to claim the observed CO 2 rise must be mostly natural, or rely upon 14 C carbon isotope changes in the atmosphere after atomic bomb testing.",
+    "All of these arguments make the same fundamental error: They ignore the huge natural two-way exchanges of CO 2 between the atmosphere and land and ocean surfaces, which act to “dilute” any isotopic tracer, such as bomb-produced excess 14 C, or 13 C-depleted CO 2 from fossil fuel burning.",
+    "A Simple Demonstration of How Natural CO2 Flows Obscure the Anthropogenic CO2 Source of the Atmospheric Increase",
+    "While this issue might be confusing for the lay reader, it is apparently also confusing for these few researchers who (in my opinion) should know better.",
+    "In my continuing attempt to make complex weather and climate issues more understandable, I came up with the following analogy using a reservoir of colored water (analogous to the atmospheric reservoir of CO 2) where the water colors represent the presence of either natural CO 2 (blue) or anthropogenic CO 2 (red). I will progress through three scenarios, the first 2 hypothetical, then the third the real-world situation. While these scenarios will use the specific example of the 13 C carbon isotope as an anthropogenic tracer, they also demonstrate the overall misunderstanding that arises from not taking into account the huge yearly natural flows of CO 2 between the Earth’s surface and the atmosphere.",
+    "The first panel shows a hypothetical situation where the ~50% rise in atmospheric CO 2 is entirely natural (the natural 13 C content of CO 2 represented by blue water). This represents the rather simplistic view where the blue water we see today (a largely natural concentration of 13 C in the atmosphere) supposedly proves the lack of a (red water) anthropogenic source. (While the graphics also include quantitative values, including natural 13 C-enriched “water” as blue and anthropogenic 13 C-depleted “water” as red, those numbers do not have to be understood to grasp the basic physical concept I am demonstrating)."
+   ],
+   "lede": "All of these arguments make the same fundamental error: They ignore the huge natural two-way exchanges of CO2 between the atmosphere and land and ocean surfaces, which act to “dilute” any isotopic tracer, such as…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZktXeHZCSEpyT05XOFRRWjNJZm12OEktLTNOcFVXaVZMNmZWYzJHYVA3b3gwdzFtTEFDZ21WTFJuWHE3YjZZWTlWWWN5REVhR01famNYbWpENExUbVJCd3dXVnJOb0FTOFE4LWRrU0h1NF9GaFVTSFdTQk9vOXV6Z1dEUEYwYXNzQ21lWDFhQjg2RzRQb2ZEa1B2aTZOUzhQdmpucjc2eEFCQzlPNVZKa2dsRUw0aVhONEI4?oc=5",
+   "title": "European shares extend winning streak to four sessions as autos offset tech drag",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T17:56:58+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/22122026/north-carolina-lng-plant-zoning-lawsuit/",
    "title": "Residents Prevail in Zoning Lawsuit Over $400 Million Liquefied Natural Gas Plant",
    "source": "Inside Climate News",
@@ -80,12 +172,48 @@
    "lede": "Construction is still moving forward, but experts say the ruling sets an important legal precedent for other large energy projects in North Carolina."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU0F0Vzc5Y0hmbVA2cjlOd3dSbnVhSHJvR05fNDdCLXFILU9lcUFqYWdhR3ppZTZDSjA1dkY1bjh5N0psN0xtUWxRZUdaaVplaWU4MXozWG85MjdYak4wVVZTbkJkeGUxNmU5SnNTY0QyWmM1bVo4QmZSUFVBUWV6SmVtNzJhM0hSWmRsMjVBVnV6cVZVTTB0a1ZOMGNwUGFMSzRvTEpJQS1NTElJdUVwb0NB?oc=5",
+   "title": "Germany's Merz opposes push to examine AfD party ban",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T16:22:29+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
    "title": "Iran says attack that killed Iranians in Iraq will not go unanswered",
    "source": "Reuters",
    "desk": "reporting",
    "published": "2026-12-22T16:05:37+00:00",
    "seen": "2026-12-22T16:49:48+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWm1WdGw1bF9CTnE0YXJKaXVKVFNVbmJyVzFYUElkNmxMajlvYW9wRXZfT3dhSEVtWkZGMTJQdkJpc2hXYnhwSnh3QUNOMG9mbEtCaVFDekF0MGZXbjA5RC1NM0hTODBmeDdrRHBkZ0Rta1pVY042b0cwYzBWRGFEaHh4cTVkN3lqWHdRWnZSeEpYZi1iS09IZUFiTXFxUldyWDNFMkxtQjZ5aDY5YzdtVXFGN2FFOVIzRWYySXZHd0tiTGVPS2hacXhB?oc=5",
+   "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T15:38:30+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdXFjNWNWNVRLOEhubVZ2blMyVEpXSFhUNGlNU1RqcDYyMmR1djlUVTJfVzdFeGxpRWVaU0x3aGdwRnItTm5CQkJ0V0ZydkVmOG11ZGFld1ZzT3BsR0pVVDlWeFJuS1BYNUphbUNMVzM1M0MyRzh0YWZXcVk3eG94aWJZcm4taWZ0ZVJ5QTZrNG9KQlFudHREbzVxS09IZnlkaW1PYzB4OVJ4eHBxaExLSVkxLXlibHJS?oc=5",
+   "title": "US finalizes policy easing curbs on compounding of unapproved peptides",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T15:31:51+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -137,6 +265,62 @@
    ],
    "lede": "The Democrats/Socialists campaigned on “affordability.”",
    "cop": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd19pbHllcVlJY1ZPZHBmVlVMaGJfX0RLNS05U2t6UW10Z05VYjZ2TEpaNFBtY2djV1c3eUNVYndwMVAtU2lQYUxGRTZkX0pKX0lzTEF5NmxVeWVQaWY5VDlPMmJnTDFubkpzc0QwVmdITGN3OWlZVFo2LVBIaHhUc0ZHV09zdW16d1BoWmZKWDJyZ1VHdkNDSWxXRzRCTHNoNEh0OVdZWl9iNDJpX3RJcHRLMVZKVkQ5TC1xTzBmck0tN3JVeVU4?oc=5",
+   "title": "California Towns Face an Unthinkable Move Away From the Wave-Battered Coast",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-22T13:30:12+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWx5NGdOeUU3TlhIM0NocEZMU0xoTmI5YjZIM0lsQzQ2SXU5QkJ3TkhSdGRDT244NHVSdms5aVRCOWR3djc1QWZlYzYyeExpa01XZHQ0a0FsWGZJd1ktX1dXZ2VJS0pEeFFoMjlzS29ralFSdEpQZnZkX2lHMVFWelJqbFRlVW1XN2ZUNjlXYmF0c2RlLVFld2Z1LXpWMVQ3SWNHZ2RkVjk?oc=5",
+   "title": "The quirky streamers growing twice as fast as Netflix and co",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-22T13:15:45+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfY1RxX3doNEJpeHJaMnZraFc0eW96T1F4X0w5SHJqdHRkSFN1SExfWGJmN09fN1RsdTV4cmRZRllPNDNTTmZfVHNwOEc0Wl9VYmhHcGJjNmZ2Y2trNnd6NW1CenptWFRuRUt0R2J5MlhwdmVGWFJ6WUxZajFJMzQ?oc=5",
+   "title": "Can Britain get ready for war?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-22T13:07:44+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdzdtMkw3cHFsbXc1cE9HWUh3c3pZeW1ZY3VpODdsMlotSl9TMjd1eDk5QkN3UzRQV2QyVWlQcjFyUjAyZ3RDdnl2WU9kZGZJWFNIQ3JZSmp2Wm1DWHBNMHA0Vk9GZDZkN2stM0p3N2ZxMnk5SjBFN09Zd3VVdFI2bURnRVF4VEh3U2ZrM09LX3NFUUJLTVZCbQ?oc=5",
+   "title": "How expensive will Christmas be this year?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-22T12:47:58+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0U1aVNUU2Y5dUpQbWZKdm0zT0g1ZDZFZFpGWVQwc1J3TlJpTWp5RW44c3luWmpUMzhVOUVKNUhSVEJmYXJtYldDV2FSMkx5c0V4dnpIVVZuNWlQZE41d09UX25MMmZkaGotLTAwZnBCd3Y1TXEwLTZzSF93eDVRZFhTanN3WWVlbWxlYzB6WXp6QkFXY0pSclJ4ekF6ZWhNUWt3MW8zcDdqRUc4?oc=5",
+   "title": "Squeeze threatens LME aluminium benchmark status, sources say",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T12:44:58+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVE0yamxHS2o1WURZUmNkRTFBczctMzJseWllb25URWVkWGtPeWZrT3ZmeUpiWmJmMm1mTXFfTlZSbHJidjdOZlRTcV9DX3dHbHk0QkI0M2Q2MXE1c0J4Qm5YLTg1RUx1S1R6QkdZN1c2ZVRiUHduUkphTnAyc3NlcTBMMFBDaU1QU1g5MlVyMmxSNVF2R0ktZl92cDFOYlF6N1E?oc=5",
@@ -485,6 +669,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDZSYktmVXBNZjg3N3dzNGpTLTF3THBKR042Tkoxak9BUkdsV09ZZERCb0llSHlNNVA2NzhKWG9zc2xJcjhDNm01WW1sNl9VMkp1djFITnBLWHRrTGZacU1LT3JqdFFla0YzeFNOb3NyNTBTc3BIWUNKTEc5OW5vSWFRSVEwUWc4dTRVUmVhOVVZTGVBU0FTWFp4NEFUeWR3SDJqSzJTUG84VVYzXzE1WmtR?oc=5",
+   "title": "South Korea to Reduce Power Rates to Spur Regional Investment",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-22T03:45:00+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHo2dERSTzBZVWdDV0NNX3ZHRXpkZDVmdklxX3V4c3dvNTNzYWc2ZVFrWmJBU3VwMjJyR2NxSkVVRjViZDhSaFRva1ktS2dLTHFDem1QeWtRUmxla1NlcFBudGRJS2M5d1kwR21fYlhCSlU4aFhVeTZSOW1XN3N1bW5IU1lCOGh6eUMyT3RMcFpvQmtRWXlYdEsxOWN5N01GU01lRElHNnQ3MnFlT0E5Xw?oc=5",
    "title": "Australia Clears $1.3 Billion Wind Project in Renewables Push",
    "source": "Bloomberg Green",
@@ -549,6 +744,18 @@
    "desk": "reporting",
    "published": "2026-12-22T00:57:00+00:00",
    "seen": "2026-12-22T08:57:19+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
+   "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T00:42:20+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -4618,6 +4825,17 @@
    "lede": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data obtained by Carbon Brief."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlQzRVNyRFk4OHFHTWJRTVhsbVV0b0JYSV9VWDBYYWFuRm9WUFpTcDdvcFpKSlZwZGhFZFdiZWV0cUw1MEdBdE83NHRHUWdUS0o5U19KYTlSNGFsMTlWWFpLUHBOYXY0dlJXbnZQUC01SXI1VGtINjc4aE4xVXg3aW91RTd2ajZWdHBaLXBlMnQ3RW0zeW04QjRKcVpCSk1vVEIzMHBnR0pPejJkd1N6eA?oc=5",
+   "title": "UN Approves Climate-Disaster Funds and Defends Slow Response",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T06:45:00+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
    "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
    "source": "Reuters",
@@ -5950,6 +6168,17 @@
    "desk": "opinion",
    "published": "2026-12-17T12:16:32+00:00",
    "seen": "2026-12-17T19:45:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNanNJV2c3SFppTm93eHFpN3JsbEZGT1NyVGk4ZnI0T2pqY2RIemZxdkl1VFdobnprc0NiMWM2YnBwNHlXVEJmZXZIaVhMU0VuUnJaY244d2NDUVpKdGNzVHhhYU8wcmNvSjRCUGNBSVRlU3pDdk1WNFd1WEIySTFVR29ON3BLQVYtcnY4SDNQelplbXc2Zl9rejNYd19SQWRnYXNnT1ZmTGR3X1R1LUQzS29kMDM?oc=5",
+   "title": "China’s Cold Winter Tests the Limits of World Coal Supplies",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-17T12:11:40+00:00",
+   "seen": "2026-12-22T22:00:00+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7629,280 +7858,6 @@
     "Using U.S. consumer-price inflation to express the earlier dollar figures in 2025 U.S. dollars, the estimates are:"
    ],
    "lede": "Apparently our Minister for Climate Transition, whatever that is, believes building wind farms will put an end to devastating floods!"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
-   "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-16T05:00:30+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cats": [
-    "Wildfires",
-    "Conservation",
-    "Rewilding",
-    "Climate crisis",
-    "Environment",
-    "Europe",
-    "World news"
-   ],
-   "description": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires",
-   "image": "https://i.guim.co.uk/img/media/9318400917cced745d980ef34d313e3b00057962/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=16b3dc8a9de51c46c77e2e5216fef710",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "A reas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years.",
-    "Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data. That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area.",
-    "There are several key underlying reasons for this, say experts. In a huge demographic and agricultural shift across Europe, marginal grazing land is being abandoned as younger rural generations move to the cities. This leaves wide areas more vulnerable to burning. On top of that, protected land may be more flammable because it has been drained and dried out over the centuries.",
-    "And, crucially, the world’s rapidly changing climate is leading to worsening fire weather. Rural depopulation means flammable vegetation – or “fuel load”, as it is usually known – accumulates in some areas, while the hotter and drier conditions caused by the climate crisis are increasing the risk that fires spread rapidly and burn with greater intensity.",
-    "Some wildfires have been blamed on changing nature conservation practices such as rewilding. But Frans Schepers, the executive director of Rewilding Europe, said rewilding techniques reduced fire risk by rewetting and restoring groundwater tables on once-drained land, reducing fuel loads by bringing back large wild grazing animals such as moose and deer, and diversifying forests so there are fewer monocultural pine plantations, which are particularly vulnerable to fire.",
-    "The analysis shows protected areas have been disproportionately affected by wildfires. Conservation land comprises 20% of Europe’s natural land but accounted for 30% of the area burned since 2020.",
-    "Spain, Portugal, Italy and Greece accounted for the largest absolute areas of protected land burned. Three-quarters of the mega wildfires – fires that burned more than 10,000 hectares (24,700 acres) – recorded by the European Forest Fire Information System (EFFIS) since 2006 occurred during the past decade, almost all of them in Spain, Portugal and Greece.",
-    "The climate crisis was a contributing factor in the huge conflagration in Greece’s north-eastern Evros region, where fires near Alexandroupoli and in the protected Dadia forest merged to form the largest wildfire recorded in the EU in August 2023. A prolonged dry period had left the region’s forests and shrubland exceptionally dry. High temperatures and strong north-easterly winds accelerated the fire’s spread, while separate fire fronts merged into a vast emergency that overwhelmed firefighting efforts.",
-    "Peter Potapov, a researcher at the World Resources Institute’s (WRI) food, land and water programme, said: “Human-caused climate change is creating hotter and, in many regions, drier conditions that can dry out vegetation and increase the risk of larger, more intense fires – including in ecosystems where fire was historically rare.”"
-   ],
-   "lede": "A reas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years."
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
-   "title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-16T05:00:29+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cats": [
-    "Climate crisis",
-    "Science",
-    "Fish",
-    "Environment",
-    "Fertility problems",
-    "Health",
-    "Society",
-    "World news"
-   ],
-   "description": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find",
-   "image": "https://i.guim.co.uk/img/media/12eefc1b638ac407d88b9a0b4182d4eea893da29/163_0_3296_2637/master/3296.jpg?width=140&quality=85&auto=format&fit=max&s=7935e95c2dbb5e1fa94ed3c7c6625290",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world.",
-    "Recent decades have seen a precipitous global drop in fertility, including a crash in human sperm counts. Increasing prevalence of plastics, forever chemicals, air pollution, unhealthy lifestyles and even the use of smartphones have all been touted as causes.",
-    "Links have also been drawn to rising heat. But the mechanisms behind how heatwaves can affect male reproductive capacity have been unclear.",
-    "The new research from the University of East Anglia (UEA) shows how male and female zebrafish reproductive systems respond very differently to rising temperatures. Zebrafish share 70% of their genomes, including key reproductive DNA, with humans.",
-    "Females, the study finds, are better able to protect their DNA, while males are more vulnerable to heat-related genetic damage.",
-    "“Females are much more resilient, whereas the males shut down and temporarily stop producing sperm,” said the lead author Dr Alice Godden.",
-    "“Within some of the genes that were mutated in our fish study in the heat stress testes group, we saw mutations in human fertility genes such as SPAG9, and they’re linked to male infertility,” Godden said.",
-    "“From that, we can potentially extrapolate that those similar genes in us would react in a similar way and potentially become disrupted in response to strong climate change.”",
-    "For their experiment, Godden and colleagues at UEA’s school of biological sciences split a collection of one-year-old adult fish into two groups. One group was placed in a tank of water with a temperature of 28C, imitating conditions they would normally experience in the wild. The other group was placed in water with a temperature of 34C."
-   ],
-   "lede": "Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0Y0T1pyYnVnVC1QWGh6ZTAyNUh3OE1fbFp0VnFKMVdrdi1WQWdkNjF0WF9ueGhVOVhUb2Npa2xGRE1Gd2RmOUxWalV6cVV0azJnVmZucUdIYmcwS0d1UDE4TGZCRUh2a0hxVmZxQlNRWVpDYlNmbzRFT2k1MFFYUXF0YzBWN3JVcVRZRk84Q3Y1ajZrSW1uZjdBMU51RGp5RUpSSDJtNEcxQU1lWGw1ZUU5M1kxZw?oc=5",
-   "title": "World’s Largest Gold Mine Set to Grow Even Bigger",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T05:00:00+00:00",
-   "seen": "2026-12-17T00:57:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUZvZVc3NVlYQUE1bEZrakh6dGJ2MjFFQWdxcXVHbFZ6WDh5dXhJUjdCc3JURDdVa2NHY1ZFblBRZG4yNXZmMHhxMVFqWldNZ2ZlUWtyU0p3alZfVVlzMGpSSFBWYkNyTXNIM3ZOT2I4ME85U1pQd0UxdEx3NlFVVmEyUzUzc3BMT3ZGQ2lZbFpiX0U5TFJsNHY2T3JRVHN2WHduYmxtbHhhelBKMHBfa2VWSDQ?oc=5",
-   "title": "Thailand Raises Household Solar Subsidies by 50% to Boost Uptake",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T04:28:00+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
-   "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-16T03:32:02+00:00",
-   "seen": "2026-12-16T18:57:35+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/15/the-grid-is-too-green-and-getting-worse/",
-   "title": "The Grid is too “green” and getting worse",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-16T01:55:00+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cats": [
-    "Energy",
-    "Intermittent Wind and Solar",
-    "The Grid",
-    "CFACT",
-    "David Wojick",
-    "EIA"
-   ],
-   "note": "Skeptic blog",
-   "description": "In short switching from coal to wind and solar might triple the cost of that electricity, which is a significant amount in some cases.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/power-lines-and-wind-turbines-southwest-minnesota-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "In a mere ten years America’s electric power Grid has seen a major transition dominated by rapid growth in solar and wind generating capacity. The adverse impact on power prices must be large but is largely hidden. Under present plans this costly impact will quickly grow much bigger.",
-    "To begin to see what has happened we will use two handy tables from the Energy Information Administration (EIA) which collects comprehensive electricity generation data. Each provides average annual generating capacity and capacity factor for the primary energy sources from 2015 through 2025.",
-    "Note that using National averages gives very limited information so is just a starting point for seeing what is happening to America’s Grid. The real action is at the State level where different States can be very different. End user electricity prices differ hugely from State to State with some way above the National average and others way below. This will also be true for the elements of the green transition.",
-    "Let’s start with the two biggest changes in the listed decade. For simplicity and ease of memory I will round off the numbers.",
-    "To begin with coal fired generating capacity steadily fell from 286,000 MW to just 170,000 MW, a loss of over 100,000 MW of very low cost generation.",
-    "At the same time relatively expensive solar and wind capacity combined shot up from 88,000 MW to an incredible 290,000 MW, an increase of about 200,000 MW of relatively expensive generation.",
-    "Low cost coal versus expensive wind and solar needs explanation here. The unit cost of coal fired electricity is typically estimated to be a bit higher than wind and solar. But that is for new construction where the capital cost of the coal fired power plant is roughly two thirds of the electricity cost.",
-    "The 116,000 MW of coal fired plants taken out of service were old enough that their capital costs were gone. They were paid for.",
-    "Thus the cost of their electricity might have been something like just a third of the new plant cost. In that case it would be almost two thirds less than the cost of the new wind and solar electricity.",
-    "In short switching from coal to wind and solar might triple the cost of that electricity, which is a significant amount in some cases. Some States switched a lot from coal to wind and solar, others much less so."
-   ],
-   "lede": "In short switching from coal to wind and solar might triple the cost of that electricity, which is a significant amount in some cases."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNczdnLU1KVU01R2dSWlhxdE44Z3NhLWZUN2F2Q01BOU1lQUdZQVpyNDBLa0tKNjR0NEEwNGJPT2o2SXo2RkZIbnNfQzdwUWRaWjdYSkwxVlpPVzB6V1RYVFlPdEZfM3BQUXI0TThjdGwzWm5CRndBRE5KbnFaeElCWFEyYjZuaVZlLVNESFFoVkhnS3B6eEVYa2drRlRKTXh5ZW5ldjU5Sk9hSWtaWXhNTlhQVmtoNHJENnlN?oc=5",
-   "title": "North Korea's Kim opens factory and shopping mall near Chinese border",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-16T00:57:03+00:00",
-   "seen": "2026-12-16T18:57:35+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0pTc2JiLXpwN3VJakMwOUEtN2ZRR0VPUEZGN2VmUnA0aFhZLVJ5NmtQRnlsU3FuUnlCU3gwaUdvWEpFdWlfSzgxWWJUbFFYVU9ZVU9kdnltY1p0MUdTRUNENHVMSnIzdTRnc3NNUlZWSnhtUF9tSU1MdWk0ZUx6cmlYZEpKVUpFZkhocW1HeTJUdkFfcUl3RGU2VFRZZTF6Qlg1NXlIbDlzTW1aNVJ2Q0lkOA?oc=5",
-   "title": "Lavrov says Russia found common ground with US, but European views uncertain",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-16T00:48:04+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ2dkdlZ0TDhaZ295ajAwSE9TNk9LRzVYakZjRUVIMVRjZHV6UlY5YVlwenY3NjAwbHhrdHpneW9Ma3VOUjg0TnJ0M3k5YzBpYWRBZjFQRmV4ZXF3THpWNVo1R1VzeUd1ZXVZWFNnc083WVVtZEwxWXhudjhHU003ck9CQUdUOF82Z3BNUzU2eUxjYnQyNlBn?oc=5",
-   "title": "The world in brief: Trump suggests Zelensky should go; Google’s $1bn AI search settlement",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-16T00:00:00+00:00",
-   "seen": "2026-12-17T00:57:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkpFRHN0eFMyYlg0ZWFvZHo2eUhsMXRudVJramZDOUJpcVZkd2RSMndFTTNsellHTGxRYTV0SlR0azFjZUx6SWtsdlBrSkNPeEhVUjdIYk9RSTBfeEpwVHl1RmwxaGg2a1FQV2NsenNxbktrYWN2b0lZY3hmS0N0UWZHSW5Oc01GbHNtdHhKMlEwRkNhQ3dn?oc=5",
-   "title": "World in Brief: G20 summit concludes; a middle-powers partnership forms",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-15T23:17:45+00:00",
-   "seen": "2026-12-16T18:57:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN2hsdmM1dTVCRHBEOVJOa0dPcW9ieXROZU9ydjRJZkZaRGRtdUpsMVZPTE5uYXJrMW13eHVVbVNIMWFBVkJHSWo5QkFsNW1UWnJyNEIzMzl2VExNMWdHWXVnOU1fam5wV0JFZHQxY1R5T0NzTS14YS1tVmdQTlNHNjNZY0FKNUFrcXhwcjZRN2l4ZXhkbS0zSEprZzZ3MVZiQXdjckVnajZYanJIT3cxSmc3RnQ?oc=5",
-   "title": "World Leaders Look Past Trump at G20 That Put Him at Center",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-15T23:10:34+00:00",
-   "seen": "2026-12-17T00:57:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdkpBYk91VFF4anY4Zi1zYVM0end3dWhuOTJsUUt1bVdtdThHTVpONlhWVXZxY1JZeFE0RjNXcUgwNkF3Tk1IVUtHVkZyeU5TMWtSR2QxLVFTNFlUVG9FODlUcjJ2V0VXa2tiN1g0QnFISS1DS0ZwVHdfeEpTaFZNVzBObE1wd0t5MjRZQUpHdEU0SWREbHFYVEM3cFNrUWs?oc=5",
-   "title": "Merz says Germany will end up paying more into EU budget",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-15T23:03:03+00:00",
-   "seen": "2026-12-17T00:57:03+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdml6SWh0RUpDc0xTckhqcC1vTlJzMGY1d3Q1Q2hRQ05CV1F4SDNmbzg2TVRNRGVCSTByb1hKYTBsY3dhUVdFM0o2REliVVRhcnEzQzVlbk9Pd0t3ZjdYV2V0S1I0WWVYZGF5MEJnOXRzOW1aZGNRaVU3TXpwTE9rb2Q2QmJpWDM5N3VCWHMwTHNUTVJjd2VOQnZRYk9iZ2lSQlF5TlZPa21xLXNKbjZfQ3BMWnF5eTljd2s1U1ppakRaUGtsYkhQVlpIRDVnOGFOUlhxYTBB?oc=5",
-   "title": "Moments leading up to the fatal shooting of Olivia Kim Quinn in San Francisco",
-   "source": "Associated Press",
-   "desk": "reporting",
-   "published": "2026-12-15T23:02:00+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVFJjTFdyOWc2eVB1WWF6Vjk0MDU1TEg3ZTBKaTRaV3FDY1NFaEF6b0V5YjVhOHlWRTRqYmFZOGJBU3lJUmRDakM5T2U5QktBT0JZX0UtV01IMFpuX0otMHpPcjc4YUNJcEtyeVZ1RmJabm9UYVZfNVJSWkNQTzMxNUxzVGN2SkZ2eE1kc05QM09yd0d5ZDJQZzhjVnVTQ0RXTllVM0l1c2VOR3VQUUhhZXh2cFpyZmZfUW9lcDNVVQ?oc=5",
-   "title": "Michigan sues Meta over allegedly profiting from scam advertisements",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-15T22:52:11+00:00",
-   "seen": "2026-12-17T00:57:03+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZWd6VVkxd09uSGZFT0g4aUJsVjdqbmxaRXZYeDNnSGRQWE9JaFBpcmJDdDVIT3VWS0NzVkhKVnB6T3g5NTNhMVpsdW9USmhrRTNkemZieG5odVVyMEZLMDNUM09YdEJ0eEIxZ1B4bFJsR0F6MXgtVmZkbTR1dzc2XzNVZmNWOTZMMHAwekVISTZZVGtUX2sxa3E4cXJzMzBMbG9Fb1dmOUt6ZVk?oc=5",
-   "title": "Disney World and the paradox at the heart of America’s economy",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-15T22:06:47+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/15/wrong-daily-maverick-half-a-million-projected-heat-deaths-arent-actual-deaths-and-cold-kills-far-more-people/",
-   "title": "Wrong, Daily Maverick: Half a Million Projected Heat Deaths Aren’t Actual Deaths, and Cold Kills Far More People",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-15T22:00:00+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cats": [
-    "Alarmism",
-    "Bad science journalism",
-    "Climate mortality",
-    "Climate Impact Lab",
-    "cold deaths",
-    "El Niño",
-    "heat deaths"
-   ],
-   "note": "Skeptic blog",
-   "description": "A computer model cannot examine a body, determine a cause of death, or sign a death certificate.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/2026-12-05-lomborg-heat-cold-feature-prague.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "In an article titled “ Looming heat deaths demand radical action — here’s how to curb climate harms ,” published by Daily Maverick and originally appearing in Spotlight, Natasha Lalloo claims that a developing El Niño could cause approximately half a million additional heat-related deaths and argues that governments must take urgent, far-reaching action to address climate change. This is false. The article presents a frightening projection as the foundation for sweeping policy demands, without adequately explaining the uncertainty behind the number. More importantly, it ignores a crucial fact established by major scientific studies: cold temperatures are associated with far more deaths worldwide than hot temperatures.",
-    "The article opens with the claim that approximately half a million people are likely to die from heat associated with the developing El Niño, in addition to the harms attributed to climate change.",
-    "That’s an alarming number. There’s just one problem: those deaths haven’t happened. They haven’t been counted. They are projections generated by computer models.",
-    "The figure appears to originate from a September 2026 report by the University of Chicago’s Climate Impact Lab, which estimated that the 2026–2027 El Niño could contribute to approximately 451,000 additional heat-related deaths worldwide.",
-    "The researchers combined seasonal temperature forecasts with statistical relationships between temperature and mortality, using historical data to estimate what might happen under the projected weather conditions.",
-    "That is not a count of people who have died. It is an estimate of possible future mortality under particular assumptions.",
-    "Indeed, the researchers themselves acknowledge the uncertainty. An outside expert quoted in the university’s reporting cautioned that the figure should not be treated as a definitive prediction. The report was also awaiting peer review when released. Yet by the time the number reaches readers of Daily Maverick, it has become the opening justification for radical action.",
-    "This is a familiar problem in climate reporting. A model produces an estimate, the estimate becomes a headline, and the distinction between projected and observed deaths begins to disappear.",
-    "As Climate Realism explained in an October 2026 analysis of European heat mortality, statistical estimates should not be confused with verified death counts. Models can be useful for public-health planning, but their outputs depend on assumptions, historical relationships, and uncertainties.",
-    "A computer model cannot examine a body, determine a cause of death, or sign a death certificate. That doesn’t make statistical mortality research worthless. It means journalists should accurately describe what the research actually measures."
-   ],
-   "lede": "A computer model cannot examine a body, determine a cause of death, or sign a death certificate."
   }
  ],
  "dropped": [

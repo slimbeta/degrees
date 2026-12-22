@@ -1,21 +1,27 @@
 {
- "updated": "2026-12-22T08:57:19+00:00",
+ "updated": "2026-12-22T16:49:48+00:00",
  "briefing": {
-  "headline": "Fossil fuels, AI’s power demand and record warmth",
-  "period": "Dec 15–21",
-  "made": "2026-12-21T19:00:15+00:00",
+  "headline": "AI’s power demand, fossil fuels and oceans",
+  "period": "Dec 16–22",
+  "made": "2026-12-22T16:49:48+00:00",
   "bullets": [
    {
-    "text": "Analysis of lobbying disclosures shows potential conflicts of interest when firms representing public health advocates also oppose pollution safeguards on behalf of industry.",
+    "text": "Data center developers say “closed-loop” technology will fix their water problems.",
     "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/21122026/marylands-public-health-advocates-share-fossil-fuel-lobbyists/",
+    "url": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/",
+    "theme": "AI’s power demand"
+   },
+   {
+    "text": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
+    "source": "Carbon Brief",
+    "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
     "theme": "fossil fuels"
    },
    {
-    "text": "Here are three ways the industry is boosting heat-trapping emissions.",
+    "text": "The Caribbean Sea’s Mesoamerican Barrier Reef lost nearly half its coral coverage in two years.",
     "source": "Yale Climate Connections",
-    "url": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/",
-    "theme": "AI’s power demand"
+    "url": "https://yaleclimateconnections.org/2026/12/truly-shocking-warming-seas-bring-devastating-blow-to-the-worlds-second-largest-barrier-reef/",
+    "theme": "oceans"
    },
    {
     "text": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
@@ -24,26 +30,314 @@
     "theme": "record warmth"
    },
    {
-    "text": "The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis…",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-    "theme": "oceans"
-   },
-   {
     "text": "A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño.",
     "source": "The Guardian",
     "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
     "theme": "flooding"
    },
    {
-    "text": "The Trump administration has certified an application to explore and recover polymetallic nodules in the Pacific Ocean.",
+    "text": "It’s the first example of the federal government citing the law to defend itself in litigation over harm to sacred Indigenous sites—something tribes warned Congress would happen if the bill was passed.",
     "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
+    "url": "https://insideclimatenews.org/news/21122026/administration-cites-baaja-to-dismiss-washington-tribes-lawsuit/",
     "theme": "Washington"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://insideclimatenews.org/news/22122026/north-carolina-lng-plant-zoning-lawsuit/",
+   "title": "Residents Prevail in Zoning Lawsuit Over $400 Million Liquefied Natural Gas Plant",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-22T16:35:45+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cats": [
+    "Fossil Fuels",
+    "Justice & Health",
+    "Lawsuit",
+    "Lawsuits",
+    "Liquefied Natural Gas",
+    "LNG",
+    "Moriah Energy Center",
+    "North Carolina"
+   ],
+   "description": "Construction is still moving forward, but experts say the ruling sets an important legal precedent for other large energy projects in North Carolina.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/moriah-energy-center-2-1024x683.jpg",
+   "paragraphs": [
+    "ROUGEMONT, N.C.— From Helena Moriah Road in southeastern Person County, a mammoth dome gleams on the horizon, as if the rising sun were made of steel.",
+    "The MEC, as it’s known locally, would emit more than 64,800 tons of greenhouse gases each year, according to a state air permit, as well as 95 tons of carbon monoxide and 99 tons of harmful pollutants, including cancer-causing formaldehyde. It’s part of a larger, massive buildout of pipelines, natural gas plants and LNG facilities statewide.",
+    "For more than two years, local residents have maintained that Person County violated their constitutional rights and acted in bad faith when commissioners rezoned 485 acres of rural forestland for the plant.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Several residents sued the county, and on Dec. 18, the North Carolina Court of Appeals unanimously ruled in their favor. The judges overturned a lower court ruling from 2024, which dismissed the case after deciding that most of the residents had no legal standing to sue.",
+    "The appeals court did not rule on whether the Moriah Energy Center should be built but rather that the plaintiffs successfully proved the county failed to follow fundamental zoning principles and notification requirements.",
+    "Since the plaintiffs did not request a temporary injunction on construction—an expensive move that usually requires posting a bond—site work can continue while the litigation plays out. The ultimate fate of the Moriah Energy Center is beyond the court’s ruling."
+   ],
+   "lede": "Construction is still moving forward, but experts say the ruling sets an important legal precedent for other large energy projects in North Carolina."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
+   "title": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T16:05:37+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmlUbzNwYVJMX0VsSk5sT2pfMnRHcWwzZ2VDbzRGaC15alNFSk4zbnNMR0ZOTzEzVlBFLXdGVmlleV9Lc3hHeHJjdjZiSmprb0Rpd3R1b2Y3eFlKTFd4U2NfVTFkTk9HanZEdkd0azlkTXdxMGlScFdoYkZpVGx6UEtSQllCLUNjY3FlU1g0MlhzbFJ3dGEyUTlBZWZ1ZVRnVmkzWVFOU2R0WHBJWjQtTWFVREJUdw?oc=5",
+   "title": "Durant 'heartbroken' after Nike ends lifetime contract with NBA player",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T14:47:37+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/22/be-thankful-cop31-collapsed-but-be-wary-of-radical-legislators/",
+   "title": "Be thankful COP31 collapsed",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-22T14:04:00+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cats": [
+    "Climate Politics",
+    "COP conferences",
+    "Energy",
+    "CFACT",
+    "COP31",
+    "Paul Driessen"
+   ],
+   "note": "Skeptic blog",
+   "description": "The Democrats/Socialists campaigned on “affordability.” But they champion and demand energy and climate policies that will significantly reduce affordability and availability of electricity, transportation fuels and fertilizers, and raise the price of foods, goods and services that rely on electricity, transportation fuels and fertilizers.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/wind-turbines-400kv-power-lines-east-sussex.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Will we have enough for all the people and technologies that need it? Will it be available when we need it: 24/7/365? Will families, businesses, hospitals and other users be able to afford it?",
+    "We truly have much to be thankful for during this Thanksgiving-Hanukkah-Christmas season – including the collapse of COP31, the thirty-first annual Conference Of Parties on the “climate crisis.”",
+    "This time, delegates didn’t even sign a meaningless document agreeing to do something, sometime, to reduce fossil fuel use. Many countries refused to make any such commitments. Indeed, they will use more coal, oil and natural gas – to generate more electricity, power more vehicles, enjoy more petrochemical products, support more economic development, create more jobs, improve more people’s living standards, and end energy poverty.",
+    "However, savoring their Blue Tsunami a week before the COP, 120 US Democrat/Socialist mayors, governors and legislators flew to Turkey – and vowed to renew their efforts on greenhouse gas (GHG) reductions, zero-carbon energy, wind and solar subsidies, and more, once they take control next year. How incredibly ignorant, ironic and arrogant.",
+    "The Democrats/Socialists campaigned on “affordability.” But they champion and demand energy and climate policies that will significantly reduce affordability and availability of electricity, transportation fuels and fertilizers, and raise the price of foods, goods and services that rely on electricity, transportation fuels and fertilizers. That’s everything we make, eat, drive, fly, buy and do. Focus on electricity:",
+    "Every megawatt of intermittent wind and solar must be backed up, replicated by a megawatt of coal, natural gas or nuclear electricity (or fire-prone grid-scale batteries) that will actually be available when needed. Otherwise, we’ll have to shut down our lighting, heating, air conditioning, cooking, entertainment, schools, factories, hospitals, offices, traffic, airports, computers, data centers, water treatment plants, and civilization … every time wind and sunshine take a hiatus.",
+    "Democrats/Socialists also campaigned on protecting the environment. But wind and solar power require nine to fourteen times more raw materials per megawatt than combined-cycle natural gas power plants. That means mining, processing and manufacturing – using fossil fuels and emitting GHGs and toxic pollutants, in quantities unprecedented in human history. And then we have to bury billions of tons of nonrecyclable wind, solar and battery trash. It is nonrenewable and unsustainable.",
+    "This wrecks millions of acres of agricultural, scenic and wildlife habitat land; kills millions of birds, bats and other wildlife; and adds trillions of dollars in extra costs.",
+    "That’s money we wouldn’t have to spend – and impacts we could avoid – if we simply built coal, gas and nuclear power plants, and didn’t bother with virtue-signaling wind, solar, battery and ultra-long transmission line installations.",
+    "You wonder why your electricity bills keep going up? Why your public service commissions keep approving additional rate hikes, including approvals right after the 2026 elections? Renewable energy mandates, subsidies and realities are the predominant reason. But here’s another kicker."
+   ],
+   "lede": "The Democrats/Socialists campaigned on “affordability.”",
+   "cop": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVE0yamxHS2o1WURZUmNkRTFBczctMzJseWllb25URWVkWGtPeWZrT3ZmeUpiWmJmMm1mTXFfTlZSbHJidjdOZlRTcV9DX3dHbHk0QkI0M2Q2MXE1c0J4Qm5YLTg1RUx1S1R6QkdZN1c2ZVRiUHduUkphTnAyc3NlcTBMMFBDaU1QU1g5MlVyMmxSNVF2R0ktZl92cDFOYlF6N1E?oc=5",
+   "title": "Senegal needs $6.55 billion in creditor relief through 2029, IMF says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T12:13:00+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/12/truly-shocking-warming-seas-bring-devastating-blow-to-the-worlds-second-largest-barrier-reef/",
+   "title": "‘Truly shocking’: Warming seas bring devastating blow to the world’s second-largest barrier reef",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-12-22T12:00:00+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cats": [
+    "Feature Article",
+    "Oceans",
+    "Weather Extremes",
+    "Mexico",
+    "Tree Meinch"
+   ],
+   "description": "The Caribbean Sea’s Mesoamerican Barrier Reef lost nearly half its coral coverage in two years.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/12/GettyImages-1043955264-scaled.jpg",
+   "paragraphs": [
+    "The world’s second-longest barrier reef — running along hundreds of miles of Caribbean coastline in Mexico, Belize, Guatemala, and Honduras — has suffered a dramatic loss in coral coverage, according to a report released in December 2026 by the Healthy Reefs Initiative, an international alliance of reef monitors and protectors.",
+    "Coral coverage on the Mesoamerican Barrier Reef decreased by 47% between 2023 and 2025, the report says. This die-off corresponds with the fourth mass coral bleaching event caused by heat stress as ocean temperatures reach historic highs.",
+    "Out of more than 300 reef sites assessed in the region, nearly eight in 10 were ranked in critical or poor condition. Roughly half the sites experienced severe bleaching, which often leads to coral death.",
+    "“We witnessed the most severe, unprecedented and truly shocking event,” said Israel Muñiz-Castillo, marine science officer at the Healthy Reefs Initiative. “This was a heat stress that had never been observed before.”",
+    "Bleaching is a stress response in these complex animal organisms in which they reject tiny algae that live within them and provide food, energy, and protection. The white coral skeleton remains alive for a while but is vulnerable to die-off.",
+    "The bleaching event described in the report officially ended in mid-2025, but the 2026 El Niño weather pattern is now delivering record-setting heat and major bleaching in the Pacific Ocean. The effects are expected to expand to the Caribbean waters in 2027, likely dealing an additional blow to the Mesoamerican and other depleted reefs in the region.",
+    "Every major El Niño in the past three decades has corresponded with a mass coral bleaching event.",
+    "Starting with the world’s first documented mass bleaching event in 1997, four such events have occurred in less than 30 years: the one in 1997-98, another in 2009-2010, then 2014-2017, and 2023-2025.",
+    "The last two events both set records as the worst ever recorded. The 2023-2025 heat-induced bleaching affected about 84% of the world’s total coral reef area. Now the likelihood is growing that the major 2026-2027 El Niño system will cause a fifth mass bleaching.",
+    "The frequency of prolonged ocean heat can be deadly for reefs because they often need at least a decade of healthy conditions to recover from major bleaching and die-off."
+   ],
+   "lede": "The Caribbean Sea’s Mesoamerican Barrier Reef lost nearly half its coral coverage in two years."
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/12/climate-change-is-a-factor-in-lake-powells-erratic-water-levels/",
+   "title": "Climate change is a factor in Lake Powell’s erratic water levels",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-12-22T11:59:00+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cats": [
+    "Audio",
+    "Weather Extremes",
+    "Why we care",
+    "drought",
+    "flood",
+    "United States"
+   ],
+   "description": "The lake dropped to its lowest level ever in September 2026 before torrential rains partially refilled it.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/122226_powell_1600.jpg?fit=1600%2C900&ssl=1",
+   "paragraphs": [
+    "This past September, Lake Powell – along the border of Utah and Arizona – dropped to its lowest level on record.",
+    "He says this vast reservoir along the Colorado River gets most of its water from mountain snowmelt.",
+    "But as the climate warms, that snowpack is shrinking. And the water in Lake Powell is being used faster than it can be replenished.",
+    "In September, the water level fell precariously close to the elevation at which the reservoir’s hydroelectric dam can no longer generate power.",
+    "Then in October, torrential rain caused major flooding in the region. For many communities, it was a disaster.",
+    "Schmidt: “What that really means is that when we get to the end of winter, … we will not be in the acutely dire conditions that we thought we were going to be in.”",
+    "But Schmidt says that the long-term water crisis continues, and the Colorado River system remains perilously close to the edge of the cliff."
+   ],
+   "lede": "The lake dropped to its lowest level ever in September 2026 before torrential rains partially refilled it."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEFJN3dScEZRTVQ4eHU1XzNEMGx1Z1A1TTFwOUxuMUhVR3kyNVBIUzQ4Z3FpWVlHQ1pNakVFUWZfc1NVcDRUaEQ4Y1NzTHhxUmN1UWE0SVBtM2FJc01Ba1AzVklxOVB0blNVYVhhNWgtc1l3TlBMUzBhT1dXazR5dmYtSXNtVFExcVpJYmE1WHVCQXNaR0hDMzZ5OGJubEtwTkJiWG9TbGFxak0yR2ZVaGY4cVgwSkgzQXc?oc=5",
+   "title": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T10:45:42+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMlhCd2hNTGNvYklkYm1UTkNkOEhuUTExR3Z5NU9XeERPWFY5ZWl4NmFtaTNEcUR2eGJWN3FVZXhmU2RFVTE4SE42QWxtQXpFOXRTRWdXaHQzVWlod2pwX0JMa1FkdkYxX005TDFKWS1kaHZjZEw5T1RBSzVqUnE0b1R5MjcwRGt1d00ydnBJczJjRm5vbTRsVzdTWTFVaHozUTEzWUpYeWtjbnRPWm04?oc=5",
+   "title": "The Growing Gamble of Booking a Ski Vacation",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-22T10:15:12+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/22/normalised-us-hurricane-damage-1900-to-2026/",
+   "title": "Normalised US Hurricane Damage 1900 to 2026",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-22T10:05:00+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cats": [
+    "extreme weather",
+    "hurricanes",
+    "Hurricane damage",
+    "Hurricanes",
+    "Paul Homewood",
+    "Roger Pielke Jr."
+   ],
+   "note": "Skeptic blog",
+   "description": "There was only one US landfalling hurricane this year, Isaias, with provisional damage of only $3.8 billion, so the final trends will vary little:",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/normalised-us-hurricane-damage-1900-2026-homewood-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Roger Pielke Jr has published the latest provisional US hurricane damage analysis for this year.",
+    "We find no statistically significant trend in normalized losses from any start year. Researchers looking for an upward trend have the best odds with a start in the quiet 1970s or 1980s, and even with those start years we find no significant trend.",
+    "We also find no significant trend in the number of hurricane landfalls or major hurricane landfalls from any start year.",
+    "It’s worth reading his full Substack post, as it offers great insight into the process of normalisation.",
+    "Possibly because he doesn’t want to be burnt at the stake, again. === I would have thought that number of hurricane landfalls is a better guide to trends than monetary values. Hurricanes are not real estate agents that know the variations in real estate values.",
+    "And isn’t the Poisson distribution a good guide to the likelihood of “n” hurricanes next year? A statistical distribution with a low of zero and an unlimited high occurrence. It worked Ok for predicting the number of deaths due to horse kicks in the Prussian army; and annual air crashes.",
+    "The only hurricane I can remember was the one that hit England in 1987, made all the more memorable by Michael Fish’ weather forecast that evening.",
+    "What has been normalised is an accelerating rate of managed decline. Now that Miliband is FS he has forsaken net zero for pissing the world off, instead.",
+    "Mad Ed has sided with Hamas and placed sanctions on a vital – for terrorism related intel – ally. And now he’s flexing his Fabian marxist principles at the UN…",
+    "…another candidate has also emerged: UAE diplomat Lana Nusseibeh. Not only is she not opposed by the US, Russia or China, she has even managed the rare feat of being praised as a diplomat by both the Palestinian and the Israeli UN delegations. Danny Danon, Israel’s UN ambassador, called her ‘a skilled diplomat’ with the tools to lead the UN, and the Palestinians formally endorsed her in October."
+   ],
+   "lede": "Roger Pielke Jr has published the latest provisional US hurricane damage analysis for this year."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/22122026/exotic-wildlife-trade-from-guyana/",
+   "title": "Caught, Sold, Caged, Shipped: How Exotic Animals End Up in the US",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-22T10:00:00+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cats": [
+    "Justice & Health",
+    "Animals",
+    "Birds",
+    "Captive",
+    "global wildlife trade",
+    "Guyana",
+    "illegal wildlife trade",
+    "Macaws"
+   ],
+   "description": "In the small South American country of Guyana, generations of men have made a living in this business. Their industry is facing growing scrutiny and fewer animals.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/10b.jpg",
+   "paragraphs": [
+    "MABARUMA, Guyana—Benedict O’Selmo pulled back the white woven plastic sacking draped over two cages on the floor. Cowering in one of them were four kinkajous, a wide-eyed, rainforest-dwelling mammal resembling a cross between a monkey and a lemur. In the other, a mother kinkajou trembled, shielding her baby.",
+    "O’Selmo, 62, had once made his living keeping the air conditioning running at Baltimore’s international airport. But now in the dripping heat of northwestern Guyana, he was preparing a shipment of animals taken from the surrounding tropical forests to fill overseas demand.",
+    "“I was lucky this year, I’ve had a lot of young night monkeys,” O’Selmo said, using the local name for kinkajous.",
+    "Over the previous 24 hours, trappers had delivered the kinkajous and other animals to O’Selmo’s home, which doubles as a general store in a rural village. On his covered front porch, he displayed caged songbirds, clothing, children’s bicycles, speaker systems and sacks of rice wrapped in the same white woven material covering the animal cages.",
+    "O’Selmo, stocky and wearing an untucked blue shirt and flip-flops, had worked in farming and mining before spending nearly a decade in the United States. These days, he makes more money selling the region’s wildlife to exporters than selling goods to its inhabitants.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "A rectangular plastic storage container sat on the concrete a few feet from the kinkajous. O’Selmo lifted the lid, grasped a rainbow boa just below its head with his bare hand and examined it."
+   ],
+   "lede": "In the small South American country of Guyana, generations of men have made a living in this business. Their industry is facing growing scrutiny and fewer animals."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/22122026/florida-utility-will-continue-burning-coal/",
+   "title": "Florida Utility Will Continue Burning Coal",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-22T09:55:00+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cats": [
+    "Clean Energy",
+    "Fossil Fuels",
+    "Politics",
+    "Coal",
+    "coal plant",
+    "coal plants",
+    "coal power plant",
+    "coal power plants"
+   ],
+   "description": "Florida’s second-largest municipal utility will continue burning coal and natural gas and curtail solar energy use under a new plan. The governing board of the Orlando Utilities Commission, which serves more than 288,000 customers in central Florida, approved an Electric Integrated Resource Plan last week. The plan deviates sharply from a 2020 strategy to phase…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1235129071-1024x683.jpg",
+   "paragraphs": [
+    "The governing board of the Orlando Utilities Commission, which serves more than 288,000 customers in central Florida, approved an Electric Integrated Resource Plan last week. The plan deviates sharply from a 2020 strategy to phase out coal use by 2027 and transition to more renewable energy such as solar, with the goal of net zero emissions by 2050.",
+    "Instead, both coal-fired units at the Stanton Energy Center in Orlando will be modified to burn up to 100 percent coal or 100 percent natural gas, and the plan sets no retirement dates for either unit. A new state law approved this year prevents OUC from pursuing its net zero emissions goal, but the utility will maintain interim reduction goals of 50 percent by 2030 and 75 percent by 2040.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Solar energy use will be cut to a fraction of what was envisioned in 2020. The plan calls for adding 150 megawatts of solar generation by 2030, compared with 1,550 megawatts in the 2020 plan.",
+    "The 2026 plan also relies on carbon capture and storage and small modular nuclear reactors, two technologies that are unproven, according to an analysis of the plan prepared for The CLEO Institute, a Florida-based nonprofit dedicated to climate education and advocacy.",
+    "“It was just a really, really big disappointment for OUC to do such a U-turn and to wipe out all the goodwill, all the hard work that people in this community have done to position the city in a place of leadership on such an important global issue,” said Susannah Randolph, director of the Florida chapter of the Sierra Club."
+   ],
+   "lede": "The governing board of the Orlando Utilities Commission, which serves more than 288,000 customers in central Florida, approved an Electric Integrated Resource Plan last week."
+  },
   {
    "url": "https://www.theguardian.com/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters",
    "title": "Guardian readers raise more than £400,000 for charity appeal",
@@ -74,6 +368,18 @@
    "lede": "More than £400,000 has been raised so far by generous readers for this year’s Guardian charity appeal, which is in support of some of the world’s poorest communities devastated by climate breakdown, including severe…"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1piWDJDQWZoaDUzU2VNYVFuTkZqXzV4a2tZUmVvMDBWVWpZQU5wNnNGeVpKTlM3X3Q4cEtxUWpmcWRkV0lXLTRUdUlFUF95MFpOU2NlTTRCMXgwZWxpcnROczd3RXNLdVRkeEhkQ1I0UzFMOVI0dlNRdFd2c183ZFdic0tLUTNhWElTdHdfRGpac2plMjdXam5oanhDODM2N1l1eFFJLVFxYVlQWTI5R0owNWM3eVRTcVB5eGNFUFBDRzg?oc=5",
+   "title": "COMMENTARY: Why AI models threaten to make sheep of us all",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T07:59:21+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5",
    "title": "ASML to continue expansion plans despite US 'Match Act'",
    "source": "Reuters",
@@ -92,6 +398,18 @@
    "desk": "reporting",
    "published": "2026-12-22T07:31:36+00:00",
    "seen": "2026-12-22T08:57:19+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPXzVOMjlSU0dBcTJzcHBrQ1dxdjU5SHhtUDB5aTJEZ2R1V1FmdmE0dVEzSkEyeUdvdGpyTGFkamlYYVJMRXBYS2RUaEF2bDVQX1c3SlJ2RDh3Sl85V0Q0S3RQZDRjUG1XM2QwdzZhNHNSbDIwRlVDM1N5QkI4RFNGNGRaX0lER3djVWw5NEFIQ2VEcURUelJhTDdMMllGT3BRbnBZaURYUm04aExwR1prNkZzYy1fc2t0?oc=5",
+   "title": "Italy cybersecurity agency warns of heightened risk of attacks over holidays",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T07:17:23+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -162,6 +480,17 @@
    "published": "2026-12-22T05:21:02+00:00",
    "seen": "2026-12-22T08:57:19+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHo2dERSTzBZVWdDV0NNX3ZHRXpkZDVmdklxX3V4c3dvNTNzYWc2ZVFrWmJBU3VwMjJyR2NxSkVVRjViZDhSaFRva1ktS2dLTHFDem1QeWtRUmxla1NlcFBudGRJS2M5d1kwR21fYlhCSlU4aFhVeTZSOW1XN3N1bW5IU1lCOGh6eUMyT3RMcFpvQmtRWXlYdEsxOWN5N01GU01lRElHNnQ3MnFlT0E5Xw?oc=5",
+   "title": "Australia Clears $1.3 Billion Wind Project in Renewables Push",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-22T02:52:00+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -813,6 +1142,17 @@
    "lede": "Millions of people in Victoria, South Australia and Tasmania are facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates catastrophic bushfire conditions."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHVrMmt5RncwZ2N0eG1acmtEQmt6Q0FOeUUtLW1Gc2lObmFYVXZEaml3azZwdjZmZEVlZGNnXzJWYlVVNGFVaV9GWDdHdnp2cGVrOGFmQnR6X1dnSWEzaWZ3Ql9fNjA5SWt4Z2JuNHNUaVd2cURlc3ZrR1QyNFU4Q1R1VUk4eGpuOHlWTTJQdGhEMG1rak9LTmRCQVF5QlNBbDlZbWFmODF0TVl0MF9FclVkX2pCcjhOZTlfc2J5NA?oc=5",
+   "title": "Google’s Biggest Carbon-Removal Bet Starts in a Brazilian Rice Paddy",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-21T14:00:12+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQk1ZM3p5R3V6cXJONVhaS0Z4R1ZmQnBGTVZyeXJqQTlBMFJ1RWp6OG1BSVA1WW5xVEJnX2lYUE1kbUplLVBzU1l0OFpqLUtvR0dCaXY1YnJBZWREc3dVbXlpUElIVDBnS2d2RERlcWt5RzI3X2JZZnVhZWdyS2dJNmJGYm1INmpJRnNaTUVmWUEwUHdfOElucjlVUjlUOC1VTTIyOHlIVlNHUHlEQmlv?oc=5",
    "title": "How private credit toughed out its annus horribilis",
    "source": "The Economist",
@@ -830,6 +1170,18 @@
    "desk": "reporting",
    "published": "2026-12-21T13:10:29+00:00",
    "seen": "2026-12-22T01:28:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1phNVJIQmRkRUxtOGZ3MGFKSEFHTGVUNG9FUC0tSExYNnVPMkZ0VkdTN1l2TXhVQUxRWU81Nm9Ib3FBU0xDRXRtNVlNRVY0RlpxMU1SUDgySnBQTndnUGlzVk5scHdUVHpheGM5aklDMkRUZUZrQXdSTFM2STFRdy00MlBJRzM2NnlPb25jOEtwUlRTMVRzeUprX2VCX3NIUzRGaE5RMktCM1RTSlZJQ1ZHbDBCbmk1T3VUYzFtdGVHMEk?oc=5",
+   "title": "UK's Burnham says he reassured palace over briefings on King Charles in House of Lords row",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-21T13:08:08+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1024,6 +1376,17 @@
    "published": "2026-12-21T11:28:16+00:00",
    "seen": "2026-12-21T19:00:15+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeEtkTHFDT1lsR00yTTFGRTdzOGdjRlpfNl9sSDhsQ3BETUZJRkhlUkZtLUYybnhqbjNpZl9ES0JBZ3BVTWNZYVdZcExhWTIxaS03QXlvTWpkMzE0aUNpNU1DcmplUldfUVRJcTlaRmhTMUVaSkZES2tWWDUyZ1NpZGRudk1IYjVuaHNN?oc=5",
+   "title": "Perfect pitch: top stories of the year",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-21T10:30:00+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3751,6 +4114,17 @@
    "published": "2026-12-18T12:27:06+00:00",
    "seen": "2026-12-18T12:50:23+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZTBsX1lpUlRUaUpCaWtjWTh6cG5DMzN6dDhkZ1hKdG1MT1VhdzA5MVlEaFB1TlBrUXRfQzRmQ1NCVk05VkhQblNpYXVqbW9TREpsOU9fSXRnRzFTYjVYM3A0dlFOS2tfUjhKWF9QMENYOVVIVm9zN3YzcEtIZFBpc0wxSXpYcHdqcEJDSndwY0FuMGItUU5KaGlLQQ?oc=5",
+   "title": "Central Banks End 2026 Treading Carefully",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T12:18:03+00:00",
+   "seen": "2026-12-22T16:49:48+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7529,328 +7903,6 @@
     "A computer model cannot examine a body, determine a cause of death, or sign a death certificate. That doesn’t make statistical mortality research worthless. It means journalists should accurately describe what the research actually measures."
    ],
    "lede": "A computer model cannot examine a body, determine a cause of death, or sign a death certificate."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMUxaQ2FtTFRzSm1vQ3dBLVpSb2FnaVZsSDUtUWNIU0lDT0V6MG95R25jdFVqYnE2d2xYcDhIWGtySEFxVkdSTmQ4QVBjakNValg5TTBpTnlsbEpQcDNHTmc2UG05WEh3N00tRFVPR0Z1Q0tzdkNOaEd2ZFZ6aTJublV2ckpmZllDU09aSWVvOE9kekVyODg3ZjFBeGJMVUFIYy1QcjRZSVo5ZzA?oc=5",
-   "title": "Despite high-tech successes, China’s economy will struggle in 2027",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-15T21:52:53+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU0NmOXR5OU5QME1NVkNDd3pLOXhNTVJrUTgxZ0RRcHdqYnZoZ0hfS1FFYXN2aUFOR3FqS0RGNlNpRDNhWm5CeXFtUzhiWVN5eFI4X3hLSnZiV2VncEs1aDBHcTZnWjdSWXFvNUdIMmxPcWphSXlPdGt1d3NpejJxVmMtRGZYbGZncFF2czhnMjNma1o2bU5pbjl2UUtWbjFRd0E?oc=5",
-   "title": "The big mouths of Donald Trump and Vladimir Putin",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-15T21:49:10+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNk9TcjFHMW9KYW9NTGdzTk05U3phM2N6eW0zZmhDWDkta3hEd0VpWS1wVHlOdWVkeEZCVTV5OEFjMTZ4dnFUVjNOT2V3WWt1SFJfTWtiSE9KQWwtMnFRVlRlYWNYUHByQmpyaHkwNzF5dkJGNk9WTC01cWFRY2tYa2h5ZWtzUkZJOFZBY19ITHhYdVBWSXNkY0FGb0h5ejBIckRzWHlraENOZzlHWGgtVkFGU3NCNExmSVE?oc=5",
-   "title": "Our country of the year is always one that did better than expected",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-15T21:20:07+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLTVpMjFCdklkWkFRdkdQUlE2cW5qUFFIaUN3aTJRY0djQ2l1Xzk1OWZfTnBqWXh6YUt1QzVWZGZyTExHTEhhclVuTk1CNzlfUGhEVW02cTlwSW82MjA5RlBXdGliVm9Fa3Rmb1JOVm5sSDMxa3ptbTlINE92b0NFeWN1dzhFTDhydjZFbEpid2pJcTYwek9rbHpTelBRcmRDdzJWcTRVb2tUVjZodEpzZHdyRk4?oc=5",
-   "title": "Before we reveal our country of the year, we assess past winners",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-15T21:20:07+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMVJ5NVFSUC1LMVc4Q1h3RENTTm1XLWJiZmYwZ0QwMlZ0czNZZkEyRXF6LVM4QjUyd3o4R29Pa1poMV9SWFNWVWNmMXdOa0x4eGZYVXFuNXN0UG1ydjlCeEVUUWZSTkVyYkg0SDFqdE1sQjJ4M2dDdXYwWWh1Z2o0UkdXQVhnNlJiMDF5OWlLZjdBQTNoVEpvUk5ndUtfOVplRENUUGN5MmEwTGJz?oc=5",
-   "title": "Watch How An Energy Squeeze Led The US To Overhaul Building",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-15T21:10:24+00:00",
-   "seen": "2026-12-18T18:09:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUHJ5cDdHWDZ0ODJRUFk0bGE4dmdCRDVMZnpYdUhqVjZUUWZCTVhlREJORWliczlSLXJLbTBZazVsRGdNdzZLMVpQVHFKLXg3T29TVVRDVEx6NVJIdnlHWmlwd2w0N0FnVW9vUGhSbjhCeHFVUGpRMllCb2hJZURhcFFNTVE2MnZBUmJxdzhXVFR2UnlOVXVkQnJ3OGl0RjdRcmVjZ2pIUEZwQUR6cnM1SHlBYXpENzZUUlE?oc=5",
-   "title": "A Bipartisan But Controversial Fix for Soaring Energy Costs",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-15T20:46:29+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/el-legado-nocivo-que-los-microplasticos-estan-dejando/",
-   "title": "El legado nocivo que los microplásticos están dejando",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-15T19:56:57+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cats": [
-    "El Plástico",
-    "En español",
-    "Los Estados Unidos",
-    "Salud",
-    "Johani Ponce",
-    "la salud",
-    "soluciones"
-   ],
-   "description": "Hoy existen microplásticos en todo el planeta, incluso en nuestro propio cuerpo",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/12/AP262274365136-scaled.jpg",
-   "paragraphs": [
-    "El plástico se fabrica con petróleo y gas, su producción calienta el planeta y sus partículas terminan en el cuerpo humano. Para millones de familias, ese recorrido pasa por la cocina. Claudia Zequeira, periodista y ama de casa residente en Orlando, lo comprueba cada vez que hace las compras. “Es muy difícil sacar los microplásticos de la cocina, porque hasta la carne, el pollo y algunos vegetales vienen envueltos en plástico”, afirmó. Para reducir su exposición, ha optado por guardar y calentar los alimentos en recipientes de vidrio, aunque reconoce que las alternativas son limitadas. “He tratado de resolverlo, pero en lo posible no pienso demasiado en ello porque es muy estresante”, admitió.",
-    "Los microplásticos son pequeñas partículas de plástico de menos de 5 milímetros. Se originan cuando objetos como botellas, envases y bolsas se desgastan y fragmentan por la exposición al sol, el agua y el roce. Aunque se vuelven cada vez más pequeños, siguen siendo plástico y pueden permanecer en el ambiente, contaminando el agua, el suelo y el aire.",
-    "La mayoría de estos materiales se fabrica a partir de combustibles fósiles, y su producción, transporte y eliminación generan emisiones que calientan el planeta. A su vez, el aumento de las temperaturas puede acelerar el deterioro y la fragmentación de los plásticos en el ambiente.",
-    "Los microplásticos ya no son solo un problema ambiental abstracto: están en el agua que bebemos, en la comida que calentamos y en el aire que respiramos.",
-    "La contaminación por microplásticos no se limita al ambiente: estas partículas también se han detectado en órganos y tejidos humanos, incluido el cerebro, el corazón y la placenta, según un artículo de Stanford Medicine. Aunque los hallazgos generan preocupación, sus efectos sobre la salud todavía se investigan.",
-    "Los microplásticos ya no son solo un problema ambiental abstracto: están en el agua que bebemos, en la comida que calentamos y en el aire que respiramos.",
-    "Un estudio liderado por investigadores de la Universidad de Nuevo México y publicado en Nature Medicine encontró que las concentraciones de microplásticos y nanoplásticos en muestras de tejido cerebral de personas fallecidas en 2024 eran aproximadamente un 50 % superiores a las de 2016. Pierre Herckes, profesor de la Universidad Estatal de Arizona (ASU), explicó que los resultados muestran un aumento preocupante de estas partículas en el organismo humano.",
-    "El policloruro de vinilo, conocido como PVC, es un plástico sintético que se forma al unir miles de moléculas de cloruro de vinilo, un proceso llamado polimerización. Está presente en tuberías, materiales de construcción, envases y numerosos productos de uso cotidiano.",
-    "El cloruro de vinilo es un gas incoloro, de olor ligeramente dulce, extremadamente inflamable y tóxico. No existe en la naturaleza: se produce a partir de etileno y cloro, que se combinan para formar dicloruro de etileno, y luego este compuesto se calienta hasta descomponerse en cloruro de vinilo.",
-    "La Agencia de Protección Ambiental de Estados Unidos (EPA), el organismo federal encargado de proteger la salud humana y el medio ambiente, ha determinado que el cloruro de vinilo es un carcinógeno humano conocido. Pero los riesgos no terminan en las fábricas: cuando los productos de PVC se degradan en vertederos, ríos y océanos, pueden fragmentarse en microplásticos que contaminan el agua y los alimentos."
-   ],
-   "lede": "El plástico se fabrica con petróleo y gas, su producción calienta el planeta y sus partículas terminan en el cuerpo humano. Para millones de familias, ese recorrido pasa por la cocina."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGhLQXc4bDh6VDd1a053S012clIxS1ZMcWRKR3pULTU3NFZFcmp5MkpDcmZXeFkyOVFmMTNmQktwZ0MtRTkyNVFqd2lCTXNhaU1CUXgyT2FHNkFkdGVveHZCb3JNUUdHQ2RYQTN5RV9jQklrcmJfMzVxTE9jVE1GdnNXNlNiTFNGRWlmbzJWYnlmRU9KbU1NYklzVzh1dm5SellxaFhKVkVQOXlFbTBOM0g1NmdBN2ZjRzJUSVg2UjJNLV9uaFE?oc=5",
-   "title": "EXCLUSIVE: Chilean regulator charges Teck over safety breaches at Quebrada Blanca tailings facility",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-15T19:41:27+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNFQ0MFVWYy0wVGROYkk5N2R1cEdKLTBiSkY4dlByazhTcGp5WjVqRGJzVFJheGIyc1I0d0xweU1udTgyWWwwZmVqMTZubWhaNExKbGxsU2dFU3B2S1ZGZHhnQVhkYnVCbGpSSFROM2hMQWZlMmgyd3YwcWdwVDRsam5ZOW9BdEhjYVFzYnppZmJJSFk5MXExRlIzN0pkR2RmY2FISTFBb3lvb291X1VCeDk5d1ZLZUQ3OVJJQ2VYMks?oc=5",
-   "title": "Europe’s banks measure up to America’s better than you might think",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-15T19:20:17+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/",
-   "title": "NASA’s MUSE Targets Late 2027 Launch, Assembles Key Instruments",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-12-15T18:43:15+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cats": [
-    "Goddard Space Flight Center",
-    "Heliophysics",
-    "Heliophysics Division",
-    "Missions",
-    "MUSE (Multi-slit Solar Explorer)",
-    "Science Mission Directorate",
-    "The Sun",
-    "The Sun & Solar Physics"
-   ],
-   "description": "NASA is targeting no earlier than late 2027 for the launch of the agency’s MUSE mission. The team recently completed a major development milestone by assembling the spacecraft’s instruments and successfully focusing the mission’s spectrograph.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/muse/MUSE%20Spectrograph.jpg?w=975&h=533&fit=clip",
-   "paragraphs": [
-    "NASA is targeting no earlier than late 2027 for the launch of the agency’s MUSE (Multi-slit Solar Explorer) mission. The team recently completed a major development milestone by assembling the spacecraft’s instruments and successfully focusing the mission’s spectrograph, a critical step in calibrating the observatory to ensure it can capture exceptionally sharp images of the Sun. SpaceX’s Falcon 9 rocket will launch the mission from Space Launch Complex 4 East at Vandenberg Space Force Base in California.",
-    "The innovative spectrograph will split light from the Sun into different colors using 35 slits, or windows, breaking extreme ultraviolet light into different wavelengths. Previous spectrographs used only one slit. This design will allow the MUSE mission to measure solar atmospheric properties, and to study the evolution and energy release of flares and coronal mass ejections in detail. An additional instrument aboard the spacecraft, an extreme ultraviolet imager, will take high-resolution images of the Sun’s outer atmosphere, or corona, to provide context to the spectrograph’s observations.",
-    "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video",
-    "The Sun is a window to the universe, with MUSE offering many new views into fundamental, high-energy physical processes. The MUSE spacecraft will capture a unique combination of high-resolution images and data across a span of wavelengths, which will help scientists understand the processes that heat the Sun’s corona to millions of degrees and generate the Sun’s violent events, collectively known as space weather.",
-    "By studying how the solar atmosphere becomes unstable and evolves through space weather events such as flares and coronal mass ejections, MUSE is expected to help advance models of the Sun to help unpack questions about its nature. Researchers would use MUSE’s data to study why the corona is much hotter than the Sun’s surface, alongside the origins of space weather events that can send giant bursts of solar particles and energy toward Earth and out into space. Such dynamic space weather can impact astronauts, satellites, technology, and communications on Earth. Insights from MUSE could ultimately improve our ability to forecast space weather and help protect not only Earth’s infrastructure, but the astronauts and robotics exploring the Moon, Mars, and deep space.",
-    "Assembling MUSE’s instruments requires delicate steps to confirm that every component will endure the harsh conditions of outer space. Next, the team will conduct thermal vacuum testing on the instruments. Once the instruments pass these environmental examinations, the MUSE team will integrate the instruments onto the body of the spacecraft.",
-    "In this photo, the spectrograph for MUSE undergoes a visible alignment procedure. To bring the spectrograph into focus, the team used a special light source — called a Penning ion source — which creates extreme ultraviolet light similar to what the Sun produces. The light is then focused using an advanced optical device called a photon sieve, a thin sheet with thousands of tiny, precisely arranged holes. The light passes through each hole, spreading the light into a pattern, then directed to a particular spot, sharply focusing the light. NASA/MUSE/Lockheed Martin Solar and Astrophysics Laboratory"
-   ],
-   "lede": "NASA is targeting no earlier than late 2027 for the launch of the agency’s MUSE mission."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNVVuQWVZdUR0OTkwU1FoUWpfeEduQVFrejUzLWRVVDdISklETFU4RmxER0tVemtVVnh3Q2kwMlRDdmpfY29QSTZjQmstVXJ0R0JVcXZtV0llQTFjS3pCOVdwaGZ1c3ZhSkVfQzBXVGJKUjRTUFd6Y1dlUjEzYjBSNV80elhjYmp5RHo0dEQ2ekF1VGhyVmpjQUQ1dkxhVnhO?oc=5",
-   "title": "Donald Trump’s seized tankers are absurdly costly",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-15T18:35:30+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/15/to-profit-from-its-rich-minerals-base-africa-needs-everything-everywhere-all-at-once/",
-   "title": "To profit from its rich minerals base, Africa needs “everything everywhere all at once”",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-15T18:06:00+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cats": [
-    "Climate Economics",
-    "Mining",
-    "Africa",
-    "CFACT",
-    "Critical Minerals",
-    "Duggan Flanakin"
-   ],
-   "note": "Skeptic blog",
-   "description": "Africa’s “resource curse” can be transformed into a “resource bonanza” because multiple nations across the continent have abundant critical minerals either already being exploited or waiting in the wings for investments that can turn those resources into domestic wealth.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/palabora-open-pit-mine-south-africa-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Cameroonian energy and mining adviser Dr. Elias Pungong’s new book, “Mining the Future: The Global Race for Africa’s Critical Minerals,” lays out a strategy for Africans to seize the moment and capitalize on global demand for critical minerals. The strategy is a tough sell – but one African youth agree is essential for their own futures.",
-    "Plagued by a history of exploitative extraction that coined the term “resource curse,” African nations emerged from their colonial pasts clogged with baggage difficult to discard – lack of an electric grid, lack of healthcare, lack of education and training for an increasingly technological global society, lack of accountability and transparency in governance, and, perhaps above all, lack of domestic financial institutions and capital to drive development.",
-    "Add in continued meddling from European and American do-gooders who want to direct Africa’s future by their standards and the entry of Chinese companies using Chinese labor. These factors, plus national borders designed by colonial empires that lumped disparate tribes together, left emerging nations struggling to build identities and institutions despite internal conflict. These factors left Africa decades behind the developed world – and falling farther behind every year.",
-    "NJ Ayuk, executive chairman of the African Energy Chamber, lauds Pungong’s tome as “a timely, clear-eyed blueprint for policymakers and investors alike” that is very much in alignment with his own call for African control of its oil and gas resources. While the world competes for Africa’s minerals, Ayuk agrees with Pungong that “Africa must compete for the best terms.”",
-    "Pungong’s first principle is that African nations must shift from the colonial model of extraction and sale to a more sustainable model that includes increased democratic accountability. His second principle is that Africa must access its critical minerals in a more technologically advanced way that also complies with the green agenda.",
-    "But Africa needs legal and regulatory reform before it can encourage foreign mining companies to invest beyond extraction into processing and manufacturing. One existing problem is the myriads of regulatory bodies companies have to deal with (and often bribe, as the existence of these roadblock entities creates an environment for corruption).",
-    "African nations serious about encouraging economic diversification would do well, Pungong says, to increase certainty for investors by enacting clear regulations with achievable requirements in a one-stop shop (akin, one surmises, to the recently enacted U.S. permitting reform legislation). Such reforms require political stability as additional evidence that today’s deals will not be undone tomorrow.",
-    "Pungong recognizes that artificial intelligence and robotics are changing the mining workplace and that today’s menial jobs may soon be phased out. Companies faced with challenges to their adherence to human rights will surely find removing human workers (including children) from dangerous jobs a good business practice."
-   ],
-   "lede": "Africa’s “resource curse” can be transformed into a “resource bonanza” because multiple nations across the continent have abundant critical minerals either already being exploited or waiting in the wings for investments…"
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-   "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-15T17:31:49+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cats": [
-    "Canada",
-    "Birds",
-    "Environment",
-    "Climate crisis",
-    "Endangered species",
-    "Extinct wildlife",
-    "Animals",
-    "Conservation"
-   ],
-   "description": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct",
-   "image": "https://i.guim.co.uk/img/media/3ab5b8427a23fa04527f90ab3c458bbfe990262e/0_0_1333_1066/master/1333.jpg?width=140&quality=85&auto=format&fit=max&s=95171ce1730e98c348ff08aa6cc8ac5d",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century.",
-    "The species, which was once numbered in the hundreds of thousands and found across western Canada and Alaska, was last reliably seen in 1963 when the last known individual bird was mistakenly shot at an overwintering site in Barbados.",
-    "More than half a century of searching for more Eskimo curlews since this time has proved fruitless and Canada’s committee on the status of endangered wildlife has now declared the species extinct. The Eskimo curlew was about 30cm in length, had mottled brown feathers, a long, curved beak and enjoyed feasting on insects and berries on the Canadian tundra.",
-    "“The deep sadness felt when declaring a species formally extinct reminds us why we must pay attention to nature and act to protect it,” said Louise Blight, co-author of a report that outlined evidence of the species’ demise to the committee.",
-    "The declaration is the first confirmed extinction in Canada since the passenger pigeon in 1914, a species that numbered in the billions and with flocks so numerous when taking wing that it was said the birds blotted out the sky when passing overhead.",
-    "Both species declined markedly from the 19th century onward due to similar reasons – habitat loss and rampant hunting.",
-    "The Eskimo curlew was cut down by “intensive market hunting”, according to Birds Canada, with hunters calling them “dough birds” and shooting them down in their thousands. The species also suffered from the conversion of swathes of the Great Plains to farmland, which reduced their available habitat when migrating to the Caribbean or South America.",
-    "The loss of the Eskimo curlew comes amid a broader decline of many bird species, often due to habitat loss, chemical contamination and the climate crisis. An analysis of 500 North American bird species last year found that three-quarters are declining across their ranges, with two-thirds of the total shrinking significantly.",
-    "Other creatures found on land, air and sea are struggling too, Canada’s committee on the status of endangered wildlife confirmed in its latest assessment."
-   ],
-   "lede": "The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0xxQ3NJZDVuYm5JRXk1UFJzejN3anVnOXNndm5OSjlPalNQOHFyNDF5OWVJWFM4ZjBjN2VEWEtaRTlkUlVHWndEd0RUbnJsYUtjUGVtNU5JQzZ3a3NBeXpaMmhRTXFHSDViWlpOQkhwdFdseURZbWk1REpKT3NTM2pJeFQ3a2tBRm0zZGpqWTVCUC1TM3c?oc=5",
-   "title": "Blighty newsletter: Fancy a pint of Carnnn Cern?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-15T17:24:25+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rWFhpWDdMQ1B3VFNSSVJUdmV1T0ZZeXpVS0JXaUtYNklOd1NZTF93ODJjSFBPRDdfazd5Nld5ck9lMzF2QzFWZg?oc=5",
-   "title": "BBC Earth | Environment, Climate Change, AI, Food, Health, Social, & Technology",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-12-15T17:13:11+00:00",
-   "seen": "2026-12-16T18:57:35+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT1R3UmtoWFowZFZxWGNhSUh1MmRFeXBfeXFKLWpmaDVwUFc5ZDA1eFd0cy1RSjBHclptZjhuSGI2U2JmRTlCSXUzM1YtNGpTYWlrZ1V6dmZQVVotM2UyRHZBa3hPSmk1Q1dKUGYyMVh5b0JRWVloRFM3MjFHX3VOR3ExY05SQW5WVVNrS0c2aS05aTFRLVNtMGwzY0ZhVWtWelNneTFYZWpsUklLWnBjdmVn?oc=5",
-   "title": "Morgan Stanley, Goldman Data Center Debt Fees Top Energy Deals",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-15T17:11:03+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
-   "title": "Q&A: Why China is joining ‘Corsia’",
-   "source": "Carbon Brief",
-   "desk": "politics",
-   "published": "2026-12-15T17:10:28+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "cats": [
-    "Uncategorized",
-    "aviation",
-    "aviation emissions",
-    "carbon offset",
-    "China",
-    "China emissions",
-    "Emissions"
-   ],
-   "description": "China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/2WJX99W.jpg",
-   "paragraphs": [
-    "The statement from the Civil Aviation Administration of China (CAAC) follows a speech from China’s vice-president at COP31 signalling the move.",
-    "But, according to the statement, China has only confirmed participation in Corsia for part of its full “second phase”, which runs until 2035 and is mandatory for the majority of nations, including China.",
-    "The country has had several long-standing concerns about the scheme, including about fairness, allocation of responsibility and the rules around carbon offsets, experts tell Carbon Brief.",
-    "At COP31 in November, Chinese vice-president Han Zheng announced that China – for the first time – would “contribute to the…implementation” of the Carbon Offsetting and Reduction Scheme for International Aviation (Corsia).",
-    "Corsia is a UN programme designed to make the growth in international flights “carbon neutral” after 2020.",
-    "Han’s announcement was followed by a statement from the Civil Aviation Administration of China (CAAC). In it, the CAAC confirmed that the country was willing to participate “of its own accord and in an orderly manner” in 2027-2029, part of Corsia’s second phase.",
-    "Corsia requires airlines to offset the growth in emissions from their international flights by buying and cancelling carbon credits. They can also reduce what they owe by using eligible fuels such as “ sustainable aviation fuel” (SAF).",
-    "The full second phase runs from 2027-2035 and is mandatory for member states of the UN aviation agency that governs the scheme, the International Civil Aviation Organization ( ICAO ).",
-    "Climate news outlet Net Zero Age describes China’s move to join Corsia as a “positive signal” for international cooperation on cutting aviation emissions."
-   ],
-   "lede": "China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdGhvXzU2eFFiOVBZNG1QV0VRdVZUajE0SzQ4ZllDVXNieVJkRmdsTEI5NkJIcWI5V1EtM2JoNTQtbUZFVEktOFJwUVlGbEdDWlBCakJIMTVDZUtudl9Sb2k2Z19BM3VHb3BTVzUwak5vNUZ1RWZqTDcwUmJ2dGQ3RkI2cENmZWpwemplT1p2WTJCUndjOE5R?oc=5",
-   "title": "World in Brief: Middle powers forge partnership at G20; Oracle’s cloud-computing push",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-15T16:31:50+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWjhWcGJjTnBPRkhwbnUxRkhiZ21EN1pvNG4wV21jZ1hsZWVTQUhQR3NfM2EtMndRXzN3LU1VU2RmMDV6TWRoWGVqSERueFlXbzlPQmxmdy1sQUt4S2dicmh4V1JKcEpTWjZob1ZTTVhYOFlvbFR2ZHZMaHcwZXVEeE51cG5NdDc5TUhrWWptUHMtLXQ4Z3Vj?oc=5",
-   "title": "World in Brief: Putin addresses the G20; Oracle’s cloud-computing push",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-15T16:31:19+00:00",
-   "seen": "2026-12-16T08:04:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [

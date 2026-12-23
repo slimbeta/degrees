@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T02:24:51+00:00",
+ "updated": "2026-12-23T10:07:19+00:00",
  "briefing": {
   "headline": "AI’s power demand, fossil fuels and oceans",
-  "period": "Dec 16–22",
-  "made": "2026-12-22T16:49:48+00:00",
+  "period": "Dec 17–23",
+  "made": "2026-12-23T10:07:19+00:00",
   "bullets": [
    {
     "text": "Data center developers say “closed-loop” technology will fix their water problems.",
@@ -30,20 +30,312 @@
     "theme": "record warmth"
    },
    {
-    "text": "A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño.",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-    "theme": "flooding"
+    "text": "This summer, Mayor Zohran Mamdani appointed Annel Hernandez as New York City’s first public utility advocate, a role focused on protecting utility customers and advocating for affordable energy.",
+    "source": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
+    "theme": "clean energy"
    },
    {
-    "text": "It’s the first example of the federal government citing the law to defend itself in litigation over harm to sacred Indigenous sites—something tribes warned Congress would happen if the bill was passed.",
-    "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/21122026/administration-cites-baaja-to-dismiss-washington-tribes-lawsuit/",
-    "theme": "Washington"
+    "text": "Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous conditions caused bushfires across the south-east of Australia.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+    "theme": "extreme heat"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
+   "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-23T10:00:00+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "cats": [
+    "Clean Energy",
+    "Fossil Fuels",
+    "Justice & Health",
+    "Politics",
+    "Science",
+    "Batteries",
+    "battery storage",
+    "Climate Change"
+   ],
+   "description": "The policy reversals, political headwinds and mounting climate pressures of 2026 set the stage for a consequential year ahead.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2283878007.jpg",
+   "paragraphs": [
+    "There is a saying, often repeated in climate debates: When you’re in a hole, stop digging. In 2026, the hole got frighteningly deep.",
+    "The planet crossed a threshold for average temperature that scientists have long warned would trigger a cascade of worsening climate impacts.",
+    "But the Trump administration kept digging, rolling back climate-friendly regulations on cars and power plants. Global summits did little to help; the United Nations climate negotiations in Turkey ended with countries unable to agree on the necessity of a fossil-fuel phaseout.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "U.S. voters responded to high prices and the expansion of data centers, electing Democrats to control Congress and a majority of the nation’s governor’s offices—a rejection of Republicans and President Donald Trump. Change also may be coming to international climate talks following the stalemate at COP31, the U.N.’s Conference of the Parties in Turkey, with some global leaders stepping up their calls for reform",
+    "Meanwhile, renewable energy, batteries and electric vehicles continued to gain popularity across much of the world, approaching positive tipping points. The U.S. war in Iran was a key factor, leading to high oil prices that underscored the benefits of reducing reliance on fossil-fuel imports.",
+    "Even some veteran climate scientists seemed stunned at the pace of global warming in 2026. Shortly after the United Nations confirmed that the planet’s average temperature is surging past 1.5 degrees Celsius of warming above the pre-fossil fuel era, a major benchmark for global climate policy, the global thermometer climbed even higher to soar past more than 2 degrees Celsius of warming for the entire month of November."
+   ],
+   "lede": "The policy reversals, political headwinds and mounting climate pressures of 2026 set the stage for a consequential year ahead."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/23/germany-flailing-in-its-energy-transition/",
+   "title": "Germany Flailing In Its Energy Transition",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-23T10:00:00+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "cats": [
+    "Energy",
+    "Intermittent Wind and Solar",
+    "Net-Zero",
+    "The Grid",
+    "Dunkelflaute",
+    "Energiewende",
+    "Germany"
+   ],
+   "note": "Skeptic blog",
+   "description": "And what has Germany gotten for this extraordinary investment? Today, Germany’s energy transition has stalled out. The country is completely flailing as to how to proceed.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2023/06/sky-field-wind-environment-feed-machine-638728-pxhere.com_.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "And what has Germany gotten for this extraordinary investment? Today, Germany’s energy transition has stalled out. The country is completely flailing as to how to proceed. It is hard to believe how badly this has gone wrong.",
+    "Start with some basic statistics. Average electricity demand in Germany is about 55 GW. To meet that, according to their Federal Network Agency, they have built an extraordinary 210 GW nameplate capacity of wind and solar generation, or in other words, almost a 4x “overbuild” (nameplate capacity divided by average demand). For comparison, U.S. climate champion California has average electricity demand of about 30 GW, and has built nameplate capacity of wind and solar generation of about 31 GW — about a 1x “build.”",
+    "With enough wind and sun generation capacity to supply its average demand four times over when the wind is blowing and the sun shining, you might think that Germany should by now be getting the large majority of its electricity from this wind and sun production. But if you think that, then you (like Germany’s climate fantasists) don’t comprehend just how huge a problem the intermittency of wind and solar generation represents. According to figures just released by Ember Energy on December 15, for the most recent full year (2025) Germany got just 45% of its electricity from wind and sun (27% from wind, 18% from sun). How could it possibly be that little? It turns out that as you build more and more of these things, you just get larger and larger unusable surpluses of electricity when you don’t need it (on sunny and breezy days), and still little or no electricity when you most need it (calm, dark and cold nights). Going to a five or six or even ten times overbuild is not going to change this situation meaningfully.",
+    "So what’s the answer? The Federal Network Agency (that’s the same people who issued the statistics on wind/solar overbuild that I linked above) has just warned that despite all the wind and solar building, the German grid will need to add some 50 new dispatchable power plants, aggregating about 25 GW of capacity, over the next decade, or risk outages.",
+    "Germany has been the spearhead of the European Union’s energy transition with its Energiewende program aiming to cut the country’s reliance on hydrocarbons and nuclear in favor of wind and solar. This program has now led to the urgent need to build 50 new power plants—and even if they can be built, it may not be enough. The stark warning comes from the German Federal Network Agency, which said this week that the country’s electricity supply is about to fall short of demand within a decade unless a lot of new generation capacity is brought online, to the tune of 25.3 GW.",
+    "The new capacity they are talking about cannot be more of the intermittent wind and solar variety. With nuclear off the table (both for religious reasons and because the lead time is too long), they are necessarily talking about fossil fuels.",
+    "And the problems of over-dependence on wind and sun are not just limited to the impending likelihood of blackouts. There is also the issue of wild swings of the wholesale price of electricity. When the wind blows and the sun shines, large surplus generation leads the price to go to zero, or even negative. And then there are the times of “dark doldrums” (the Germans have a word: “ Dunkelflaute ”). They had one of those in Germany in late November. Here are the consequences (from Slav):"
+   ],
+   "lede": "And what has Germany gotten for this extraordinary investment? Today, Germany’s energy transition has stalled out."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
+   "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-23T09:55:00+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "cats": [
+    "Justice & Health",
+    "Central America",
+    "Environmental Justice",
+    "Guatemala",
+    "plastic",
+    "plastic recycling",
+    "plastic waste",
+    "Plastics"
+   ],
+   "description": "Guatemala and other developing countries struggle to manage growing volumes of plastic waste while continuing to import more of it.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Guatemala-Plastic-Waste-0828.jpg",
+   "paragraphs": [
+    "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala. This story was supported by the Pulitzer Center.",
+    "JALAPA, Guatemala—Néstor Rodriguez has big plans for managing the steady stream of plastic trash that inundates the long-neglected municipal dump he oversees on the edge of town. But he has no illusions about the roadblocks ahead.",
+    "Government officials in Jalapa tapped Rodriguez, an engineer who studied advanced waste-management techniques in Japan, to modernize a landfill that posed severe environmental and health risks after years of underfunding. The dump hadn’t been properly maintained for over two decades, Rodriguez said one hot morning in May, standing near several cows their owners had brought there to graze on the garbage.",
+    "The festering landfill he inherited was a chronic source of pollution. It released contaminated runoff when it rained and spewed clouds of toxic black smoke whenever vandals set fires or when methane, a climate superpollutant released by decomposing organic waste, ignited. When he took over last year, walls of plastic-filled trash rose from the vast open pit, threatening to topple onto the people who made their living selling whatever scraps of metal, glass and recyclable plastic they extracted from the fetid debris.",
+    "One of the first things Rodriguez did was bring in crews to dig trenches to contain the toxic, bacteria-laden liquids that polluted the soil, local streams and groundwater. He also began the daunting project of covering the acres of open trash with dirt to keep plastic bags and other litter from blowing away and to control odors and rodents.",
+    "The crews had already covered much of the area near the dump’s entrance with dirt, Rodriguez explained, stepping over a cow’s jawbone as a trio of grunting pigs rooted around in the rubbish. His team had also made progress around the edges, he said, pointing to what looked at first like natural hillsides, but proved to be alternating layers of dirt and garbage—made obvious, on closer inspection, by the sheets of plastic fluttering in the wind like laundry on a clothesline.",
+    "Many of Rodriguez’s fixes, like installing liners to protect groundwater and covering the open landfill, have reduced the dump’s environmental impacts. But they don’t address all the unrecyclable plastic that never degrades.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters."
+   ],
+   "lede": "Guatemala and other developing countries struggle to manage growing volumes of plastic waste while continuing to import more of it."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
+   "title": "Making New York City’s Clean Energy Transition Affordable for All",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-23T09:45:00+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "cats": [
+    "Clean Energy",
+    "affordable energy",
+    "Annel Hernandez",
+    "Climate Change",
+    "Department of Health and Mental Hygiene",
+    "Mayor Zohran Mamdani",
+    "Mayor’s Office of Climate and Environmental Justice",
+    "New York City"
+   ],
+   "description": "New Yorkers pay some of the highest electricity prices in the country. As climate change intensifies cooling needs and winter brings increased demand for heating, many households struggle to afford the energy required to keep their homes at safe temperatures. This summer, Mayor Zohran Mamdani appointed Annel Hernandez as New York City’s first public utility…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2236988518-1024x683.jpg",
+   "paragraphs": [
+    "This summer, Mayor Zohran Mamdani appointed Annel Hernandez as New York City’s first public utility advocate, a role focused on protecting utility customers and advocating for affordable energy.",
+    "The need is significant: More than one in four adult New Yorkers experienced energy insecurity in 2022, according to a 2025 report from the city’s Department of Health and Mental Hygiene.",
+    "Hernandez, who also leads the clean energy team at the Mayor’s Office of Climate and Environmental Justice, is tasked with representing consumers in utility rate proceedings, expanding access to financial assistance programs and ensuring that low-income New Yorkers benefit from the city’s transition to clean energy.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "A lifelong New Yorker and Bushwick resident, Hernandez previously served as director of climate and environmental policy for City Council member Sandy Nurse and as associate director of the New York City Environmental Justice Alliance. She also teaches courses on environmental justice and climate resilience at Columbia University.",
+    "In November, the city released a draft of its first-ever Environmental Justice Plan, outlining 38 proposed commitments to address environmental inequities across the five boroughs. Among its priorities is improving energy affordability for low- and moderate-income New Yorkers, including expanding access to utility bill assistance programs and affordable solar energy."
+   ],
+   "lede": "This summer, Mayor Zohran Mamdani appointed Annel Hernandez as New York City’s first public utility advocate, a role focused on protecting utility customers and advocating for affordable energy."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+   "title": "Gold edges higher as oil prices ease; US inflation data eyed",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-23T09:44:12+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZVRlVEx1MUZybzJuOFdhRFR0bThKTkZCY0JOd0RoNUNkbnpGclprcWRiOTk1TnVtdzdXY3d0Z0FVU05uNVZqZnJuNHM2b1hGWHBxODZ2cVZKU01ZTW55aU1WNWV2SVJBYnQyNTBPV0kyTmVKZ2IwYl9UVnNjRnpTanFMZFBpWThVQk51R3dFT2JyRi1kaTg3aVJTMHQ2c0JJZDZtb2xhZ0wwRHpsZDdjTVBGVUJCTm8xSmFtUWM3TVpIN2pSdWxkRnIydw?oc=5",
+   "title": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-23T09:34:13+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLXQwVVVHbUg5S1I5NzEwSDhUYkxiSWg3UWVLZWJLVU9sekxxVldXRTN0d3dqN0NCR1ZDY2FLSldlNlZsaE1jODJMbjVQQXo0eFI2V2VGSHBnQzFIaWdEM3dPTWtXZ0ZhaVJzbzR2ekxuZHFuN002STZGSFlQTHJRYmk0ZG1QM0VsMDFJRlhsMzNTR2liRkVrNUNNdnpYMGxndV9USk14U2ZuTHlaM1d1ZjlialdTazM1ZDg4U3N5UQ?oc=5",
+   "title": "California proposes $2.5 million penalty on Waymo over transporting minors",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-23T08:38:20+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTFaVlpLVUlyN0VCdjNiWFoxQy1Da1FMR3BwQjlWVVMzendrRGpuRFdKR21EVDNfaUI2cWRrWmJKWEJ0azFxMjk4N3l6OERGUFU5bi1jdFFTdFV5NnpUUDRMVWYzWVBTbkNvakNHQ1FpOVZzOXp5aFdpRGV6bFNUa3R3eGlyczVIejJ4WmRoUFdiMFJVWmpOS0I1VVdrMFNudHdGV24xdFFXM3VvWjFRdXhfRmJVeHc?oc=5",
+   "title": "From Tata’s Nano to Jindal’s EVs, Singur Eyes a Comeback",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T08:31:41+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
+   "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-23T08:01:14+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
+   "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-23T08:00:28+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "cats": [
+    "Birds",
+    "Scotland",
+    "Wildlife",
+    "Environment",
+    "Climate crisis",
+    "UK news"
+   ],
+   "description": "Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trend",
+   "image": "https://i.guim.co.uk/img/media/6e44f8998787da0f2600cc4299b258c7085cb035/1068_305_2905_2325/master/2905.jpg?width=140&quality=85&auto=format&fit=max&s=892c5adf1148b36f31c88ad6b8b15953",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Chiffchaff populations have increased by more than 1,400% in Scotland over the past 30 years, in a boom that experts say is changing the sound of the country’s spring.",
+    "The chiffchaff is a small, migratory, olive-brown bird, named for its distinctive onomatopoetic “chiff chaff, chiff chaff” song.",
+    "Data released by Scotland’s environmental regulator shows populations have increased by 1,442.9% since 1994. This increase comes from a relatively low baseline, with a warming climate pushing the species further north.",
+    "Due to the climate crisis caused by the burning of fossil fuels, Scotland is warmer than ever before, with extreme heat now a regular occurrence.",
+    "Chiffchaffs normally spend the winter in Spain, Portugal or north-west Africa, but with increasingly mild winters becoming the norm, the birds have been found wintering in the UK.",
+    "“These tiny little birds are amazingly robust. They seem to be adapting to how the environment is changing. They’re obviously feisty little things,” said Prof Richard Gregory, head of monitoring and conservation science at the RSPB.",
+    "“A few decades back, the chiffchaff would have been an incredibly rare bird within the soundscape of Scotland’s spring,” he added.",
+    "Alongside a warming climate, chiffchaffs have benefited from the expansion of Scotland’s woodlands, which have increased from about 5% in 1926 to about 19% today.",
+    "Scotland’s warming climate has also benefited populations of goldfinch and jackdaw, which have increased by 71% and 80% respectively over the past 10 years."
+   ],
+   "lede": "Chiffchaff populations have increased by more than 1,400% in Scotland over the past 30 years, in a boom that experts say is changing the sound of the country’s spring."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1NsTnFMRWR3OV9sYkUxNF9IZ1JwbktSaUZ3WG9saHF0M2p3MHBwVExoRXE4bDVJOFNBOVB4NDZfSURJQmNrMzVOZVN0d2l3NV9yN1p6dE13TDU4eHY0cVYtc0NOU2dMYmdDYTZKZGdET0ljbTdtZnlycTRMZDlSbmJROTBKS2JQQTdGOElINWE4QmxkaGRMeFVnVTdaZTMwbU1IVkY3eGtRQlNScGZIdjZSTQ?oc=5",
+   "title": "Singapore Puts Banks on Heightened Alert as Cyber Hacks Rise",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T07:08:00+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/22/energy-security-trumps-climate-fears-again/",
+   "title": "Energy Security Trumps Climate Fears, Again",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-23T06:00:00+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "cats": [
+    "Climate Politics",
+    "Energy",
+    "Oil and Gas",
+    "Energy Security",
+    "G20",
+    "Strait of Hormuz",
+    "Tilak Doshi"
+   ],
+   "note": "Skeptic blog",
+   "description": "The climate establishment will say that Hormuz proves the case for renewables. The people who had to keep the lights on reached for coal, oil and whatever gas they could find. Their actions are what counts.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/g20-miami-2026-leaders-group-photo-featured-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Oh, the shock and the horror. For the first time in its history (since the first leaders’ meeting in 2008), a G20 summit declaration omitted any reference to climate change. It also made no explicit reference to Russia’s war in Ukraine and Zelensky was pointedly not invited. These are the two causes that have enjoyed pride of place in virtually every policy statement out of Brussels, London, Ottawa and Canberra in recent years. At the Trump National Doral – the President’s golf resort in Florida – neither made the final text.",
+    "The marginalisation of EU and Britain was also made apparent for the world to see. In the summit’s ‘family photo’, Britain’s Prime Minister Andy Burnham stood at the back row, next to European Commission President Ursula von der Leyen, while China’s Xi Jinping stood front and centre besides President Trump. It is hard to think of a more revealing picture of where the West’s climate champions and war hawks now stand.",
+    "What the leaders did agree is that each member has a sovereign right to select the energy mix that best serves its citizens. Secure and affordable supply is in. Fossil fuel phase-outs are out. To anyone who has watched energy policy reactions at large since the Strait of Hormuz closed, the declaration is consistent with the centrality of fossil fuels to energy security for the world’s nation states.",
+    "The bereaved were quick to speak. Anne Jellema, Executive Director of 350.org, pronounced the United States a “ fading petrostate” and complained that letting nations make their own energy choices tries to erase the Paris goals. Kaysie Brown of the think tank E3G warned that the word “climate” may have gone but the risk has not. Brazil’s President Lula refused to sign the summit declaration, in part because of the omission. South Africa was not invited. The other members, China, India, Russia and the European Union – despite being relegated to the back ranks – endorsed the text.",
+    "Jellema’s complaint is revealing. If a country’s freedom to choose its own fuels erases the Paris goals, then those goals depended on that freedom being curtailed. As for the “fading petrostate”, it is the one whose liquefied natural gas (LNG) cargoes buyers have been queuing for since the blockade of the Hormuz strait.",
+    "Nor did every leader fall into line in the conference room. Canada’s Mark Carney, Norway’s Jonas Gahr Støre and others made the case for wind and solar, with Carney arguing that their marginal cost is “next to nothing”. But what matters to a household and businesses is the cost of the whole system, including the backup, storage and transmission needed when the “sun don’t shine and the wind don’t blow”.",
+    "Australia’s premier Anthony Albanese told the summit that his country had reached about 50% renewables. US Energy Secretary Chris Wright pointed out, on the floor, that Albanese meant electricity, not energy, and that Australia still gets some 90% of its primary energy from oil, gas and coal. Electricity is only around a fifth of the world’s final energy use. The extensive social media commentary on Albanese getting caught out with his sleight of hand typical of renewables’ advocates was not flattering."
+   ],
+   "lede": "The climate establishment will say that Hormuz proves the case for renewables. The people who had to keep the lights on reached for coal, oil and whatever gas they could find."
+  },
+  {
+   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
+   "title": "2026 in review – did it suck massively? Yes. Were there good bits? Yes!",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-23T05:44:35+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "cats": [
+    "Cost of living crisis",
+    "Climate crisis",
+    "AI (artificial intelligence)",
+    "Animals"
+   ],
+   "description": "The year is done! Thank goodness! So what were the most guano-adjacent bits?",
+   "image": "https://i.guim.co.uk/img/media/2a7216fe49f1c3cd72bfc73050186165ec471390/0_97_632_506/master/632.jpg?width=140&quality=85&auto=format&fit=max&s=0dd8a8ec379daf8075bf00c9d08bbfb6",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints"
+   ],
+   "lede": "So what were the most guano-adjacent bits?"
+  },
   {
    "url": "https://wattsupwiththat.com/2026/12/22/countering-the-affordable-clean-energy-sound-bite/",
    "title": "Countering the “affordable clean energy” sound bite",
@@ -97,6 +389,30 @@
    "desk": "reporting",
    "published": "2026-12-23T00:04:28+00:00",
    "seen": "2026-12-23T02:24:51+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPangybVRjM2FxcnZHazVxT2VMN3M5ZlZma2hEY0lqZzBSTW15TFV4bWlnYmtvQUZjaTJXdEZRN0FrcE5tZFF0bXd3eUo5RFQ1eF9UTVMxOWV6cTQ1empsdWhTeUI4QTZsMXNQaXd4TmtJYm54amtYWlhNOXFESmoweFJiYWdtbGNCWE9qQzR1UmR1Q2JlTlNSUw?oc=5",
+   "title": "EXCLUSIVE: GTCR nears deal to acquire Applied Systems, sources say",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T23:45:45+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU1AxQXViMmJKSHFGQnlpak5jWmdOcDNOUWloY3AyampEYzZvZDRWOWVodllldkZnS0JUaDlsd2MwamxIaURESFNmY3ZoSzg3bkJsRHdwdTVpVnRBaEtIX2JYdGN4VWtDazYwZWJ1NlNpclRaSDJnLU0wZGpYdEdLLTRsLW15T1BUdEd4aHpZVzJrQXFUQmc4YlM1N004Y0ZQM1drMHhla1hTS3MxaUItZzdIR3RLZkxxVUQ2SklsYnpYdi1h?oc=5",
+   "title": "Trump administration backs antitrust challenge to Bayer's corn seed practices",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T23:28:22+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -729,6 +1045,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdExlOHM3YzE4SHZnbUVTT184d1FXNTJ3Y0ppVkRDS281NlRXTGNCVXEyYU52Tm9IZnNmQ1AxNnRKeGNuN2RnalFBTS1VT0ZtMFJ1WU9sYnRPVndKSnZ5c0xELXN6LXpOelhILVlIRFBSaWl3eERBTUMxU1dnZDNtSE11b19EYmI4T0dDcnc3d0hxZF9nUWk4T0NEeFoxSldrdDNGMjNtTXRaS19qbF8wVGtDM2NqWjNF?oc=5",
+   "title": "China warns US to stop disrupting its ties with Latin America after visa revocations",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-22T08:22:16+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.theguardian.com/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters",
    "title": "Guardian readers raise more than £400,000 for charity appeal",
    "source": "The Guardian",
@@ -1140,6 +1468,17 @@
    "lede": "Data center developers say “closed-loop” technology will fix their water problems. But that system can use more electricity, and power generation is one of the leading ways data centers consume water."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdjV0Q052M3hMTmRfWmpmSDJsRmN4QVpsY28tcG9PS2NPekdtVnA5NlhMQUYyTFBNVm1qa1RObmFrR1VGazc5X1hvV1Rmem9MYW51aktZVjJzV3poeVVwT2JCYXUwZnJwOHF6OWx5UGVaSlJWcTdvWDRROWpWY0toYjU5T3E4bmVnb0ZLcV9XQVRqZGVnS0x2SzE1aEZ1Skp5SmMwcVhxOFVJV0Fsai0wdWlXVHRVMGs2Wl84?oc=5",
+   "title": "OpenAI’s Rogue Agent Adds to List of Unusual Behavior From Models",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-21T21:21:43+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObVcyRjJkdlVIb2RRM0xnNXZndjNOdzZWazJLUUh2bU9LbzlXd3FKek5TVXg5ZlNTOGUtcGVjMjAtLUVCWHhPLUVxTW5KaTNJeTh3c09kc05IOG12NU1zZkNIRkcwQksyVW55U19GWWZJNElDMDBrNlg0ZmE4cTVVUWhHWEZOcHctdUhXNFpyWldxbzFVOU1oQldWNWtWT29CVEtxV3dIY0xlakhWcUlRU256eV9SaDNuVU03aUtkQTlwYkVFT2tKSE5DSjg?oc=5",
    "title": "US Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case",
    "source": "Reuters",
@@ -1492,6 +1831,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdzNiei1NN3NhUzNMRTlrS0pDYW8zT0M2cWNqRTlZNWxrblF2X2Nsd3RQSm5FMVVHTFRraDNjYndkY1VuOExTVWYwTTY4RkFvSEdya3BZMXdoemsxLUR3b1VBODhTb09idkw2YkVBZk9hTXdkcnQ4WmduMzM2bnVnclpBTDBKNGtlcXM0TzdkV3RkMHA2ZWNoVUxObmRLQnJhdHdsOVZRZWpkS0FYR3ZBcFU3SVlJeEVWQklB?oc=5",
+   "title": "China’s Winning From a Green Export Boom That Trump Rejected",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-21T14:38:04+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/",
    "title": "NASA Launches First Balloon of 2026-2027 Antarctic Season",
    "source": "NASA",
@@ -1595,6 +1945,17 @@
    "desk": "opinion",
    "published": "2026-12-21T13:45:56+00:00",
    "seen": "2026-12-21T19:00:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVVU1STlMcDVzbEZUeWsxdTRsYTNOU2xJRWw4cTM1ZlNraUp2VnBQTm0tYWJIZnVHUWlxb0x3TTNqTkpTNWxxUF9qQ2RzR09uSjMtbUllMTZhMDZNY0pGb2RjR3RQWmEwbHZydnVyME5QRTI1c21QYTl6VUkxX2g5R2xvLUZhZktVaTZLTmpYMmJOUmV4Mnc0dGxxbDdKRk12SUxwSG9pZzQ1NllGem9wRE5EUms2anVJNmlvRnZ4SQ?oc=5",
+   "title": "Modi’s Push for More Foreign Capital in State Lenders Faces Opposition",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-21T13:26:43+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -4518,6 +4879,17 @@
     "It all comes down to one fundamental cause: a “U.S. oil blockade” is “starving the country of fuel and electricity.”"
    ],
    "lede": "It has to be that either Communism doesn’t work, or wind and solar electricity don’t work."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYjh5VGJBajJwZGN4YkVSSjFFWk9TdzBXakZQNC1oMTFfTmxwQVRZd0d3Q0xSQzBZYm4xVTZ3b3FIT0VVdmNfLUphcjhtM01GWHdZTXJXTjZjYlFoQTVvZGk4NTJETkdMQlc5OFYyN0tCLWxzQ1FjLUJSLVgxYWhsenU1eTc3NUYxaUlHc1JXWEl2U2dFcGwweVR4LTktQQ?oc=5",
+   "title": "A year of our visual journalism",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-18T13:15:24+00:00",
+   "seen": "2026-12-23T10:07:19+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG9DUVZTQ0JxYTJDeWJLV21ETm5DR1hNODd1cDdPbkR1Rmh3S0hvSGtFd1NjVHRDeGFCWEIwWHl0VnJFNUNvOWhOMldFLXlmWHh1TUFvRlRJekZSZkdyVFA3UkQyY0NacGExNzJSWEExY3V4MmhPTTdmeEo3c2lGRmhiemo5ZmYxeUUxVU5VQ2M5NUlzWFlCREtmSEJ3UzVDQllLREFHeF8wUVVQaTVNQmotVTROUEMzUW9zTjVFWExmampOUVp3ZmZQeWd3Zw?oc=5",
@@ -7505,287 +7877,6 @@
    "desk": "opinion",
    "published": "2026-12-16T16:25:19+00:00",
    "seen": "2026-12-17T15:07:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-   "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-   "source": "NASA",
-   "desk": "science",
-   "published": "2026-12-16T16:00:54+00:00",
-   "seen": "2026-12-16T18:57:35+00:00",
-   "cats": [
-    "OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification, and Security – Apophis Explorer)",
-    "Asteroids",
-    "Earth-like Exoplanets",
-    "Exoplanet Science",
-    "Exoplanets",
-    "Goddard Space Flight Center",
-    "Planetary Science Division",
-    "Science Mission Directorate"
-   ],
-   "description": "This new data will help refine models used by scientists as practice for interpreting results from future missions like NASA’s Habitable Worlds Observatory",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=1024&h=768&fit=clip",
-   "paragraphs": [
-    "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. 16, 2026 in Nature.",
-    "“This research was really about looking at Earth as if you had never seen it before, you didn’t know what was there,” said Amy Simon, OSIRIS-APEX project scientist at NASA’s Goddard Space Flight Center in Greenbelt, Maryland. “As the spacecraft approached the planet, Earth only filled a percent of our field of view, so I was surprised we got such a clear signal.” That signal, collected by its visible and infrared spectrometer and confirmed by its cameras, included the glint of sunlight reflected by Earth’s oceans — which would be a key indicator of habitability if detected on an exoplanet.”",
-    "The data was collected starting from about 10 million miles away as OSIRIS-APEX flew toward Earth for a gravity assist to its mission target, the near-Earth asteroid Apophis. With the planet between the Sun and the spacecraft, just a crescent Earth was illuminated. This is the ideal illumination angle to detect ocean glints from a distance, like how waves best mirror the Sun during sunset.",
-    "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video",
-    "This new data will help refine models used by scientists as practice for interpreting results from future missions like NASA’s Habitable Worlds Observatory concept, which would be the first space telescope capable of studying the atmospheres of rocky, Earth-like exoplanets, or planets outside our solar system, in the habitable zones of Sun-like stars. The Habitable Worlds Observatory would see exoplanets at many angles, including those similar to the askance view OSIRIS-APEX had of Earth in this experiment. NASA currently is laying the groundwork for such a mission – defining the science goals, identifying the architectures to make that science possible, and advancing the necessary technologies.",
-    "“It’s been particularly exciting to work on Earth as an exoplanet in preparation for actually getting to observe Earth-like targets with the Habitable Worlds Observatory,” said Tyler Robinson, a planetary scientist at the University of Arizona in Tucson, and a co-author on the paper. Robinson calls the notion “Pale Blue Dot science,” a reference to the famous, distant image Voyager 1 took of Earth on Valentine’s Day 1990.",
-    "Similar to the Pale Blue Dot view, Habitable Worlds Observatory observations would be pinpricks of reflected light to analyze, not detailed views of planets’ surfaces. But by analyzing the spectrum of light reflected into OSIRIS-APEX’s instruments by Earth and comparing the results to real-time, high-resolution imagery of the planet from closer up — which is not an option for faraway worlds — scientists can tease out what planetary features that exoplanet pinprick could correspond to, like tiny glimpses of oceans peeking through cloud cover."
-   ],
-   "lede": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTEwRm5kN1pGMzR5V3E4MFNfNVhRMDRjSFhlcDNMbVgteDJvbndQTnZKR0M4TDJVc0NYSFA5OXlmU0todW1SZHJReTNKRng0QlJBS090MjlWN2l4TFhual9RMWNXSEpybFFxQ2FOaGZ3NUdnMkdadDkxbUpzYkNDZFVDcVpPR3l4REg1M1FJZjBlRkxkOUU1Wjh4YUFBbUowUkZqNWltVQ?oc=5",
-   "title": "How the Grinch stole China’s consumer spending",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-16T15:57:25+00:00",
-   "seen": "2026-12-17T00:57:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmE3RTRfYjZQTExqMzlvY19oRVB2Q3dYYkVlY2U5Rl81NFZqWTVwRTdtbnMzTW45dFVQXzFFSzZMc3BYaVJxYWhSVDF4WGZPc1U1THAwVEc3SEhZOUx6SWh0ZDQzcG1fQkVPVmwySEN4d3JkVXNLYlRFbUZ4M0pLeHF3TXJoSnFBRFFwX2JaR2VLQ1VKTWRDUy00Q2l5ZmFuZ21QVUZVR1liWWhSZzNZWjVOSQ?oc=5",
-   "title": "Lula Emerges From G20 as Trump’s Counterweight in the Americas",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T15:25:05+00:00",
-   "seen": "2026-12-17T00:57:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSW1LUkI5ZjkwQVlXM2pod3Atb0x4ME1LWERPNkJUamh4UGpWeGdxelJ0a2VGVU5fWkpfNXVDby1fRjI5YnJiSElVbUNFV0VfTVhaVkU4aVlpVTJ1ZnYyRE9iWnFNTGFuaWk4U05HMTlmS1AxdFN6dWJxMkNJZFFwendkV0RSQ3VITlY3eUd1bVVoWkZ1U1pXNWROdGowZ3NHYWNpZFlMTlFzQUZzdnpOZWNaZw?oc=5",
-   "title": "Why a Breakthrough Cancer Treatment Faces a New Test",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T14:30:00+00:00",
-   "seen": "2026-12-18T12:50:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQnB1cUlvMGhjTFltTkRFOGdjSDlIVm0yUzdsQ09zNXhlV2x5SHNXeWp5SV95aVpWdk1aNWFHbzE2emtpUFRKOElsVndsVUhDZXluYlc3dDBpX25aSmZpS3lGOVFjLUJfOHZnZmN3YkVWRkVoYS1PU2EtT1phUUhMWTc4MHlEeFhpWTEzY3Y5RnJnVTZRRVNMX1pIS3NxOEFXdXRmdVM0WldDUThzeHZRRll6SmYyZ3JXdERScUMtcUNFV2JxSTRITHM5M2E?oc=5",
-   "title": "Erdogan says Turkey will see if new Israeli government abandons \"brutality\" in Gaza",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-16T14:24:35+00:00",
-   "seen": "2026-12-18T22:01:28+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRXZFVkU3djVIUVQ3SC1EWkE0NldlUXFlNFFGWXd3S0t1QnByNG84Uk5hRnN0RVRmSEY2bmJrLTBtVmJ4OExRU0lGbjU5X3d3M3Uyd2N0T1o0SURHYzBjNVpMQ3hCYmVwTWZpdGRwV2FIaFVkaTRfcmZNR2dXUnhGckZRQnM4cHFEZ2g2X0JxN0owbnVKZVprR29FRmJ1LUVtZEh4SFZtSjkybHVwZjZXNEoxRldVcDJ2OWN4X0x4SHI1SUk?oc=5",
-   "title": "G20 Nations Disagree on Climate Change and Underscore Green Divide",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T14:23:46+00:00",
-   "seen": "2026-12-18T12:50:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkdLOWZ4QmloOW5HYWdONjJuQm11SE1GZllOZnFleUNyak9sSkphNGQyUHBZYkprVGpGMHptakI4bGhFUVlwdm10cXJLc3RydVRrZ3BxbFJXYUxmVURJMHZUX2FHSmdGaXppdm5mVzRPS3VaN0JlV19qWkduM0RtUGVyUmxxOUZRMk50YmZDWjVHemY3WHpwMURrUW1TWHlVZlphVDVPb29mYmE2eWE3S25TUQ?oc=5",
-   "title": "Turkey Seeking ‘Made in Europe’ Inclusion to Defend Auto Exports",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T14:12:38+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/16/new-yorks-vaunted-energy-transition-fading-away/",
-   "title": "New York’s Vaunted Energy Transition, Fading Away",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-16T14:00:00+00:00",
-   "seen": "2026-12-16T18:57:35+00:00",
-   "cats": [
-    "Climate Politics",
-    "Intermittent Wind and Solar",
-    "Net-Zero",
-    "CLCPA",
-    "New York",
-    "New York Climate Act"
-   ],
-   "note": "Skeptic blog",
-   "description": "In the six years from 2019 to 2025, we made it all the way from 29% to 30%.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/nyc-skyline-dusk-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "New York fancies itself as the nation’s and the world’s “climate leader” — the sovereign entity whose politicians and their advisers are so much more intelligent and sophisticated than those elsewhere, such that they can call on their special genius to show the little people out there how this “energy transition” thing can easily be done. New York’s role as the world’s “climate leader” gained official status in 2019 with enactment of the Climate Leadership and Community Protection Act (CLCPA). And now, with that solemn enactment in place, may everyone else follow us into the glorious energy future!",
-    "It has long been obvious to anyone who can think or do addition that the mandated emissions reductions of the CLCPA would not and could not be achieved. But the interesting question has always been, when the CLCPA fails, what will that look like? For example, would the legislature repeal the Act? Would some companies or groups of people outright defy the mandates? Would there be major blackouts or some other crisis to force rollbacks?",
-    "Bit by bit, the process has started to come into view. The first serious deadlines under the Act fall in 2030. To meet the deadlines, there are substantial lead times. We are now close enough to 2030 to see: is this happening, or isn’t it?",
-    "The answer is that it has become completely obvious that the deadlines will not be met and that no real progress is being made toward meeting them. So the reaction of the politicians and advocates is to close their eyes and pretend that nothing is amiss. We’re just going to ignore this as if it doesn’t exist. With only three years to go, it’s getting completely ludicrous.",
-    "The first major deadline of the CLCPA is this: 70% of electricity must come from what they call “renewables” by 2030. In 2019, when the CLCPA was enacted, the percent of New York State’s electricity that came from so-called “renewables” (as defined) was 29%.",
-    "I say “as defined” because New York uses a different definition of “renewables” than the definition use by many other jurisdictions. The key issue is the extent to which hydro-electric generation counts as “renewable.” Many environmentalists oppose damming of rivers to generate electricity, and therefore they want hydro excluded from the definition of “renewables.” In California, as an example, so-called “small hydro” (30 MW or less) counts as “renewable,” but “large hydro” (more than 30 MW) does not count. Other states that restrict counting large hydro projects as “renewable” include Washington, Michigan, Missouri, Iowa and Connecticut.",
-    "But in New York we have Niagara Falls, by far the largest hydro-electric project in the country. On its own, the power plant at Niagara Falls produces between 15 and 20% of the electricity for the entire State of New York. When you see that 29% of New York State’s electricity generation in 2019 came from “renewables,” more than half of that came just from Niagara Falls. Obviously, nobody is going to exclude that huge contribution in determining whether the CLCPA mandate of 70% of electricity from “renewables” by 2030 has been met."
-   ],
-   "lede": "In the six years from 2019 to 2025, we made it all the way from 29% to 30%."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0xtY3ZWQm1zU180endNSGZzWUl5bVdtUVRMZlB4YjAyc0FfdDRiUU5WeFE4QWsxWGtyZ0dwODRmTHpkSTdEWUtVdzJiYmZEYWU5cEJzWmlDelVtblVuZnR5dFd3TzhmVkQyeFY3b1hjVEowX0hwS25pcDRkSXMxOUFIMmNpWWc5eDdZb09PZ0pCSFUwMDE3NkkzV2hwTHZVZ0QtRWRHdDcwYnlXeUNkZ0ZsOA?oc=5",
-   "title": "Anglo Faces Mounting Fallout From Santiago Water Contamination",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T13:54:58+00:00",
-   "seen": "2026-12-20T06:23:44+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdndFTkl4R2ZSc0hnaXE4dnBkTGJRR1FQSVUtNk5fUmtGU09EWl9sT2ZBTHpVaG1iakNUY1daUVgxeEp6Z05zMjdjWlBjcVY0N1djRXhCMXNDbmFXdUxYeVFSYVRGelVsYkVjQkx2X0ZIOGlqNlgwYklkbVJtenVZNG90T2dYWVdNZ1dUV2pwUzVBN2JyVm9NNVVDa3puSjU3VG02OV9LU0ZXRWVtcGJteU1nOTJYcTM2QVk4Tk1RUk1RTzVTeEFmblpzNFpjMC1VWVJKNFItcw?oc=5",
-   "title": "BlackRock and Vanguard mix some messages on director votes and CEO pay",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-16T13:40:44+00:00",
-   "seen": "2026-12-18T18:09:00+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUHZpVThyUkpCS0R2LXRBVW9odzVHOWZ0NFRlQjFCMlgzNkR6MWFld0o3WkxfNDZjVGF3a1Njc21sdVNMalR2NHhHWE00UE9VTXVXYnJ2dWFRT2o3VVgyY3BRbXd0NWtXSERTdURfcmFINlRWaUc5aXdFT2JQcDNsNGJ5Z0xZcmtGcDd3ZmtkZC1qMWpCODZvVmhTLVhFTVRYcjZlcDBVSWRtaFdxLXdHWmlrR2puSldtbEVsd0xnMmhoM3BoWnVhSTByMzNheDVZSThBYnlkdTlibV84NUUtZzFzaTk2RkhVQTZ3WjhWbw?oc=5",
-   "title": "Coalition of countries bets on corporates to fund nature through carbon markets",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-16T13:20:36+00:00",
-   "seen": "2026-12-19T07:57:07+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXBSTjNhM1drdW44eFR1QlUzMWlFZm9WcjhiNHBTZ3duZEtEZGJpYmZvbTZFUVFvV3IwMDhSTk5HbDhBYWdlWXlvbkV6T0oweGhDVE1LTHVWalgyR1FLLXpHWTNIdGxURWk2V2lCRzRQWXBPTzY4Mms0alVJMWhmNXdtMkVrdDhTUHVNclRxRnBoTHRyQmFYUlBRT3BDMThzc1ltMTliVjJ0aFFVUWUwT3JZX3BiT2I4LUE?oc=5",
-   "title": "Landmark Legal Fight Over Oil Tanker Rates Ends With Few Winners",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T13:16:21+00:00",
-   "seen": "2026-12-20T06:23:44+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdWphNUZ1dnFRRk5kOWRJa2E2UVBGRVBiWWd6ekxESnhjZW4wcjlNTVppRUtYZUpCeTNxUUpCM2FndFFzN1lYeVJGWDBIVkduYVlxd2FHdVlWNHIwaWRJcHpXRVNQdFh6WUxVQlA5TjhmcFpKbmE2ajE3M2FSV3NkRWJMX09jSHF1NHZ4VTJyWFlGRkxSaVZzSkJLeUFtMDZmcTI2TXdLcWliRjQ4WWRLaXJzbw?oc=5",
-   "title": "France Lobbies Against Biofuels in EU Climate Reforms for Cars",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T12:57:32+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa1V5anZfN1F0Rnc3eVpyVE1iVjFNTU9wYnU2NXVnRTg5LXIwRjZIZW5TelVUTnpTZTFWbC1VdDNUZHdoNDlpREkzMnZYX0VGS0pXejY3emRIaG1oajhfVFJJczRicmJNWmdHOEJwRDh5aWFBU3dDUGE1Qi12U0U4S0FNMFY3WGdXSmVTYjh6V3dEWWMtcEEzWGpWUWxiS3BUNl9vd0pBWQ?oc=5",
-   "title": "The case for a Canadian-led multilateral defence bank",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-16T12:43:29+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPekhfRlBSQTZ1NE1jVTRlV1N3S0xZX1lqemZwMjNHUTVUV000T1E0V3VxSXNmcURmV3NIcG5raVd2elhZVklsZUxyYXpUWnh2MzREVTY1MGZLZ0piQ3VuQXBKUnNqZTBMb0ZESm41d3FROVp0dGJ3NW9GNHlnQkpOOHVUTjZhdlluMEZqbWViNHZHT2x6OWtjRnJwekNxaGo4aXNRZlM5Mk4wYjBEUWxCX1IzUVJlQQ?oc=5",
-   "title": "Egypt’s Next Steps Closely Watched by Investors as IMF Deal Ends",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T12:42:18+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaXdmR2cwVzQ0c0VXcnQ1RlY3b1A3UUc2LTJCY2pMXy1tTW1kOFh1dkJ1OU9DS2tjVVFpVnphS0RMLXdZd3BLUEZ4Q3VBVHh3eXJWa3RqWndHZkhoUmhYVlVNQ2hfak1jZjI4d2VIRVZTTm5scTl0YmhNZWJFa0hjM0tXNzRJMUd6bmR0TWRhTzVrbmdIV202NS1yYmRUbnZiY3RNMUJLdkV0SjYyOXpmaF9iank?oc=5",
-   "title": "Germany Seeks Extra Gas Options for January as Storage Runs Low",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T12:40:49+00:00",
-   "seen": "2026-12-17T00:57:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0lJN3pYZzR1OFpVQzV1MDVGNFBFNXdXYWk1dWhKSTNZOFFRRmpaalBBLU9KM3NRT1Rhc0pLSWFjZEJPalIwWnNTY2E4TzJ4bW5mQS1rS0w1QUhud3k0YmdhdXlpVHp6a3dHMEpqTjJFVHE5T3oxMmEwVHdwcmNoMkxSVV9lYnhRZ3dyNmNDeGNWOG5qWldVc3M4VUQ4M1dSanZyY1lQWEtZSHVYeXBBdUZtNmswcjA?oc=5",
-   "title": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T12:02:50+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/global-warming-can-increase-the-intensity-of-snowstorms/",
-   "title": "Global warming can increase the intensity of snowstorms",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-16T11:59:00+00:00",
-   "seen": "2026-12-16T18:57:35+00:00",
-   "cats": [
-    "Audio",
-    "Climate Explained",
-    "Snow & Ice",
-    "Weather Extremes",
-    "Why we care"
-   ],
-   "description": "A warmer atmosphere can hold more moisture, which can lead to more snow.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/121626_snow_1600.jpg?fit=1600%2C900&ssl=1",
-   "paragraphs": [
-    "As winter approaches, many children eagerly await a chance to go sledding or have a snowball fight.",
-    "With global warming, their opportunities to do so may become fewer and further between, but they should not get rid of their toboggans and mittens just yet.",
-    "And Mathew Barlow, professor of climate science at the University of Massachusetts, Lowell, says just because we’re getting less snow on average does not mean there won’t be any major storms.",
-    "In fact, global warming could lead to even more very heavy snows because warmer air holds more moisture.",
-    "As that moisture condenses from a gas into rain or snow, it also releases energy that can fuel an even stronger storm.",
-    "Barlow: “So in a warmer climate, we’re increasing the possible upper limit on storm strength. And so we’re making it easier for storms to have really intense precipitation. Now often, in a warmer climate, that’s going to mean heavier rainfall. But in those times when it is pretty cold, that’s going to mean heavier snowfall.”"
-   ],
-   "lede": "A warmer atmosphere can hold more moisture, which can lead to more snow."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0RTVVRUZWI1bExUZ2U4am4tSGxudE9LbklJUkR5RjhsYi1NVWwtZDROY3VLSHQ2enY4UWo1eEptVnpGeHFxZFVYZ0JZZ1B6RGJQYU5ucnhlRkFmNFVOYmpuNm5VUTFSY1VBaThIdkJ4XzI2a0Z0QjdURlZiUHBVNjdoLXZ1RV9HUm5hVTlIVmYwZjRYV2lyMDJKSUk5aVJCYkN3SnkwYmZmMlpseHlhWUxTUUM5dw?oc=5",
-   "title": "UK Grid Company Bans Executive Bonuses After Whistleblower Probe",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T11:51:01+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeG1WVURVZjYxakZ4SGdhQV9MS082RTl1d3FsT3NIX0pMY3FtdndRRnJGTUJBUWNUY2ctRnJWTl80SHFjdWtSMW5OMTluczVZUlpLa1g3SUozWkRkV0RlRFJNTTZxS2RFN0dOaGhkMkZxM3B4NmhydG9RTG84bDJ1S2FRRHVXV2xxRkJrblNYWmcySFgyQ0dUZ2ZhbHdpVlNiOERaWjZ0QU42dXI4VlNLZ3UwaU95MU9f?oc=5",
-   "title": "Why Australia’s Central Bank Just Sold Half Of Its Gold Reserves",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-16T11:34:02+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true

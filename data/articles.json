@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T03:18:04+00:00",
+ "updated": "2026-12-24T11:31:08+00:00",
  "briefing": {
   "headline": "AI’s power demand, fossil fuels and oceans",
-  "period": "Dec 17–23",
-  "made": "2026-12-23T10:07:19+00:00",
+  "period": "Dec 18–24",
+  "made": "2026-12-24T11:31:08+00:00",
   "bullets": [
    {
     "text": "Data center developers say “closed-loop” technology will fix their water problems.",
@@ -24,12 +24,6 @@
     "theme": "oceans"
    },
    {
-    "text": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
-    "source": "The New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-    "theme": "record warmth"
-   },
-   {
     "text": "This summer, Mayor Zohran Mamdani appointed Annel Hernandez as New York City’s first public utility advocate, a role focused on protecting utility customers and advocating for affordable energy.",
     "source": "Inside Climate News",
     "url": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
@@ -39,11 +33,278 @@
     "text": "Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous conditions caused bushfires across the south-east of Australia.",
     "source": "The Guardian",
     "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+    "theme": "wildfires"
+   },
+   {
+    "text": "Millions of people in Victoria, South Australia and Tasmania are facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates catastrophic bushfire conditions.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
     "theme": "extreme heat"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T11:08:20+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/",
+   "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-24T10:00:00+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "cats": [
+    "Science",
+    "Climate Change",
+    "Coral",
+    "Coral Reefs",
+    "hurricanes",
+    "Ocean",
+    "Oceans",
+    "reefs"
+   ],
+   "description": "For the first time, conservationists across the state were able to access funds to assess damage and repair coral reefs in the wake of multiple storms.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/i-cdvnJGb-X3.jpg",
+   "paragraphs": [
+    "Five days after Hurricane Lala unleashed torrential rains and fierce winds across Hawai‘i in August, triggering catastrophic flooding and mass power outages across the state, Julia Rose snorkeled offshore Hawai‘i Island to assess a more hidden trail of destruction.",
+    "Coral colonies 10 feet wide were flipped upside down and “thrown across the reef,” said Rose, coral restoration program manager for The Nature Conservancy in Hawai‘i and Palmyra.",
+    "The same winds that had ripped apart houses and torn down trees on land had generated massive waves and strong ocean currents that tore corals from their anchors on the reef. Some of those loose corals, Rose said, were now causing more damage, pulverizing the surrounding reef, turning it to rubble. In some cases, entire coral colonies were swept onto beaches and roadways by enormous swells.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Preventing further damage to the reef would require a swift, coordinated response and the funds to carry it out. And for the first time, Hawai‘i had access to a mechanism that could help finance such an effort.",
+    "Four years ago, The Nature Conservancy—a global environmental nonprofit—purchased the nation’s first coral reef insurance policy, specifically designed to provide rapid funding for damage assessment and reef repair in Hawai‘i in the wake of a severe storm.",
+    "Unlike conventional insurance policies, which typically offer payouts after damage is assessed, this novel policy aimed at salvaging coral reefs is parametric, meaning predetermined sums of money are automatically granted once certain pre-agreed upon conditions are met—in this case, when a storm’s winds reach specific speeds."
+   ],
+   "lede": "For the first time, conservationists across the state were able to access funds to assess damage and repair coral reefs in the wake of multiple storms."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/24/the-sunk-cost-trap-why-britain-and-europe-cannot-kick-the-net-zero-habit/",
+   "title": "The Sunk Cost Trap: Why Britain and Europe Cannot Kick the Net Zero Habit",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-24T10:00:00+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "cats": [
+    "Climate Economics",
+    "Climate Politics",
+    "Energy",
+    "Net-Zero",
+    "Andy Burnham",
+    "Ed Miliband",
+    "European Union",
+    "Net Zero"
+   ],
+   "note": "Skeptic blog",
+   "description": "The inertia of sunk costs in politics still constrains, but the Left-liberal ruling order in the EU and UK can be overturned by regime change. Therein lies the hope.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/wind-turbines-400kv-power-lines-east-sussex.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "In observing and writing about energy policy in the EU and the UK over the past two decades, I have often been asked why governments in the region keep doubling down on what are evidently failing policies, ones that impoverish their citizens and make their industries uncompetitive. This year the question became more pressing. The closure of the Strait of Hormuz produced what the IEA’s chief called the worst energy crisis in history. The hangman’s noose, Dr Johnson observed, concentrates the mind wonderfully. It evidently does not do so in Westminster or Brussels. In April Ed Miliband vowed to double down on clean energy, and in November Andy Burnham told the COP31 summit that clean energy was the only route to energy security.",
+    "To an economist, a reasonable answer lies in the ‘sunk cost’ fallacy. Think of the poker player who keeps buying cards because he has already put so much money into the pot, instead of rationally calculating his chances of improving his hand by buying one or more additional cards. The only rational question is whether the next card is worth its price.",
+    "The economic principle is elementary. Bygones are bygones: a decision should weigh only the future costs and benefits of the options still open. Yet people routinely throw good money after bad. Sunk costs in economics are much easier to resolve. If an investment decision is sub-optimal, the company boss rapidly sees, and pays for it in one manner or another, the results of its failure. BP’s ‘Beyond Petroleum’ adventure of energy transition ended with a return to oil and gas ( here and here ), global investment company Aberdeen ditched ESG, and the Net-Zero Banking Alliance voted to cease operations once the big banks had walked out.",
+    "Germany shut down 20 gigawatts of reliable nuclear baseload. Chancellor Merz now calls that a serious strategic mistake, and Ursula von der Leyen says the same. As in Germany, the UK has its list of coal plants that have been demolished by moralistic government policy. Britain closed 33.9 GW of coal and oil plants which were demolished or otherwise taken off the grid; in the same period, China commissioned 1,052 GW of new coal, about 31 times as much.",
+    "Sunk costs in politics include more than financial resources and installed plants. They contain instituted law and the bureaucracy to implement it. The UK became the first major economy to legislate Net Zero in 2019. Government departments and quangos are sunk costs whose budgets and prestige depend on the cause. These laws and bureaucracies carry real people and identities. A political class that has built its moral standing on ‘saving the planet’ cannot easily tell voters the ‘investment’ was a mistake. Miliband, now Foreign Secretary, and Burnham, the only G7 leader to turn up at COP31 in Antalya, would have to fall on their sword if they were to reverse their policy convictions. The COP31 summit collapsed without a final declaration, and yet they still declared the policy sound.",
+    "Political economists have a name for the dynamic in war: ‘sacrifice trap’, as coined by Coyne and Temming. Leaders who have sacrificed heavily keep investing so that earlier losses do not look wasted. Because most of the cost falls on others, ignoring the sunk cost carries little personal penalty. While energy policies have no soldiers, their structure is the same as a war machine. The costs of quixotic energy policies fall on taxpayers and ratepayers while the credit for appearing steadfast goes to the minister."
+   ],
+   "lede": "The inertia of sunk costs in politics still constrains, but the Left-liberal ruling order in the EU and UK can be overturned by regime change.",
+   "cop": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/24122026/north-carolina-smithfield-agreement-settlement/",
+   "title": "In North Carolina, Millions in Future Environmental Grants Could Be Redirected to Public Schools",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-24T09:55:00+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "cats": [
+    "Justice & Health",
+    "Agriculture",
+    "CAFOs",
+    "concentrated animal feeding operations",
+    "grants",
+    "hog farms",
+    "North Carolina",
+    "Smithfield"
+   ],
+   "description": "A legal settlement resolved a three-year fight over who was entitled to funds from an agreement with the hog producer Smithfield.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-688007740-1024x683.jpg",
+   "paragraphs": [
+    "Originally negotiated in 2000, the Smithfield Agreement is a binding pact between the state and the industrial hog producer, meant to reduce pollution caused by the company’s waste system. It also established a fund, paid for by Smithfield, for environmental enhancement grants.",
+    "For the first 20 years of the Smithfield Agreement, dozens of nonprofit environmental groups, local governments and universities received grant funding. Those groups will no longer be eligible for future money if the state Supreme Court approves a Dec. 7 settlement between the North Carolina attorney general’s office and Jonathan Burris, a Randolph County resident who sued over the disbursement of the funds.",
+    "Instead the money will go to public elementary, middle and high schools, including charters, for environmental enhancement projects.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "A spokesperson for the attorney general’s office said it will work with previous grantees whose projects had been on hold during the three-year litigation and “will resume an application process for future grants.”",
+    "“The attorneys are very satisfied, because as far as the substance of what happens, we got virtually everything we asked for,” said Paul Stam, who represented Burris in the case.",
+    "More than 26 years ago, then-Attorney General Mike Easley negotiated the Smithfield Agreement, which was intended to permanently replace the pork industry’s use of the lagoon and sprayfield system."
+   ],
+   "lede": "A legal settlement resolved a three-year fight over who was entitled to funds from an agreement with the hog producer Smithfield."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONFRVLTBXMUk1azRtd0xJdXZMZFhZb1lIaFFwUGxkb3M1UmM5YU9XVlFiZnlwUnFPMTlMVzRBcWZMNVlFOWlKMnhYY3MwMUx6cjlWdjVsVEZadU9mQzhDSmpUbmV4SE1aSld0T0FndHZSMGNnWVB6ekJzSWJtbUp2Tm5KTzhrVTVnVnNoX0lxY3V1NHZ3OGdWb0dEOW1HSHUtWFU3cDc1cFp1ZW9fd29sS1UxZTRYZw?oc=5",
+   "title": "EXCLUSIVE: How China's Dreame went from $2 billion in state pledges to bailout",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T09:20:21+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzF2VDRPX2lMZUN2TV9vSHhsNG4tYUZkdmhFV3pZXzdsaWY5cXVMV0syTENCUF9nbV9ybjdqT3dHeEo4Wm5GbHNUNnpCRjBURENvRk9yX2tSbU5zRDJKdHZvNGtBTnhwUU5QSUtZRGR0NnV2YVNBWUxEQ2t0ZFI2cGZHaXFfOEYtVnpkaEJyZG1fMTNkNTJ4U1BJMGcyZm5DeVpwdG5OcmlWWWdX?oc=5",
+   "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T07:58:18+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeWs1amxvTEV3bE9TbTBoSzdrSHN0ZVI5QUVfSl9wT1J4N1J5OFBwajJraDRQbklBTUNvdkZMYWpQbWhNS21WaTRuTW1JNF9kbUY2ck5ySE1pSXJBR0xYTDk1YU5EM25iM3VWVFFsaU9Zc0NoV19ISWk2WFRsYjBySTdIT3RFT25WYWxXVDZ6eV9DRmtCRmRB?oc=5",
+   "title": "The World in Brief: America and China extend trade truce; Russia and Ukraine start Christmas ceasefire",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-24T07:17:35+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/23/new-study-post-1979-trends-in-arctic-sea-ice-melt-dominated-by-shortwave-radiation-not-co2/",
+   "title": "New Study: Post-1979 Trends In Arctic Sea Ice Melt Dominated By Shortwave Radiation, Not CO2",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-24T06:03:00+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "cats": [
+    "Arctic",
+    "Radiation",
+    "Sea ice",
+    "Arctic Sea Ice"
+   ],
+   "note": "Skeptic blog",
+   "description": "From 2000 to 2023, increases in daily net SW radiation (+7.92 W/m²) were much larger than changes in net LW radiation (+0.72 W/m²) and clearly dominated net SEB shifts, sea ice loss, and melt season lengthening.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/sea-ice-barents-sea-modis-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "According to a new study published in a Nature journal, the 1979-2023 Arctic sea ice melt onset date and melt season length have been predominantly determined by variations in shortwave (SW) radiation. The greenhouse effect or longwave (LW) impact is near zero or even negative. Any CO2 contribution – allegedly just 0.2 W/m²/decade in a clear-sky-only atmosphere – is lost in the LW noise.",
+    "After the Arctic sea ice melt onset date increasingly occurred several days earlier and the total melt season lengthened by as many as 25 days from 1979 to the mid-2000s, there has been no clear melt trend since then. The total melt season length even shortened by 2 days since 2009.",
+    "The years with the largest net June–July–August–September (JJAS) Surface Energy Budget (SEB) increases correlate strongly with the largest melt season lengthening (r = 0.89), meaning more or less summer energy into the system directly produces a longer or shorter melt season.",
+    "From 2000 to 2023, increases in daily net SW radiation (+7.92 W/m²) were much larger than changes in net LW radiation (+0.72 W/m²) and clearly dominated net SEB shifts, sea ice loss, and melt season lengthening. During 2000–2009, net SEB rose alongside large net SW gains (+12.6 W/m²) despite declining net LW (−2.2 W/m²).",
+    "Decadal analyses show there was no significant change in melt season length during 1990–1999 and 2010–2023. Over 2010–2023, melt season length shortened overall by roughly 2 days, accompanied by a decrease in daily average net SEB of −1.26 W/m².",
+    "Arctic Sea Ice is thawed by the warm Gulf Stream Currents. That causes or allows evaporation and snowfall on land in and around the Arctic. When enough ice is on land to push ice into the turbulent salt water currents, just like in an ice cream maker, that chills the Gulf Stream Currents to below freezing which promotes the formation of Sea Ice. The thermostat setting is the temperature the sea ice freezes and thaws, the control is the Sea Ice. This causes the alternating warm and cold times. If Greenhouse Gases, or anything has any influence, it does not change the temperature the Sea Ice freezes and thaws, it will never get to warm because it will snow too much, it will never get to cold because it will snow too little. It snows to much when the sea ice is gone, it snows too little when the sea ice is present, there is no stable static equilibrium state, this is a stable dynamic alternating warmer and colder natural climate cycle. There is not enough watts per meter squared in the Arctic to matter, the warming comes from the gulf stream and the cooling comes from ice pushed into the turbulent salt water Gulf Stream. The Arctic is warmed by the Gulf Stream and cooled by ice that flows into the Gulf Stream, it snows more when more land ice is needed and it snows less when the land ice is more than enough.",
+    "The GHE reduction of LWout causes an increase of SWin. This, in simple terms because in order for Earth to cool it has to warm so that the SB relation can do its thing and allow the Earth to shed its excess retained absorbed solar energy. This process being ongoing until a balance of Ein=Eout is achieved."
+   ],
+   "lede": "From 2000 to 2023, increases in daily net SW radiation (+7.92 W/m²) were much larger than changes in net LW radiation (+0.72 W/m²) and clearly dominated net SEB shifts, sea ice loss, and melt season lengthening."
+  },
+  {
+   "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+   "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-24T06:00:54+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "cats": [
+    "Denmark",
+    "Environment",
+    "Climate crisis",
+    "Business",
+    "World news",
+    "Europe",
+    "Economics",
+    "Economic policy"
+   ],
+   "description": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt",
+   "image": "https://i.guim.co.uk/img/media/ee58b598373919dbba11e8941d12aee749cd0ebf/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=b16a278030ad0e311b678d2e1985731e",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister.",
+    "Lars Aagaard, the former climate minister who helped devise a world-first levy on livestock emissions, said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters.",
+    "Denmark announced one of the world’s highest industrial carbon taxes in 2022 and expects to meet its trailblazing target of cutting planet-heating pollution by 70% from 1990 levels by 2030 – slightly more ambitious than the 68% cut planned by the UK. This year, the small Nordic country enjoyed near-record employment, growth well above the European average and low public debt.",
+    "The green transition carries a cost but “it’s a discussion not on if we get poor or rich, but how much richer do we want to get?” said Aagaard, acting minister for tax and growth while his colleague is on paternity leave. “On the margin, you can calculate that Denmark would have been a bit more rich if we hadn’t pursued the climate target. But the price is not mayhem for society.”",
+    "Economists expect a rapid shift to a clean economy to pay for itself many times over worldwide through less violent weather and better public health resulting from clean air, rich nature, active travel and plant-centric diets. At the national level, countries that import oil and gas have reduced exposure to volatile fossil fuel prices through green investments.",
+    "Government data shared exclusively with the Guardian puts Denmark on track to achieve the expected carbon savings from its green tax reform, with projected emissions for 2030 in industrial sectors facing the highest taxes having fallen to 4.3m tonnes. Before the changes, they were expected to hit 6.1m tonnes.",
+    "“In that period, we had the normal choir saying [the tax] would mean unemployment, that industry would leave Denmark, that the regional balance would tip,” said Aagard, from the centrist Moderates party. “There was this enormous list of bad things that would happen to us. It didn’t turn out that way.”",
+    "“We have introduced, I think it’s fair to say, the most aggressive or ambitious national climate target,” he said.",
+    "The data comes as governments across Europe water down green rules in the name of competitiveness, and ascendant far-right parties blame climate action for economic strife. Aagaard, who negotiated the EU’s 2040 climate target when Denmark held the rotating presidency of the Council of the European Union, said it was “absolutely” frustrating to see the rollbacks of climate policy that have taken place in Europe over the last few years."
+   ],
+   "lede": "The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+   "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T05:08:11+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXZHMlNiQXZISTlpMlhJMW5raUtROFM1cFM3LVFweHBoN3hhT3NXdGgtSU1KSjdJWXRnS1Itd3d2QXREQnR5Tk4wM005a2xEQktEUjhKUkFoRG9lbmIyUG5sLUJaV2hiX05Va19ENkNmY0h4RFpNWnNaYVZGVUFQREI5OGVmZkMtSG5Za3FSbDFkVlVSUGVnaDNkNnVlVEFmZ2JfOEhxRQ?oc=5",
+   "title": "Japan moving to new phase in digital finance, BOJ executive says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T03:35:03+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1lVX0owRU91U1dwZDVOZ0RnTXg5anZDdnZGVjdrVTQxTXNiUExOaE5GNTQwZzhpUmZMbDhqMi00dmxnZU92dFg1OXJOMms5N2N2VXk1ZGRFaGFOVW1fQVhGS0RpSm1iWmZNN1V3VEc4NjZVZDJMWjJBSGZlTVBRRjlaYUhiNDI0OXBseENPSm1ISjd4Sld4aXRaRE41LU5fR09FR3FiYnhNZENheVNmdDFuSQ?oc=5",
+   "title": "Ukraine premieres Christmas Eve ballet at theater hit by Russian drone",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T03:12:29+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV19TUjNkWVhWT1d6UnVaY25aZTJoZjI3N2RWeVJjbVRoeWFuTFduSmJuVk9xbndLdzhlTHFOVVRHUU5pWS1OV2RNeGFJM091OXM1M0t4bnF6bkRzU0Q1eVh2bHBsWkZWWDdYQ0NXX1NyZEwtV3VTNHZYakVtRVUxMG9JWWVuajdCb3N5RFNrUmp0RG9BTXRWNERYOWlCRjVab2hmZlRNSXg?oc=5",
+   "title": "Toyota and Nissan in talks on engine cooperation, source says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T02:39:34+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://wattsupwiththat.com/2026/12/23/oil-lawsuit-defendant-seeks-to-disqualify-judge-from-51b-oregon-climate-case/",
    "title": "Oil lawsuit defendant seeks to disqualify judge from $51B Oregon climate case",
@@ -77,6 +338,18 @@
     "The presentation Duncan was involved in for the conference “was so pro plaintiff that one attendee stated that the Conference presentation was ‘told from what would effectively be the plaintiff’s side,’ and was ‘opening ourselves up to criticism as an entity,’” according to the motion."
    ],
    "lede": "A defendant in an Oregon climate change lawsuit is asking a state Supreme Court justice to recuse herself or be disqualified from the $51 billion case due to her “extensive” ties to the Climate Judiciary Project."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw?oc=5",
+   "title": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-23T23:43:20+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhNX1JNMk1XZkVHdDNCd0tGZ0lBRk9objc5eWVhTXp5a0UtWktrelJpZEV5NWpyaVFtQk84TTU5Zmt1a2w5MnZUenhHQlJYTUxnTkNBb1BvVVUtenRFOElKMFpORnY0c0ZVWnp0aDNNNkhUR0pmdkUyeTZEQ1A3dFZOel9PLUpubnp5a2NvSXJqMkd2RS1zcXdJUzUyQ0t5c2k2cHpJVGE1dWY0Rm1CLVQyUzV1ZmJFRDBvN3pNRllaX0NZ?oc=5",
@@ -243,6 +516,17 @@
    "published": "2026-12-23T16:49:30+00:00",
    "seen": "2026-12-23T17:21:16+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbG83Rm5MVHZlVWpyUVoyWVlDV1lKSXFCTGFZeW9XaERpbzYtR3lRNU1TOVRaekY4U0pLVVc3bGVtaVhuN3BCVGMtVlFkeG1FazdDQWdFYVJQTW52TWszTnQtaGhuLVR2OGxISS1yLUFISGtTZGVIYzc0cFAwaXhQZTk0bmpvM1FoSkpvX2JrSV9wZXN2?oc=5",
+   "title": "Think like a chess pro: a highlight from 2026",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-23T16:30:00+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -433,6 +717,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYmdYWGJ4UUM1aF9LS0NHT19XcVpyaUNxV3dsUllEbnJac1dyVEhiY3owaFROdUxVcHNLQkducFhqdU16NlpHUzJRQktLc3dJTUxOQ1U4T1Z2b3R4NGIwMDZUVzFaTGJaZE9ZeGZKTi00eXpEdWxfMVlCeXp0R3JzNHdnSDBMQk5u?oc=5",
+   "title": "Curtain call: our obituaries of 2026",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-23T10:30:00+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
    "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
    "source": "Inside Climate News",
@@ -535,6 +830,17 @@
    "lede": "Guatemala and other developing countries struggle to manage growing volumes of plastic waste while continuing to import more of it."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNejg3aFZKeHFxYkNwUjlHOWVxTjhkRkhRalZQZ2o0Y0xlTFdIcGVUTnl3ajVsazA5aXQ5VGx4WDdaMTJpY2cwaWxzSERJN3pWczhRVTVmQVZxTUMxWFlHNzlFVmk1MDBZS2pIUUViM2ItVEZsbHZpQWtXQWtIV1M1NHdJcE1FazJaU0RpcUFCSHQzbHRTVXA3dGxiX1FSdmU5Unk2dS1sWkRfcWhKc1R4MTV6MUgxUQ?oc=5",
+   "title": "Banks and Pensions Heighten Cyber Defenses",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T09:50:19+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
    "title": "Making New York City’s Clean Energy Transition Affordable for All",
    "source": "Inside Climate News",
@@ -588,6 +894,17 @@
    "published": "2026-12-23T09:34:13+00:00",
    "seen": "2026-12-23T10:07:19+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONndQOUhybUVEME5hb3NUU1ozSi1KbURxNzI4LWNVOGpQX0cxU3JXYU1kWEZkUkp5Uk44V2ZGNDJGNlJmZXFCWUtCRkxJNVhkYmpzQU9YMnltWkwyQmdRdk1jdDR4N25ybHg0ZWNsUUJqYlhNZ2NMRHRad3VwUEgxWkVvS0FNS2Y4?oc=5",
+   "title": "When Christmas leftovers turn risky",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-23T09:30:00+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -734,6 +1051,17 @@
     "Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints"
    ],
    "lede": "So what were the most guano-adjacent bits?"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDYydFNIdlVWNkxiSEp5YjRQdE81R3BTOWlQVDVwVWRGWlM5NjNaSUJiMzg2UFk3WFlreXU1MlJTbHhMRlNJMWl3NnktWWdIZUdDb2F5MUdWSkRlcE9Qck1tZkMwSUdfYkNnUWN1Y2htdkZWYVRZMHVHLUdnbnd0cnlmaGRyWEgwVFVpQUN0VnppTF9YSG1wNjJsSHVxRjZyODU5TDIybDQ3cFFBdmxzaXFwMA?oc=5",
+   "title": "Ten Climate Books to Enlighten and Entertain Over the Holidays",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T05:01:00+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://wattsupwiththat.com/2026/12/22/countering-the-affordable-clean-energy-sound-bite/",
@@ -1167,6 +1495,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDl0cFJrSVZWbU1Fd3kwLWwxV0ItVXRobGV4YXQzNVR5MUpWN2NfMV9ZRFB4M25vZVFuSFhtaEtlSVhpVG9WTF9wU0hRNWdvTzNjOWlZTm8ya3A1TVhReVdDRTE2SVp4UGl0c2ZQSWdvSWVrOUEwb3R2R1JCSE1OWkpqdWFSNU56dWJYd0d5ODR0TXN5TTVSeHRTVTlJLUVWSEZSSk05VjJLcHVMY29qeFNn?oc=5",
+   "title": "A Record El Niño Is Spurring Plans for Coastal Retreat",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-22T14:22:10+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/22/be-thankful-cop31-collapsed-but-be-wary-of-radical-legislators/",
    "title": "Be thankful COP31 collapsed",
    "source": "Watts Up With That",
@@ -1277,6 +1616,17 @@
    "published": "2026-12-22T12:13:00+00:00",
    "seen": "2026-12-22T16:49:48+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX05feVU0ZzlVZ3lUbUZudzFLeTlxU2x6NkM1WHNTVC1EMnZaaVJpODF2endIbURhdU5pbWl0RVFHQjNVY0NKZ3JETm9Na2tFYjM3UW8weTI0SGJtb2RhdjJJZzRXNEowMTJJZFVlWDRNNnRvMlVIUlllTWpjRWFnQThKbE5hN2Y0QURickdYdVpFdTRYaWc4cUs1YkFLdHQzcWp3LVV1YXRkV0Q4Vk9z?oc=5",
+   "title": "Germany’s Debt Binge Puts Its Coveted AAA Rating to the Test",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-22T12:00:01+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2838,6 +3188,17 @@
     "The law, which has not yet been fully implemented, is a definitive step in the right direction, according to dam safety experts, but as of now, the state of Alabama dams is uncertain at best."
    ],
    "lede": "As Alabama becomes the last state to adopt dam safety regulations, newly obtained engineering data shows the scope of risks to Alabamians may be greater than previously understood."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU21adDkxMTZGQ2d3VXYwSWRjZTBWMnRJUk1jODZSeXJfV2IxQVZ4SXZaaWxMdjlqUXRhNGk2T3RGdkd6ZWh3OFBXYTNIeDQ1RWJxakNZazVhNEliWXhCRWxBcGdpbGRoY3JnTXB2emJ3dVZxUDdkcGRWcWxqOVFzMEU4TDZ2Y1N3aVZfT1dEVEhhb3JOY1lzc3RNUW9nb28xYmd5dmtqSnBEZEdvWEcxNzRPaw?oc=5",
+   "title": "South African Business Confidence Recovers on Tourism Arrivals",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-21T09:30:00+00:00",
+   "seen": "2026-12-24T11:31:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeVJzcWlQeTZlSFdQZVdNVG8wNF94cElfTW9BWndSbW1qSlU0UGJzLVY1ZGF3OUNjaXlaTHlISTJlZUxTYWFKUTExd25fMlFkNVJ2ZFZnUkoxZ0F2M3IzVjI5SFNhcUhqRDhNTzk4ckhuZzBaUXYzbnRiRzh3YXBQbkFuTHA5ME1qVG1JSlRyWGs?oc=5",
@@ -7492,390 +7853,6 @@
    "desk": "opinion",
    "published": "2026-12-17T10:26:02+00:00",
    "seen": "2026-12-17T15:07:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVRyV3dFSXVud3JIZGszaXdoVEVaNVYtcEYyTFJfOWZURGhGbFF4enFXX2hSdmowTUJKTndOMnZwQ3ZoQldaeE9uanRnM1p5cEJJZ2hYZFM0SXpWTXhVdDBlLVlBVnB5QlpVUUdsSG0yRmxpRmhkSHpSdzNKbnlDd2FBU19zZU5LM2RsZ3czVVM2Q1MtNk5DSnRlSDc0T1NNYzRrV3RnV3NGTno0RndBMzFjWQ?oc=5",
-   "title": "EU Leaders Greenlight All Membership Negotiations With Ukraine",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-17T10:23:12+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOekhRMDJocUVoSmVENWZpelVqVGFHc0pueGlCZFI2ZlJxN0E5akswMi1CVDAwV1M2OVVYQjFFNUJleU9kMC03Y2p1QkFRb0huXzFXX2JrWnhucEtheHNpMnpPZUFYejF3QTN2LU1ydi1YYUNqVVpGbnpiekNMOTR0dEJoS19NR2FPRkR6ZFpUUzR4eDVINUltdTRFUmtMaHByeVlXQQ?oc=5",
-   "title": "Plot Twist newsletter: The real mystery of Agatha Christie",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T10:21:08+00:00",
-   "seen": "2026-12-19T01:20:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-   "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-17T10:00:00+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "cats": [
-    "Fossil Fuels",
-    "greenhouse gas",
-    "greenhouse gas emissions",
-    "Methane",
-    "Texas",
-    "Trump Administration"
-   ],
-   "description": "The administration hopes to end a decade-long battle over emissions from oilfield infrastructure, but political upset in Texas raises fresh uncertainty.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/4O6A0217.jpg",
-   "paragraphs": [
-    "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written the right way, they’d be good for business. Yet, at the federal level, no such rules have taken effect.",
-    "Methane, an invisible gas, remains effectively unregulated, casually and routinely released by the ton from oilfield infrastructure even as the world continues to barrel past temperature records.",
-    "The U.S. government has failed for a decade to deliver a durable methane policy, derailed repeatedly by the flip-flopping priorities of changing presidential administrations. Now, the Trump Administration aims to finally cement long-sought standards.",
-    "“Industry really wants them to get this done,” said Julia Kane, a researcher with the nonprofit Fieldnotes and author of a recent report on oil companies’ campaign on methane rules.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "If successful, the proposal posted in October by the Environmental Protection Agency could end the industry’s 10-year roller coaster ride on federal efforts to make rules for methane emissions from oilfield infrastructure.",
-    "“The oil and gas industry wants a very weak rule,” said Kane. “It looks like EPA is going to deliver.”"
-   ],
-   "lede": "The administration hopes to end a decade-long battle over emissions from oilfield infrastructure, but political upset in Texas raises fresh uncertainty."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/17/the-bank-of-englands-latest-climate-intervention-shows-it-has-been-taken-over-by-ideologues/",
-   "title": "The Bank of England’s Latest Climate Intervention Shows it Has Been Taken Over by Ideologues",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-17T09:58:00+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "cats": [
-    "Climate Economics",
-    "Climate Politics",
-    "Regulation",
-    "Mark Carney",
-    "Roger Pielke Jr.",
-    "United Kingdom"
-   ],
-   "note": "Skeptic blog",
-   "description": "Central banks, far from managing risk, are instead heightening it.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/bank-of-england-threadneedle-street-eluveitie-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Last week the Bank of England published an article on its website under the title: ‘It’s getting hot in here: climate-related risks to financial stability.’ After reciting the usual litany of rising temperatures, shifting rainfall and higher sea levels, it warns that heatwaves, floods, droughts and fires are becoming more likely and more severe. These, the bank says, threaten the financial system through “physical” risks (the direct damage of extreme weather) and “transition” risks. The last refers to the cost of moving to a lower-emissions economy. The bank’s Financial Policy Committee (FPC), the article reminds us, is responsible for identifying such risks and building the system’s resilience to them.",
-    "Start with the job the Bank is actually paid to do. Consumer prices were up 3.6% in the 12 months to October, well above the 2% target, and the bank was forced to raise the Bank Rate to 4% in early November. Inflation over most of the past five years has been above target. Having failed to hold the line on prices, the bank is now venturing into areas in which it has no competence whatsoever.",
-    "The same institution now invites us to trust its scenario analysis of what the sea, the earth and the air will look like in 2050. As I argued in these pages when the ECB and the Bank doubled down on climate regulation this summer, central banks that cannot master their own narrow remit now take on a planetary one.",
-    "The FPC notes its secondary objective is “to support the Government’s economic policy, including the transition to Net Zero”, provided this is consistent with its primary objective of financial stability. The proviso does not however constrain the bank from overreach. Its Governor, Andrew Bailey, has long treated climate as part of the bank’s brief. In a 2021 speech, he called climate change “the ultimate systemic risk” and “an obvious, and indeed urgent” example of the structural shifts the bank has to weigh alongside its older priorities.",
-    "Bailey has said he is “fully committed” to continuing the work started by his predecessor Mark Carney. “I reject any suggestion that we are not continuing to take climate change seriously,” he told journalists. Carney, who left the bank in March 2020, was vocal on the need to move the economy towards ESG and carbon neutrality. The bank began examining climate risk to the financial sector on his watch, and Carney went on to advise the Prime Minister on climate change and to serve as a UN envoy on the issue.",
-    "The FPC’s three headline findings are that climate change creates financial and operational risks for individual firms, that rising physical risks of climate change may erode the availability and affordability of insurance, and that the resulting economic damage could add to sovereign debt pressures. Read closely, the FPC’s own record is far less alarming than the headline. At its September meeting the Committee judged that there was limited evidence that additional macroprudential climate risks would, in isolation, threaten the resilience of the financial system over the next three to five years. Nor, on the article’s own account, is the insurance gap likely to cause large losses by itself; at most it amplifies a downturn. So the bank concedes that the evidence for a near-term systemic threat is limited – and then proposes to supervise it anyway. This looks like a nominally independent financial regulator subordinated to the climate predilections of its political overlords."
-   ],
-   "lede": "Central banks, far from managing risk, are instead heightening it."
-  },
-  {
-   "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
-   "title": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-17T09:51:20+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "cats": [
-    "Politics",
-    "Andy Burnham",
-    "Public transport",
-    "UK cost of living crisis",
-    "Transport",
-    "UK news",
-    "Business",
-    "Climate crisis"
-   ],
-   "description": "Rail fare caps, more council housing and possible takeover of failing water firms also promised in 10-year-plan",
-   "image": "https://i.guim.co.uk/img/media/75b11cc35834cfa229943300dadec773fad8cc2a/1199_504_3770_3016/master/3770.jpg?width=140&quality=85&auto=format&fit=max&s=b10a3745c6d00ead4a527aae05cbaad2",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Andy Burnham has promised to bring all buses in England under public control, price caps on train journeys in Britain, a £20bn “council housebuilding revolution” and the prospect of water companies being nationalised as part of an overhaul which he compares to the establishment of the postwar state.",
-    "Burnham’s long-awaited 10-year plan, officially published as the Plan for Britain, would be “a chance to restore people’s belief that tomorrow can be better”, said the prime minister, as he urged the public to “get behind” a reset of the British state.",
-    "Early plans include a decision to raid the government’s green budget for carbon capture to spend instead on building council houses, with a promise to invest £60bn in “green, energy-efficient council housing”.",
-    "Ministers also said failing water and utilities in England could be brought under public control if they have “persistently” failed the public or environment. Companies will be given the opportunity to improve performance over a period of time, thought to be a decade, or they will be brought under mutual ownership.",
-    "The government can already take failing water companies into public control, but has held back from taking full control of Thames Water because of its significant debt load, the cost to the taxpayer, legal hurdles and pushback from creditors.",
-    "“Water companies will no longer be able to pile up debt and pay out to shareholders while customers pick up the bill,” Burnham said. “And companies that keep failing will be held to account. They will be moved into mutual, not-for-profit or public ownership, and run for the people who pay the bills.”",
-    "Creditors for the struggling Thames Water are trying to negotiate a deal with the government for them to take over the company in exchange for writing off some of its £20bn in debt. However, it is understood that negotiations over Thames’s shorter-term future will continue separately.",
-    "The promised £60bn council housing delivery fund includes £40bn already allocated to the social and affordable homes programme – which will fund a mixture of tenures, including shared ownership schemes. The £20bn boost for council housing will be taken from the budget for carbon capture, usage and storage technology (CCS).",
-    "The prime minister “wants to use this funding for green, energy-efficient council homes that will save the taxpayer billions from housing benefits and contribute to our climate targets”, said the government."
-   ],
-   "lede": "Andy Burnham has promised to bring all buses in England under public control, price caps on train journeys in Britain, a £20bn “council housebuilding revolution” and the prospect of water companies being nationalised as…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS0hraXpKdTVhaEo1M2xUTGZqOGhBRl82emg1MUItTGVCUXVRdHQ3X01hYXVVV3dwOGducG5WeEhadHdhWUZNTUxwbUw5QTdteU5BREhEUF9BcmFyVTBuTGhyVnlrcVE0d3BhRW5hczI0TGZONloxOFVZb2tkR2hIdWlpc2NwWXROMVMxSWhzTXZKMkRVb0lpNlRvc25hSHpQYlQ1NFN3dHdRdw?oc=5",
-   "title": "Indians are borrowing against their family gold",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T09:35:00+00:00",
-   "seen": "2026-12-18T12:50:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmhtQUxJemVyY203WXdKMG10QUpFNjVnRlBvRElJT2pYX1pQMjRhbEdJVENicE1xN0FjNFN6c29NQmZTQno5NXRBemw3X2dPbWZOOWdrMi1OM0RtVHFuVnFUVTdnT2c3WEpTUTV2S2duRUJPX2hRaTNKc2FiZ1NkOTBrZUtTcDlmdWlYWjVvUkRMdEtJUG44cjlHMXgwX0J6Rk9wQ0FWanJDaUhTS1BOT1hzdmpMdw?oc=5",
-   "title": "German Business Outlook Dips With Economic Revival Proving Rocky",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-17T09:07:01+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcEM3Y3ZkOUxHRTc5ZzJFdFJnYk9FZHJ1VVhVYmRKcnozczk4WDBIRkVUOTlRMlRrazVPc2xsTkxrdXIwbW1wWXJ4VzEyVjNfNjhtRTlxUVRSTzlXdVlkN1JDS1dIR2IwX1ZYR2NNc2ZGQzd6UmlnTnVfS2VETmJJX2YtVWFyRDVNcmFKRUZaOGx5QVByUWpKMmxYSndmc3NjeDRBUEJDR0h4cXhCenl3?oc=5",
-   "title": "Coal Use to Hit New Record on War-Driven Gas Rally, IEA Says",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-17T08:41:57+00:00",
-   "seen": "2026-12-18T05:27:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORUFfek92RGlLQzZDeXh3dFgyMTQ5MTRLXzNleTMzbUFqUENVSU9ValFKcjFBWUdRQUdDWF9sYmVrTDYzeFRzZi1icV82ZGluQW1za0dMLTBhejZUcG9GcGpiUGFiR0o5SVh4dTd5STMzcUp2Q1c0bFpxdDBkeUlIaG1tT3JLdzl3Ql9BU2MzRnFFRFBQOHY0aTQxVVZ6M2FmTjZQeTJINFhSeUxJak9KcTRzbzROT1pTMTFCSTktdHozVjVxbVJr?oc=5",
-   "title": "Jim Chalmers Has a Sobering Message for Australians Heading Into 2027",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-17T08:00:00+00:00",
-   "seen": "2026-12-20T13:22:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHR5UW9KVlhycnJxMFFUc1VjNy1JNUtSWVJWQ0JyMmpDdlFNYVFGel9LX295ZE9mMHhyRVRHb3hkODVTN2tfMVV0dmpNaVNsZURNc1d1WFBTUFVkNHp5N2l0Z2VMMDJjMFdEM1dmWjZQZjRzN0JCVTRsTmw4LWNmY0NHZlJRWHlNU0hZTkR4ZkZjODl4Uzg1MzBvZEowd2FqMU43U3ZLcm9TMlE?oc=5",
-   "title": "Australia's ANZ escapes third 'strike' over executive pay",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T07:42:05+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NaGhqUmdZOFVndGItczAtUXI1bHRTNzFfMWwwaWtCcnRYOXdaS1pZWlFUcll1SmdjYzdvZ0FjREU1bEFIM0xDS0V6ZTczb2pqN2xwQlA2THA?oc=5",
-   "title": "2026 will be UK's hottest year on record",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-12-17T07:12:25+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWUczOVhBckNKcWRwT2kzMmkxbWNQYmxZNDd4LXByRUhMc0NIWHdmRUY1czFXN1dtSlRPME10ZXlEd2d4TnZxeVhENkhEelQtSUxyMElBRFNmdFYtRXQyQndEaHdMQUlMSTV6aGQ5cnUydEJWSFEzZG14b3R5M1BTQkdDdUpORUhDTGhSVm1tdnpWSTVGcm5UUU1ZYS1HUFp0bWNORV80YW1ibzN2ZGZFTUxQdVhaajdrN2R0TVlkSmk5UjY4TVl2eld3?oc=5",
-   "title": "A Guide to India’s Deep-Tech Revolution",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-17T07:10:00+00:00",
-   "seen": "2026-12-20T01:00:01+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWE9Oc0N2Qk9UTmRkNjFrU3lCR1BKN2NKaFJyVEtVZm54NThEWmtlLWYzakI5R0l6bnNPWHBoM2VJWkFJbTc2Q09vZzdrQ3VKSEJ3eFZfTnZwS3lLdS1TZ0NWU01jcldEdVB1c3NYNlhTWnVIdXJiTVBsYUQ1c01nZTY3VGctYkl5NHlyaXpYYVNzSzByVHJ2U2laMkVYZFREUDZMbkdTdTRtS2dRbWg2RFFn?oc=5",
-   "title": "China Could Ease Grid Strain by Shifting AI Tasks, Report Says",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-17T07:00:00+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbHVWaGdRZnlPdUZYMXR4R3N1YzJTRG02bnhlWnNIUTVOUXhLbE9mVGY0TFMwdHdwTFg0MHhLRVJ4SE9WcEVyeVJ6YmJ4Y3FqRHI2ZTVwTTJJMFlkUlJxZXF5ZzFYTjlDbUNPZVptX0JMY2pQUGE0cV9id0RFMTIwRVpUaUZRRUhjS19ndTU0VGNRQ2xsLXJVckxhTEYyb254Zjl3azlXVlFlOS1JUGpleGViR3FZVDJNZTVOMw?oc=5",
-   "title": "South Africa's MTN finds Iranian associate got unauthorised US tech",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T06:33:30+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXpLZEluZ2NzblhZbV9kNk5PNTdtOTVmLWxLZjNZM1Q0TnZudFBady1OdGY5eG42d2FqcENIemUxcmhEQ0I1TkhKTFRKSmlEWnl6YmNsVFNOR0NocVRsQ3lBOERBaVRPLUJwOFBvTHZ0QlcxLXhaWjJES3dNVDFvUmYxQXV0dDh3Qi1GVmFLN1plM1Z4QW9iUUdVa2FJS01adFh0MlhuQm1xaElBdVZmUy0tcGdnWjE4Q0NKQnhWT2NISFFiUFFpbTlqOVlEVVJ0NG5YYWh3?oc=5",
-   "title": "Airlines, airports warn EU of border delays, missed flights over new entry system",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T06:23:23+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSWVOZjM4TVZfRHVTZ2NyQXBNR0ZncGI4V2dlSDV6U2lhZmh4YklLbVlFc1NTNjlESlRTV1R1QU52Zms4N2o3U3N3SWxBSGNzcThFOERUTEd3NWFrc2xOS0JFMUJVWnRFZEtmSXZGN1RzT094Zy1mT2xWWmJ1WWRHc0phcHAzNE5MQmZ4Sm9ObmpPd0gydS1JTGRDOWpUZTVJUlRsQlhldk9PcGtSYU1fOGgxUDQ5Q3cxRVE?oc=5",
-   "title": "Chinese Solar Panel Prices Double in Singapore, Distributor Says",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-17T06:01:00+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-   "title": "Iran War Pushed Global Coal Use to a Record High",
-   "source": "The New York Times",
-   "desk": "reporting",
-   "published": "2026-12-17T06:00:06+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "cats": [
-    "US and Israeli Attack on Iran (2026)",
-    "Oil (Petroleum) and Gasoline",
-    "Coal",
-    "Natural Gas",
-    "Global Warming",
-    "Energy and Power",
-    "Greenhouse Gas Emissions",
-    "Wind Power"
-   ],
-   "byline": "Lisa Friedman",
-   "description": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
-   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X.jpg",
-   "ftries": 3,
-   "lede": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/16/energy-geopolitics-and-the-transatlantic-divergence/",
-   "title": "Energy, geopolitics, and the transatlantic divergence",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-17T06:00:00+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "cats": [
-    "Climate Politics",
-    "Energy",
-    "Renewable energy",
-    "European Union",
-    "Germany",
-    "Rupert Darwall",
-    "United Kingdom"
-   ],
-   "note": "Skeptic blog",
-   "description": "If Britain and Western Europe expire, on their tombstone will be inscribed the cause of death: “Fear of climate change.”",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/pont-du-gard-schmitt-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "In the first episode of the 1969 BBC TV series “Civilization,” the British art historian Kenneth Clark sits on a boulder framed by the Pont du Gard, the first century Roman aqueduct in the south of France, and asks: What makes a civilization and why do they collapse? “Energy, vitality, all the great civilizations, or civilizing epochs, had a weight of energy behind them.” In physics, energy has no rest mass. But Clark’s statement speaks to a truth about civilizations: how they grow, flourish, develop and eventually die, as did the Graeco-Roman civilization, emblemized in the stone arches of the Pont du Gard.",
-    "Energy encompasses human energy – the energy of the entrepreneurs and businesses to innovate and push the boundaries of human endeavor – and the physical energy, needed to power our economies and raise living standards and quality of life to hitherto undreamt heights. In a speech in Warsaw in April 2025, Energy Secretary Chris Wright declared energy’s true purpose as being “to better human lives” and spoke of the fork in the road that opened up after the global financial crisis. “On one side is energy for the sake of human flourishing. Energy that is abundant, secure, affordable and reliable. Energy that comes from innovation and choice.” Despite the efforts of the Obama and Biden administrations, the U.S. took that road. Western Europe took the other path, paving it with top-down climate mandates imposed on the energy system to save the world from climate change. “Climate alarmism has reduced freedom, prosperity, and national security,” Wright warned.",
-    "This transatlantic divergence is evident in the numbers. In 2025, per capita electricity consumption in the U.S. was about 13,000 kilowatt-hour (kWh); Germany’s at about 6,200 kWh was less than half the U.S. level; and Britain’s at about 4,600 kWh only 35% of America’s. Over the previous 20 years, U.S. per capita electricity consumption had declined by nearly 5%, compared with nearly 17% in Germany and a staggering decline of about 31% in Britain.",
-    "These differences in consumption levels and trends reflect differences in electricity prices. Electricity is much cheaper in the U.S. than in Germany and Britain. According to the Energy Information Administration (EIA), the average residential rate in the U.S. in 2025 was about 17¢ per kWh, less than half the roughly 42¢ per kWh and 44¢ per kWh paid by British and German households, respectively.",
-    "German households are forced to subsidize some of the decarbonization costs of supplying electricity to German industry. They also account for a smaller share of electricity consumption than American and British households (28% compared with 37% and 35%, respectively). Thanks to these subsidies, non-residential electricity in Germany costs an average of about 20¢ per kWh in 2025, nearly double the 11.4¢ per kWh average non-residential rate in the U.S., but 38% lower than a business-destroying rate of about 32¢ per kWh for non-residential customers in Britain.",
-    "The nearly 5% decline in U.S. per capita electricity consumption between 2005 and 2025 reflects an approximately 15% increase in average residential rates after inflation. More than half that occurred between 2019 and 2025; non-residential rates were flat in real terms over the full period. One factor behind the pre-2019 increase was the cost of environmental compliance, a case in point being the Obama-era anti-coal Mercury and Air Toxics Standards (MATS) rule, which the Environmental Protection Agency estimated would increase electricity prices by about 3% in 2015. The EIA reported that around 30% of the coal capacity shuttered in 2015 closed in April, when MATS compliance took effect. (Two months later, the Supreme Court ruled that the EPA had acted unreasonably in failing to take proper account of compliance costs when deciding to regulate coal power plant emissions.) Painful as it was for American households, their approximately 15% increase was less than half the approximately 36% real-terms increase faced by German households. British residential rates rose nearly 2.2-fold and non-residential rates very nearly tripled."
-   ],
-   "lede": "If Britain and Western Europe expire, on their tombstone will be inscribed the cause of death: “Fear of climate change.”"
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/16/3-new-studies-warming-saves-more-lives-than-it-takes-44-58x-more-cold-deaths-than-heat-deaths/",
-   "title": "3 New Studies: Warming Saves More Lives Than It Takes … 44-58x More Cold Deaths Than Heat Deaths",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-17T06:00:00+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "cats": [
-    "Climate mortality",
-    "Economy-health",
-    "Bjorn Lomborg",
-    "Europe",
-    "Japan",
-    "South Korea"
-   ],
-   "note": "Skeptic blog",
-   "description": "A new study exposes this bias and indicates the warming from 2000 to 2025 has actually prevented more cold deaths than it has taken due to excess heat, with warming netting a cumulative 222,000 European lives saved over this period.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/02/Snowfall_Vytachiv_Ukraine.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "According to a nationwide study ( He et al., 2026) across 1845 of Japan’s municipalities, from 2010-2019 there were only 2.5 deaths per 100,000 population attributable to heat, but 108.7 deaths (44 times more) attributable to cold temperatures.",
-    "Between 1990 and 2023 there were 197,078 avoidable deaths attributable to temperature (cold or heat) across South Korea ( Oh et al., 2026 ). Of those, 5.8% were attributable to cold, whereas 0.1% (58 times less) were attributable to heat.",
-    "In recent decades across Europe there were 10 times more deaths attributable to cold temperatures than attributable to heat ( Masselot et al., 2023 ).",
-    "Climate research typically (i.e., a 7-to-1 ratio has been documented) focuses on heat-related mortality during the three summer months and the cold temperature mortality occurring during the other 9 months is often ignored.",
-    "A new study exposes this bias and indicates the warming from 2000 to 2025 has actually prevented more cold deaths than it has taken due to excess heat, with warming netting a cumulative 222,000 European lives saved over this period."
-   ],
-   "lede": "A new study exposes this bias and indicates the warming from 2000 to 2025 has actually prevented more cold deaths than it has taken due to excess heat, with warming netting a cumulative 222,000 European lives saved over…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY1ktUGNkdWRlVGx2TDhUTllILURmc3hIa1BHYTZjSVFhNERsSzIzcGlsTi1kMXBMY3lFNVRzcTRUX18tU0I1RWRTUDdaNWVUSU13MmU0VUx1R0g4dkwxd1kxdzBmb1UwR1dEbjZGQTJYQ0RJREFZY1RveGN5WXlGTDBHLV85NTgwRW5sc21KZ204RndpdDFjRjhnT3hET2tzSTFjcFR2djlsVU5nMDlFd0hwcUEyd2lDdV9hQlRvNmpYV1dpZEE?oc=5",
-   "title": "Japan to consider selling Y40 trln in new debt next year, sources say",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T05:33:06+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-   "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-17T05:00:05+00:00",
-   "seen": "2026-12-17T07:19:37+00:00",
-   "cats": [
-    "Peru",
-    "Germany",
-    "Climate crisis",
-    "RWE npower",
-    "Americas",
-    "Europe",
-    "World news",
-    "Environment"
-   ],
-   "description": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent",
-   "image": "https://i.guim.co.uk/img/media/334e4edd2b3406dee47ad8ca2c0cfb9dfc4abde9/570_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=370be0d366615f25927589490f828ae6",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE.",
-    "Three women and one man are filing a claim this week at a court in Essen, home of RWE’s headquarters in Germany, hoping to build on a landmark climate litigation precedent.",
-    "Rodolfo Oropeza, Coya Gamarra, Carmen Loli Flores and Yudi Sánchez live in the Andean city of Huaraz, which sits below Lake Palcacocha, a glacial lake that climate breakdown has swollen to dangerous levels.",
-    "The water from Lake Palcacocha flows into the Quillcay River near which Loli Flores, a teacher, lives with her two children. “We live in fear that [a flood] could happen at any moment, night or day,” she said. “I’m looking for peace for my daughters, my grandchildren and future generations.”",
-    "Huaraz experienced a major flood in 1941, a disaster that still hangs over the city. More recently, in spring 2025 a landslide killed two people and destroyed several bridges.",
-    "The group wants the court to order RWE to pay a proportional contribution to flood defences based on its historical greenhouse gas emissions. The money would go towards a project such as lowering the lake’s water level or reinforcing a containment dam. RWE has never operated in Peru but is one of the world’s biggest greenhouse gas polluters.",
-    "The lawsuit builds on a near-identical case against RWE by Saúl Luciano Lliuya, a Peruvian mountain guide and farmer, which began in 2015.",
-    "After a site visit to Peru by judges and a formal hearing, the court ruled in 2025 that the flood risk to Lliuya’s home was not high enough to trigger a legal claim. But it recognised an important principle that major emitters could be sued for climate damages under German civil law, and it rejected many of the arguments put forward by the defendant.",
-    "At the time, RWE said it had “always operated its plants in compliance with applicable law”."
-   ],
-   "lede": "Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQk5vOXJieTN1ZVdVbEVzT09rUGxCUEgyVWJXdE5oeFBScWROejdrcFVROHlLREVDbkNLMnIyRTNnZXh6RFRaV0duYWpnWGN3VExXX1RPaFFJSkRTTGNPMThHZjE4bG1FU1BhNlB3dHViaG1HMHJ3SFFhRklRMGwxdkRIczhod0dKa0dSRkZnZTRoV2d6emEyUUFuYVB4OGUyT1lV?oc=5",
-   "title": "China’s Envision Has a Plan for Green Data Centers",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-17T05:00:00+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true

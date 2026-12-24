@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:46:49+00:00",
+ "updated": "2026-12-24T23:28:23+00:00",
  "briefing": {
   "headline": "AI’s power demand, fossil fuels and oceans",
   "period": "Dec 18–24",
@@ -45,6 +45,74 @@
  },
  "articles": [
   {
+   "url": "https://wattsupwiththat.com/2026/12/24/nasa-schedules-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system/",
+   "title": "NASA Schedules Christmas Eve Spacewalk to Repair Critical ISS Cooling System",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-24T22:00:00+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "cats": [
+    "NASA",
+    "Space",
+    "International Space Station (ISS)",
+    "Spacewalks"
+   ],
+   "note": "Skeptic blog",
+   "description": "While most of us are wrapping presents, NASA is sending astronauts outside the International Space Station (ISS) on Christmas Eve to swap out a failed 780-pound ammonia pump in one of the station’s two main cooling loops.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/international-space-station-sts-118-nasa-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "NASA wants cooling redundancy restored quickly because a second loop failure could force an early return to Earth.",
+    "While most of us are wrapping presents, NASA is sending astronauts outside the International Space Station (ISS) on Christmas Eve to swap out a failed 780-pound ammonia pump in one of the station’s two main cooling loops.",
+    "Astronauts Anil Menon and Joshua Kutryk will begin the first of at least two, and possibly three, spacewalks because, with only one loop working, the crew has had to power down equipment. A second failure could force an early return to Earth.",
+    "However it plays out, this will be the third time spacewalkers have had to replace a failed ammonia pump module. Three spacewalks, also known as extravehicular activities, or EVAs, were needed to get the job done in 2010, and two were required in 2013.",
+    "The work is complicated, but the coolant loops are critical to station operations. And regardless of the holidays, NASA managers want to restore lost redundancy as soon as possible.",
+    "“The TCS [thermal control system] loop seems to enjoy disrupting the holidays,” NASA Administrator Jared Isaacman said in a post to X. “This will keep a lot of people busy through Christmas and the balance of the year, but I have complete confidence in the NASA teams on the ground and our spacewalkers aboard the ISS to troubleshoot and resolve the issues.”",
+    "The Christmas Eve outing will only prepare the failed pump by disconnecting its lines and cables and installing temporary cables. The Dec. 26 spacewalk will remove the broken pump and install the replacement.",
+    "If a third spacewalk is needed, it would be on Dec. 29th. This would allow astronauts to finish storing the faulty pump and complete any remaining tasks.",
+    "The ISS has operated for more than 26 years, about 11 years past its original planned lifespan, and has recently dealt with leaky modules, aging spacesuits and software glitches.",
+    "Engineers were alerted to the issue affecting cooling Loop B on December 21 around 9:30 a.m. EST. While Loop A is still operational, mission specialists adhered to established protocols and powered down nonessential equipment to minimize overall cooling demands. NASA is still working to figure out what exactly went wrong, as well as how to fix it."
+   ],
+   "lede": "While most of us are wrapping presents, NASA is sending astronauts outside the International Space Station (ISS) on Christmas Eve to swap out a failed 780-pound ammonia pump in one of the station’s two main cooling loops."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
+   "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T20:52:38+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZHV4WGFqS2toeFZaZmFHUnYtVjU4TDYxemxVWTV6c2N2amNrV2ViUTN5RTltbnVJOTd5MWF2UGxYUC01YzN4Ml9RcDFmTDRERVB6REJrVTN4TFhtbktDbEIyZWtFcXV4ZC1xVVpLcWlkZFVUcURtV1dRdnpSb1ZjV1puaFM0Um9jMEJBRFlVMzM0ODd0Vm42N3VRVFZuT2wtcG1ZczlBTzdLcHU0MFdtRVZ2bG8wZHFIakE1ZmJWYjFNNUY2WUNJ?oc=5",
+   "title": "US state attorneys general urge regulators to reject Dave's bank charter bid",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T19:57:34+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0l4YmxFWlE1QUxSMWp1UUtYaGpoVWlrb0M5RTFLUi12M05vbVRmV3FQU0lQTG5WVWMwTG5IaUNNck5SMmVHNWVWYXI3dkZTM2MySm81VnFReFpuTXJyRVBLV2FCWUN4TkR1ZE90U1duUXdUWFVoeXlrM3h0TTgzbVNsRHJkbDhGWFR3emxnMVI3WDNxa1N0dGVLV21EbHFMc0xoal9CSE1lZS05Z05tSC1TZU1nek9NenpiZmozYkM?oc=5",
+   "title": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T19:27:35+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/24/baajas-holiday-packaging-conceals-a-costly-energy-bet/",
    "title": "BAAJA’s Holiday Packaging Conceals a Costly Energy Bet",
    "source": "Watts Up With That",
@@ -79,12 +147,36 @@
    "lede": "Ignoring that reality and treating the promotion of wind and solar as a neutral or beneficial outcome, is not a sound foundation for the future of American energy but a path to higher costs and greater dependence on China."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVFLUzJicTRxMUZVN1ZjR3FHbXVYdkhsd2EwcFMyTDdRNEtHcC1nV2k5MmNYOUlEdHB6MGk5YnNYaTQtTVpnb0ZHdEx4U1R1UlMtYk9aQ3o0YzZhSjQySzBDQ19hNFRVWWRhSy1mZ1c1UkFOcWx5bkJrUmxQbTE1MW9aYnluQUVUQlY0NUdDTGFqSmdtT2FRbGtPYkZwV2hHckZ5UUFCcFppRHFYMGRmNGtEMlpua3lnWjFuckNWcm1mZw?oc=5",
+   "title": "India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T17:44:36+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnNmSEhrZ01sMHZTRkYwSkdqbXYwVmFITFg2N2NNYk5pSGxGQXJ4SVJvS2pQWHRINW10OHkwaHptSzR2LXdlMHgxMFZjRzg0MlNnSkx5ZUZFV3ptMkdlaVVud25ZaDU2N2FiV3hVdk42cU9wdnlvYlZYM09vTUpYaUxSQWFQOUNaLU1zUTd0czJkTVZhRjFIaE1JeGpqQWJKOVpvRFB1VXc4ZUk5UHRTMmJmdw?oc=5",
    "title": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
    "source": "Bloomberg Green",
    "desk": "reporting",
    "published": "2026-12-24T16:57:11+00:00",
    "seen": "2026-12-24T18:46:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5",
+   "title": "China launches maritime enforcement east of Taiwan",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T16:41:42+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -221,6 +313,29 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHF0RXJ3ZDdtQTg3ZXVPMVFaczF5ZXJIMDNoMnR5cUg1Y1FiWC1vTExhS0xldzFWZHBlNm8tbWlEazRydHM0Tkw0aTI2aWdiMlBKeDd4Uy1yY0lYalVhZG1GSmhrLTI2Z1Nia2RVaVp1NFhsSEg1LXNYSTljRGRoVGh4U0xOS3lGMFItMXBmV2J5Q2JPeWpuSS1CaGpFSEk2bXZNQWtzZ25ld2ZqclNRWTdnX292dmFGX0dnN1BUU2NlaVVJV2xNTHB5YTNRaUxiWUFfdUh4cXZubHdIZ2pESA?oc=5",
+   "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T13:01:11+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRVVlZUpoX2FSQ0Z4SDNrblFqUGVDSThJRHBaWFdOaHotZERRRlEzaW03bWdGUFkwYjY5QVJ2RGNzOFNXaXZzTHRWYTQxanZNUEtpU0YzR0FseW1nRkFEMkdzdTZpX0lKcUNyYVkxN19OS3JjQXo2dmJCaG9oeXR0VW9sVQ?oc=5",
+   "title": "Cartoon: Silent night?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-24T12:38:59+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLTJ1Z1BxWVB5Yi1yLWtpMGkzb3RYVzBiY2xMdFJScEZFLTNwc3l4MnNiXzlJSHRiX1JudmRvZE1NTU1CLS1vOTVPMk9UQzluSEpUYnBqYlJSamFmQmF4N3RKSUxIUllIc2dLaDRNQUJMRXo5Y1YyU0VyZFlXMnJYUW5laVRTVmlrQnVkRE9MN0N5WUdIWVIwcm9zRldLNjQ4bVA1ODAxZjlWcnlTLXE5T1ZlWnVXSHM?oc=5",
    "title": "Six killed after lightning strikes soccer game in South Africa",
    "source": "Reuters",
@@ -265,6 +380,17 @@
     "Sipe, who has raced sailboats and served in the navy, said he thought of the idea at sea. “I began to realize how much power is out there. This is all power that’s created by the rotation of the Earth, the sun, the wind, the waves and the weather, and no one’s really doing anything with it,” he said. He named the company after a device that’s towed behind sailboats when they lose their rudder or need to slow down."
    ],
    "lede": "Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkI2UjBlU19sLWhjY1B5cEtiSEFTZWpIU0VEdEFfbUNwOVRqOVY4RkxXbWxreFdDT0VmVXpPaFBxbV9mcGtFWTdRRUdLUGZlbmJWU1RyRk5NR0wtSWVMamRDcWxHOG1nU0hfd1AtNUhTT1ZFa24wTTA5clNZXzRhMWVVaXZJR3NpVDd6N1Z6V2lEZURYU201Mnp3Y19mS1hXaGdNQUhoTGJWY2FmYkxlM1NsN0tTUQ?oc=5",
+   "title": "Peruvians Can’t Afford Their Famed Potatoes With El Niño Wreaking Havoc on Crops",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-24T12:00:00+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://yaleclimateconnections.org/2026/12/your-electric-bill-could-benefit-from-this-grid-fix/",
@@ -340,6 +466,17 @@
    "published": "2026-12-24T11:08:20+00:00",
    "seen": "2026-12-24T11:31:08+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1JsVE5NMjJKb1pKYnNIZ3dDXzlrcHhsLTJiS2FrekNtQkpaX1J0OWtQM1B5QVNxS05ZMDhWU0FMTG51akZiOXd5amxPU2pOdTVCcUJ2WE1IMHF4YWF0NG5uX2Q2Z3lWZ3ZxTlRvMnRGclBHaGxCeUw4a0JCVkVwcmlxYUYtcEk3a055d2RrRDA?oc=5",
+   "title": "Quizmas cheer: our annual showdown returns",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-24T10:30:00+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -424,6 +561,17 @@
    "cop": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0pWZnNhSDFwVWY0d0stbWFyaElkUGVWRUtlWTFJaXZ2SV8wVGpWalMteGxtTDVFOTF5Y2RIR3RtbTB4MjlPVnluZUlWTXNvY1ROZmZ3d2NkaWdKanZHMlJwUW5rNDRDZVpPb3BWWEJaemRSYndiczd3NDJwSngzNExTeXFHWFZPLXphcFRnLUFPWkZaeXI5UWRrTWhoeUFwMW1fSXNBT0I?oc=5",
+   "title": "Why China loves “Turandot”, an opera that paints it as barbaric",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-24T09:56:49+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/24122026/north-carolina-smithfield-agreement-settlement/",
    "title": "In North Carolina, Millions in Future Environmental Grants Could Be Redirected to Public Schools",
    "source": "Inside Climate News",
@@ -477,6 +625,17 @@
    "published": "2026-12-24T09:39:56+00:00",
    "seen": "2026-12-24T18:46:49+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTGpRaTRQS0twM1pIQklycFFPOWdZQzM2UDBzWHl5eHhMampaRy11OGxxLUtBLUVCRnNuNlFIV1pRUUNMWlEyVGhVQ0QyZEtWc2VCN1pLRnM4WWVraUVPdE1wRE51UmtXZWVOekd0OXNLNEg4Vk9iNUJGVExMMFN1NFRVQTk0S0tp?oc=5",
+   "title": "Why Britons pull Christmas crackers",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-24T09:30:00+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -610,6 +769,18 @@
    "desk": "reporting",
    "published": "2026-12-24T05:08:11+00:00",
    "seen": "2026-12-24T11:31:08+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVJnSjNGMjhQOUw4MmZKZTAxN19UR2VoQWIxbk5nVXdCM2JILXBUWmJkRTRHZHluRjBVTkdOVUdJWlRBNWVkM2N4bmNpeHp1YUdZXzBHRlJGTF9EVWRFN1g1VGNIV1JDR3BIRE4xU1d6UnUzcF9CZ2g0clRKLXgtZmdvRmYyRENhaG41eGFzV0pheTNteXBISHZjWFYzbnlDbENtMHhmTDdibndyUmVwS21FeXJqZw?oc=5",
+   "title": "Brazil's Rio issues highest-level heat alert as temperatures soar",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T04:36:00+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -778,6 +949,18 @@
    "lede": "Prime Minister Andy Burnham recently published \"Hope for Britain\", a Plan to restore industry and prosperity."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw?oc=5",
+   "title": "Afghan forces carry out strikes in Pakistan, ministry says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-23T21:46:53+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGJyWkJkU0N6dm96a3YyWWtrdV9YbnJPMzBpMFhiTjlJWW9IMzNLT2FRQkhXUUV4U0dRdGtGZXlBSFBINHBWSzN0YmMwTTVQZE5GQ0Z5RmlHWDI4NUlheHVNZ0k1RVZEYlByeTRUSUFIOEFQQjBxQkxfNEItcFFWVUFIYkFuQ1lQZ3VWbTNyTzA3VWpNM0REWXkzaHJ3dTNXT244TVRPN0FvSjNFQ2hHN2lPTGdDLVkxQ0RGR0tJMA?oc=5",
    "title": "How Iraq’s new strongman is gaining from America’s war with Iran",
    "source": "The Economist",
@@ -898,6 +1081,17 @@
    "published": "2026-12-23T16:49:30+00:00",
    "seen": "2026-12-23T17:21:16+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT0d2cmJSX3hKd09xWDJ6S1VtdExDQmkyQWVydVpETHZ2Zkpsa1doSFNOT3JnczRtNHRoZFlpSlhqd2pjMTJxajdKbWpOWmRtcFF4QnVSX2c0MlNYM0Q2QkFtSUEySi1LaXRjUWNIc3dvVHhSNzVBVEo5Mlp6a1hfRU5fSUxQa3lod2p1Zy1KaXFWUW1tOGZHVFQwZ1FERkR3M3lKMXh6T1d5dTZZeE4yRGZXZjFubXhfX20ycVp6SHR1Zm9QVWc?oc=5",
+   "title": "Claude Evaluates the On Books Picks, 20 Years of Adam Tooze’s WWII Tome",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T16:30:01+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1327,6 +1521,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUw3WkVvVVVHSURrYTE1UHVmeVUxODBfWmw3TjJPeHVWOXlkVTIyeFZnVGtIeHRMR0Z4eUFqcF9FdjFkQk5FZjV4cDZMenFtRVBXMERpSGlFYVVzbmROcXo3Sk9mbGpNY01La282Z1NuMkwzWmRkbmxXM0I3UTgyTEFucnM0bFVULW9GOThKUjJwaDJ3ME1pZGpDQ3pDSHFYa1pKMlFBdUVoYnAtNHBodlhsS1d5YXJRMkxN?oc=5",
+   "title": "The Icelandic Town That Won’t Let the Volcano Win",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T08:00:29+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
    "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters",
    "source": "The Guardian",
@@ -1357,6 +1562,17 @@
     "Scotland’s warming climate has also benefited populations of goldfinch and jackdaw, which have increased by 71% and 80% respectively over the past 10 years."
    ],
    "lede": "Chiffchaff populations have increased by more than 1,400% in Scotland over the past 30 years, in a boom that experts say is changing the sound of the country’s spring."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmI5ZXYyTkVqUW1qeUdnNHI1REUxakhXdk1la3h2SFlaQThtd09XanphWGJTMWVkLUI0cUV6ekNMYUpwd3Y0Q1ZpaXJyazNPbTUzNkY4dFhpeVBwbkZ2a2JhaTZZd0Q2M0g4M2Mtd2tJX1BTc1NkYjVsUHZnVnBuMUc3M0V4WkpXYno4dkdpMEVMLWEwVTdyOUItY2FpTHA2aEpHWVFCZjV4T0pUc0g5MGJtS2lvTXFuMUtBVUNJMXRxeVU?oc=5",
+   "title": "Miami’s Ultra-Rich Keep Building Waterfront Mansions in Defiance of Rising Sea Levels",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T08:00:00+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1NsTnFMRWR3OV9sYkUxNF9IZ1JwbktSaUZ3WG9saHF0M2p3MHBwVExoRXE4bDVJOFNBOVB4NDZfSURJQmNrMzVOZVN0d2l3NV9yN1p6dE13TDU4eHY0cVYtc0NOU2dMYmdDYTZKZGdET0ljbTdtZnlycTRMZDlSbmJROTBKS2JQQTdGOElINWE4QmxkaGRMeFVnVTdaZTMwbU1IVkY3eGtRQlNScGZIdjZSTQ?oc=5",
@@ -1511,6 +1727,17 @@
    "published": "2026-12-23T00:03:57+00:00",
    "seen": "2026-12-23T17:21:16+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnlLZnhvWngxb3A2ZWhTLTNyRzFFdVVxMmFEWGF2ekJJenFHT0VVekdGUXpnbU5FTXhxU2RvUUlDSEtZOUNKbzZfTTltanQ0QTFfXzVJMTVBNUx5SWtLTGZNRFVyR2c5YW9keFNBTTd0MXkxOVBCM0VNVlQtRG9WOXlJNXFRZUtwRXVtNjN0T1JqVjJNanVZ?oc=5",
+   "title": "Peter Magyar meets the moment in Hungary",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-23T00:00:00+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1747,6 +1974,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHlBX0twbllvQy1NdEZtY1g2UUV0Mlp1YnVKNFdmYUNLTkNldHV5QWowU1dTVmJrcFQ5UFJnMGhCVUJBUEVPb1pyZkJMNHgwa0ZjS1J4OGtXMTNiSHhRVUt6dzdGWFg4Skc4ZmlpVG4xd1R3bzA5RVRpcnI3cnZqRzdITDZ2TzFINWJsZF90bFhfdkkwZ181NWZpR2JRa1RMQTF0aFNGOU5CTUgzcGlySUdndkJsMG10RWVTZ3V1VQ?oc=5",
+   "title": "More Americans Are Going Hungry as Trump Policies Kick In",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-22T16:45:53+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://insideclimatenews.org/news/22122026/north-carolina-lng-plant-zoning-lawsuit/",
    "title": "Residents Prevail in Zoning Lawsuit Over $400 Million Liquefied Natural Gas Plant",
    "source": "Inside Climate News",
@@ -1780,6 +2018,17 @@
     "Since the plaintiffs did not request a temporary injunction on construction—an expensive move that usually requires posting a bond—site work can continue while the litigation plays out. The ultimate fate of the Moriah Energy Center is beyond the court’s ruling."
    ],
    "lede": "Construction is still moving forward, but experts say the ruling sets an important legal precedent for other large energy projects in North Carolina."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcUVQaTJZWlN1ODVKWHFfNzV2N1VJM1BPQ3dwRklnRk9PYnFPNUZVVzdCVi15WjZBQUVBV05OU0lqSl9iQUdEYzd4cTVEWmxBZjZ5OUpvU2szbl9abV9CY010d0o2aC01RWhMV2xDZVFQdVFPbHdUaVRnWUhrVjZZRzFpVDZHWHpXMVAzbUtHUGdvcGtqSDBVOGUyNzVIUQ?oc=5",
+   "title": "Santa Claude is Coming to the UK Economy",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-22T16:31:38+00:00",
+   "seen": "2026-12-24T23:28:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU0F0Vzc5Y0hmbVA2cjlOd3dSbnVhSHJvR05fNDdCLXFILU9lcUFqYWdhR3ppZTZDSjA1dkY1bjh5N0psN0xtUWxRZUdaaVplaWU4MXozWG85MjdYak4wVVZTbkJkeGUxNmU5SnNTY0QyWmM1bVo4QmZSUFVBUWV6SmVtNzJhM0hSWmRsMjVBVnV6cVZVTTB0a1ZOMGNwUGFMSzRvTEpJQS1NTElJdUVwb0NB?oc=5",
@@ -7700,275 +7949,6 @@
    "desk": "opinion",
    "published": "2026-12-17T15:02:40+00:00",
    "seen": "2026-12-18T05:27:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXFBc1E4cmZHYlU1UnZUcnJPcE50RW5QQ09oTzJicVktUW5tX0lHSkgzeFY0NVp5RVVOQlZzbmpGQ2ZDZnVUbm5UYmNnc0hlSE5jbHJtZWprV25ucE5La3hBM0MzRVZFeHlYcXpJTlNGaGZla1E5V3Boel85eFJVMFJfUXR3eEsweDN1Vmd1NERlaFVwN3c?oc=5",
-   "title": "Will there be blackouts in Britain this winter?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUC1zTTRzVkF4WGlEWDNURUsyQmw3VWlzUmxmU2ZmTC1iaWtneElWZ2RaTXF6SG5JcXgxazFkZzZ2QlhGX3FSdHFxS2ZPdlI5YnBuUFN5elZXaW9UYVVfck1pVXNBVWJRVHZIcFFYNVZKTDd1bkJJXzNPd1pyRFZmdWwtUDd0YVU2Ym0tbVJNWDdxNmZydkdUekNxMGNCcWZsZndGdTJpWGdvb0kza0MzS2Y0RE1HOVJq?oc=5",
-   "title": "Forget the legions. It was concrete that made the Roman empire",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc2ZaUzBYVmFWVEttdnZ4dTR6S3FZOVpWLTIxQkc3VE5KOWtxUHhWVlFKdUNCRzJUMUo3clFYbloyOGRWdml4RU01WmdZVUJLby1NaTV6QV83N3hGSTdrT2hVNUlwVXluTG5ZUktGb2JEMUQ0MGdDVWFhb0p1QngzWTdmZjBsZ0hzeU5jNHVqQXN5aS1qcjVfZEt4M1A?oc=5",
-   "title": "Japan’s prime minister produces a feeble defence budget",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONmk0UVp3NDNLN0dYUUJhZW1zYlR2QkhfZUJHVGQzT2lYN0Z2Wnh2cU16TEtqdjh2YWJNU0ZUeHdnM0VSV0hFTTBqTGRCSTFsbkwyUng2dy1ydFY4Ym5WUTNUWkZ5OHVUOHFCb1hndUdzME95R1JBeGZTUmE4UmtRTEFuQlAzdXl4cEFmSA?oc=5",
-   "title": "Lindt needs a new boss and a new board",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOckh3S2haYy1PMkllRDNfWndQWmJCMjM2S21ZMHMtZml6M0c2YjNSUWlOTGxJNUZlTk1NYjRpeFI4SkNXSm53WmdzeC1pazFxYlctNTUxRDhoY2Z5RUNxZFdKdkM0WnFIXy1PckVxLUxTMGx4UEFlY0hZYWFqR25jclJoREJXbEU3VUxxWGxhdG1qR2ZKSHdMV0lSOVp5Y1p6eVZiOW9JZw?oc=5",
-   "title": "Dog owners want to ban fireworks. Maybe it’s time to ban dogs?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQXd2NVhHS1RuU2lKM0hvX3pMZWUxQ2lWWEF2ZzhxVi1PWEIxQUJGbTBSc0NwbzFocGVJQzFBMTFzNTVGZ2V2NS1GMmptWGpVdjNSMktZbF9OSWw4UkRBcDc5b3pzV0E2M1JqT1RrSlNNbHFEbktjUEFxdDY4QzBTbW1SYklmUU8xakM3eG5ScEQ1bTM1dHNRd1pRZkNzQQ?oc=5",
-   "title": "Europe dreams of forcing China to compromise on trade",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ua3pLb1RsNERydWc3dUs2cFVNN2pUYVZHTEVmYlo3alFjTUZiZzFiZzZubnR0VW1leDRKQnU4ekdNQnlhMmlFa1lkTjNSMkZNbnJmTnFycTYyaGVZTk53Vy16THlsTnNYSTFaNnlMWVRaZ0NPcVkyaHNuMElsUQ?oc=5",
-   "title": "The World Ahead 2027",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFlBUlNTdHFLenR2OHNMREtWV2pucGtBQV9fM0xrR1UtVkRDY25OVXNFQUNWT0JXVDBGUEVjOG9XTjduM2YtZC03WGV5MllTMlFETDcyY2VLNEhWUzNmMHRRdzA2MG9RVllsZGJFWEtzZV9ZYVBjUUhpeW5UUnR1VGV0dXRlUWM?oc=5",
-   "title": "The ultimate team-bonding disaster",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX1ppNFd1TVhLTC05alFpcHFLb0ZfeU9SRWZyYWNzOVVVWl9wX0hydXctUDRISEZ5NFF6WmxPTngzakdjU0JKbng4WjNMWXJmRlVGZkNZQjNGVTRMN3pOZi01STB3X19aVFlaNGthTEtNT2lHZmE0QmdLbHREeUdjeWk5UEYwclJoOGw2UVRJeG4yUDZEcTlwdThfVGRicmhVeXc?oc=5",
-   "title": "How Italian panettone became a British Christmas staple",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHJMbXc1SExsMDNIVnFYZFpmazdDSFZQR1BKSzJiVjk0ckFiYjBab2F4enhBa2lveUp3V3dZclM4dnY3bEs2OUxrSmk0eDY5UVVFa3FROTdWQmRSVHZQLWgySnNVYmJvMURrbGs5VGtYRjlGbFkzWVBDeTFSbkUzR01HZ2lhZFpVZ2xubWJETkJJYVhwVDNMWnVpM3laLXNjdDRVd21ydk16RTZmQmVn?oc=5",
-   "title": "Donald Trump’s schools scheme involves lots of cash, little thought",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3pRT05xcHlIX1ZJRzQtU0U5aU1HR08tU0Z5SHBSajduQ19RYlVqM25EazhXNjUxZmtiRmpnTmVBMHNSMmFldXhNQTg1ZzhraVdWcmlFeWVaWWlTdVNxbUtSRUNGaUZQWm5JNEc2NXZsMXUzMVdOclc4TnVpSktfZ3UwNVc3dw?oc=5",
-   "title": "Everyone’s a star in China’s Hollywood",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa09nN2NkVEFMc29vc0JTMlViQkRzdFo5dDFpa2JkeUNKM1BCb2NJek5oenVLY3dfbE9NOE1EcFRNREZNWU84a2VuNjhLWmtJRVpRcnN1azRodGZrMmdhb3VfYUM0LXhnUl9yMTJKOEY3cVk3QWFTNkljVEpwc2h4OTdIRlQzcFlIWlVFZXhaV3hxT185X1RhMmN1M0tIdFhhY0tOLW1kV2JESFIwS1J3?oc=5",
-   "title": "Lutnick's close friendship with Trump raises stakes of Senate hearing",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T14:49:38+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV3RxSzZ5STJfdnlBdjZhMThuai1OTjhfN3Y3SmE1Mmx5M2lOWVBxVTk2ajFlY2xveG5HWkhpQ1lPUEs1YTlMQXZGbkg2dG1sWVN4bUlTYThQbTcxMjQ3cXVEb2E5Q1NNVXFaNlUzWjhsRnFJQ29qX19jdUFRc01NNWttWThfQjhUSXJTY3FHTWtuV251b1NZc0NkWWRQRlBSMFgyN1JRU185Mm8?oc=5",
-   "title": "UK to divert $26 billion of carbon capture funding to affordable housing",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T14:47:49+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xiNGpCVzFYZmZ4X1ZQZ012cjZpeXoxbVJqTWdPRHVTMlVaY0lkaG9tWGdQNXR2NUtfTzJXRmpoTTVoMEZNVTFaLXFZaDhNNS1yVVZjV044M2pUVUdOYkh4LW5aN1hXQWNlZmFKVGlIbDdpSE5kME54MEdpT3RtYlhqc1VpYzFVOUN0aWpzUkVxQjNJMGstZzFvcE9YRFVUUnVITjU5V09qZG1nOGFvNlZwQQ?oc=5",
-   "title": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T14:44:16+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNlV4MHZIRFhOQV9ReWk3eGVnV3pFQTUzYXFmVHZyT1IwYXo0Smc1Sm5xZEo4RGxlWW5QRGJwSVBFNzM3SjVtQnVCdUhUNEpSWnlmU2U0ZlVjSGpCM3hudDEzZThlSWppNHAyLTM2REY4WS1tc1llNXVsUFJCanJQZFZjSndlRkEzTkNyS0phblUyaEJ0M0Ew?oc=5",
-   "title": "The World in Brief: Sara Duterte barred from politics; Donald Trump vetoes Epstein files release",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T14:09:54+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjFvcWloOFF6V2tMZ25vNktnaDlpVGYtNGJfSVQ3cVVlUlNuWnJ6LWRoWnE3SUxjMjlnN25hY19RbHZSYUg0UHhUQlVjZVpaWTJKWlZFSHVES2FSUlBHaW1qRlYzSV9iX0x0d1RiempJYzVCNV9UdHVNbmlSMFJLUlZLNkZ5VHB6U2czdXlCV3ZoQjNEWElKVG1KcVJfcWI1b0FEa1VzZURMSWRUMmU1RVZsd1RmWlR2ZENER1ZRenNtdw?oc=5",
-   "title": "Typical AI Chat Uses a Fraction of a Teaspoon of Water, New Research Finds",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-17T14:00:24+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/17122026/inside-clean-energy-rooftop-solar-tough-year/",
-   "title": "Closing the Book on a Tough Year for Rooftop Solar",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-17T14:00:00+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "cats": [
-    "Clean Energy",
-    "Inside Clean Energy",
-    "rooftop solar",
-    "Solar",
-    "Solar Energy",
-    "solar power"
-   ],
-   "description": "From tax policy to tariffs, installers are hopeful that brighter days are ahead after struggling in 2026.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_8221-1024x683.jpg",
-   "paragraphs": [
-    "Tariffs, rising interest rates and a phaseout of tax credits have combined to make this year the worst of this decade for new generating capacity.",
-    "The companies that remain are looking forward to better business conditions in 2027, fueled in part by rising electricity prices that will improve solar energy’s value proposition.",
-    "“Luckily, we did not have to lay anyone off,” said Jake Trubiano, co-owner of Gold Path Solar in Dublin, Ohio.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "I interviewed him on a chilly afternoon as his crew installed solar panels at St. Patrick’s Episcopal Church in Dublin, a Columbus suburb. The four-year-old company has 16 full-time employees.",
-    "None of the major challenges facing the industry were a surprise, so companies had time to prepare. It helped that the second half of 2025 was unusually strong, with households rushing to get solar ahead of the tax credit phaseout tied to President Donald Trump’s One Big Beautiful Bill Act. This created a financial cushion going into 2026.",
-    "Since the law was signed in July 2025, Gold Path and many other solar companies have increasingly focused on projects for businesses and nonprofits. This is because the 30 percent federal tax credit is still available for these customers. Projects that began construction by July 4 need to be completed by 2030 to qualify for credits. If a project started after July 4, it needs to be completed by the end of 2027."
-   ],
-   "lede": "From tax policy to tariffs, installers are hopeful that brighter days are ahead after struggling in 2026."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/17/wrong-farmtario-farmers-have-always-faced-bad-weather-and-climate-change-isnt-causing-stress/",
-   "title": "Wrong, Farmtario, Farmers Have Always Faced Bad Weather, and Climate Change Isn’t Causing Stress",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-17T14:00:00+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "cats": [
-    "Agriculture",
-    "Alarmism",
-    "Bad science journalism",
-    "Canada",
-    "Farmers",
-    "Ontario"
-   ],
-   "note": "Skeptic blog",
-   "description": "Bad weather isn’t new. Farming stress isn’t new. What’s new is the insistence that virtually every hardship on the farm must now come with a climate-change label.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/farmtario-ridiculous-featured-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "In its article, “ Ontario research highlights emotional, financial strain of extreme weather ,” Farmtario reports that research involving 37 Ontario farmers links weather-related agricultural losses to financial hardship, anxiety, depression, and burnout, while recommending additional government-supported mental health and emergency management resources. There is no evidence climate change is making the growing conditions farmers face worse. The article presents these concerns primarily through the lens of farmers’ personal opinions about climate change, without actually establishing that today’s farmers face greater weather-related psychological stress than previous generations. This makes the article ridiculous and false. Worse, it overlooks the remarkable agricultural productivity of recent years and the extensive government-backed financial protections available to modern farmers.",
-    "“Agriculture sits at the intersection of human health, animal health, and environmental health, placing farmers on the front lines of climate change, which has been described as the greatest threat to global public health,” the article quotes Rochelle Johnson, MSc, Ph.D., as saying. “We’re seeing increasing exposure to extreme weather events, including heat waves and wildfires.”",
-    "Let’s establish something that apparently needs repeating: farming has always been a risky business, and weather has always been one of its biggest risks. Droughts, floods, late frosts, early freezes, hailstorms, heat waves, and bitterly cold winters didn’t suddenly appear when politicians and activists discovered climate change.",
-    "Generations of farmers faced these challenges long before anyone had heard of carbon footprints, climate emergencies, or international climate agreements.",
-    "A farmer 100 years ago could lose an entire crop to drought, watch a hailstorm destroy months of work, or see livestock perish during a brutal winter. That farmer didn’t have satellite weather forecasts, sophisticated irrigation systems, modern crop genetics, or today’s government-supported insurance programs.",
-    "And yet, somehow, agriculture survived. The implication that weather-related stress is a distinctly modern consequence of climate change is simply false and merits skepticism that Farmtario fails to display.",
-    "The research highlighted in the article was conducted by Rochelle Johnson, a seventh-generation Ontario farmer who interviewed 37 farmers about their experiences with weather-related crises. The opinions of thirty-seven farmers don’t establish a climate trend.",
-    "Their experiences deserve to be heard. Losing crops, livestock, or a family farm can be emotionally devastating. Depression, anxiety, and suicidal thoughts among agricultural workers are serious matters. But interviewing 37 farmers about their experiences does not establish that climate change caused their distress. Nor does it demonstrate that today’s farmers face more weather-related hardship than farmers did 50 or 100 years ago.",
-    "Farmtario’s article lacks any historical comparison. More importantly, Farmtario missed the fact that data doesn’t show worsening extreme weather trends in Canada or elsewhere – it couldn’t demonstrates such trends because there are no such weather trends. The article also fails to cite any evidence that agricultural weather losses have increased after accounting for changes in farm size, land values, crop prices, technology, and insurance coverage? There is also no attempt to distinguish the effects of weather from those of interest rates, debt, regulatory requirements, equipment costs, commodity prices, and ordinary business uncertainty."
-   ],
-   "lede": "What’s new is the insistence that virtually every hardship on the farm must now come with a climate-change label."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5",
-   "title": "Dollar retreats, pound seesaws after BoE meeting",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T13:53:27+00:00",
-   "seen": "2026-12-17T15:07:05+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUGFlM3BlMFFsVWh2REFvVHhjdTFnRzA0WHY4SUVmekJDRDR0Y0hjMlFOMTRINlFpaUFidXpXTkFXcF9HeTV1U0Z2ZVdkcEwyTV9aRXVPQktOVWpabDZOZHB1SmpLZXoyV1Qybkl6ZnhySnlQMWJQQlRtMDJsaEpTVnZHQ0RvelRJXzFMbFZnRQ?oc=5",
-   "title": "ECB raises key inflation projection",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T13:28:59+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true

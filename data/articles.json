@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:28:23+00:00",
+ "updated": "2026-12-25T06:05:06+00:00",
  "briefing": {
   "headline": "AI’s power demand, fossil fuels and oceans",
   "period": "Dec 18–24",
@@ -45,6 +45,74 @@
  },
  "articles": [
   {
+   "url": "https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation",
+   "title": "‘They call us cut and flop merchants’: into the groove with the ancient craft of hedgelaying",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-25T06:00:46+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
+   "cats": [
+    "Conservation",
+    "Climate crisis",
+    "Wildlife",
+    "Rural affairs",
+    "UK news",
+    "Environment"
+   ],
+   "description": "A course in a skill that dates back to the bronze age brings stories, solace and wildlife encounters",
+   "image": "https://i.guim.co.uk/img/media/70f4ee1787db949a7e88db58978584afc729294e/391_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bcbca4c842f73c5900bd39351b548888",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "A fter three hours, there is a rhythm developing. Cut near the base of the stem at a 45-degree angle, insert a billhook to prise open the split, flop the trunk down across the soil bank, still attached by a sliver of life to its roots. Then move on to the next one.",
+    "A few hours earlier the overgrown, wild and tangled row of leggy hawthorns and elms, some reaching 9 metres (30 feet) skywards either side of a soil embankment, looked too out of control to tame.",
+    "But by moving slowly along the row, repeatedly clearing, untangling, cutting, bending, flopping and weaving the stems and trunks atop the embankment, something beginning to look like a hedge starts to emerge.",
+    "In time as the sap rises along the hawthorns, elms and blackthorns, shoots will grow upwards across the length of their now horizontal trunk, forming a dense, impenetrable barrier.",
+    "There are about 35 different styles of hedgelaying – rejuvenating overgrown, gappy and out-of-control mature hedgerows – across the UK. In this part of Devon, within the softly rolling Blackdown Hills, hedgelaying is known as steeping and requires a particular skill, with no stakes or fence binders, to hold the living boundary in place.",
+    "“They call us cut and flop merchants,” said 81-year-old George Pidgeon, who has been perfecting the art of hedgelaying Devon-style since he was 16. The traditional Devon hedge is made up of two parallel lines of hedgerow, along the top edges, or combes, of a soil embankment. In the Midlands, hedges are laid by weaving the plants between evenly spaced stakes driven into the ground, held in place with horizontal binders, more akin to a formal fence – a style Pidgeon’s gentle regional rivalry dismisses as “B&Q”.",
+    "Pidgeon, who clambers up the soil bank, untangles tree branches, and cuts the base of the steepers – stems – with the strength and dexterity of a man half his age, has witnessed the rise and fall of hedgelaying in his lifetime. Born in the 40s when hedgelaying was at its peak as a living form of stock and boundary control, by the time he was a teenager farmers were being subsidised to rip out hundreds of thousands of miles of hedgerows and their rich habitats, when the UK aggressively pivoted towards industrial-style farming postwar to feed the nation.",
+    "Now in his ninth decade, Pidgeon is helping to lead the renaissance as hedgelaying emerges as one of the most powerful traditional arts to restore nature, support wildlife and go some little way to tackling the climate emergency.",
+    "Government grants are encouraging thousands of farmers to take up hedgelaying. It is one of the most significant things they can do to tackle the dramatic decline in wildlife that makes the UK one of the most nature-deprived countries in the world, according to Megan Gimber, of the People’s Trust for Endangered Species. A single mature hedgerow can support more than 2,000 species of plants, animals and fungi."
+   ],
+   "lede": "A fter three hours, there is a rhythm developing. Cut near the base of the stem at a 45-degree angle, insert a billhook to prise open the split, flop the trunk down across the soil bank, still attached by a sliver of life to its roots."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T04:54:35+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+   "title": "Cuba on edge as rumors of potential US military action rattle island",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T00:32:37+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+   "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T00:17:18+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/24/nasa-schedules-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system/",
    "title": "NASA Schedules Christmas Eve Spacewalk to Repair Critical ISS Cooling System",
    "source": "Watts Up With That",
@@ -77,12 +145,48 @@
    "lede": "While most of us are wrapping presents, NASA is sending astronauts outside the International Space Station (ISS) on Christmas Eve to swap out a failed 780-pound ammonia pump in one of the station’s two main cooling loops."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ0FrM3VuLU9Pb2JCVEZpLUNWeExTblV5aUgxMGhwRWxJZGZlcFBpOERNZm9jSDZhNm9NbjhkOG9IUXlwdWNaMXZZaHR1UG85M1VsVloxajVOS0dXUjBUOE9sd3hsaF9VY01vd2FvSU93SENPanFqd0tVcUpNdHNFT0dTTXhTUUtSaGI5Q1ZWSDlnUGhCZUhROURpS3ZqVGVFRlhRN00wSERiUmt6UkQzWTg0b3VHbUw3YWEyYkNEUDB5V3NBVmJz?oc=5",
+   "title": "Sound of strike interrupts faithful leaving Christmas Eve Mass in Gaza",
+   "source": "Associated Press",
+   "desk": "reporting",
+   "published": "2026-12-24T21:58:00+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T21:39:47+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
    "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
    "source": "Reuters",
    "desk": "reporting",
    "published": "2026-12-24T20:52:38+00:00",
    "seen": "2026-12-24T23:28:23+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZUZXaGoxYlprWklyMTNqUWRKWnJSVVVoSVVNQVJrQTNnTFZZVEFfczVGWGxMemIxcEUxZGgzNTNnNWZ0MFhQNkEwYm1sa1V3djV0bkVSYzlvNEtzRTFrWHc5cnh2WVVFZFRDOWhIeVVQdVR6ZTdiV2FkT0hWZU5tY1NFU3Rnb1FEemZxTmFRcGRjNUxvNE9wUW02VjNlSDRzT1VacE8yQ0xmQS1VMFB3M3RnalhfYlVFb1V5Y1dqVmxVOGxl?oc=5",
+   "title": "US judge blocks Trump policy that removed migrant detainees' location data",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T20:44:47+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -154,6 +258,17 @@
    "published": "2026-12-24T17:44:36+00:00",
    "seen": "2026-12-24T23:28:23+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRUdOdVpPOGp0TVBZUUlidEh2OTRZOFI2U2ZFSFR0eTcwVGRxYW55UVNzQnBUc3JueGJWTTB1OGMxS3lmUlBVODhlUFlhZF9iZ1ROb2stdG1KWWZ4eXpYLUI5eEdwTGRFYTN6Ry13dV9aR0lIZ0hESWxyN2s3TnhIRGFoWWNGUm8?oc=5",
+   "title": "Another Money Talks Christmas quiz",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-24T17:00:00+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -665,6 +780,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5",
+   "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T08:45:36+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzF2VDRPX2lMZUN2TV9vSHhsNG4tYUZkdmhFV3pZXzdsaWY5cXVMV0syTENCUF9nbV9ybjdqT3dHeEo4Wm5GbHNUNnpCRjBURENvRk9yX2tSbU5zRDJKdHZvNGtBTnhwUU5QSUtZRGR0NnV2YVNBWUxEQ2t0ZFI2cGZHaXFfOEYtVnpkaEJyZG1fMTNkNTJ4U1BJMGcyZm5DeVpwdG5OcmlWWWdX?oc=5",
    "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
    "source": "Reuters",
@@ -817,6 +944,18 @@
    "desk": "reporting",
    "published": "2026-12-24T02:53:32+00:00",
    "seen": "2026-12-24T18:46:49+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+   "title": "No precious metals market report on Friday, Dec 25",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T02:40:00+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -1119,6 +1258,28 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeHBZcDhFdTZRMmp2OHozUlowU3laLTdEN0tWMDhPMHJrX2tERmlpNlJxeDNmWHdtdjVyWkVOcGFzYUZhUGRJUmtlanlsVTA0bWZWY1NkWm0wYzJHVWlxRlhHckpPY29PWGpoTFl1bzZCdUlkSDhVc05GOUh3Q0ZldEROeEV2Q0E2ckZsMUNJbmNDN1RnSGhn?oc=5",
+   "title": "The World in Brief: EU to “reset” ties with Israel; More Hizbullah protests in Lebanon",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-23T15:05:47+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWl4dUF0UkNIQ0ZydDRjbHFadTdpdW9xUmszZUtmQ1JPVzFyaWx2NmxlVjdTeHRZUzFLSmQzNkUwVUtGZi1kN2F1b21yaVA0VTRQQ29TejB6TWRoSTJFdjVzUHhZNzNjdzRWZ2JrVm9lR0FpZ3pVeXpWa1NtSE5Za2VoWWRmQ3pTY1pQanhNVy01bGlQZ1A1TTJISDhDNXVMYktBZmJ2RFYxNTljZ3Y2dEdnS29UZ3FIbGFYOUtjbXJaT2c?oc=5",
+   "title": "Climate Books That Take You From Submerged Florida to Icy Mountain Peaks",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T14:53:33+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0h5ODBlNHNoQWJOcnNlYTU3OUEyek05SHhVQ3JQQkRVcC1ENFVwSU16dGxUdmQwak1FTUVrUHZadVlwbjJIYmpvcWp1ekhLX0tqQm5mbTR0Wk5IYnIxRVptd1IzMHc0cGhlQ2lLdkNhMnJ4SFg4b2hjS2liMURpLXg2V2d3MXhSa3hFSVhB?oc=5",
    "title": "US third-quarter GDP growth unrevised at 4.3%",
    "source": "Reuters",
@@ -1163,6 +1324,17 @@
     "Yet right now they are even turning on renewable companies, describing them as part of an “unholy alliance” which sided with Trump to pass this bill."
    ],
    "lede": "\"... the law ... has been crafted by an unholy alliance of fossil fuel, renewable energy and big tech ...\""
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYmFrWTM4eC1zTFJRTnJpQnJQc1pRYjFnYlF3OGZnQWRpNG43T0EzalJPb29FNGtRVVpMNUNQcXRKVVZCQm9SZUk0OTYzSWJlNGVYSVNYUTFTeEFxU1lrRUtXNERIeEpPbnRnblF5bEM5LWI1ZURFU1UwUHlWUk9CaDExeVp6dzd6RjhQYU9PUXBlbnRxMXlyRi1EMWQ2ellmV2JzVGhxX1JkQQ?oc=5",
+   "title": "Sustainability Currents: Climate, AI and Key Themes for 2027",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T13:02:05+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHVlNXhDNmV4X3ltb2Q1VHRuS003MUdhSU5fcEZYb0hyMkhCdFZkUVU3N25ubU5xUjNEZTBSXy1PYU5OSU9lNTFwaTdkNXpVQS1QOUZLV29jNEdrZTMyWDdtZElQMHA0eWRiQUVsbGxMX1BFR2xVZHYyb3VybWFoM3JrTXpqZVYwUWZLRkZoX1N0anAtaXY0ejY5TDY1Zw?oc=5",
@@ -6420,6 +6592,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1lsZkc2elVhZ0NXUHM2XzhzU2RkUDBnS3ItZk5qY2tPeTdUYnNjUkIzT3dQcmZyZFlPSlk5ZUZRc1JUZ1RNT0tvWWlzS1VCOTI5VmdtMjlRYTgyNkdFQ2RkNnkyUFYzd3BRU3FLTm9sZl9iZVgtZ21nWGNDTzhva09oRU42Q3NwRDNWcHdSVDhiME9ZcjFxOE9Ra2xNRnNoVFFEdWxfX1ZtYWxWYjUzM2ZiNjZ6WXNac01vb0YtUlAyYjVnUkE?oc=5",
+   "title": "Conflict to Climate Change for Africa’s Most Vulnerable",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-18T13:00:21+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHJXOXMtRk44LWRyMnVxNEtyNWRHcnVpRnQ2QW1pd0ZEOFZHdzAtbGdfZWhCSWFMblZTdkVZcUxEcEpxYngtdUpXSEFvVHQzbFhLWVRNeUdkTUUxbHJ1aUFzUzZ0VjM4N2RCT29hbFBkS2dOS0RuaWpSMXgwV01oZFpJQ2w1eEYycUh1RmtEcWZJMk82RkIydmg1N3BycGlpSktUYXh6Q2UtNlJEdHMwU1ZXTHZoRmlaTkFV?oc=5",
    "title": "India’s Growth Engine Is Set to Lose Steam in 2027, Say Economists",
    "source": "Bloomberg Green",
@@ -7701,6 +7884,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONmk0UVp3NDNLN0dYUUJhZW1zYlR2QkhfZUJHVGQzT2lYN0Z2Wnh2cU16TEtqdjh2YWJNU0ZUeHdnM0VSV0hFTTBqTGRCSTFsbkwyUng2dy1ydFY4Ym5WUTNUWkZ5OHVUOHFCb1hndUdzME95R1JBeGZTUmE4UmtRTEFuQlAzdXl4cEFmSA?oc=5",
+   "title": "Lindt needs a new boss and a new board",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-17T15:02:40+00:00",
+   "seen": "2026-12-25T06:05:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN3NONGlCb25OQ2JidVlkX2txd1VvQnhreERHV1g0UXVEc0FhTGhKbjVYV2pXYTZnY3VYTUhyc1VGZ2d0X2taS1JQTFZ1djBqd1NBcGNWcWYxWnZwTjVFTDlxQzlsY3NlS2tsYlhuRFVhbUVBTHctTUc3d0NZZEZTQU12d3c2bktCRHhvUjkwWkh6cGxHamxKWXQydGZRdDZfTm8w?oc=5",
    "title": "The significance of 19th-century postal scams",
    "source": "The Economist",
@@ -7784,171 +7978,6 @@
    "desk": "opinion",
    "published": "2026-12-17T15:02:40+00:00",
    "seen": "2026-12-18T18:09:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yWHdiZkt4ZVp3T1BrV09mMnVFODB6MGlscHNFNFJJWlNfN2dENzdjNWJscU0yeUJENjZrWUtsN0ZWM0xqSEpPQ2RpeHFGRXNMenQ1cDktSDk3QkJ6NUtYUWFGMnF3ZVpDb2VMMWdaTlBXWUZuUHBGR0xKOERLdw?oc=5",
-   "title": "Am AI the Asshole?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T18:09:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOEJPcDA1bWdiT2dHRFV6NHBPblZ6Yl9RSGI5V3puTXdjemk5bnJTTUluMUl2ZzMwUXloN2VQREJpX2l1cTV4UGgzVkF1NWpTYmtQNzRkX3hnTHdNbWIzTHQ2OThOZ0o0aXJ3WTEwS2w0YmFwcS13Y2ZiZHlFVzZJVnk4YlE2R3lCejlwd1M4dWxIeDM3UzdmajhnWnowN3BqQ3htTTFZRWY1eHRiTVZveDNn?oc=5",
-   "title": "What baseball reveals about Japan, South Korea and Taiwan",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T18:09:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFFTVE9rUVNqdHdlMFRfYjlJMVMxMDRITEI0ekhZc0NKZjY0ZlZFUlBiMkhCUko3TEZNTUtiWlJwaTh3a1pRbkJPUXpFRTJyUk5HQVdvZkIxbE1SOEdocTl3OXZUZUx6dmZvbW9nM21LSHBoS0tybWxmb2FCMUlYbS12bGhTcXJI?oc=5",
-   "title": "The world this year 2026",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T12:50:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMDctUHMtaWtxN0JCUmNSX1FwaXl3LUdnWENWb0hMZjdVcTkxbmtHV0VuaURSNEFTQXBaSHhwaHh0UnN6aG91ckhLVzZ3aGM3dGgwc0RrclMzTjdDdmxkaEhzLUR5Y2J4M2NidFUxdGoyMy1MWjM0cXJGcHFrQlE1b3BRRmRUWWpGM0F0eVFoNGhYRXU0Nm0tSzRaLVV4c0FRZWU0?oc=5",
-   "title": "Cartoon: Putin continues to challenge reality",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T12:50:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPazVjQm1FSE41RWhGYVVWZnpNbGk4aWE0MXhHRnRYN25xS09uS3drcnZURGltMnI3UzBOWnd2TmhHU3ZuSXBFOVpNdWVKNER2ZTQ3SmxvcVY5aWEzaXhDb0ZKU2k4NGhqSjF5cnNTdUZHRDFYTTI1OVhRMmlNOXN5NUJDN0VXRFZwOWFEUVhtcEI2R09lVUp2OWZPYjZ6Mm9xcmZjcWtVYTYwNmc?oc=5",
-   "title": "What the changing world of porn reveals about shame",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T12:50:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDJxSEJGREJfVWF1dlBnY3lhY1UzMkdjZWJFb2VrcDlHN251TUZBSC1ETzFRMDZsTVcwZzFaNENEVXkzTnVUeVlwNjhqSWxYUHAySTNyY0ZlSmU5Z1FQdnl1T3l4NlVhc0RPc3kxN3FNVnl2RVVPclpMLThsNGtyNGhLR3I?oc=5",
-   "title": "Reading Kafka in Kabul",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T12:50:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVVJd3g0dTBjUkN1YkFtM3U2Wnp2MGMzSXYyV2NSRnBadm1wZTRxbFlnSm9BWmdPbHlDNlBnRTk5WW14UHRxd25pcVVwUmVpZ2JHdm84ZlNhYktyQmp0aU00WkpjTW0tTlJYa1ltMlZjcThUWmhkR1pOdHBEazVwNnczVmlXTzMzTGpMdWJ0dEFuYVo3Si1YNzlIR0lkdEotMndPZGpmN04zQ1E?oc=5",
-   "title": "A French dessert is a study of innovation—done the European way",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T12:50:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1pFdGFBNVBncnNUTlk5TWRTRFgwem1idUhEXy1TZzlWZGR2MDJuZnRFVUZDNlhFVDZIYlhVdmhtcFJzOXl0a3kyLWFZSUp6X2wwMmNWUFJtdHZZWE9CZW93clJ1V0xEQWNlb19VUU5vNmZ2aGIwOU15UzRkbG5rWTR0b19hWFladHc?oc=5",
-   "title": "The great British butcher bifurcation",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T12:50:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUlAxYVZFTkJjNWhsLWljY1RqRmtYRUx6NlhQRDNJOGRmdnFwOVdEVUdsVlZfTFgtU2pSc0NuT0l3cWV3MDhqa3VnRzhvcDltZHRBUWJqTXZqa2trTEtUMG4zaGZIdmZvQm9LcjZDcVJDdlBlczhHeFZUMU9jVmlGa21yNkdoeG9QcXBMQ1pMYzVJa1QtVDAtM1I5Snk?oc=5",
-   "title": "The sweaty business of saunas is booming",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T05:27:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHZwNVRxMkpKX0hRekpONTVaODItcV9MOTMxV19NOVRjNkdGOWhNbXhRc1BxaFVMZzZNSGtVWGZ2WklmQlg2MUdZRXlmU3dtd3MwZlJRTHpmQVFKRDA4TkVXRTVVLWVnWGt1MEtVZlJfSFpkcWU1R0x4Yzdkc2F4aEg5ck9BRng2REhNRjBuRldnME14bGk1REpMcU9Jdw?oc=5",
-   "title": "A rare chance to rescue Haiti from rule by gangsters",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T05:27:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVGQzSmRVSWtQcEFlRmI1R0doRXJZN0lrS1BBb3hTbS1WMmJTdFJ2UjhZZmpnTUNvV0pZdmpmRGdWemNYTXR5bklfUENIWGZ6SHhoWU1uSFNZZlhlSFFJZmpSR296MjZiTHIwX21TZVJaVDl6YU8ta1RuS3Zud3dxbHJqN3o4M3NZ?oc=5",
-   "title": "Will Sheikh Hasina return to Bangladesh?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T05:27:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWdlb3BQVWg4UmhjRm5yZS0tZmF6VzAtTFVrem5GWGpocjI0anRqWldva3JkaXJtWGxsQnBTcFc5bllTQ2xIV2RqdVdNRnkwTERHMjI3RDNZSEhPcmFUNXQyMHFVNHBWVjdsQ3VjZEIxNG5QSC1Pbm9fVTlqUi1sU3RfZWhPVjdzMl9yaW9NaFNWbllsYnVpSjZlMHQ0SmJoUllzdzV3?oc=5",
-   "title": "Nigeria’s election preparation is a shambles",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T05:27:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT1Y2aEFHODRkMU1GZy1HN2FadkdfdklvN0Vkc19ZbnFjSjNtaWVmemtiZ1g3MVNsVlJKWk9xOGtUbmtDSi1nZTlSemtKVzA0dkFBVTZWOGYtZ2J2cmtFQkQyNFNHQ1psUndUcWtkMkdyYm5ZdXdTdXc1Zm9EazNyeGFGd0hrN3FvQTR3czdGV3ZyNzZOZmZBdURaRy03cjQzT25DQURQaThGRVI3VkxNZQ?oc=5",
-   "title": "What newcomers to Congress can learn from their predecessors",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T05:27:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNUlMckw1NktzMklZX2FDRTB5Wk94M0RiM2tGbTREaVpVMDRaMk5TZ0hJa2hVSWhpSlZMQ2h0c2U2UmQ0T0t2OElKRC1ualNoRURaZ3pUY19kM0tvZXlRVEh5M0p1RTJldG9Ram90aEIzcHJRYkdxRjFuVWg5V094ZEpyQ0ZrZXdtOUJnNmI2SS1SZDBrQXZ3RWlncG9INU95R3VhVA?oc=5",
-   "title": "The EU risks creating a protectionist bureaucratic monster",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T05:27:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVF9lSUw0UnAyelFSazZMS3BQTVBKdlk2ZUhEdHVmajZyWmxrWm5UNUxCaFcwWkppb2Z3OW9FeXowTFVVOHB1SmRUbE5CendQcmJRNS1ackZqTkU5YnFESnpUOGZhT214LW9UNG1YWXZZY08taUVTSi1Ha1VlaHJRdXF5MlRmcU0teTBqajdCNzhocU13N01CTm9YWktQQkl5NDAtZ21ibWRUV3pqZFE?oc=5",
-   "title": "Why some Democrats don’t want Donald Trump’s education money",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T05:27:09+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true

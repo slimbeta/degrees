@@ -1,20 +1,14 @@
 {
- "updated": "2026-12-25T06:05:06+00:00",
+ "updated": "2026-12-25T13:52:12+00:00",
  "briefing": {
-  "headline": "AI’s power demand, fossil fuels and oceans",
-  "period": "Dec 18–24",
-  "made": "2026-12-24T11:31:08+00:00",
+  "headline": "Fossil fuels, oceans and AI’s power demand",
+  "period": "Dec 19–25",
+  "made": "2026-12-25T13:52:12+00:00",
   "bullets": [
    {
-    "text": "Data center developers say “closed-loop” technology will fix their water problems.",
+    "text": "Construction is still moving forward, but experts say the ruling sets an important legal precedent for other large energy projects in North Carolina.",
     "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/",
-    "theme": "AI’s power demand"
-   },
-   {
-    "text": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
-    "source": "Carbon Brief",
-    "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+    "url": "https://insideclimatenews.org/news/22122026/north-carolina-lng-plant-zoning-lawsuit/",
     "theme": "fossil fuels"
    },
    {
@@ -22,6 +16,12 @@
     "source": "Yale Climate Connections",
     "url": "https://yaleclimateconnections.org/2026/12/truly-shocking-warming-seas-bring-devastating-blow-to-the-worlds-second-largest-barrier-reef/",
     "theme": "oceans"
+   },
+   {
+    "text": "Data center developers say “closed-loop” technology will fix their water problems.",
+    "source": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/",
+    "theme": "AI’s power demand"
    },
    {
     "text": "This summer, Mayor Zohran Mamdani appointed Annel Hernandez as New York City’s first public utility advocate, a role focused on protecting utility customers and advocating for affordable energy.",
@@ -33,17 +33,175 @@
     "text": "Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous conditions caused bushfires across the south-east of Australia.",
     "source": "The Guardian",
     "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-    "theme": "wildfires"
+    "theme": "extreme heat"
    },
    {
-    "text": "Millions of people in Victoria, South Australia and Tasmania are facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates catastrophic bushfire conditions.",
+    "text": "Beneath the hazy, towering outline of Mount Mulanje in southern Malawi, Loveness Chaponda bends over a neat row of leafy green sweet potato vines, checking the soil’s moisture.",
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-    "theme": "extreme heat"
+    "url": "https://www.theguardian.com/society/2026/dec/21/care-international-project-farmers-malawi-el-nino-preparation",
+    "theme": "El Niño"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T13:28:50+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/25/your-christmas-dinner-has-a-carbon-footprint-be-grateful-for-it/",
+   "title": "Your Christmas Dinner Has a Carbon Footprint. Be Grateful For It.",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-25T12:00:00+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
+   "cats": [
+    "Alarmism",
+    "Climate Politics",
+    "Energy",
+    "Christmas",
+    "CO2",
+    "Co2 coalition",
+    "fossil fuels",
+    "Global greening"
+   ],
+   "note": "Skeptic blog",
+   "description": "Truly, we live in an age of abundance that belies the scolding of climate Scrooges.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/wolfgang-and-wilhelm-christmas-buffet-2428029.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Every December, climate humbug competes with the carols and seasonal cheer. You hear that white Christmases will soon be only in the dreams of Bing Crosby’s song and that the past year’s storms have made Jimmy Stewart’s wonderful life an impossibility. The message is one of misery and doom and a reminder of supposed human guilt.",
+    "Activists of the ilk who destroy works of art and block commuter traffic, present weather extremes as unprecedented and the product of human activity. However, a climate record extending to periods preceding the first Christmas says otherwise.",
+    "Climatic swings many centuries before Christ were large. Between 2200 and 1900 B.C., a megadrought struck the Akkadian Empire of Mesopotamia, Egypt’s Old Kingdom, and Early Bronze Age settlements across the Aegean and the Levant. About 1,000 years later, pollen from coastal Cyprus and Syria showed that the Late Bronze Age collapse coincided with a drought that lasted three centuries. Sediment cores from beneath the Sea of Galilee point to severe droughts from 1250 to 1100 B.C. Ancient chronicles of the area describe famine and mass migration.",
+    "When Jesus was born in Roman Judea, the Mediterranean was in its warmest stretch of the past two millennia. Marine sediments show the Roman period was roughly 2 degrees Celsius warmer than the average of later centuries in the Sicily Channel and western Mediterranean. University of Barcelona researchers found that the Roman empire’s peak lined up with the region’s warmest period in 2,000 years.",
+    "Medieval Europeans lived through another warm phase and then a long cold one. One Northern Hemisphere reconstruction places the Medieval Warm Period’s peak at about A.D. 950 to 1050, around 0.6 C warmer than the 1880–1960 baseline, followed by a colder climate from roughly 1300 to 1900.",
+    "During the Great Frost of 1683–84, Londoners set up a fair on the frozen Thames. In January 1795, a Norfolk parson wrote that the cold had frozen the chamber pots upstairs. Three years later, he noted that milk, cream, meat, and bread had frozen inside his house. London’s final frost fair took place in January 1814 as the Little Ice Age approached its end.",
+    "In preindustrial times, poor rural families brought their livestock inside at night for warmth, sleeping beside the animals to avoid hypothermia. Cold kills far more people than heat does. A Lancet Planetary Health study covering 750 cities linked an average of 5 million deaths a year between 2000 and 2019 to extreme temperatures, with 4.6 million of them resulting from cold, nearly tenfold the number from heat.",
+    "Today’s apocalyptic climate narrative tells nothing of the preindustrial age’s widespread suffering, instead bemoaning the loss of an imaginary, gentle climate ruined by modern human emissions of greenhouse gases. Yet, we know that Romans, medieval monks, and Bronze Age farmers witnessed climatic changes that were sometimes beneficial and sometimes catastrophic but never caused by power plants or SUVs.",
+    "Overall, the weather has not become kinder. What changed is humankind’s ability to survive it, largely because of prosperity delivered by coal, oil, and natural gas. The Christmas lights, the oven roasting holiday meals, and the furnace warding off winter’s chill depend on an energy system that fossil fuels dominate. The Energy Institute’s latest figures show fossil fuels provided 86.2% of the world’s primary energy supply in 2025."
+   ],
+   "lede": "Truly, we live in an age of abundance that belies the scolding of climate Scrooges."
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2026/12/an-electric-bus-for-dogs-is-turning-heads-in-savannah-georgia/",
+   "title": "An electric bus for dogs is turning heads in Savannah, Georgia",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2026-12-25T11:59:00+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
+   "cats": [
+    "Audio",
+    "Solutions",
+    "Transportation",
+    "Georgia",
+    "Savannah",
+    "United States"
+   ],
+   "description": "A bright blue-and-white electric Volkswagen ID Buzz in the city transports lucky dogs to daycare.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/122526_dog_1600.jpg?fit=1600%2C900&ssl=1",
+   "paragraphs": [
+    "Shadel: “It’s great. You know, when we turn the corner for some of these dogs, and they see us coming, … it’s almost like it’s their car. They’re ready to jump into it right away. … It’s a great vibe.”",
+    "Paul Shadel co-owns Barkyard daycare and pet hotel. Last year, the business bought an electric Volkswagen ID Buzz – a bright blue and white vehicle inspired by the iconic VW buses of the 1950s and 60s.",
+    "They use it to pick up and drop off some of the pups they care for. And he says people around Savannah love seeing the bus and its furry passengers.",
+    "Shadel: “We get people who, as we’re driving down the road, they’ll honk, they’ll wave. … Savannah’s a really small community, so people see us all over the place there … and everyone’s just really excited when they see it. You know, it really does put a smile on people’s faces.”",
+    "Shadel says his team is committed to caring for pets and the planet. So going electric made perfect sense.",
+    "Shadel: “People do always ask questions about it – whether it’s feasible, whether we like it, whether we would recommend it for them, things like that.”",
+    "So the pup bus is spreading excitement about EVs, while reducing the company’s climate pawprint."
+   ],
+   "lede": "A bright blue-and-white electric Volkswagen ID Buzz in the city transports lucky dogs to daycare."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+   "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T11:30:34+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+   "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T11:16:01+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
+   "title": "Rare Earths Versus Reindeer",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-25T10:00:00+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
+   "cats": [
+    "Clean Energy",
+    "Justice & Health",
+    "Environmental Justice",
+    "mine",
+    "rare earths",
+    "Sámi",
+    "Sweden",
+    "Wildlife"
+   ],
+   "description": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language. Powerful males with stately antlers walked in front of a few dozen members of the Gabna and Laevas Sámi communities until someone threw a lasso and hauled one in, holding it firmly…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/renbrottning_Haraldsson-1024x654.jpg",
+   "paragraphs": [
+    "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language. Powerful males with stately antlers walked in front of a few dozen members of the Gabna and Laevas Sámi communities until someone threw a lasso and hauled one in, holding it firmly by its antlers. Wrestling the largest bulls to the ground required up to five people.",
+    "It was early September—čakčageassi, or fall-summer, one of eight Sámi seasons—and the pens in Abisko, in northernmost Sweden, held over 600 reindeer that had fattened up over the short Arctic summer.",
+    "In Alta, Norway, petroglyphs around 7,000 years old depict corrals with humans and wild reindeer in scenes strikingly similar to the one at Abisko. The relationship between the animals and the Indigenous Sámi was well established by the time the modern states of Norway, Sweden, Finland and Russia emerged to split the land–now referred to as Sápmi–between them.",
+    "By the latest estimates, the Arctic is warming nearly four times faster than the rest of the planet. The Abisko reindeer are caught in between efforts to mitigate future warming and preserve what has survived already increased temperatures. A couple of months after the roundup, they’ll migrate from summer mountain pastures to winter grazing in lowland forests. But two-thirds of the way through, their route might soon be cut near the city of Kiruna, or Giron in Northern Sámi., where state-owned mining company LKAB plans a new iron ore mine. As a byproduct, the mine could produce rare earths used in wind turbines, electric cars, mobile phones and fighter jets. With most of their production controlled by China, they are at the center not only of the transition to clean energy, but also of the global trade war.",
+    "Sámi objecting to the mine’s impact on their land and livelihoods are routinely described as hindering efforts to fight climate change. In a widely circulated documentary, Sweden’s public broadcaster, SVT, asked: “Which should weigh more: Sámi human rights or the metals needed for the climate transition?”",
+    "In September 2026, the county administrative board of Norrbotten, the state’s regional authority, gave its answer. Mining and reindeer herding cannot coexist in the area, it found, as the mine would cut the Gabna community’s last reindeer migration route past Kiruna. This loss “cannot be fully compensated,” it stated.",
+    "But it nonetheless recommended approval of the mine. Securing access to such minerals, it wrote, “is an important precondition for a transition to a less fossil-dependent society.”",
+    "The permitting case has since been caught in a back and forth between authorities, and the recommendation was recently reversed after classified objections from Sweden´s military. Should those be resolved, the county board sees no other obstacles. Neither the Sámi community nor the mining company believes this is the end of the process. The issue now lies with the Mining Inspectorate of Sweden, but is likely to be decided by the cabinet of the Swedish government, which has made the enabling of mines in the country’s north a national priority."
+   ],
+   "lede": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
+   "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T09:27:51+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+   "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T06:37:13+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation",
    "title": "‘They call us cut and flop merchants’: into the groove with the ancient craft of hedgelaying",
@@ -89,12 +247,47 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSEJFVG1YZUFmVllQRUZWcUJqSzY0ZVR3X01qTVlNRzJ0cU0zWHc3QWttQ193bjFZSjhIelhyY0pRenpaNnJFSGJWMTB5MjU4UnBrRFpSVUFFZndxb0VuOEVHLThqRllpcmNCeG1yREotUzB5QWlsSE44VDBOc2hHUzhRc0NSR3NndVFlY2JkQ1NUTUxIOFYtVkhILWR2bHRZNmMzbDVyYXpCZFNBbm9xSg?oc=5",
+   "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-25T03:24:00+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGpqRzFCOU9UV2EySUJDODc5RFVxSkpKcXRSRzlhU1pjXy1YN2pHejY5R0FJT2xIYlo5Ti02Mk0xT2ppb25PN1dWcnNuUHNkelpZZmIxcTYyZzlvRUFXTDhtUy04aEpqUW1ISG1OWkdSNFZfOE9hYVhfYTVMZ3ZhcFdVNU9JVDAyZ0l2d21NckQ4ZVhZd3dGUjdZT1ktZ1RtRXkw?oc=5",
+   "title": "NORAD tracks Santa's Christmas Eve sleigh ride for 71st year",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T02:49:43+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
    "title": "Cuba on edge as rumors of potential US military action rattle island",
    "source": "Reuters",
    "desk": "reporting",
    "published": "2026-12-25T00:32:37+00:00",
    "seen": "2026-12-25T06:05:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY3BldzdqeGRsaWdCYmZwel92dnBhMkxzYkJKb0FSTWdmVHkzVkxQVzlqdzZkcU1jMDMyWFJwVWxRbWdHUjM4WjNEaWdhMmp3ZnpsU3hfRnFSTjFVSGE0cEE1emlyYzlBenoxRDRYTTJqUEZkdkZDdWpTTFEwM2xVV0ctYnpBYXUxbGNDZ3BWQ0UzLWV5Y1UweldtMmRxbDJ6aDdGUlBFbmw5MVV4cERRUWJYNjFSaEhaZFZ2bQ?oc=5",
+   "title": "KPMG global bosses approve bailout of Australian business, FT reports",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T00:25:34+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -303,6 +496,18 @@
    "desk": "reporting",
    "published": "2026-12-24T16:24:27+00:00",
    "seen": "2026-12-24T18:46:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcU9vZUhQcE1OTHhpZ0xWZVZHX21lUHp5aGU0X3lSbmNMWS1nNzhOcE04Uk40X1o0Vmw4UGRLLXlYeEtBRmJOM2p5ZDlWMEYtTzg5ZEdrd0oyaEw5YnpZOEE2NHpqTWN6dUhVRmYtQWY0ZkhhVlVpeUxPWU9oZU00SE51TjNmekRiellPYWMxMVFFcGF5?oc=5",
+   "title": "Quest Global files for up to $1.2 billion India IPO",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T16:21:08+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -581,6 +786,17 @@
    "published": "2026-12-24T11:08:20+00:00",
    "seen": "2026-12-24T11:31:08+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVE5KdTlsZkY2VmdubWhVaGlZNWdEZ2hKZDBCa2JaR0N4NFhTb1hnLXVHNmt4YmJWbTVBbTVUZVFKeUFTeVRnTlo3THcyTjNNVlpmVDhLRWhJLVJ6MmFVU1dZM0ltMXRFSl9TUmctMzhQOWFZc2xncEstR05nVE15RGl4aHdLNmF4TVRCRzNPSmJlV2l6b3R6Q3lzOXg3Qjg?oc=5",
+   "title": "Farewell to a Wild Year. 2027 Looks No Calmer",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-24T10:59:51+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1225,6 +1441,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUR1cGx6eG5SUEFRZi1wQk51Q1ljUDdnRURTWm9CX0szRVNfUWZjNExmS0NFUDdjNEUzTk03MWs3dTg4NU5XQ0RjRkYwZEFNMFZhblpnbzJtM0VTeU5hMnFzMjhQMG1zekdyV1pjdnRQa1RzNUxJaXp4cFU2VWg1ODlkejJXUmVGVlVleUpqUGxjbEZGWGNka0lLX0pabXRsOHNNYQ?oc=5",
+   "title": "You, Too, Can Make Your Own AI Agent",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T16:45:01+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT0d2cmJSX3hKd09xWDJ6S1VtdExDQmkyQWVydVpETHZ2Zkpsa1doSFNOT3JnczRtNHRoZFlpSlhqd2pjMTJxajdKbWpOWmRtcFF4QnVSX2c0MlNYM0Q2QkFtSUEySi1LaXRjUWNIc3dvVHhSNzVBVEo5Mlp6a1hfRU5fSUxQa3lod2p1Zy1KaXFWUW1tOGZHVFQwZ1FERkR3M3lKMXh6T1d5dTZZeE4yRGZXZjFubXhfX20ycVp6SHR1Zm9QVWc?oc=5",
    "title": "Claude Evaluates the On Books Picks, 20 Years of Adam Tooze’s WWII Tome",
    "source": "Bloomberg Green",
@@ -1344,6 +1571,17 @@
    "published": "2026-12-23T12:40:56+00:00",
    "seen": "2026-12-23T22:59:30+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkxGSUk5UkRibjI0N3locktJWmFTTlN0WV9iS2lES19kT3BqaDhhT2ZBeldOWlQza3dWZUpuNGlySWItbS1ZblN5ZzkzZmRsejZaT2pMbHotM0JvZE5ERzlXUVdpbUZ4ekx4U0UxOThObEJ5bUs1cHRqaXNwQnhPU3JCdnZtb1lSMWY2RXRfRmNCVVlBZFR4ZnFBSmV6S19ydHRLWFBObw?oc=5",
+   "title": "US Farmers’ Biofuels Win Doesn’t Mean Fight Is Over",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T12:19:57+00:00",
+   "seen": "2026-12-25T13:52:12+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7812,172 +8050,6 @@
    "desk": "opinion",
    "published": "2026-12-17T15:32:06+00:00",
    "seen": "2026-12-20T13:22:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVF9zM216Tk44eDQ2b3E3dnNtTG4tSklDZGdNN041LXY5MVBTbXhRQUF6ZmFSMFNBZGZZRmNHMW1ueGNQTFdDZzROMGVwYVdhYmpzLUFxb3FzVkFNZ2ExdmFhZTdpWmR3R2tsRnJ2THZXSnZNMFFSeTdXMm5fT3FlamVpQzZicGJoWG9QLVZtM3F2YXMzSVhjcGJvQmNrQTAtLUhxVl9YdjY3ajZRNkVJ?oc=5",
-   "title": "Stray dogs a growing menace in Egypt as human and canine populations rise",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T15:22:17+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYV9MaDVvVkJkRThaa2NWbHJabzh5SnpXUFZvLUlFcktOS0dsNHFRTGx4ejRMUlBPUEFoZ2M1enN3TXNvcjU5d2xpTGxBUDVaUmlsWEs5M0xCcUtudFFpTDJaRWxMVmpiZHVkTk1rcWdVSm54YjlLRDlRMHI4ZFBldllkUlR1LVFiYXFRX3pzb0hEdXNZM2NYU1RXbVBNQWt0MVVBOHYzeWZoVG1BVVZwTkp6cm9wUFVDcDYxeElyVQ?oc=5",
-   "title": "The world’s largest wine cellar is not where you’d expect",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:06:55+00:00",
-   "seen": "2026-12-20T13:22:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS3lzMi1BUDlST01CUkUtajVkZ0ZVTWNBSDJzMGVyNWx5T2RsbWs1YkdDdHZmWW1xOW5VOFhOeWRfX1Vhcnl2M2QxdS1MOVRQbFdFU2JHUkhDcDlneXhVdm1tSGRmRlVGa0k4dXZxdXJ4QVBCWnFReVFjdFA0bTYxbmtia21YSW1IbnVNZVF2VHYwWDQybC1JZ0tfUEpLcjFWM1VZSVZfNTB3eVpsOW5xU28zZw?oc=5",
-   "title": "How 100 years of flying has changed the world",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:06:55+00:00",
-   "seen": "2026-12-20T06:23:44+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVDZaWDRkSS1EaTdDRFMxNndUNk54M2d1a2xLTVVIUEZZUUY4b0dWeVl2aWZ5elRoeURwZlNaOVF1bHU5Y1BfdV9WZHpIWWtwakJ1bFc3Szl1azJod2tWX21IWlJJcm9yQjUxNjExWTVRR2EyYi1adWZVbHoyOEpSNXY1SzRXTDNpaEV4VlVlaVpIdWFhQU04NVJDWDlWQXBmVnJKc19iaFI?oc=5",
-   "title": "What a chimp war reveals about humans",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:06:55+00:00",
-   "seen": "2026-12-19T22:11:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM1BRZFBiRlU3bGVRbmdHQ1kwVzBNZFhBdXlTZTlKVzJhcjNEVDlKelk0MXR1bzBKSDR1bVZUZ3ByV0R1LTk3em1kSjMweDY3VmtLS2hwbVhOajJMYmRYWmdVQWxDRnExazM2NGdXeE5PU2l3U1UxZG1VdzJPVGVZUXlWY0FHQkMyXzNPbmVNZ181TndtaEswNU5Ib1V6ekJLZG10c1dHZTlwWlVSa2JiaDlCandMdTN5M2s5bXg4dk5rdHpXQ05BOGRDc3FQTkEzOXdEVHNnQQ?oc=5",
-   "title": "Treasure island",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:06:55+00:00",
-   "seen": "2026-12-19T14:14:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY2tzcURqMjdfdEZOVGhIVEJxdU1UY2lFRDRSN2F4N3FUanRRLVM1RnExSE1kM3ozUHVPQ2Iwa2pHVDVienBhd2VOYjhwM25CZC0wRFl5bGtyTUx1U0VSRk5qZHJtaVZDM3NFcm1pTWJvWGxvSVVxTFl5Um1UVW52TkZzSl9UYVd1MHdWVElNS0ZaYjZlUWxvZFBRejBPc3pHVVNyc0ZJVnhaQWtQdFdIZXg4ejdud28?oc=5",
-   "title": "The Record El Niño Is Posing Widening Risks to Bond Portfolios",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-17T15:06:04+00:00",
-   "seen": "2026-12-19T22:11:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONmk0UVp3NDNLN0dYUUJhZW1zYlR2QkhfZUJHVGQzT2lYN0Z2Wnh2cU16TEtqdjh2YWJNU0ZUeHdnM0VSV0hFTTBqTGRCSTFsbkwyUng2dy1ydFY4Ym5WUTNUWkZ5OHVUOHFCb1hndUdzME95R1JBeGZTUmE4UmtRTEFuQlAzdXl4cEFmSA?oc=5",
-   "title": "Lindt needs a new boss and a new board",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-25T06:05:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN3NONGlCb25OQ2JidVlkX2txd1VvQnhreERHV1g0UXVEc0FhTGhKbjVYV2pXYTZnY3VYTUhyc1VGZ2d0X2taS1JQTFZ1djBqd1NBcGNWcWYxWnZwTjVFTDlxQzlsY3NlS2tsYlhuRFVhbUVBTHctTUc3d0NZZEZTQU12d3c2bktCRHhvUjkwWkh6cGxHamxKWXQydGZRdDZfTm8w?oc=5",
-   "title": "The significance of 19th-century postal scams",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-19T18:30:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcGFReFNCdHpNaGNScDBHVVZyRHI2Rmk1Z0VLazc5VVQtbWNKNThVbWFCNXJCQ2hxZ1duU2NsM1RHRVJIVDNjUFFHaC0yWGFtT1owRHVabDc1czExRXM3MWhGVDhaYXp4WFo2NHVkam1obHhrTzlPWE5kVnIzekU3bXV0OEVtWEk5M0o3NHE5aGdDTERTNlVVeUEyWDI3ZTEzaFJJRlNCbExpZXZZ?oc=5",
-   "title": "Economic data, commodities and markets",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-19T07:57:07+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ0hhXy12bmpDRTV5a1FTOVdHeXYxVFV5eHV4WDVKVU41SF9nc2V2SktPNy1IZl81S3ZyWHVjYjMtN2RWTVlJLWF2X3haUW1lc29Od1RCTjk4ZjFnWkZzWW11Y25NVWtrajlpQXBYLXRmcWxFZVhBQUlzYUYyQTFQcXIyeTBTWGt5YkJQbkktZmlRQjRNYmltaWtNOHZINlJyRlJhMW1WU1BBVFpHV3ExTjh3?oc=5",
-   "title": "Why there are so many miraculous comebacks in basketball",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T22:01:28+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkZoc1RnU3poNldXSXdVZjN6LTRaM1o3WE9xYkZseXVmNVN2QXY5VmZSRVhwS0lEQm9UOXVKZ2htU1hXdWdabFpNTzdHczFFc2s4WXBXUlIySWRSTnlabjVEaWFZcnRMdllVaXUwbzRYNTNJTzBNY0ZZNElKUGhOeGhraFBKZXFPQy1BdUF6dzNVenFNNF9ZbjdnQzlBNmg5Ry1PWmpFb3NRSjBKbXo0empNNA?oc=5",
-   "title": "Does Johannesburg’s new mayor have a plan for the city?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T22:01:28+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRWRkeEFmV1Bpdkk5NnF2UTFUdWRDNWpYQlVtWTh5amRpQXhPTHRzRHhmY1dNdUs4UFBtNjJNZTRIQW9qSVlZTmVUWlFkaDBjd0E2UklLSzJhSzZKV2ZYM3NpTG1QRzVDRS0tWmE0ZllCcExLWU5ScUQ0RnUyUG5xWlVCSGY1MldmcUk1V3BoUzFIMTlmMUpaYmY5R2Q0ZzZWR2FIbkFyZFBnYnQ5SElDUW9GTlpmXzYz?oc=5",
-   "title": "The little Amish town where pop stars get their acts together",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T22:01:28+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU3dweV8xSjl2LU0tVzNqUks3N1hqZUJhN2g0N213VEFOT0lYZlI5LXkweWY3cjFMazlZZEM2Q292V3Z1bHJpTk1WSEdtTmFMUUFzMXhtaG5TblRnLUNNWndwY2tVYzdsOVZaTzJ5RzdIdVVNR250bDRoMFdEekJYLUZpWW9kQjhmWUo5d2ZtVHhDQ1VYVHROVXV3YjdBTGdqN19YWlBfaGNFVkxmaDV1SVhITFpjTUp0SnZjSQ?oc=5",
-   "title": "As the history of Hong Kong shows, free trade has never been easy",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T18:09:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPazRNN1pGRE1SM3pIV3l1UHJmaE4zRWlzWExVNW9wM1kyVGdOZEQzWWotbHg3LUhCbDdnbnZMSkctRW1PREp6MmtNbklYbmxNbGlvS3VMRHdScHhoU01Ma3drbWNoUWhxdTd0QmFJNldHc3NEMDN0WUpOVTVpemF3QmhHaTNoN3pYcXdfNVF3djdNY1h0dVpJbENtMDFDcmVkZFYya0FkeHRkbEE?oc=5",
-   "title": "A pair of famous off-gridders lived 150 years apart",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T18:09:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQzhfUXRpaFFLZ1AtYWd2Yy1WRVpVMVZTTkM5dTNlTEJNbVlyaEVMVkRFQnVZdzdYNFd4ODVsekM1Q1FNUUl0NEdKS1JkRWl3NXR5SklVcGZmQnl3REp1NV9PZDBSc1M5WTZPSHJsX0NNQ3JmVk9jSU93bDhXQ3l1YkU4bTBKbEF1RUVDcWhyT3p2ZF9vYS04SUUyT2NIazItVVJDZHhHX25vUlE?oc=5",
-   "title": "Andrew Ramage hunted for the coiner of the world’s first money",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-17T15:02:40+00:00",
-   "seen": "2026-12-18T18:09:00+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true

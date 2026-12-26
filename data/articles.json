@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:51:35+00:00",
+ "updated": "2026-12-26T00:01:54+00:00",
  "briefing": {
   "headline": "Fossil fuels, oceans and AI’s power demand",
   "period": "Dec 19–25",
@@ -44,6 +44,38 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://wattsupwiththat.com/2026/12/25/santas-scope-3-compliance-audit-brussels-copenhagen-and-a-consultant-send-their-regards-to-the-north-pole/",
+   "title": "Santa’s Scope 3 Compliance Audit. Brussels, Copenhagen and a Consultant Send Their Regards to the North Pole",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-25T22:02:00+00:00",
+   "seen": "2026-12-26T00:01:54+00:00",
+   "cats": [
+    "Humor",
+    "Parody",
+    "Christmas",
+    "Santa Claus"
+   ],
+   "note": "Skeptic blog",
+   "description": "On December 20, four days before the busiest night of the year, a courier arrived at the North Pole with three envelopes, each stamped with more seals than the last.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/xmas2026-feat4-reindeer.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "On December 20, four days before the busiest night of the year, a courier arrived at the North Pole with three envelopes, each stamped with more seals than the last. Santa put down his mug of cocoa and opened them in order.",
+    "Re: Annual import of toys, confectionery and seasonal goodwill into the customs territory of the Union.",
+    "Goods may not be delivered to addresses within the Union until the embedded emissions have been declared, verified by an accredited body, and paid for in certificates. Deliveries made by chimney shall be treated as undeclared entry.",
+    "Failure to comply may result in the goods being held at the border, which in this case is the sky.",
+    "Santa read the annex, which was a form for declaring the embedded emissions of a teddy bear, and set it aside.",
+    "The second envelope came from Denmark. It was shorter and friendlier, which Santa found more worrying.",
+    "Under the livestock emissions levy agreed in 2024, farmers in Denmark will from 2030 pay 300 kroner per tonne of methane, measured as carbon dioxide equivalent, on emissions from cows and pigs, rising to 750 kroner in 2035.",
+    "The Ministry notes that your reindeer are ruminants and are therefore understood to produce methane in the usual way. As your herd overflies Danish airspace once a year, and is believed to land on Danish roofs, the Ministry proposes to assess the herd on a pro rata basis for the hours spent over Denmark.",
+    "Please provide the number of animals, their average weight, and an estimate of emissions per animal per hour of flight. Rudolph may be listed separately if his nose is electrically powered.",
+    "“Eight plus Rudolph,” Santa said to the head elf, who was sorting mail. “And they want a figure per hour of flight.”"
+   ],
+   "lede": "On December 20, four days before the busiest night of the year, a courier arrived at the North Pole with three envelopes, each stamped with more seals than the last."
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
    "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say",
@@ -302,12 +334,48 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+   "title": "China's central bank vows to maintain financial market stability",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T11:06:20+00:00",
+   "seen": "2026-12-26T00:01:54+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS0ZPbnVVUnFtQVdkZDFlTFJrcGQ5Q1ZrSjRETG1wVTlBWjJmQTVVS2tEU2hnMVozZnVyZzEyczlSY2xtY0J5a0VNTmRxcGlZZjJTYzBBNjlMWml2UUc0elBqVl8td1gyUEFrMGtRZDZJX0I2YTBuY3FSSm45YVlJVUU4OGFSak9PYklYaTItZXlPNTh5NWVWd2JJLV95dDhfZS1kaS15WlpJeWp2LXBuVmJKcmlhODJMSHcxZw?oc=5",
+   "title": "CDs make unlikely comeback as Gen Z buys music it may never play",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T11:03:43+00:00",
+   "seen": "2026-12-26T00:01:54+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNGJFQXBiajVXUVN0czIxQU45MnRvUC1YdmJzZTR5eWRNc1dBSXk2Nkp5NUw0ZGFPT1kxMFQ5eGIwYXpDV1oyZVBiOUFNbUx5NmhxTG5GR3FyNHczZGwwMGhKZThlNEtvUXFwMzdtNjhjLVFZaUNNaHozWWZ1UkY3SnMzdU91b29JSmhUcFhIRGsxQQ?oc=5",
    "title": "How fast do you lose fitness?",
    "source": "The Economist",
    "desk": "opinion",
    "published": "2026-12-25T10:21:45+00:00",
    "seen": "2026-12-25T19:51:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVZqdWktV094ZkZXM1Bfa3lpOFF6a25LQy05X1VHMHl2VEJDRGdOZ1NJUXB4U1hlb0NKZ2U2NjBSX1BDNlFKWXlRdkZ1eDJybk9maWFZMm9DdlRBZUNDSUpBVkZ6bTg0VjA4WTVmWTEyU3pOcm1Gdm9YUkVZV1F1cENUaDF3NzM0Q3lDOGdrWndwY0FmWnp6Vm5GTGl5QUJQT3ZRdlhRdDN1eGlGdGIzR0Q4RG1pX045eXg2R0RKMVFPaFk0N3B2Ml9R?oc=5",
+   "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T10:11:44+00:00",
+   "seen": "2026-12-26T00:01:54+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -358,12 +426,36 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0RnR1c3U2NfM054TWgzV0pUc0x0ZzVzNzE0RG1JWmZzekdmcm9ENE85emFsWEM2TDI0aTAyU29fS0tLUmpraElPS2xEbk45Ql9fR0NaWHNSR0pSZ3RPQlNkTHEzeWx0NnB0UU10Qm1zODJyRmpSYnNpeUUyMjJyRTlrNk5jQ3B6RC1IM0hZN0JSd0ZSN0Rod0JQd0MwRk0?oc=5",
+   "title": "Limited traffic resumes on Crimea bridge, Russia says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T08:19:43+00:00",
+   "seen": "2026-12-26T00:01:54+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzdWclU2UFVaTkNYUHBBMDZTZ3k5N2hISlpTa19ib0tDMDFpVUxIUE95eFNONWJuZnk2NEFuZDdrZFpmdWFMek9xUGxucnUxckJ0R2swMnFyY0tSVjRWdUJvcERjelczMWt6NU5VbXNKUFJOYWFCaHg5VllRR3VYdVhLUFdIVlc0NnBaRFhseGdUWkp6NVdpcGNaSzQ2Q0tzbWVHOGtLQndVVm42bm03c3EwTkFQZ00?oc=5",
    "title": "Australia's east coast battered by rare Christmas Day storms",
    "source": "Reuters",
    "desk": "reporting",
    "published": "2026-12-25T07:45:43+00:00",
    "seen": "2026-12-25T19:51:35+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2pRUUR4Vk84eE84NF96NGJnUEZKamhWVUdSVkJtLWdhV0VBLVVaNFZBN2xJZkVYSkFLVWJhUzhhaXNldm1SR1FEWk51a0I2SHlYMjJNX3Rxbk5YU2JlSmJRdlY5U1BhYUlwN19KTVc4V3Z3ZVR6TW1HSjRqN1RKa0FEd0hzYzJ5WUEybkVmWWo1UGJ5ZXU3UEtzSGVZaWtjTDIxald3MF9ldmJtcXlIV29mRklaT2JpYlNCVGh2MlZmT3FTUXU3Mw?oc=5",
+   "title": "India extends order for Tata Power's Mundra plant to run at full capacity until May 2027",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T07:14:35+00:00",
+   "seen": "2026-12-26T00:01:54+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -485,6 +577,29 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5",
+   "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-25T00:12:09+00:00",
+   "seen": "2026-12-26T00:01:54+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGhnazI4OVZoUFpEaERrOExOWkNrQlpqS0NnUUNqTUswVHlVRkppcmdNV29tTEk2YTl3MGZwX0RWMUxJZjFGUkN5bVhUdE1sQmpxVFgxTkdzazVsbEZWZG40UkpWRjZZVFFqZnRMeXNvS2hOTENaWXppYTlkMnUzN3BpeS1RY3RXaXNNUEg2OVFxbWRxMGo5RDAtMWQyc2U3MnF4Yy1ONFVUQXNZQ1NYZ0FlbERyUQ?oc=5",
+   "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-24T22:48:39+00:00",
+   "seen": "2026-12-26T00:01:54+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/24/nasa-schedules-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system/",
    "title": "NASA Schedules Christmas Eve Spacewalk to Repair Critical ISS Cooling System",
    "source": "Watts Up With That",
@@ -535,6 +650,18 @@
    "desk": "reporting",
    "published": "2026-12-24T21:39:47+00:00",
    "seen": "2026-12-25T06:05:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY3lwc0xtZm05S0hVZXVWQ1BacHROdklSYVpQdU1vVmlmMFlPUmF2UjlrWnpLZmNtU2I3Z1BKdlVSckJRa3B0c0NlcG8tcXBPc0RIYV9QRkdiWnJmY09Wbm04ajVnU3FIaDA4ZkZsM1pMcjRaOFBXLW1XV1NWUVVBVmNRZFB0OHZ2RHU2M1JSN0F2U1ZfZEZpcGlLaHRJWWNiLXI3a1RsQmQ1c0k3UjQzSzE4aDdEZGtpWVVxSUZlaFRNRGdOS1dCUGd3?oc=5",
+   "title": "Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-24T21:14:25+00:00",
+   "seen": "2026-12-26T00:01:54+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -1502,6 +1629,17 @@
    "published": "2026-12-23T21:46:53+00:00",
    "seen": "2026-12-24T23:28:23+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWWtYY204bU9yVkRld0tNRi1RMk9hM0JHMHJrNk40YmFIWUNzRmpJMDRkYUd0NzE4SDFpVUNMSmtzTGh2Y1MxZkQ2NDJSYm9BdjZjUkZESi1UaU5zQk9zOUZwM3I0YXQ1RUxJSUZTdUFPb0ppMk9IRFZiZnJCNzBlOUpMU3FrU2tGSEJTZmZYeE5jem0wOFl0eVZxMnJZYy1LdWI1V1FialNQNDRVZ0xUOERn?oc=5",
+   "title": "Peru Faces Deadly Landslides, Power Strains as El Niño Worsens",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T20:27:17+00:00",
+   "seen": "2026-12-26T00:01:54+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7926,173 +8064,6 @@
    "desk": "reporting",
    "published": "2026-12-17T20:24:15+00:00",
    "seen": "2026-12-17T23:39:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT3U4WVV1dXJwdmFNSlk1YXpCMDVGM2x4MUJDTkUxUXhLc3pyNGdNNGpILThKTGJNX3hnWks4UnZHY2NJRkViUXV3RlQ1RVlVZHYzcWpzLUpzWWZRVWo4dmJEMUhfdnE1OUk3Wng4eGJYOXdyVzBtcGp2YXkzcVVtVXg3Z2pJMG5TNVQ5Qk9yV3FsS1k3ckRMVGNodFE2cjhtV2VZd19vdXZnZU1pbElGbQ?oc=5",
-   "title": "The Secrets of Nagasaki: Exhuming the Bomb’s Radioactive Legacy",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-17T20:00:18+00:00",
-   "seen": "2026-12-18T12:50:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWJNTFpVTGdDR3V3MUdHT0F6UWFmUlJDcHJQMFVrbUVWbGhhWjBLWXpYMndmeldjQ0NRUUcxbG0tdDZhcXhKSHFrVXNheXZabUthdXcwTWFDUDdNRkxINXRCOUhsMWJWUHFaOVJKVWdQSXF0RXdVcWdBUUQ0VEFnRUJqbGtFMjBsVVJzZ0Z0V1hyclJGVHJyUW1oLVZ3YWNkYW91V3FFVGdBbjloeUlOTA?oc=5",
-   "title": "A Key Financial Metric in China Logs a Worrying Milestone",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-17T19:20:33+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONW56ZVZtRW5ZYllPVkZ1eHRNWkthZEdnclo4OER1U1N5anNiRGNya3JZWmxrYktvVC1uUkFOc2FMLTNwQ2VNY0RFbzdKaHF6UllFRUdWZDA1Wk5LN3BhbFhzT2Z3V2c0Y1VWZ1NXQ3BJM3pVSml0WDFwaDQ4Vl9icGZXaEV0QUZYUGF0Q1BiQ2pwN195M1dQZ05QYkQtR3pfb09TYVJyZWU4ZVd0Q0ZzZ29zRE9wUGdoVDN3WGprbnBuQjRZ?oc=5",
-   "title": "US judge says transgender troops can't be forced to serve in their 'birth sex'",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T18:54:03+00:00",
-   "seen": "2026-12-17T23:39:05+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/17/ben-jennings-andy-burnham-10-year-plan-cartoon",
-   "title": "Ben Jennings on Andy Burnham’s 10-year plan",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-17T18:01:21+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "cats": [
-    "Politics",
-    "Andy Burnham",
-    "Labour",
-    "UK news",
-    "Climate crisis",
-    "Environment"
-   ],
-   "image": "https://i.guim.co.uk/img/media/ec54a07e08b603d906518c180d32fa4f63c7a601/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c2587a231cad8ce84f0675538c8b6e97",
-   "ftries": 1,
-   "fetched": true,
-   "description": "The PM’s policy blueprint includes returning services to public control and abolishing the House of Lords – but says little on AI or the climate crisis",
-   "lede": "The PM’s policy blueprint includes returning services to public control and abolishing the House of Lords – but says little on AI or the climate crisis"
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/17/trump-energy-secretary-helps-the-aussie-pm-understand-energy-in-front-of-g20-leaders/",
-   "title": "G20 Comedy: Trump’s Energy Secretary Teaches Australia’s PM the Difference Between Energy and Electricity, in Front of World Leaders",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-17T18:00:00+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "cats": [
-    "Climate Politics",
-    "Opinion",
-    "Anthony Albanese",
-    "Chris Wright",
-    "G20",
-    "President Trump"
-   ],
-   "note": "Skeptic blog",
-   "description": "It is never too late for a national leader to learn basic science, engineering and economics.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2025/11/President-Trump-Prime-Mininster-Albanese.webp?fit=785%2C401&quality=75&ssl=1",
-   "paragraphs": [
-    "Anthony Albanese has been publicly called out in front of world leaders by Donald Trump’s energy chief over the Prime Minister’s latest renewables claim.",
-    "Anthony Albanese’s pitch to world leaders about Australia’s renewable energy transition has been challenged by US Energy Secretary Chris Wright, who accused the Prime Minister of confusing electricity generation with the country’s overall energy consumption.",
-    "Mr Albanese told the G20 plenary that Australia’s energy mix was sourced by “about 50 per cent renewables – backed with the firming capacity of gas”.",
-    "But Mr Wright used his closing remarks at the session to clarify what he described as a distinction between electricity generation and energy consumption.",
-    "What can I say? Its never too late to receive a basic science education, even if you are the Prime Minister of Australia, and the Albanese administration has flagged STEM as an education priority. I think we should applaud the Australian Prime Minister’s gracious acceptance of a basic science lesson as leading by example.",
-    "Basic science education. Sun heats the 0.0 m surface, 0.0 m surface heats the 1.5 m air. ISR * (1 – albedo) = ASR = OLR Q = 1/R A (Th – Tc) Q = OLR R = Conduction + Convection + Advection + Latent + Radiant T = K To move a fluid through a hydraulic resistance requires a pressure difference. To move current through an electrical resistance requires a pressure difference. To move heat through a thermal resistance requires a pressure difference. Physics be physics.",
-    "Three clear & simple points. 1. GHG water vapor, clouds, ice, snow create the 30% albedo which makes the Earth cooler not warmer. W/o GHE there is no water and Earth goes lunarific, a barren rock ball, 400 K lit side, 100 K dark refuting a warming GHE blanket. 2. “TFK_bams09” RGHE heat balance graphic and ubiquitous clones don’t balance plus violate LoT. 3. Kinetic heat transfer processes of contiguous atmospheric molecules render a surface black body and it’s “extra” upwelling GHE energy implausible. RGHE is bogus and CAGW a scam so alarmists must resort to fear mongering lies, lawsuits, censorship and violence.",
-    "The radiative greenhouse effect relies on one critical assumption: “Any thermal system with a temperature above absolute 0 K radiates as a black body.” Case in point, TFK_bams09 and clones: 396 W/m^2 at 16 C. This is the greenhouse effect loop that allegedly warms the terrestrial system and drives man’s CO2 global warming. Just one problem, a missing word. “Any ISOLATED system with a temperature above absolute 0 K radiates as a black body.” as demonstrated by experiment. Earth’s terrestrial surface is not an isolated system, it is an open system and the assumed 396 W/m^2 BB/333 W/m^2 “back”/63 W/m^2 duplicate loop does not apply & vanishes as does RGHE and all the CAGW stacked in top.",
-    "The duplicate 63 W/m^2 LWIR omitted from the graphics and “isolated” omitted from the black body definition now more than ever I consider deliberate & deceitful."
-   ],
-   "lede": "It is never too late for a national leader to learn basic science, engineering and economics."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzh6ZHFRaG53MHVqVnczMWQzWFQ1VXd4UldERE5yY0RJMmpnbjNtNUMwd2V0Zko0OEtfV2VldDNiWm9WcnVwNkZBYzlSaGdxT3RraVptbDBxU2lIZl85T1dXZW1TdGJGTE5sb216UnNhUW0wM2R0WWgwWHFaWlZWRUtsSWYwSEwwellIY0lLUmV1YXVLMm54bTN5NHZ6TTNBTGVFdks5T3ZocGRSSGtmYldLZw?oc=5",
-   "title": "UK Rolls Back Net Zero With Carbon Capture Cut to Fund Homes",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-17T17:59:59+00:00",
-   "seen": "2026-12-19T14:14:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUI1SnNnNl90SEJRNlFHcHBlS1pMTE5ET3pyT0toYWZBV1loY3FuV21oaGUzdFRLVlctMEFTcXhkMjBnYzFIQW1aQ3R6SkJranFDYmV4clJhaGExOXpHLVpJSzlxVTE2dkhVVUFqTmxVVVZrbTRHZEVFZlRwcXNyS2ZTdXNoemxmdzkxQ0R0U1h4U1hpMDVHR29uQkhPN2d1b3VZVHZSNWd5ZlB1Vm1ybjVyN3RRTjR0T3kwag?oc=5",
-   "title": "Ageing populations could push 75% of sovereigns into 'junk' territory, S&P warns",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T17:58:38+00:00",
-   "seen": "2026-12-18T18:09:00+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVBCdFRCZ0xLbTl3ajMzaGxkcG5lbjFrZFAwYldjblp6QXppb0E2WkFEODlGMzRnZ3I2S0lLTWpiSkNrSXhlZ216QTNmalA3blZvMmNUblB5LVVFMzIyMW1oVEE2LU1ORy1FZ1N1bGtiUWJtRHhlRVF6TGc0M0hBZ2tnMkpfZ29qZkRPMW5qTUFqT3k4OWdSd012YmpKU25z?oc=5",
-   "title": "Billionaire Patrick Drahi to lose control of Optimum Communications in bankruptcy",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T17:58:26+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
-   "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
-   "source": "Carbon Brief",
-   "desk": "politics",
-   "published": "2026-12-17T17:56:27+00:00",
-   "seen": "2026-12-17T19:45:24+00:00",
-   "cats": [
-    "Uncategorized",
-    "ccs",
-    "climate adaptation",
-    "energy bills",
-    "Transport"
-   ],
-   "description": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3GC1HM1.jpg",
-   "paragraphs": [
-    "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security” threat posed by climate change.",
-    "Burnham launched “ Hope for Britain” on 17 December, a 200-page plan including new measures to slash the cost of energy by reducing reliance on gas, cut public transport costs and boost “cheaper nature-based solutions”.",
-    "It also contains plans to scrap future carbon capture and storage projects in favour of “green, energy efficient council homes” – and reduce the ability of environmental regulators to scrutinise new infrastructure projects.",
-    "Despite recognition of the threats posed by climate change, the plan contains few new policies to reduce greenhouse gas emissions.",
-    "There are also “major gaps” in how the government intends to pay for its plan, say analysts.",
-    "Below, Carbon Brief outlines the key aspects of the plan focused on climate, energy, planning reforms, carbon capture and more.",
-    "Climate is mentioned more than 20 times throughout the plan, far less often than other terms such as energy, public control and security. (See: energy .)",
-    "The prime minister briefly referred to energy, criticising a lack of private investment in energy infrastructure and saying businesses “need to see energy costs fall”.",
-    "The 200-page plan predominately refers to climate change as an important issue for national security. It puts comparatively less emphasis on the need to cut emissions.",
-    "It says climate change and nature loss are “core to our and all countries’ national security”, adding:"
-   ],
-   "lede": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security” threat posed by climate change."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2s5ak1sYzA2Q0FwNFk5d2hlclBzTmZjc3RsNU9XelJ2UzJ5OWdzNnREbkZLa2h6VFFHUjQ2ZUVaTjVzSzFXWFBBWjh1RHVqYnJjbi1TZTRISnlXTTVETTlyeVhSamdrWkJvWHJtYVUwOFZ6MFlqUEVKTFJHRlRFWmNaV0c0cG5QZ3V5UkpLVGtWYlhkVGpBRURqRkwyRndKS0swWHdhWHFxUmM?oc=5",
-   "title": "Rare BP disclosure highlights importance of BP trading arm",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-17T17:50:04+00:00",
-   "seen": "2026-12-18T05:27:09+00:00",
-   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true

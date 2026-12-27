@@ -1,26 +1,20 @@
 {
- "updated": "2026-12-27T08:51:51+00:00",
+ "updated": "2026-12-27T16:13:29+00:00",
  "briefing": {
-  "headline": "Record warmth, storms and fossil fuels",
-  "period": "Dec 20–26",
-  "made": "2026-12-26T13:09:39+00:00",
+  "headline": "Storms, fossil fuels and oceans",
+  "period": "Dec 21–27",
+  "made": "2026-12-27T16:13:29+00:00",
   "bullets": [
    {
-    "text": "Heavy rain is expected to follow one of the UK’s warmest Christmas Days on record, as forecasters warn of possible flooding on Boxing Day.",
+    "text": "J ust yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove swamp, leaving him “messed up” and alone in pitch darkness…",
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-    "theme": "record warmth"
-   },
-   {
-    "text": "For the first time, conservationists across the state were able to access funds to assess damage and repair coral reefs in the wake of multiple storms.",
-    "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/",
+    "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
     "theme": "storms"
    },
    {
-    "text": "Construction is still moving forward, but experts say the ruling sets an important legal precedent for other large energy projects in North Carolina.",
+    "text": "The country’s push to produce more sulfur hexafluoride could have far-reaching climate consequences.",
     "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/22122026/north-carolina-lng-plant-zoning-lawsuit/",
+    "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
     "theme": "fossil fuels"
    },
    {
@@ -30,20 +24,221 @@
     "theme": "oceans"
    },
    {
-    "text": "This summer, Mayor Zohran Mamdani appointed Annel Hernandez as New York City’s first public utility advocate, a role focused on protecting utility customers and advocating for affordable energy.",
-    "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
-    "theme": "clean energy"
+    "text": "2027 is likely to bring more turbulence everywhere…especially in the US-China technology relationship.",
+    "source": "Watts Up With That",
+    "url": "https://wattsupwiththat.com/2026/12/26/china-threatens-resolute-countermeasures-over-u-s-ai-chip-export-restrictions/",
+    "theme": "China"
    },
    {
     "text": "Data center developers say “closed-loop” technology will fix their water problems.",
     "source": "Inside Climate News",
     "url": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/",
     "theme": "AI’s power demand"
+   },
+   {
+    "text": "This summer, Mayor Zohran Mamdani appointed Annel Hernandez as New York City’s first public utility advocate, a role focused on protecting utility customers and advocating for affordable energy.",
+    "source": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
+    "theme": "clean energy"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5",
+   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-27T15:41:07+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+   "title": "Israel's central bank governor says he will step down early in March",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-27T14:44:56+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-27T14:27:56+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSW1pYkRzYnRRTGFFckQwanlvckxNTGNkWjR5YjJBcThTazJTYU5RT3ZYanlOWmZZa1BwaDMxRzJydTlTUVkzeTFNOFVCT2UxSTZlTmFReEx0X0l0RHdZZ1M5MW1DUDBRTmJQQWw2bE5nS0N5VllvQlZZTnA2Yzdab2xWbXhFdzFQUlE0TkNETUljdnhVRWdyNXNIVlU3a3hWVk5sQzFNeVZfTTVYMjZ3c1diSk44U0ROamJEWUV6NVlRZVhJcEY3eHA0MjE?oc=5",
+   "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-27T14:27:51+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaEFjMGhWYlNaUEJXTE9nQ19sdlA3QWZqdEpNelRIMmMtZW9HWWU1bS15UUhOemxvZDh6R0did0tmS0FPU1pSU1FuQ0FjOWFPbVpRal91Q1lfNHpiOFA5ajNMc0JRUWFvNWEwdGNtT0ZJbTNFYUZPeWstU1BocVY3bU5Vc01ia2FLcnJyMkphdDg1eXdZYllBY0tPTWYzX3pRbHNGQloydFFnRHY5V3Z3M3VQQlJydw?oc=5",
+   "title": "Venezuela could be one of Donald Trump’s greatest foreign triumphs",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-27T14:01:53+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+   "title": "China completes US trade barrier probes, holds back findings",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-27T13:33:26+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/",
+   "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-27T10:00:00+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
+   "cats": [
+    "Justice & Health",
+    "mines",
+    "Mining",
+    "Montana",
+    "Ninemile Creek",
+    "restoration"
+   ],
+   "description": "The completion of a multi-decade effort to revive a major tributary to Montana’s largest river benefits farmers and wildlife. Can it survive climate change?",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/Bolster_Ninemile_Creek_061-1024x683.jpg",
+   "paragraphs": [
+    "MISSOULA, Mont.—The recent history of Montana’s Ninemile Valley is, as with so many other places in the West, one of extraction.",
+    "In the late 19th century, settlers discovered gold in northwestern Montana, deposited in the remains of the prehistoric Lake Missoula by the massive receding glaciers at the end of the last ice age. Miners were soon scouring Ninemile Valley for life-changing fortunes. As mining became more sophisticated, heavy machinery carved 30-foot trenches into Ninemile Valley’s creek bed, razing riparian vegetation, toppling trees and dumping dirt and rocks in rows several stories high across the valley floor.",
+    "Mines eventually unmade Ninemile Creek, a tributary of Montana’s largest river, the Clark Fork, leaving a scarred, straightened waterway disconnected from its floodplain in a ditch along the valley’s edge.",
+    "But this fall, a two-decade effort to restore a stretch of the valley finally wrapped up, and Ninemile Creek got the chance to turn the page on mining, perhaps for good.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "River restoration is often focused on dam removals or mine tailings cleanups, said Paul Parson, the Montana restoration director for Trout Unlimited, as he stood on the banks of what would soon be the brand new Ninemile Creek. That expensive work generally concentrates on rehabilitating a small area.",
+    "But the project Parson has been focused on for about 15 years covers a 5-mile stretch of Ninemile Creek and its tributaries, and required partnerships between the Forest Service, the state of Montana, Missoula County, Trout Unlimited and private landowners to redesign and rehabilitate practically every inch of the area."
+   ],
+   "lede": "The completion of a multi-decade effort to revive a major tributary to Montana’s largest river benefits farmers and wildlife. Can it survive climate change?"
+  },
+  {
+   "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
+   "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-27T09:55:00+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
+   "cats": [
+    "Justice & Health",
+    "China",
+    "greenhouse gas",
+    "greenhouse gas emissions",
+    "SF6",
+    "Sulfur Dioxide"
+   ],
+   "description": "The country’s push to produce more sulfur hexafluoride could have far-reaching climate consequences.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/wayback-snapshot.jpg",
+   "paragraphs": [
+    "Near the banks of the Yellow River in China’s Inner Mongolia, a chemical plant recently began operations that could alter Earth’s atmospheric chemistry for the next 1,000 years.",
+    "Located in an industrial park on the outskirts of Hohhot, the plant started producing sulfur hexafluoride—known as SF6—in September. The synthetic gas is used as an insulator for high-voltage electrical equipment and, increasingly, in the production of semiconducting chips. SF6 is also the world’s most potent greenhouse gas. Pound for pound, it traps 24,300 times more heat than carbon dioxide and remains in the atmosphere for a millennium.",
+    "The Inner Mongolia Kemeite Electronic Materials plant, phase one of a planned two-part development, can produce 12,000 metric tons of SF6 per year. If it operates at full capacity, and all of its output is eventually released into the atmosphere, the impact of the plant’s production would equal the annual climate pollution of 68 million automobiles or 77 coal-fired power plants.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "The facility is the largest of three new sulfur hexafluoride plants or expansions that came online in the country in the last year. An additional plant expansion was recently approved in eastern China’s Shandong province. Another is seeking a permit to operate in Fujian province in the southeast.",
+    "Collectively, the recently completed and proposed plants represent a near doubling of China’s gas production capacity. If all existing, new and proposed plants are completed and run at full capacity, and if all the gas they produce enters the atmosphere, annual greenhouse gas emissions from China’s SF6 production would equal nearly 1.2 billion metric tons of carbon dioxide equivalent per year.",
+    "Measured against the total greenhouse gas emissions of individual countries, China’s SF6 emissions alone would rank as the world’s seventh-largest, exceeding those of every country except China itself, the United States, India, Russia, Brazil and Indonesia."
+   ],
+   "lede": "The country’s push to produce more sulfur hexafluoride could have far-reaching climate consequences."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/27122026/%e4%b8%ad%e5%9b%bd%e5%a4%a7%e5%b9%85%e6%89%a9%e4%ba%a7%e5%85%a8%e7%90%83%e6%9c%80%e5%bc%ba%e6%95%88%e6%b8%a9%e5%ae%a4%e6%b0%94%e4%bd%93/",
+   "title": "中国大幅扩产全球最强效温室气体",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-27T09:50:00+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
+   "cats": [
+    "Justice & Health",
+    "Chinese"
+   ],
+   "description": "Read this article in English. 在中国内蒙古的黄河岸边，一座化工厂最近刚刚投产。这里生产的气体一旦进入大气，就会改变地球大气的化学组成，影响长达千年。 9月投产这座新工厂位于呼和浩特郊外的一处工业园区，主要产品之一是六氟化硫（SF₆）。这种合成气体是高压电气设备的绝缘介质，在半导体芯片制造中的应用也越来越多。然而，六氟化硫是全球最强效的温室气体。按相同重量计算，它滞留热量的能力是二氧化碳的24,300倍，而且可在大气中存留约一千年。 内蒙古科美特电子材料公司的这座工厂六氟化硫年产能为1.2万公吨，这只是两期项目的一期工程。如果工厂满负荷生产，且其产出的气体最终全部进入大气，那么一年产量所造成的气候影响，相当于6800万辆汽车或77座燃煤电厂每年的温室气体排放。 不仅于此，过去一年，中国有三个六氟化硫新建或扩建项目投产，内蒙古科美特是其中规模最大的一座。中国东部的山东省最近批准了一个扩建项目，东南沿海的福建省还有一个项目正在申请运营许可。 这些新建成和拟建的工厂加在一起，将使中国的六氟化硫产能接近翻倍。如果所有拟建项目全部建成，现有和新增工厂全部满负荷生产，且它们生产的气体最终全部进入大气，那么中国每年生产的六氟化硫所对应的温室气体排放量，将接近12亿公吨二氧化碳当量。 以各国温室气体排放总量作比较，按上述情景估算，仅中国六氟化硫这一项的排放量就将位居世界",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/wayback-snapshot-ch.jpg",
+   "paragraphs": [
+    "Perhaps you noticed: This story, like all the news we publish, is free to read. That’s because Inside Climate News is a 501c3 nonprofit organization. We do not charge a subscription fee, lock our news behind a paywall, or clutter our website with ads. We make our news on climate and the environment freely available to you and anyone who wants it.",
+    "That’s not all. We also share our news for free with scores of other media organizations around the country. Many of them can’t afford to do environmental journalism of their own. We’ve built bureaus from coast to coast to report local stories, collaborate with local newsrooms and co-publish articles so that this vital work is shared as widely as possible.",
+    "Two of us launched ICN in 2007. Six years later we earned a Pulitzer Prize for National Reporting, and now we run the oldest and largest dedicated climate newsroom in the nation. We tell the story in all its complexity. We hold polluters accountable. We expose environmental injustice. We debunk misinformation. We scrutinize solutions and inspire action.",
+    "Please take a moment to make a tax-deductible donation. Every one of them makes a difference."
+   ],
+   "lede": "Perhaps you noticed: This story, like all the news we publish, is free to read. That’s because Inside Climate News is a 501c3 nonprofit organization."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1F0bHRVeUNhS0lRekluR3k2dnZBa3hWQ3oyR3BMa2EyZ2J1bHRkWm9SZ0NuUHdoWERFQk55aWRFd2M2dVlEVlc0aGItUkJMdVJzQ2ZBc3NuVUtvYmZUM1ZVUFpKbFY0SkoyZHFUTDNuQW1tdXJKdEpCdnNzeGVuT05lTTJLNjFpYUV3QzIzSjZGbm4xT2U4?oc=5",
+   "title": "The World in Brief: More violent protests in Israel; Ukraine braces for Russian strikes",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-27T09:30:55+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUZnZWtJbzB5WGtBQ2FDa25oaV9GNnlTTjllT1plaVlza05ZQ0ZaaWVwbUFZcmR6YXZFd0NLXzhhZGxZQ1Q4QzZONllSUlpzS3hlV0lVWGFacHFwVWFKUmJsc1U5RjZuQjdIMWQ0Mm9kTGZVdlZ1cjM4ZzA3Q2lwbS1LSUxCLUE3ZFRrZF92c0NvMklVa1FuOUIwLUF4MXVEeDNLNGF3?oc=5",
+   "title": "Spurs-Hawks battle may happen without Victor Wembanyama",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-27T09:24:08+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
+   "title": "Congo Ebola cases top 14,000, government data show",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-27T08:37:15+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5",
    "title": "Four killed in Nepal helicopter crash",
@@ -774,6 +969,17 @@
     "“It is not the truth of Marxism that explains the willingness of intellectuals to believe it, but the power that it confers on intellectuals, in their attempts to control the world. And since…it is futile to reason someone out of a thing that he was not reasoned into, we can conclude that Marxism owes its remarkable power to survive every criticism to the fact that it is not a truth-directed but a power-directed system of thought.”"
    ],
    "lede": "Proposals to “converge” average national incomes and impose sweeping wealth taxes in the name of tackling climate change would leave future generations poorer, according to a new paper from the Global Warming Policy Foundation."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpdnhrNzh0QWxyVEJ3UmFVdUZBOW15TWUyV3dXOWtyeWZwbnFqMm9wUXhRUW5qSWd1R0hkNHZWbnpYdV8tSTJjVTYtUER0SzY5Uk1pRDBWaEF2YjkzWnFEbVJOWUhMaUdRWFByVkNpQlJMWVd3RkNVblFESQ?oc=5",
+   "title": "Behind the scenes in 2026",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-26T09:43:56+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
@@ -3365,6 +3571,17 @@
    "desk": "reporting",
    "published": "2026-12-23T08:31:41+00:00",
    "seen": "2026-12-23T10:07:19+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVVNHQUl0SVRkdnlUZ2NZZ3ZZQkZ3MnlxdTNjbU52UEFlQXNZQXZ2VVgyZUducDNlNnpCcmRqSktRZGkwVDZlRTlTeUg3QVNZd2dwRUItOVI4NFNfN3FreDkwTjIzQl9XUXNOOGQyWl9uaWFDTm5qNWhOOGp5eTVNZ2VIdTRzZHlWelRrZlZ6ZVBqaFhoaGpBYnpEaVZSZFRKQjNhb0huMEZhVUlpRWR3?oc=5",
+   "title": "Australia Set to Miss Emissions Goals as Green Policies Lag",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T08:24:27+00:00",
+   "seen": "2026-12-27T16:13:29+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7858,250 +8075,6 @@
    "source": "Reuters",
    "desk": "reporting",
    "published": "2026-12-18T19:10:09+00:00",
-   "seen": "2026-12-19T01:20:00+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGNFMUs1MF9abDZwSVZXaWxpd2FLVHJmOGczZDFnb2pESW9hMjBYQmRrOUcyckFXRFhuWW5OOWVlVld3V05Mdjhtak1lQThiUkx5akxwaTkyNWRCT0dOZmRzV3owVTdUQ25BY09GNWJKd1lFNm5hRTlfdWpIX0N5TGwzRlJjMUh5eXpLaEt1b0ljanF0WTc3Qi1wMEMzRGRZQWlLbWhuQll4SXROUzJPclE1d1U1amRpLTlYT2NNTWFKUFI0c0E?oc=5",
-   "title": "Spanish judge drops Betancourt investigation for now over missing US testimony",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-18T19:04:34+00:00",
-   "seen": "2026-12-19T01:20:00+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-   "title": "How are forests responding to global heating? Tree ring data has encouraging results",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-18T19:00:15+00:00",
-   "seen": "2026-12-18T22:01:28+00:00",
-   "cats": [
-    "Trees and forests",
-    "Climate crisis",
-    "Greenhouse gas emissions",
-    "Environment",
-    "World news",
-    "Climate science",
-    "Science"
-   ],
-   "description": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species",
-   "image": "https://i.guim.co.uk/img/media/2c47ae950b4e27a9f7e6d8f118e09cbe12c1fe9b/79_0_1120_896/master/1120.jpg?width=140&quality=85&auto=format&fit=max&s=d8f728e90a1ce70194779e8ed44ea1e0",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop the planet from heating.",
-    "Leaf photosynthesis rose 25% between 1901 and 2014, according to the study of tree rings from 144 species around the world, driving an increase in how efficiently trees use water. Scientists already knew trees were retaining more water, but had previously attributed this to the closure of tiny pores that regulate carbon dioxide and water flows, rather than an increase in photosynthesis.",
-    "Converting more sunlight and carbon dioxide into food was responsible for more than 60% of the increase in water use efficiency, the study found. The researchers said the finding suggested climate models “underestimate” how forests respond to global heating.",
-    "“It is encouraging to see that trees have been able to take advantage of rising atmospheric CO 2 by increasing photosynthesis while becoming more efficient in their use of water,” said Marja Haagsma, a water engineer at Oregon State University and lead author of the study. “However, the fact that trees are benefiting from one aspect of climate change does not mean they are benefiting from climate change as a whole.”",
-    "Climate scientists in many regions have grown alarmed by forests turning from a carbon sink to a carbon source as fossil fuel pollution and the destruction of nature heat the planet to less hospitable levels. In northern ecosystems, droughts, wildfires and broader degradation have resulted in vegetation releasing more carbon since 2016 than it stored, a study found last year.",
-    "The new research uses tree ring data to reconstruct how rising carbon pollution has influenced two fundamental processes governing the exchange of carbon and water between trees and the atmosphere. The researchers said these historical estimates were “essential” for improving climate models by ensuring that they not only reproduce observed changes but do so for the right physiological reasons.",
-    "Separate research has found trees may store less carbon than hoped, as drought and heat shorten the periods in which photosynthesis leads to wood growth. In June, a study of 137 sites across the US found trees stopped growing months before the point in the year at which photosynthesis stopped.",
-    "Mukund Palat Rao, a carbon cycle scientist at the Lamont-Doherty Earth Observatory at Columbia University and author of that study, said the results of the two studies did not necessarily contradict each other, as rising CO 2 could have a net positive effect on photosynthesis, while worsening heatwaves and droughts could hamper growth.",
-    "“The most important carbon pools in forests for long-term sequestration are in woody biomass and in soils,” he added. “While photosynthesis may have increased, the long-term sink is also regulated by how carbon is allocated to tree growth versus respiration and other pools such as foliage [and] reproduction.”"
-   ],
-   "lede": "Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop the planet from heating."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/18/american-nuclear-is-singing-t-for-texas-t-for-tennessee/",
-   "title": "American nuclear is singing T for Texas, T for Tennessee",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-18T19:00:00+00:00",
-   "seen": "2026-12-18T22:01:28+00:00",
-   "cats": [
-    "Energy",
-    "nuclear power",
-    "CFACT",
-    "Duggan Flanakin",
-    "Tennessee",
-    "Texas"
-   ],
-   "note": "Skeptic blog",
-   "description": "Nearly 75 years later, lawmakers have reawakened to Eisenhower’s vision and – especially in Texas and Tennessee – working to bring abundant, affordable, efficient nuclear energy to America to enable us to continue to be “constructive, not destructive.”",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/watts-bar-nuclear-generating-station-tva-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "On December 8, 1953, President Eisenhower announced his Atoms for Peace initiative to the United Nations. After stating that America “wants to be constructive, not destructive,” he added that the U.S. “knows that peaceful power from atomic energy is no dream of the future,” but “that capability, already proved, is here now – today.”",
-    "“Who can doubt,” he continued, “if the entire body of the world’s scientists and engineers had adequate amounts of fissionable material with which to test and develop their ideas, that this capability would rapidly be transformed into universal, efficient, and economic usage?”",
-    "Nearly 75 years later, lawmakers have reawakened to Eisenhower’s vision and – especially in Texas and Tennessee – working to bring abundant, affordable, efficient nuclear energy to America to enable us to continue to be “constructive, not destructive.”",
-    "Texas Advanced Nuclear Energy Office Director Jarred Shaffer says the selected programs span multiple parts of the industry, from reactor construction to manufacturing to nuclear fuel.",
-    "Blue Energy says its Blue Energy Center at the Port of Victoria is a first-of-its-kind, phased gas-to-nuclear power plant using the “Blue Way” method that moves nuclear construction from the field to the factory. The 2.5 GW power plant will first bring 1.2 GW from GE Vernova 7HA.02 gas turbines online together with balance-of-plant infrastructure that will later be used up to 1.5 GW of energy from up to five GE Vernova Hitachi BWRX-300 small modular reactors.",
-    "Dow just received an NRC construction permit for an advanced nuclear facility in Seadrift that will combine four Xe-100 small modular reactors to deliver both electricity and high-temperature steam to its Seadrift Operations. Each unit can generate 80 MWe (electric) and 200 MWth (thermal) for a total of 320 MWe and 800 MWth. When completed, this will be the first of its kind in North America to serve an industrial site.",
-    "Fermi America plans to build the world’s largest private grid-energy and AI campus, with 6 GW of a maximum 17 GW already permitted on about 8,400 acres in the Texas Panhandle on which the Texas Tech University System holds a 99-year ground lease. The project intends to integrate advanced nuclear power with natural gas, solar, battery power, and utility grid power.",
-    "That group also included Last Energy, Inc., for preconstruction work at the Caldwell Advanced Nuclear Energy Center in Caldwell County, and Terrestrial Energy Development Inc. for a small-scale test reactor at the Texas A&M University RELLIS campus in Brazos County.",
-    "The Department of Energy meanwhile has authorized unrestricted operations for a 100-watt nuclear reactor in a 35-foot concrete pit on a ranch in Lockhart. Oklo Energy’s Groves Isotope Test Reactor, which it calls Groves-1, now moves into the research, testing, and training phase.",
-    "Oak Ridge, Tennessee, is the birthplace of America’s nuclear program. The Oak Ridge National Laboratory and the Y-12 National Security Complex both date back to World War II’s work to develop the atomic bomb. Today, ORNL is managing the U.S. contribution to the ITER international fusion facility and Y-12 retrieves and stores nuclear materials, fuels America’s naval reactors, and continues to ensure a safe, effective U.S. nuclear weapons deterrent."
-   ],
-   "lede": "Nearly 75 years later, lawmakers have reawakened to Eisenhower’s vision and – especially in Texas and Tennessee – working to bring abundant, affordable, efficient nuclear energy to America to enable us to continue to be…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVpVdXRjOWZQZnJjYjlfYktlQldvRkJUdVZkYm1NNmZDSlNPa0pPVm1ReTFDNEJUZEpSMzk2RktFNDVxSzFnSVE2TDdEX21FckkzcjN5M3Z6RVFTd2ZYSXluenFlaDM2SnRaT0RKWXRxaF83QVRkTU5Oc0NhczAySjdqdjZ5MXhNWHNuWFBTTEl2QTNfNmdPUFBqTXRvSXJTZGtyMWFsMXFsR1NWeDQwRUsxaU4?oc=5",
-   "title": "Takeover target Imperial should seek £52 a share or walk away, investor says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-18T18:59:43+00:00",
-   "seen": "2026-12-20T01:00:01+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVRza0hnSUFTcG9kMmR1V0Z4NURjc24wdUNSU1kxaVp4cFVYYzJLbGduUEV6UFhydkpZUXdHYWlZcllLM2JSc3NnNnQ0TTAzTlNzbVUxVkc3UjMyazhMYU9CNjdtM0VUNGR2M3NTRzBMUGYtMmhhaXpxVUh0QVB1dG0wX0FoWHVrVzc4MV9JNmJFdktiSnBn?oc=5",
-   "title": "The World in Brief: Congress overrides Epstein veto; Howard Lutnick under fire",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-18T18:46:11+00:00",
-   "seen": "2026-12-21T08:58:14+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
-   "title": "Iran's economy is under siege, but resisting collapse",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-18T18:22:31+00:00",
-   "seen": "2026-12-19T22:11:59+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/",
-   "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-18T18:11:07+00:00",
-   "seen": "2026-12-18T22:01:28+00:00",
-   "cats": [
-    "Justice & Health",
-    "Côte d'Ivoire",
-    "Developing Nations",
-    "disaster aid",
-    "Disaster Assistance",
-    "disaster recovery",
-    "Jamaica",
-    "loss and damage"
-   ],
-   "description": "The historic step from the Loss and Damage Fund also highlights a huge gap between the needs of poor nations and how little wealthy countries have contributed to help.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2244369996-1024x683.jpg",
-   "paragraphs": [
-    "Developing countries have pushed for decades to have wealthy nations help them pay the costs they are facing from climate change. This week marked a historic—though very small—step in that direction.",
-    "While the fund’s board had agreed during an emergency meeting in October to allocate money to Nepal after a devastating flood, this week’s vote was the first to actually disburse money.",
-    "“This is truly a milestone,” said Camila Minerva Rodríguez Tavárez, co-chair of the board, after gaveling in the decision to approve the last of the grants at a meeting in Manila, in the Philippines.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "Smiles spread across the room as representatives of countries and civil society groups from around the world broke into applause. It was a moment of relief, said Liane Schalatek, associate director of the Heinrich Böll Foundation in Washington, who was attending the meeting as a civil society observer. But it also highlighted how slow and inadequate the fund’s response has been, she said.",
-    "It will be months, at least, before money begins flowing to communities, Schalatek said. When it finally does, the amount will be far short of what’s needed, said Harjeet Singh, global convener of the Fill the Fund campaign, which has pushed wealthy countries to contribute more to the effort.",
-    "“It is historic,” Singh said of the approval. “We welcome that, but with a caution that we are way, way far from the scale of money that is required by communities. So we cannot celebrate.”"
-   ],
-   "lede": "The historic step from the Loss and Damage Fund also highlights a huge gap between the needs of poor nations and how little wealthy countries have contributed to help.",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOC13a0NpNjAxcmtyZjFMeXNSNUpnakxCRHVCSHpjS21iaVZUbnpvUS1pQW04SWVDdjBTaUxycDl0ZTd4RG8zTHRGbmZ2SkZ6emtGWjZFMkNvaFpzb3lidl9BbWFiLTJHWG9YOFhqcXZ6eC1DVVh6dEU1QW9XVS1uc2FMcWw4bVFvSUNnMTlXS1M2SUhvRmN6Qk13?oc=5",
-   "title": "Death toll in Serbia's explosives factory blast rises to 16",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-18T17:55:43+00:00",
-   "seen": "2026-12-19T07:57:07+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT2FhUkdUM1V3UHRhM1AzTjRncFZ1T0oxbE85ZjVOTnpyUUtIQ1J2YUIycm1fVzRHWk1PNEthaU9OX0VMV19qT18ybGlzYlVqU2NtSkZLeVdONkQxV0FQemJzV3JibEF6M0ZlVjFkTENWeXc4ajZPYzExWmtTR0FjQnd2OURGZmg4RWMtdEFsTGkwZHcyeWVsSHdDM05Zc19qSlR5eDVwUmFtRDZuT3E4R0t5RjJxWjFMOWlmNjBPUDZVeU1JQWc?oc=5",
-   "title": "Billionaires Build Bigger, Higher on Miami’s Sinking Waterfront",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-18T17:48:59+00:00",
-   "seen": "2026-12-20T13:22:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZG5kUTg5VU5iNTE0X3pQd2ZVUHdHaExnTXNqREx2YkV0eTdtajRieWk2Y3E0YUZISWN4X2NVcFdHMmhkVUVsaVJCdzhfOVYtWmo5U2Rib1o3QWNCVzlDVE1RdjVnLUVLbHlfY1M3QWc1NHRFZDN5ZTJNU2I5cUY0ZHdCMXBveTl3ODBYZDFwaEFyLVlFdjJqQjA2aTNqQkZiU3YtbUxKSUltbmhtWTdMNW01VQ?oc=5",
-   "title": "Iran investigates shooting that killed four at Friday prayers",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-18T17:36:43+00:00",
-   "seen": "2026-12-20T13:22:25+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/18/live-at-1-pm-et-crazy-climate-news-of-2026-the-climate-realism-show-229/",
-   "title": "Live at 1 PM ET: Crazy Climate News of 2026",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-18T17:30:00+00:00",
-   "seen": "2026-12-18T18:09:00+00:00",
-   "cats": [
-    "ClimateTV",
-    "The Climate Realism Show",
-    "The Heartland Institute"
-   ],
-   "note": "Skeptic blog",
-   "description": "We will come bearing gifts with our picks for the Craziest Climate News of the Year.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/crs229.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "The close of 2026 is upon us, the most wonderful time of the year. It’s also time for our last Climate Realism Show of the year. We will come bearing gifts with our picks for the Craziest Climate News of the Year. Technically, we’ll be re-gifting some stories on Episode #229, but it will still be a surprise what we put under the tree. If you are in the chat, you will get to vote for your pick among our nominations.",
-    "Join The Heartland Institute’s Anthony Watts, Sterling Burnett, Linnea Lueken, and Jim Lakely for another weekly 90-minute dose of fun and spirited discussion on Friday, December 18 at 1 p.m. ET on YouTube, Rumble, X, and Facebook."
-   ],
-   "lede": "We will come bearing gifts with our picks for the Craziest Climate News of the Year."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5",
-   "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-18T17:10:31+00:00",
-   "seen": "2026-12-19T18:30:27+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFduREtlOUc3N3FiWjJ4V0Q0cl95QmlWd0EzQXZmVjVRaFdTY3BJQ0l0X2Y5Q2IweHdmd0pscFhoMUJUbnFoYzM2NGxlYUdPT0tJVElCSDZPNmhKRjdxaFZVWVkwSWI1TDNWNUQwdnljM2JJclhOaFZvSUNmTFR5Q3ZyNXM1a2h3Q3Y4dzc5c2gxM2E5SDhXd1Q3TS1ueXh0Q3Vham5pcFh5LS0wUkM4LXZ2NzNkQWozMG9JZThCZXFjMmY5NXM4Zg?oc=5",
-   "title": "Ford recalls more than 343,100 Mustangs in the US over airbag deployment issue, NHTSA says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-18T16:50:09+00:00",
-   "seen": "2026-12-19T01:20:00+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw?oc=5",
-   "title": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-18T16:36:29+00:00",
    "seen": "2026-12-19T01:20:00+00:00",
    "cop": true,
    "via_google": true,

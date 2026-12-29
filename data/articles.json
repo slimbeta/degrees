@@ -1,27 +1,21 @@
 {
- "updated": "2026-12-29T02:25:56+00:00",
+ "updated": "2026-12-29T11:02:36+00:00",
  "briefing": {
-  "headline": "Drought, storms and fossil fuels",
-  "period": "Dec 22–28",
-  "made": "2026-12-28T19:04:54+00:00",
+  "headline": "Fossil fuels, drought and clean energy",
+  "period": "Dec 23–29",
+  "made": "2026-12-29T11:02:36+00:00",
   "bullets": [
+   {
+    "text": "The government is determined to break Britain’s reliance on volatile fossil fuel markets “once and for all”, an energy minister has said, ahead of a policy-defining decision on the Rosebank oilfield.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+    "theme": "fossil fuels"
+   },
    {
     "text": "The scarlet monkeyflower, common in California, appears to be undergoing rapid evolution to cope with drought.",
     "source": "Yale Climate Connections",
     "url": "https://yaleclimateconnections.org/2026/12/a-bright-red-flower-shows-signs-of-adaptation-to-climate-change/",
     "theme": "drought"
-   },
-   {
-    "text": "J ust yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove swamp, leaving him “messed up” and alone in pitch darkness…",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-    "theme": "storms"
-   },
-   {
-    "text": "A coal plant in Missouri that spews dangerous air pollution delays retiring two units as the Trump administration attacks safeguards for human health.",
-    "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant/",
-    "theme": "fossil fuels"
    },
    {
     "text": "This summer, Mayor Zohran Mamdani appointed Annel Hernandez as New York City’s first public utility advocate, a role focused on protecting utility customers and advocating for affordable energy.",
@@ -40,10 +34,307 @@
     "source": "Inside Climate News",
     "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
     "theme": "China"
+   },
+   {
+    "text": "Heavy rain is expected to follow one of the UK’s warmest Christmas Days on record, as forecasters warn of possible flooding on Boxing Day.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+    "theme": "record warmth"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+   "title": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
+   "source": "The Guardian",
+   "desk": "reporting",
+   "published": "2026-12-29T10:45:23+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "cats": [
+    "UK news",
+    "Politics",
+    "Oil",
+    "Climate crisis",
+    "Commodities",
+    "Energy bills"
+   ],
+   "description": "Michael Shanks says government is ‘facing a line in the sand’ as decision on Rosebank oilfield approaches",
+   "image": "https://i.guim.co.uk/img/media/b64c3fe1aefbebe79aeb4eb915b234fbdc01f2ad/628_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=e33d7a13dea2af8489b892b6113e2386",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "The government is determined to break Britain’s reliance on volatile fossil fuel markets “once and for all”, an energy minister has said, ahead of a policy-defining decision on the Rosebank oilfield.",
+    "In the face of pressure to roll back net zero targets and approve drilling at Rosebank, Michael Shanks told the Guardian the UK was facing a “line in the sand” policy moment and could escape high energy prices only if it broke the link with fossil fuels.",
+    "Insisting that he could not comment on whether the government would approve Rosebank – a decision that will be at the top of ministerial in-trays at the start of 2027 – Shanks accused the Conservatives, who support the oilfield, of short-termism.",
+    "With UK energy bills set to rise 26% in January mainly as a result of geopolitical conflict, Shanks said: “The Conservative party’s policy now is a dash for gas, and everyone’s bills are going to go up in January because of gas, I genuinely can’t fathom the logic behind that as a policy.",
+    "“The answer to affordability cannot be to double down on the very source of volatility. Looking at the increasingly uncertain world we live in today, our exposure to fossil fuels is only going to increase unless we break that link once and for all – so we’re determined to do that.”",
+    "After the approval of the Jackdaw gasfield in the North Sea in October, the looming decision on Rosebank, the UK’s biggest undeveloped oilfield, has caused deep divisions within the Labour party.",
+    "The chancellor, John Healey, and many Scottish MPs are pushing for it to go ahead but dozens of other Labour MPs have argued for it to be rejected on climate grounds. The energy secretary, Miatta Fahnbulleh, is expected to make the decision soon after Christmas.",
+    "Adura, the fossil fuel company promoting the new field, raised the pressure on the government before Christmas with a video campaign featuring oil workers supporting the project.",
+    "But Shanks, the MP for Rutherglen in Scotland, said clean power was the UK’s route to “taking back control” of energy and producing sustainable jobs."
+   ],
+   "lede": "The government is determined to break Britain’s reliance on volatile fossil fuel markets “once and for all”, an energy minister has said, ahead of a policy-defining decision on the Rosebank oilfield."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5",
+   "title": "Indonesian mining shares drop after new 60% government levy ruling",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-29T10:02:29+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown/",
+   "title": "How Many Sloths Are Left in the Wild? No One Knows—But Countries Export Them Anyway",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-29T10:00:00+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "cats": [
+    "Justice & Health",
+    "Animal Justice",
+    "Animals",
+    "Captive",
+    "global wildlife trade",
+    "illegal wildlife trade",
+    "Sloths",
+    "Wildlife"
+   ],
+   "description": "Some governments authorize the trade of wild sloths despite a yawning gap in scientific knowledge about their populations. Climate change is adding to the uncertainty.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_0552-819x1024.jpg",
+   "paragraphs": [
+    "IMBOTERO, Guyana—Rebecca Cliffe panned her spotlight through the dark, illuminating a few feet of vegetation in a forest that stretched hundreds of miles. The small wooden boat she sat in drifted down Line Creek, a narrow waterway on the border with Venezuela. Giant palm fronds brushed against the vessel while bats swooped overhead, picking off mosquitos.",
+    "Cliffe, 36, a sloth scientist, has been documenting the animals in tropical forests her whole career. But after a week spent scouring Guyana for them in muddy boots, she still hadn’t spotted a single one.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "At least 460 wild sloths were legally exported from Guyana between 2022 and 2025, nearly two-thirds to the United States, government data obtained by Inside Climate News shows.",
+    "Yet the Guyanese government has almost no scientific data on the country’s sloth populations to assess the sustainability of that trade, according to the Guyana Wildlife Conservation and Management Commission, the agency charged with overseeing it. The commission identified an assessment of their numbers as a research priority a few years ago but has lacked the funding to carry it out.",
+    "The knowledge gap extends far beyond Guyana. Though sloths are among the world’s most recognizable animals—their seemingly smiling faces in Disney movies and emblazoned on products—scientists are still grappling with the most basic questions about them: Across the tropical forests of Central and South America where sloths live, how many are there? Their numbers appear to be declining, but how rapidly?",
+    "As a result, some of the most consequential sloth-conservation decisions are being made without reliable population information, according to an Inside Climate News investigation based on interviews with government officials, conservation organizations and scientists."
+   ],
+   "lede": "Some governments authorize the trade of wild sloths despite a yawning gap in scientific knowledge about their populations. Climate change is adding to the uncertainty."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/29/why-the-worst-get-to-the-top/",
+   "title": "Why the Worst Get to the Top",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-29T09:57:00+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "cats": [
+    "Climate Economics",
+    "Climate Politics",
+    "Energy",
+    "Net-Zero",
+    "Ed Miliband",
+    "European Union",
+    "Friedrich Hayek",
+    "Net Zero"
+   ],
+   "note": "Skeptic blog",
+   "description": "The remedy is to dismantle the filter, which means repealing the binding policy targets and returning decisions to parliaments that can reverse them.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/john-collier-passions-humourously-delineated-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "On December 18th, British ministers told the grid operator to pause the second phase of grid connection offers, holding back many projects due after 2030. This is the country that was promised a clean-power industrial renaissance. Senior Government sources reportedly called the mess an act of economic self-harm and pointed at Ed Miliband, who was Energy Secretary until July. He has since been made Foreign Secretary.",
+    "Voters may wonder how failure on this scale earns advancement, or why the worst so often get to the top.",
+    "Friedrich Hayek’s prescient book The Road to Serfdom, addressed to “socialists of all parties”, was published more than 80 years ago. In chapter 10 of that book, he asked why the worst get on top in totalitarian systems. The answer, he argued, is inherent and structural to all such systems: once a society commits to a single hierarchy of ends enforced by central planning, the system itself selects for the unscrupulous. In such systems of rule, the end justifies the means and the system selects those willing to disregard individual rights, suppress dissent and impose coercive rule. Decent people, mindful of J.S. Mill’s views on liberty and the proper limits to state coercion, are sidelined from leadership positions.",
+    "Hayek’s target was the comforting belief of the socialists of his day, from the Fabians onwards, that the ugliness of planned societies was an accident: the bad luck of getting the wrong men. Replace them with decent people, the argument ran, and planning would deliver the common good. The belief survives among WEF grandees and the Democratic Socialists of America. Mamdani, the Mayor of New York City and DSA star, after all, is no Stalin and has a nice smile to boot.",
+    "Hayek rejected that excuse. A free society needs agreement on rules. A planned society needs agreement on ends, because someone must decide what gets built, what gets banned and who pays. The democratic statesman who sets out to plan economic life soon finds that he must either override dissent or abandon his plan. The political office goes to those who do not hesitate.",
+    "Hayek then described three ways in which the governing group is assembled. First, the more educated and independent people are, the more their views differ, so a large bloc of identical opinion is most easily found where thinking is least demanding. Second, the leader enlarges that bloc by recruiting the docile and gullible, who will accept a ready-made creed if it is repeated Goebbels-like loudly and often enough. Third, people unite far more readily against an enemy, or in envy of the better-off, than for any positive programme.",
+    "Frank Knight, the Chicago economist whom Hayek quoted, supplied the sharpest image: the chance that those who wield such power will dislike using it is about as great as that of a tender-hearted man being appointed whipping-master on a slave plantation. Ludwig von Mises had already shown in 1920 why the planner cannot succeed even with the best will, since without market prices he has no means of economic calculation. Hayek showed why the man of best will is unlikely to get the job. None of this needs a theory of bad character, only a filter. Build an institution that rewards certainty, punishes doubt and imposes no cost for error, and it will fill with incurious people who are never held to account."
+   ],
+   "lede": "The remedy is to dismantle the filter, which means repealing the binding policy targets and returning decisions to parliaments that can reverse them."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/29122026/new-york-city-environmental-protection-police-understaffed/",
+   "title": "Vacancies Mount in Police Force Charged With Protecting New York City’s Drinking Water",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-29T09:55:00+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "cats": [
+    "Justice & Health",
+    "drinking water",
+    "Environmental Justice",
+    "New York City",
+    "New York City Department of Environmental Protection"
+   ],
+   "description": "The Department of Environmental Protection Police are supposed to safeguard New York’s water supply, but the force is often understaffed.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1130719524-1024x682.jpg",
+   "paragraphs": [
+    "Much of New York City’s drinking water is unfiltered, thanks to a system that relies on protecting the lakes, reservoirs and watersheds where it originates.",
+    "That responsibility falls in part to the New York City Department of Environmental Protection Police, the agency tasked with safeguarding the city’s water supply. But vacancies in the force have made it harder for the department to carry out that critical mission.",
+    "For most of fiscal year 2026, more than thirty percent of DEP police positions were vacant, “contributing to declines in routine security checks and enforcement activity,” according to October testimony to the state senate by Beth DeFalco, deputy commissioner for public affairs and communications at the DEP. The number of vacant positions has increased year over year since 2022. The vacancy rate of officers at the New York City Police Department, in comparison, is around 3 percent, according to the most recent city data.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Current and former DEP police officers said understaffing in the force could affect New York City’s ability to prevent contamination of its water supply from threats like illegal dumping, sewage leaks and wildlife. Officers patrol the watershed and investigate potential threats to city water. The DEP police currently has 17 vacancies, a spokesperson for the DEP said in an email.",
+    "The source of the city’s revered water lies primarily in the Catskill and Delaware watersheds, which supply 90 percent of the city’s taps. The remaining 10 percent comes from the southernmost Croton watershed, where filtration was introduced in 2015 following water-quality concerns. Together, the system comprises 19 reservoirs and three controlled lakes spread across 2,000 square miles.",
+    "The Mayor’s Management Report first recorded DEP police staffing shortages in 2022. The department lost 37 officers in that fiscal year, the largest loss of uniformed staff in more than 10 years and struggled to recruit. According to subsequent reports, the DEP police continued to lose more officers than it gained for the next three years, culminating in a vacancy rate of more than 30 percent by July."
+   ],
+   "lede": "The Department of Environmental Protection Police are supposed to safeguard New York’s water supply, but the force is often understaffed."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+   "title": "Dollar pauses after rally as investors take Cuba strike in stride",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-29T09:52:43+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWFiNHpKRW9VZ3JXSHBVY05JQ0dYRlJLaDhINXpQWmNQRGF1eHIya0JSS0xBWnlqcDFFZFVBUlFMVEllSFd1d0dwdmVyM1p3WmdsMGJDSFp5aGg4clZnWjNqMWJ2WEZOM0ZUT2JIUW9ycXBIZ0RBQkdac3RRbWRIYkxkQlFDUjdxZW4wODExZS1YRVdHcHV2VmJpZktSRS12cEJsY0prcEQxSG5jbTFF?oc=5",
+   "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-29T09:27:03+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmtwc0RYeXh2dk8tU2NjMExhNUZzaTI2UXo0OTJFTllyVmpGNE5hczYtVEpZQ3dUSlNwMFNDcm4yMEZlTWpvdUFYaHZIS1NuVEVsMklOdkxDbGFINUtmMFpoa1VhU2VkOUtEVmpxU3pieHg2UmREaVcxeVZmU0tkellEVTFEYXhub3VmekE5Y1hzVEUxdUstc1daYUMzbkw0aTExMnJ4a3prUFJHZjdFOVRQV2pqSWtnb19sSXNRb2phSUhaZG5jM0g4Unk?oc=5",
+   "title": "Standard Chartered restores online, mobile banking after month's second outage",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-29T08:04:50+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY0hwV1N0eFVKc0ZJZ2t1QjNscy1mRVpaZ1k1OWRBRTY0b1I2LURzZ0dqZEQ0TGRvWFV6MUpoNS1ObUdNR1RNZFp1QTRWbVlGZ2Vza00wMXFfOHVkbE9zTW91RjFTeWstOEp2dWR3Ym12RmxSbU1WcTBNak9BelVYclRRTy1naXBHdHR0XzIxaDVSQWNic2pFTDU0a0xZbkVjOFg1RUV2LWltM0dLVjBoY0JWMDE?oc=5",
+   "title": "Parched Indian Village Puts Itself Up for Sale in Bid for Water",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-29T07:03:00+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/28/amazons-12-reactors-and-the-great-nuclear-misunderstanding/",
+   "title": "Amazon’s 12 reactors and the great nuclear misunderstanding",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-29T06:04:00+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "cats": [
+    "Artificial Intelligence",
+    "Energy",
+    "nuclear power",
+    "Amazon",
+    "CFACT",
+    "Data Centers",
+    "Nuclear power"
+   ],
+   "note": "Skeptic blog",
+   "description": "I founded a nuclear technology company. So, it may surprise you that, if the goal is winning the artificial intelligence race, my advice to Washington is to build more natural gas first.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/vogtle-nuclear-plant-featured-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "I founded a nuclear technology company. So, it may surprise you that, if the goal is winning the artificial intelligence race, my advice to Washington is to build more natural gas first. Monday’s announcement in Pennsylvania shows why.",
+    "On Dec. 21, Vistra, Amazon and X-energy announced agreements to begin evaluating 12 advanced reactors at Vistra’s Beaver Valley nuclear plant in Shippingport, Pennsylvania, with a combined capacity of 960 megawatts. Amazon will help fund the project’s development. In a separate agreement, Amazon will buy 1,872 megawatts from Beaver Valley’s two existing reactors for 20 years.",
+    "The announcement landed amid growing doubts about nuclear energy’s ties to data centers. On Dec. 18, Heatmap published an article titled “Nuclear Energy Has a Data Center Problem,” that examined how growing opposition to data centers threatens to undermine years of bipartisan progress in restoring public confidence in nuclear energy.",
+    "The most consequential detail is the financing agreement. Amazon is helping finance 960 megawatts of generating capacity that may arrive sometime in the future. At the same time, it has secured 20 years of electricity from 1,872 megawatts of capacity that exists today.",
+    "The alarming part: Those two reactors are already supplying electricity to the American grid.",
+    "From the POV of a Pennsylvania ratepayer, a reasonably take away is that, in exchange for helping finance 960 megawatts of prospective generating capacity, one of the world’s wealthiest corporations has secured long-term access to electricity from nearly twice that amount of existing capacity.",
+    "The deal’s fine print may tell a more complicated story, but I can certainly understand why people would be upset.",
+    "Who will supply the additional electricity in the intervening years? Who will finance the necessary infrastructure? What happens to my electricity bill?",
+    "These are perfectly reasonable questions, especially in a state where residential electricity rates rose almost 14% in a single year, according to federal data.",
+    "We cannot expect Americans to enthusiastically embrace a nuclear renaissance if they believe its first consequence will be an increase in their monthly electricity bill."
+   ],
+   "lede": "I founded a nuclear technology company. So, it may surprise you that, if the goal is winning the artificial intelligence race, my advice to Washington is to build more natural gas first."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTzQ4Y0RBcUo2Y1p0M3FwcDNsWUhCRUlrODNsdGtSUUF0WFp6UURXdmx3U1RaSnZqQVRXZjUzejJzRE5MbXQ3NDIwRW5Wc1BNcnFoVTJicDI2cFpLb0dfY3FmU09HVmRVSGh6NHFzc0hvUEhmUXplMzFfYVhDOUxLbTdyQjdqODNRV1ZXblFXT3d3cHlzR1hB?oc=5",
+   "title": "World in Brief: America may not be finished in Cuba; Trump refuses to sign AI chip exports bill",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-29T05:58:21+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDlNckRiNEdEWlNON0pfeEl4aWpTYWpkV1NHZ0hTV0Z3QmZvSGFCWHlYMGZDUnZ5cTNsQ0x0QlNFVGVnYWdRQkwyOHJjUTZqXy02TldCU1dCSV9lQzlFTE16U0J1SXp6N3pfU3ZhVWwxaDd2aTZPdHdsWUswbnBzUDZsUE4tc0RzcmxtR3luWmh1cFBXQjRxUFA5aU53b3o1XzZyZ1JwMGlPekI3UzJCem1pYUl1eGZtNGc?oc=5",
+   "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-29T05:04:54+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+   "title": "Counting Down to 2027: Three",
+   "source": "NASA",
+   "desk": "science",
+   "published": "2026-12-29T05:00:00+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "cats": [
+    "Earth Observatory",
+    "Heat & Radiation",
+    "Ice & Glaciers",
+    "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
+    "Volcanoes"
+   ],
+   "description": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?w=720&h=480&fit=clip",
+   "paragraphs": [
+    "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from the edge of a scene first published on April 10, 2015. The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat.",
+    "The Operational Land Imager (OLI) on Landsat 8 captured this pair of false-color images of the Holuhraun lava field. The images combine shortwave infrared, near infrared, and red light (OLI bands 6-5-4) to better show variations in the temperature of the lava. This particular band combination also makes it easier to see through the plume of steam and gas rising from the fissure.",
+    "In the image from April 2, 2015 (left), snow blanketed the surrounding landscape, but the lava field (black) remained warm enough to prevent significant accumulation. For comparison, the second image shows Holuhraun on September 6, 2014, in the early days of the eruption. Newly formed basaltic rock is black. Fresh lava is bright orange.",
+    "On February 28, 2015, Icelandic authorities declared the eruption over. Since August 2014, the eruption has produced a lava field that covers 85 square kilometers (33 square miles). The average thickness of the field is 10 to 14 meters (33 to 46 feet), and nearly 1.4 cubic kilometers (0.3 cubic miles) of lava (by volume) extruded from the Earth.",
+    "The eruption created a number of features—the lava field and several craters—that local authorities are now in the process of naming. A new lake will likely form when summer meltwater runs off of nearby Vatnajökull glacier.",
+    "While fresh lava has stopped flowing from Holuhraun, it is possible that activity could resume. One volcanologist monitoring the area has noted that Bardarbunga’s caldera, which fed the Holuhraun eruption, has started rising, a sign that magma may be accumulating in the magma chamber again.",
+    "NASA Earth Observatory images by Jesse Allen, using Landsat data from the U.S. Geological Survey, and adapted for this publication by Michala Garrison. Story by Adam Voiland.",
+    "Stay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.",
+    "A volcanic eruption just off the southeast shore of the Pacific island has reshaped the coast, but it’s unclear how…"
+   ],
+   "lede": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGJnNEV3Uzl6eXlvbVY3NzN5VXdXaTlwNDZTQW0wV240SFQxZjZuV2xaZElTTTE3d3pmb1hjSlhJZFpCanVYV243OUhvMDhCaTFsUnZDSElTMzdkUUgtTzF4WnNkN05TckJCOThUNFlyeC0weFdUSDI4dVQyUjRUSWU3WURmd2xJQ1NJT25MTk1JMlRvWEc4YUNGTE1Cenh2R2psdEZZRzBWT25hX283dmhCOA?oc=5",
+   "title": "Trump’s Cuba Strike Tests Bloc Forged by Carney, Lula, Sheinbaum",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-29T02:44:00+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://wattsupwiththat.com/2026/12/28/claim-the-need-for-173-trillion-of-commodities-might-choke-off-green-energy/",
    "title": "Claim: The Need for $173 Trillion of Commodities Might Choke Off the Clean Energy Boom",
@@ -71,6 +362,29 @@
     "Shhh. Don’t shatter the “green” energy fantasies of leftists with math and logic. Never mind. They don’t believe in math or logic. White patriarchy or something."
    ],
    "lede": "We all know that lithium is absolutely critical to the clean energy transition, but it’s far from the only make-or-break critical mineral increasingly upholding the global energy sector."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5",
+   "title": "American Air suspends Cuba flights through the New Year after US strikes",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-29T00:33:17+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNek82bmY2NGNCN25MM29JUV9UTEkwTE1qa2NfSWhBWDlNbENOOGJvSUp1d2RRaFRKRHVkRlBvZ3BmZDFVdFBCMzlDY01zcWJibGNpbVkxb2JzOXdQUnNwU0xFY0FzbUZpdTdhU3JuTlYxZmpNT2syVzdlUlR3b21Qb0FCOF85QWk1aGVzOWpySk94N0FjMmtr?oc=5",
+   "title": "World in Brief: America may not be finished in Cuba; Ukraine warns of Russian barrage",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-29T00:00:00+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
@@ -130,6 +444,17 @@
    "lede": "The future of manufacturing and production will be more Santa's workshop than slide rule."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVF93QkNGeEJPeVJVVFdhTWZOWmpib3JKNkJFeTRJdmYxbmtSbWV5eHhoSXdya0hhWFpLUEVKUVJzQk9DZkNTdml4WE43QTlrUGNnRGNVT2FNRjhWSnVveXZsT2hGaklqTlBvaEZZSFhGTXFTS3pPejY0Z1AyUGxuMElxaFV6U0VwNkV5cnJsRmtua3V0c0JsWXVRVnJmU3hocWtJVk5sTHZPbWc0Y3A2VW9oUGUzY3JPZmFwVFVXXzJjeDlxMUE4?oc=5",
+   "title": "El Niño Is Changing How Fish Taste as Anchovies Become Scarcer",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-28T22:01:45+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWXp2ZkdpYmN1WHBUQ3N1YlZGWGtFLWh0YlhteXVRdjB1Z2NuZ3JHUHB6WWR5YlJKYjNEZWRsTU9KUnVpQ0xtVlBYMkNZaFFpUTZYRjZ0QnhtN2Y2ZmU2SzcxUVJ4LU1Genh3VVBPc2EzT21BdW1NaFBPbV8zQk43WDJPejB3NlVremtZVXUxekUyME1ia2dscEpFaldqTGNPcHNOR2JmRGxSQWpZMjNRQmZmNFNfSzRYX2ctVl93?oc=5",
    "title": "San Francisco, California Coast Brace for Floods as Heavy Storm Arrives",
    "source": "Bloomberg Green",
@@ -148,6 +473,17 @@
    "published": "2026-12-28T21:27:56+00:00",
    "seen": "2026-12-29T02:25:56+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXFhVk5Nb2ZyRnFyQWVLNk84MDk2cGN0T3ZXODI1TzF5cGdUWHE1eXZPTENMUVZ1Z1otbUwtUldwSjNrSFNaOHBqRW51WFc2a2dZVjdTNEZQTWlsSkdvQzR4Y2pkZHctd2J2YWZKNkh3UUtseGR0T2lEbmtVLU5kSmg4ZlpjQlBzVUZfVmdvYUVpUUhNb2ZzVTkwbk9xRlNiUUFsRFdBS3VnYW9YQXQ2cG5NZFM?oc=5",
+   "title": "Gates Expands Philanthropic Reach With $10 Billion Nonprofit",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-28T21:17:00+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -414,6 +750,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVHFLY29FRmEzYXNaTHNDZG9tRk9mNUUxdUNFT1dUNERNaWI5b3YzU1RkUk94enVLNGVPR3FnQk1tQlBWYV9GaFdVOWRfV3BpYmY0TldpX0JlM0Vaek52cnUxbTBPbklmTkxNdG8yZHVpOHIxYVZUMkFkeHhxdTRqMXJNTU5HaDc4R3VqVENQOWxqaEE4UV9qRndVR0ptbjhBMVF4Q0RLb3JwNWxkbWx5Tm1SeElycld2Y3JidjB3RVNzU29URUpEQjY0bzBZWmRmbzl3d3dEdGJxN0o1ZHQ2dEdYRQ?oc=5",
+   "title": "AP reporter describes scenes in Havana after US launched airstrikes on Cuban naval shipyard",
+   "source": "Associated Press",
+   "desk": "reporting",
+   "published": "2026-12-28T13:44:00+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
    "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
    "source": "The Guardian",
@@ -603,7 +951,7 @@
    "seen": "2026-12-28T19:04:54+00:00",
    "description": "But the pace of climate change may be slowing down.",
    "image": "https://cdn.theatlantic.com/thumbor/Y9_skgHakzoZIgUYlhX5Nar43Es=/media/img/mt/2026/12/2026_12_22_hot2027_2282463022/original.jpg",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "But the pace of climate change may be slowing down."
   },
   {
@@ -839,6 +1187,17 @@
    "published": "2026-12-28T07:17:56+00:00",
    "seen": "2026-12-28T19:04:54+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbW1lU2JRYVgzcU4tQWRXMXR4bHQzUHRxMldVTG5TVUdYVndmWXhyNVl3b1BlZ0ppcW9KbkszbUJKdXQ2MGhSWE8xQld1MkJ2TmcwR3lkdkY4UGx3Z2VZd0VxU0poY2VacGFTUVU1UnV5dUpiX1lvQ0Rfb0xtamhHWEtVUW1hRGl4Nl94bFJJaGd5bnhQXy1kNzlJcDc4OVRJSEhj?oc=5",
+   "title": "Why It’s So Hard to Imagine AI Ending Well for Humanity",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-28T07:00:00+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -5738,6 +6097,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXdIZHVNU2NUZF9kMF9WMTYwclJGVGQtaTdhWERCQl93UlVOWVFRYVE1Zm1nSk1tTFlpQXFwQjBIZW5UNi02TENaYkhEaHIwQzhPTzRWa1VybUE0NEZ1cUJlTzNDTUhLSzhFT3JXNlBjS244MFUyblc0WDVFd0V1UzZsODA3OHFUWno1OFhEUXV3TmF3SUhzQldJZG9GZlJPNTdKWmVIeDhYMmJLMzY3Rw?oc=5",
+   "title": "Aluminum’s 50-Day Squeeze Puts LME Under Growing Pressure",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-22T12:22:31+00:00",
+   "seen": "2026-12-29T11:02:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVE0yamxHS2o1WURZUmNkRTFBczctMzJseWllb25URWVkWGtPeWZrT3ZmeUpiWmJmMm1mTXFfTlZSbHJidjdOZlRTcV9DX3dHbHk0QkI0M2Q2MXE1c0J4Qm5YLTg1RUx1S1R6QkdZN1c2ZVRiUHduUkphTnAyc3NlcTBMMFBDaU1QU1g5MlVyMmxSNVF2R0ktZl92cDFOYlF6N1E?oc=5",
    "title": "Senegal needs $6.55 billion in creditor relief through 2029, IMF says",
    "source": "Reuters",
@@ -7841,320 +8211,6 @@
    "desk": "reporting",
    "published": "2026-12-20T17:42:42+00:00",
    "seen": "2026-12-20T18:26:16+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenZ1Vkp6X0gzZEZWNDNqMk1PSnYxRnpDT1VqRzh0YVN6Q2ZVTGFSY0JEeU5jN000aUJDaXpoUU5lenhoTm1SN1FOMmxrNHQydnNycHJkV055d3NibTl2X0dNVXY3OTFmY2Q2eFdEdThLR0ZQUk5CU1FBN3I5RTE1SllMMGtTQXQtd1N3ZjZ3ZW1jN2c?oc=5",
-   "title": "Which economy did best in 2026?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-20T15:56:00+00:00",
-   "seen": "2026-12-20T18:26:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWUFRSHNFZVI4VW5SYjdyMlVBLWVkem9sSzNyRF9kZUh4SGE5ZVZqejhRZ2tBdHlqYXVrTDNPZHJfZkxHM0JpMklCUlFMTWgyZzVyTmdJWjdLZ2dQVWt3ZTlsVVZIZWxTZGN3UjBkQ1M3TENILVJIOV9GZExUNjM3NUVJbHQtaU5WTmUtQWdkV191Rk9NdkE?oc=5",
-   "title": "Young Republicans aren’t sold on J.D. Vance",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-20T15:35:37+00:00",
-   "seen": "2026-12-20T18:26:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMERDV3h0SzkyYVN2Q19BV0tnMHlxZ0QyRWk1TDdETE1ZY1l4NDU3X2xNeklIX0stMmcxNDRfajdfVzBUWVFqZTRxYkFqWFJTOVg5Q0VENnJqdkQ1U0E2V2Rpdk1VSUJsQ3pEMWVWaFYwMVNhdmN4WEEzRGtSbEhueFFLeHdhVHpVbkd2VUpJZ3FHRndzS2lQbE82TThjSS1Xa05DTHN3?oc=5",
-   "title": "Private firms are becoming the face of China’s global project",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-20T15:10:32+00:00",
-   "seen": "2026-12-20T18:26:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
-   "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-20T15:02:52+00:00",
-   "seen": "2026-12-20T18:26:16+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmxkNXg0UlZfMzEycWNiUUZsVXFybmR4THRTVjhReWR5bTR6TlBreTliX2JDWHMyQnJya0J2Tzl2R3Fqeno1aGdlMjd6bmFnMHdEMmRKN094YkJ2RFRwQnI5dTVqLVptNlgxemVZSHZnYVhKT1VRc2FidGU0TGlrR2MzWHpONmZRRG1JNTNwTk9faDlu?oc=5",
-   "title": "US Senate fails to vote on Trump's EEOC pick",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-20T14:54:14+00:00",
-   "seen": "2026-12-20T18:26:16+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR1JxU3ZFYi1JQ1ZPYUd5WUJwMlFacnh4ZlhuWDE1NzdrdHJQMXBaRUdZTXY4UGtjaGtVTVdPSmhfVHBob3R5cTRhSU8tb3ZBNmEzQmwtWVg0amVZSmlDV0VyQXNBaXFLaUhXNFptZW5WLWJ1cU5MeG1LREk4ZE4tcm8zSjBUeDg5b2cwLXF3V0puOHNtZzFxRjZ3aG8yV0YzTlVEWXBFSnJrdVd2ajZUc3dBSUtpazZqS2hQUVRMbjh6SWRrRXZnLUE4eEE?oc=5",
-   "title": "Frank Gehry’s Guggenheim Abu Dhabi Brings the Bilbao Effect Full Circle",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-20T14:42:36+00:00",
-   "seen": "2026-12-20T22:26:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc0t2SEVSRWFVcWtodUxWZkJhbGxfekFjZmRFWjAwaWt4OGhPUk9lTDk1bTZ5VFNNcEE1a2hzTFRBOHBMQ2l3VzJ0ZWpLS2ctZG9QZVJDSzRoQWxuci1iQjd2bHVGRk90Z1VidmZsYjBpamlNRndqMWFLSHRyT3FxUEpxbjF3ZjJERGVYN0hlc3hEV0daNGNDZl9Yc1VIYWZXMXNiODRNZDVxbG0xUFpkT1pNeWtkZk9seTZoQl9B?oc=5",
-   "title": "Indian federation owes $5.61 million in unpaid dues from international friendlies, president says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-20T14:22:01+00:00",
-   "seen": "2026-12-20T22:26:18+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVGF1WWxvZnZ4S3ppMXh4OUJVWnNRVEMxX2NJLXBaSVM5cFZsVEsxV2NJUjE5Vm1rSmZvcWpwMTl5Vm5tMVBEMDRIaVkyVmhXeF9IOXMtcXdMdWtILTVpZXJQSDR3ZnBBZGVCc0lWY3lueDYyZGJ1N016YlVjVktROXdBQXFTTURhbFFWM055YTcyWmhHVmU0b3B1aFczOTRJTzh0WnFwS1ZSTUNRdzIzN2M3TmF0czU1LV9kbHNGUWJQbnc?oc=5",
-   "title": "US Senate Republicans cap judge approvals race with Trump's appeals court nominee",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-20T14:05:43+00:00",
-   "seen": "2026-12-20T18:26:16+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/20/the-charts-that-reveal-how-renewables-are-triggering-grid-meltdown/",
-   "title": "The Charts That Reveal How Renewables Are Triggering Grid Meltdown",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-20T14:04:00+00:00",
-   "seen": "2026-12-20T18:26:16+00:00",
-   "cats": [
-    "Intermittent Wind and Solar",
-    "Net-Zero",
-    "The Grid",
-    "National Grid",
-    "NESO",
-    "United Kingdom"
-   ],
-   "note": "Skeptic blog",
-   "description": "Going back to the annual charts shown in Figure 1, it seems all too clear that an increasing level of dependency on wind and solar brings inherent risks, many of which we’re only just beginning to properly understand.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/rendell-system-frequency-density-distribution-by-year-2014-2026-featured-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Britain's electricity grid has been teetering on the brink in recent months, leading to the defenestration of its CEO. Here, Nick Rendell sets out the charts that expose how renewables are triggering the meltdown.",
-    "There’s a widespread concern that our electricity grid is in the middle of a slow-motion crash, leading to the kind of blackout experienced by Spain and parts of Portugal and France on April 28th 2025. On that occasion, the outage lasted for between 10 and 16 hours.",
-    "We’re told to ‘prep’ for a three-day shutdown, though whether the cause of the anticipated shutdown is expected to be a Putin cyber-attack on our banking or utility systems, Russian tanks rolling off the Harwich ferry, or possibly a self-induced National Grid crash of our own making, is never made clear.",
-    "But just how vulnerable is the national grid? It’s difficult for the layman to get a feel for its real-world robustness. We hear reassuring noises from Government Ministers and senior managers at Neso, despite whistleblowers from the lower ranks sounding various alarms, but up until now I hadn’t seen a consistent set of data that conclusively says that things are falling apart.",
-    "We know from the public record that whilst in 2025 there was only one ‘electricity margin notice’ (EMN) issued, worryingly, since June 24th there have been 15. These are emergency requests for additional power when an imminent shortage has been identified. Is this evidence of a failing grid or the system working as it’s supposed to?",
-    "One of the key measures of the stability of the national grid is the consistency of its operating frequency. Our national grid operates using alternating current (AC) which switches direction 50 times per second, which means it operates at 50 hertz.",
-    "If demand for power increases above that being generated, then the operating frequency will drop below 50 Hz. If demand is less than that being generated, then the frequency increases above 50 Hz. The further the operating frequency moves away from 50 Hz the greater the risk of system shutdown and possible damage to connected equipment that is frequency sensitive.",
-    "Neso aims to keep the grid operating between 49.8 Hz and 50.2 Hz. While these are the operational limits, the legal tolerances are wider at 49.5 and 50.5 Hz. As an increasing proportion of power comes from wind and solar, clouds obscuring the sun or a drop in the wind makes balancing the grid that much harder.",
-    "Over 400 million seconds have elapsed since the beginning of 2014. For every one of those seconds Neso publishes the system frequency.",
-    "A friend with many years’ experience in power generation had too much time on his hands during the lockdowns and took to analysing large databases. He recently downloaded all 400 million National Grid system frequency records and analysed them to look at the distribution of the operating frequency and to see how it has changed over the 13 years covered by the data. This is a period during which wind and solar rose from supplying about 10% of electricity in 2014 to over 35% in 2026."
-   ],
-   "lede": "Going back to the annual charts shown in Figure 1, it seems all too clear that an increasing level of dependency on wind and solar brings inherent risks, many of which we’re only just beginning to properly understand."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWhjdHRmTVkzc3VZY3R2d0FHS2h6ZDQxbjJEaEQ2QjJpcnZjYUVvVUMzd083LTZBMzIyM093SnVLQ0RxZEJXNEJoQjduNUkybEhVUkhNS1hnNVY3dFlDdzhFUmxzdUdwTXhQZVlMOFdvZEpiYmZJLXhXUlY5T1hfWG12Qk1NNDFYcXhmelpyZ3dBMXQyZTM4MGtKMXAzWlVWVm9meHl1MFo3YUIzX3NuMWdEZU1TTVRKYTRodWtNQkVabExFTmRn?oc=5",
-   "title": "For some young conservatives, Trump's immigration crackdown hasn't gone far enough",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-20T12:37:50+00:00",
-   "seen": "2026-12-20T13:22:25+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelc4TnFvcWFCMW00V1pHOFRwbjZJQ3A5Z25nTzNJY2ZxSTcwa0w3U21NTnJDbS1fTmk3eXlrZFRVb2xRSV9tbDg5V01ZZjI3czNFRFFtWjJqUGpvbWVXV0dEWFV3MnlfSVNYenlOXzFmdF9XVG1XaXcxMXBIY0YybVRacVgyVHNOcUJFamdZc3lZU3BpbUY1U240RDl2S1NEX2RpU3JPS01JVVRuQ1Z0Y19Uc1FTXzdhVTVyRjNn?oc=5",
-   "title": "EXCLUSIVE: Parts of South Sudan could face famine as early as this month, sources say",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-20T12:23:43+00:00",
-   "seen": "2026-12-20T18:26:16+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVJLX2hHUThzeWw5M19IRHpQWkNXTXpvYzg2ZEtXRTVkU1poME52WGFDVzNLUWhGMEdKNkxLOWQ4OXhtcHB5QWJSQ2tQbzA1UThxY0pmRUpIUVlnTkVQM3NNSkt2TFZoSnU3WnBXNXoxQWxfT0Jab2tWZ3drSldNbE1aSUgwc3NtbEloaWhvUk5TUUpqLXc?oc=5",
-   "title": "Cyberattack disrupts Libyan state websites",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-20T12:18:47+00:00",
-   "seen": "2026-12-20T18:26:16+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0Z5Y3VCbVVpVU5VaXZ4UmphcXp5NWtvMEg5bkdsNmh3MWhDR0gzVC0xUWZ3a3p5SGl5OFoyb3h4NTB3ZE9CMHB1b3l2a1BXRUR3Mkh5UFlZekc1V3pwcFRIV3NIcXBBaGN6UTI3MVA2aWlHa05BUUxQSFNxZDNEMjJIdHFFSmRvajlVTHkyWHJucUcxcjV5aWFNdUE2VlVDM1haTUg3dk0wdjdBYUE?oc=5",
-   "title": "Vandals daub paint on mural at Ukraine's Babyn Yar, site of mass Nazi killings",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-20T12:01:39+00:00",
-   "seen": "2026-12-20T18:26:16+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcTVaMlpDT2x5ZGpIXzUzOV8yN0drUzA0VFZUcXRESWZaNjJuVjJxbU4zYVk0aXZuQ09EZERKSjVPUjdVZEpiMmVTNWtzenFJRE5GckJBdFJTOVJWUUNheTJvSDgtdjVtV0tyMWR2cEVGdnNKdHlTMWJPVEpRal91ODBwSUF5Rlp0c29nZGJNb3RYM2ppc3RqeEZKdDZ5bS1VTHhhNDRoSUlyQQ?oc=5",
-   "title": "Walmart Heiress Speaks Out About Her Fears for Humanity",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-20T12:00:00+00:00",
-   "seen": "2026-12-20T18:26:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
-   "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-20T11:39:44+00:00",
-   "seen": "2026-12-20T22:26:18+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/20122026/federal-regulators-fail-to-enforce-animal-welfare-act/",
-   "title": "The Federal Government Has the Power to Rescue Animals From Abuse. Why Do Officials Rarely Use It?",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-20T10:00:00+00:00",
-   "seen": "2026-12-20T13:22:25+00:00",
-   "cats": [
-    "Justice & Health",
-    "Animal Justice",
-    "animal welfare",
-    "Animals",
-    "Department of Agriculture",
-    "Department of Justice",
-    "dogs",
-    "Justice Department"
-   ],
-   "description": "Regulators default to warnings and modest penalties even as animals suffer. It’s a decades-long pattern.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1233947204-1024x682.jpg",
-   "paragraphs": [
-    "The young beluga whale showed signs of distress for several hours in his tank at a Connecticut aquarium: rolling more than 40 times, flipping upside down and floating motionless on his back, according to federal records. By 4 a.m. his breath came in heavy, wet gasps. Then dark trails of blood bloomed in his pool. Yet nobody alerted the attending veterinarian. By sunrise, Havok was dead.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "An Inside Climate News investigation drawing on federal watchdog reports, enforcement records and interviews with animal-law experts and former federal officials found that the government has for decades failed to make full use of its authority to protect captive animals from neglect and abuse.",
-    "Recent figures suggest the government’s response to violations has dwindled further under President Donald Trump, who has gutted the federal workforce. Federal data from fiscal year 2025 shows a sharp shift in how the U.S. Department of Agriculture polices the Animal Welfare Act, with financial penalties plummeting along with some other enforcement actions.",
-    "Kevin Shea, who led USDA’s Animal and Plant Health Inspection Service from 2013 to 2023, reviewed the figures and was struck by the decline.",
-    "“It looks like they almost took most of fiscal year ’25 off from pursuing Animal Welfare Act cases,” he said.",
-    "Asked about staffing and enforcement, the White House referred questions to USDA and the U.S. Department of Justice."
-   ],
-   "lede": "Regulators default to warnings and modest penalties even as animals suffer. It’s a decades-long pattern."
-  },
-  {
-   "url": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
-   "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-20T09:55:00+00:00",
-   "seen": "2026-12-20T13:22:25+00:00",
-   "cats": [
-    "Fossil Fuels",
-    "air pollution",
-    "Corpus Christi",
-    "ExxonMobil",
-    "fossil fuel industry",
-    "Liquefied Natural Gas",
-    "LNG",
-    "oil and gas industry"
-   ],
-   "description": "New analysis found a decline in documented emissions beyond permit limits. But advocates say many releases are not reported.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1930880500.jpg",
-   "paragraphs": [
-    "Oil and gas companies and other industrial plant operators in Texas reported far fewer instances of unpermitted pollution emissions caused by equipment malfunctions or system failures from fiscal year 2023 to 2025, according to a report released this month by the nonprofit Environment Texas.",
-    "It was the first decrease in unpermitted emissions that Environment Texas has logged since it began tracking companies’ emission reports a decade ago, said Luke Metzger, the group’s executive director. He credited citizen lawsuits, public pressure and improved oversight by state regulators for the decline.",
-    "“We’ve seen some improvements,” Metzger said. “All of that is adding up to significant reductions.”",
-    "That doesn’t mean overall air pollution is trending downward in Texas. Companies still emit vast volumes of authorized emissions during regular operations under permits issued by the Texas Commission on Environmental Quality.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "Environment Texas analyzed records of unpermitted emissions resulting from accidents, emergencies, power outages and other disruptions, which companies report to the TCEQ, in the last three years. Almost 1,800 such incidents were reported in the most recent fiscal year, less than half the 3,400 logged in 2015.",
-    "“Despite that progress, unauthorized air pollution remains a serious problem in Texas,” the report said. “Being America’s fossil fuel energy capitol means being America’s pollution capitol.”"
-   ],
-   "lede": "New analysis found a decline in documented emissions beyond permit limits. But advocates say many releases are not reported."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWVJeHZ2MmZFc21UZmpoQXd3WlpYdFlfZ2ZyNWIxNlVrQmF2aVQzb2VOZmdPTTM3RURGb2RBUUd2UWdTSWYtV1F2RkcxbXA2TmR3VHJHVG1RbzRIZklnVloxLWlheXphWkpMQnhFLThweVlkT2lDRjJmejVabVR1cXNMX0p3d2diYnFkY0FsRWpTSnpRT1JoM05VZ2RlVzNwNTVwZWtUVTRQdw?oc=5",
-   "title": "China records first shipment of gallium to the US since 2023",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-20T09:25:43+00:00",
-   "seen": "2026-12-20T22:26:18+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
-   "title": "US Senate blocks defense policy bill; approves FISA renewal",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-20T09:17:17+00:00",
-   "seen": "2026-12-20T13:22:25+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2FEbUdUNmU0YTlRWUlqUFo3X2JXMnBxUzdLODMwc0s5dTdKc2pNbXB1dnI1b1RlU3hyNTBheV9MajNWUkZEREM4ZHRISEdVMFlvNDNWOVQ4M3B6Vk9xQXFvVkwwdDdiWXM0OXp0UWJRUTF1ci1kUGtidkQyaDlWdGVvMmMtUGkweVFIWHA1UG5wRk84clZEaUM4eExPX240aS1mcQ?oc=5",
-   "title": "17 Wildcard Possibilities That Could Define 2027",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-20T09:00:01+00:00",
-   "seen": "2026-12-20T18:26:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
-   "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-20T08:14:52+00:00",
-   "seen": "2026-12-20T13:22:25+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:51:35+00:00",
+ "updated": "2026-12-30T00:41:26+00:00",
  "briefing": {
   "headline": "Fossil fuels, drought and clean energy",
   "period": "Dec 23–29",
@@ -45,6 +45,115 @@
  },
  "articles": [
   {
+   "url": "https://wattsupwiththat.com/2026/12/29/what-hide-the-decline-actually-hid-a-climategate-retrospective/",
+   "title": "What “Hide the Decline” Actually Hid: A Climategate Retrospective",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-29T22:03:00+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "cats": [
+    "Climate data",
+    "Climategate",
+    "Paleoclimatology"
+   ],
+   "note": "Skeptic blog",
+   "description": "nd fact-checkers who spent years debunking a falling-temperature myth never had to explain why policymakers were handed a smooth thousand-year curve with its failed validation period quietly snipped off.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://wattsupwiththat.com/wp-content/uploads/2026/12/2026-12-29-hide-the-decline-feature.webp",
+   "paragraphs": [
+    "Seventeen years after the Climatic Research Unit emails leaked in November 2009, “hide the decline” remains the most famous phrase from Climategate and probably the most misunderstood. Ask ten people what it meant and most will tell you climate scientists were caught concealing a drop in global temperatures, or else they will tell you sceptics made that up because thermometers were rising. Both versions miss what happened. Phil Jones was not hiding falling global temperatures in his November 16, 1999 email, just hiding the demonstration that the tree rings used to reconstruct the past thousand years of climate had stopped working as a thermometer.",
+    "If you rely on tree-ring density to tell you that the Medieval Warm Period was cooler than today, those tree rings need to track real temperatures when thermometers are sitting right beside them. After 1960, they did not. Cutting off the broken tail of the tree-ring curve and splicing thermometer readings onto the end hid the proof that the proxy itself was unreliable.",
+    "The phrase came from a November 16, 1999 email from CRU director Phil Jones to hockey-stick authors Michael Mann, Raymond Bradley and Malcolm Hughes, copying Keith Briffa and Tim Osborn, about a cover diagram for the World Meteorological Organization’s 1999 statement on global climate:",
+    "I’ve just completed Mike’s Nature trick of adding in the real temps to each series for the last 20 years (ie from 1981 onwards) amd from 1961 for Keith’s to hide the decline.",
+    "“Keith’s” series was Keith Briffa’s reconstruction of Northern Hemisphere summer temperatures built from maximum latewood density in hundreds of high-latitude tree-ring chronologies. Briffa and his colleagues had already published the anomaly in Nature in February 1998, reporting that northern wood density tracked summer air temperatures closely through the first half of the twentieth century and then parted ways after about 1960:",
+    "During the second half of the twentieth century, the decadal-scale trends in wood density and summer temperatures have increasingly diverged as wood density has progressively fallen. The cause of this increasing insensitivity of wood density to temperature changes is not known, but if it is not taken into account in dendroclimatic reconstructions, past temperatures could be overestimated.",
+    "Ten years later, Rosanne D’Arrigo, Rob Wilson, Beate Liepert and Paolo Cherubini reviewed the phenomenon in Global and Planetary Change and called it the “divergence problem,” noting that its causes were still not well understood. Plotting Briffa et al.’s (1998) archived Northern Hemisphere tree-ring density series against the Northern Hemisphere summer instrumental record from Briffa et al. (2001) shows why the curve was so awkward to put on a cover.",
+    "From 1881 through 1960, the smoothed tree-ring density series tracks observed Northern Hemisphere summer temperatures closely, with a correlation of 0.92. After 1960, thermometers climb while the tree rings drop, and the correlation collapses to -0.11. Between 1980 and 1994, observed summer temperatures averaged 0.36°C above the 1881–1960 mean while the tree-ring reconstruction sat at -0.10°C, nearly half a degree apart. If northern trees stopped recording temperature in 1960 for reasons nobody can pin down, how can we be sure they recorded temperature faithfully in 1050 or 1400?"
+   ],
+   "lede": "nd fact-checkers who spent years debunking a falling-temperature myth never had to explain why policymakers were handed a smooth thousand-year curve with its failed validation period quietly snipped off."
+  },
+  {
+   "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/",
+   "title": "Second NASA Balloon Ready for Antarctica Flight",
+   "source": "NASA",
+   "desk": "science",
+   "published": "2026-12-29T21:17:46+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "cats": [
+    "Astrophysics",
+    "Cosmic Rays",
+    "Gamma Rays",
+    "Scientific Balloons",
+    "The Universe"
+   ],
+   "description": "NASA’s ADAPT (Antarctic Demonstrator for the Advanced Particle-astrophysics Telescope) scientific balloon payload passed its readiness review ahead of an",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/pc012742.jpg",
+   "paragraphs": [
+    "NASA’s ADAPT (Antarctic Demonstrator for the Advanced Particle-astrophysics Telescope) scientific balloon payload passed its readiness review ahead of an anticipated multiday flight from the South Pole. It is part of the agency’s 2026-2027 Long-Duration Balloon campaign.",
+    "The ADAPT mission is designed to test new detectors for studying our high-energy universe with future space-based observatories. The flight now awaits the correct weather conditions for launch. Follow the launches here."
+   ],
+   "lede": "NASA’s ADAPT (Antarctic Demonstrator for the Advanced Particle-astrophysics Telescope) scientific balloon payload passed its readiness review ahead of an anticipated multiday flight from the South Pole."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVTVnY0NiM3lIcDVCTjZXdi1PQUpOUzg4MGZBcGptSFRBaktwNWtYWEF5MjFzTE9heF9MV3p0N1oxSkVzX0NKa2ExMlZyWG5ZY0h2c2tEZUtocWRaQkpuZmlwX3E0ekg4MXRMdkdJZ0dyV2JMNlZBTktrbGZpakN4dGUwNTZQMk1Tc3JyR2dRX1BRR1R5a2dUMmdGN1I4b2xGcDZDMVlMV3pOQmx2Uks1cG5VMTZONFBubUgyVW52Z25qN1pSN3Uw?oc=5",
+   "title": "Washington Supreme Court won't reinstate ban on transgender girls in school sports",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-29T20:55:39+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYUxEb2RucGtvNXhIN2JidWh2WnV5ZmJRaUoxbi12eFJWbFR1VzRvOU5jNExXOHdXLWpGNC02bVpGYzVhZXc5M2UxRkxyZkNSYlozSkM3c3RmcFpCbGJlWnJjNlMwQXlBVDBUUEtNRnlQX0ZIUlUwd0xta3l1X1haWFNWSFY5QzgteGNVT1RjdUJXR2hqak1wc3FDbU5EV3NpVEpiakpsbFE2aF9xRXZnUmpuTmlNS1pJ?oc=5",
+   "title": "Surging electricity investment is transforming life in the global south",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-29T20:14:35+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeTZpM2NyMUlYMlNRWHBjd3EyMHJBVnI3ZFRCS3RFX0hUbUZncW0xdkxPbUxRc0ZmOFVIOXhZcVdDNU9uMDFpQW53OHpZWFo1WGZGMW9ibFhxVFpzZXJmOUhjTFl3clVWdVBucDltNzlZOGhLT1RZN2ZjU284Z0tUbE40c243eHZxYmhBZEFHTmhVTHNUdkdURWVXc2twTFhBV2YwZ3Y0aDhUNFRTbk5wdjBpWQ?oc=5",
+   "title": "Chile Seeks to Calm Pollution Fears as Anglo Offices Evacuated",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-29T20:05:02+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQajdTbzNMV0t6S1hLMExNR00wQ0FPRTJqUFZkQWtaLVU2WGF4Z011TGdNYnBSaWVXUm9fSW9Za2llTkxybFMzVlpvd1NZc1Jzc09CeVFmd1h5ZlFyY2RkVm5mYWVadWZWTGRWYXpzNkl6Q1h4N0JVVzVsdkd5WXlHbmpuUzNmcUVtbDQxbXAzUE1VSmFvR0Y1ZDlnTERsZw?oc=5",
+   "title": "The thorny politics of America’s strike on Cuba",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-29T19:34:42+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0hHZkF1SGZLRUR0STZaMUhRQmNEYmV5MkM4WDYtcFZ6NGlxMjkzc0RsZTdSbGhTOWx0THZuZ21YWXljd25OcVlUbUFZR3JJQ0RkR2RaUklfd1NnOUQxcUdPWWx4M0pTWEtiMWpXT3AyVlhFNkxEcjlTTzV1bThobGdGb3lSNGJDbExVOGsyN2R3VUl4d0xJ?oc=5",
+   "title": "The chip war has entered a dangerous new phase",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-29T18:33:47+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/29/climate-alarmists-discover-evolution/",
    "title": "Climate Alarmists Discover Evolution",
    "source": "Watts Up With That",
@@ -74,6 +183,17 @@
     "“Most likely this drought adaption has sat in the background, dominating in marginal land, but yielding to more vigorous but less drought tolerant strains during good years. During drought the drought tolerant strain prevails.”"
    ],
    "lede": "“We think of evolution as this slow, glacial process … but it can be really fast sometimes.”"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXIyMEFoTzVMOTZWQzRMLUVqVGRZU3hKY18xZWJFQUhrenRKc0lIaUlmMnplUllCcTVDTUpGWE1oUVpLVlBmMnlHb3o3eFgtLVpMRTM0OW9QU3ZZSzM3d3YxTW5Ub2poRVZzZ1VNRFNSd2VYZktFUldtOHhLdFN5elhyb3BzMHhKNkMtNllWc0piQnpiY2hCbFFURGlPRGlGOXpzQg?oc=5",
+   "title": "Will the stock market crash at last in 2027?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-29T17:53:05+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR1dBb1BQTGRSc3JHZzZxeW8xOURVQlV1UEdsamt4dk5CbEFoY1kwQWREb0Y1cTZmWVZLVGJ3bW9hUkozUnh5allaN0tjSXNRWTZpdHhWM2JSWXRVby1KMWxOUGZrZkY4N3VGclU3d2VVNlRmTHJ4cURwdnI1UnNsS3A4Y2NOMkhlWWdJMHlwRnZJSjBsWXB2S1pxcGxUczZCeElVUXJlUkxLaWdFemljTWFWYUdpUXRNbWc?oc=5",
@@ -143,6 +263,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQTFLaWM0TzczTGZHR2RTbjl2RWJndXo5c2Z5WjdkNXpKcXRod1pBMjllaDJuLXd1Y05CN2c2d051R2RpM0N4XzlGZ3RRMjQ5a01DbU9MQ0xxd0tCOHVjUnpWbGFzYnkyUlpPLWxDbGg3Wm5MQVhJOXBpdUJ5ZWduYWtKODV2UmdSTDN1VFkwSk9Eb2ZBX2xYdzRZb2o5SDFuQ00yaUQ4VTZTZ2h5VEFkLXZpbGRCSXBY?oc=5",
+   "title": "South Sudan’s leaders have run the country into the ground",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-29T14:43:49+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/29/trumps-nuclear-energy-acceleration-effort-scores-two-more-major-wins/",
    "title": "Trump’s Nuclear Energy Acceleration Effort Scores Two More Major Wins",
    "source": "Watts Up With That",
@@ -183,6 +314,18 @@
    "desk": "reporting",
    "published": "2026-12-29T14:00:28+00:00",
    "seen": "2026-12-29T18:51:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVJtUG1NdHpTYzVnaUFFbHIwb2VfUHItdjhuemdCbWdMcnByanhkNmExcTRMZVBobEhsZ3d1UVJMWGVCMVY4dVc5RFhKT2NSdFdvRHI1N2kycjNlb1FaeUtTRnVrQ1M3NXBvemd2MXNaV3FPdlAzbV9aZUZpa3dXWlduaVlyVzBUNVZLRFJVZkpLQl9kWE1NTFlrRDVWa08wYTV1SWMzZ1o0UVU5VHZzMjlsQWE1Zw?oc=5",
+   "title": "Bangladesh's ex-PM Hasina wants to return voluntarily, India says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-29T13:38:18+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -230,6 +373,30 @@
    "desk": "reporting",
    "published": "2026-12-29T13:22:50+00:00",
    "seen": "2026-12-29T18:51:35+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdHVhQXMwMFpIR09pOHhkRk92MWtGWU5idWlXbnZUYVRtM3RWSHZyVGJjTk5EZ3d0WTJMb2IxNllOR2tqSDZYN2JqMVpFazVaVHR6LVptU3lfckdqS1o0eHM2b1RjZks2VmlKY0FaQ1pLTzQyZUFNVzhxbTZGeVhJWkpKSFB0TDdmbmxKNklwbk14QXBKaTNWQmZxWi1VQ0pJY3BDZTZhamVIbGZzSzZjM3VCS3E1Q3FQY3J2NDZB?oc=5",
+   "title": "US drug prosecutions fall sharply in state hit hardest by fentanyl and meth",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-29T13:05:56+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGFkZ2IzRFhLOUE0YXkwZ2xCT0diQkgwSHY0enJEbEkxRlpmT3A2cks3TnBoTW1nbW9fanRMUVE1WWRqNDYtWFptckFnbEhmcmlHMjRpcjFlbTJTTVAwRlpKclpoZjZJVmNJajNBTWZjdzNUV2NQUklDelZpdjBUWFpqazNPeUNMaVhTYTMyTUlUNEJVQ3lwUnlSNVIweUxrT09ySFFsQ21fSlRO?oc=5",
+   "title": "'Harry Potter' TV series brings record audience to HBO",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-29T12:16:23+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -392,6 +559,18 @@
     "Sperm whale behaviour continues to astonish scientists. In the Caribbean, off the island of Dominica, a group of 11 female sperm whales were filmed gathering round a pregnant female as she gave birth, clicking loudly and supporting the emerging calf to ensure it did not drown. It was a moving scene of cooperative care among non-related animals, seen elsewhere only in primates."
    ],
    "lede": "A “super-group” of humpback whales, sperm whales helping a mother give birth and beluga whales that click, whistle and squeal."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU9SdnFDSXhLUThydlAxeGZFekxJTHd6ckcyTlZQVDU1a0dsY3g3dTJDRjg2aGVOckxqUjNEUC14dkZWWXcyLXkyeTI1U25vX1c4MWZvckFyMm44LVNBRGt4QU9UY211dXlMRXd3ekJVU19ZMm9tRkhtby1Ob3lrZ2Vfa3hTbmpXU21VZzZqUFBOaVJqZHphQlczc3YxVVVoRnc?oc=5",
+   "title": "Slovakia says EU statement on Cuba not strong enough",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-29T10:52:10+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
@@ -770,6 +949,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZDlCTFk4QjA1VkFnT1pRY0lrZHdqUFR2WXJxaXVpTFQ0d19Lc2lFWnZOMDZ1cXFxYTRIVENWMUthVUFNZmVQamROeDRWV0FLenZCMXJTTDdEZGcwM0FGVlVjREI0eXJUMjU0MVZLMGM3eG9fakdoekJabGYyRmpic1lXQVpiUmQ0cWswcE1HNTQ0TXR1RVZab0R0T0Y3RUlPTkg2dktmdS1WZWFxd0lGTlR5anhkbkRNNkZXdVp2S1hSd0hBWTUwVzZR?oc=5",
+   "title": "Demonstrators around the world rally in support of Cuba after US strikes",
+   "source": "Associated Press",
+   "desk": "reporting",
+   "published": "2026-12-28T23:00:00+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
    "title": "Explainer: Is the US attack on Cuba legal?",
    "source": "Reuters",
@@ -813,6 +1004,18 @@
     "You’re very welcome! We have the same cultural references. I immediately thought of that particular episode from Season 6 of House M.D. when I saw the news. It’s a series I have an attachment to that some would undoubtedly describe as almost pathological (I know practically every episode by heart). The ending of this particular episode is especially interesting, some might even say sordid… The patient had contracted an exotic STI by sleeping with her boyfriend’s father."
    ],
    "lede": "The future of manufacturing and production will be more Santa's workshop than slide rule."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
+   "title": "US stock bull market under pressure as 2027 kicks off",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-28T22:43:11+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVF93QkNGeEJPeVJVVFdhTWZOWmpib3JKNkJFeTRJdmYxbmtSbWV5eHhoSXdya0hhWFpLUEVKUVJzQk9DZkNTdml4WE43QTlrUGNnRGNVT2FNRjhWSnVveXZsT2hGaklqTlBvaEZZSFhGTXFTS3pPejY0Z1AyUGxuMElxaFV6U0VwNkV5cnJsRmtua3V0c0JsWXVRVnJmU3hocWtJVk5sTHZPbWc0Y3A2VW9oUGUzY3JPZmFwVFVXXzJjeDlxMUE4?oc=5",
@@ -866,6 +1069,18 @@
    "desk": "reporting",
    "published": "2026-12-28T21:01:02+00:00",
    "seen": "2026-12-29T02:25:56+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5",
+   "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-28T21:00:10+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -4160,6 +4375,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUTQ5TFFaRVdFN2hvYVpZMTM4VFN1RXRCY0VRSGJ5YkNhM2tjSnFyOFowVnk5emxSWUhDbVdLR01MTHdxMDc4WDlodHh5R0VpTk5RbzNLVEVBRWc4SExKbklURmRoZVQyRElscUV6eHNueC1BSWpIU1MyclNjdktDZkZweWpFMkFmRmxIdmxuQUM4UUVBRWE4OVBRbzk5Q1NDZXFLa1phUm41YXA3TmkwdzZhWDZsRzZidUVTM2xyOXNadEU?oc=5",
+   "title": "Myanmar’s Civil War Passed a Grim Milestone in 2026",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-24T17:10:50+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRUdOdVpPOGp0TVBZUUlidEh2OTRZOFI2U2ZFSFR0eTcwVGRxYW55UVNzQnBUc3JueGJWTTB1OGMxS3lmUlBVODhlUFlhZF9iZ1ROb2stdG1KWWZ4eXpYLUI5eEdwTGRFYTN6Ry13dV9aR0lIZ0hESWxyN2s3TnhIRGFoWWNGUm8?oc=5",
    "title": "Another Money Talks Christmas quiz",
    "source": "The Economist",
@@ -5945,6 +6171,17 @@
     "In addition to sound bites we need one liners, which is whole sentences or so. Here are a few examples to start things off."
    ],
    "lede": "The point is that in addition to fact filled op-eds, studies and reports we need sharp sound bites and one liners to counter the simple-minded renewables rhetoric."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZm5FVXRPeG8xaWNwMmRrQlZ2MEtKOE9RVTBHNS1FWndEdTNVZmNaNlJwNDQ2UUxIaG13a2dhSDF1TjFHa1ZxWE1yMWc5VkNxQmluWkNUZWY1OEFzTC1SWnRJSTJMOGZCNFVVcGNkUndsOW5qY3puY0k4Mmg1Nlp5MzN4OEVMVzIxcVBDdFlYUk02a2xDWFA1TjlYM3hwSnlNZHUyZk80Uk1fX3FPTHRfNENZSEtFbENaV29Vdw?oc=5",
+   "title": "She Has a Husband. Her Soulmate Is an AI Chatbot",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-23T01:00:00+00:00",
+   "seen": "2026-12-30T00:41:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5",
@@ -7976,316 +8213,6 @@
     "Chaponda remembers all too well how quickly a household unravels when weather warnings arrive too late. During the 2023 and 2024 drought, seasonal forecasts barely reached rural women before the rains vanished. Chaponda planted as usual and watched her maize wither under a relentless sun. Scraping together a small winter harvest on a patch of wetland, she yielded just two 50kg bags of grain, barely enough to feed her family for two months."
    ],
    "lede": "Beneath the hazy, towering outline of Mount Mulanje in southern Malawi, Loveness Chaponda bends over a neat row of leafy green sweet potato vines, checking the soil’s moisture."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZU5Sem5JSXdyWmg3WDRDVUYzOXZDR1puZHVPRDlzOVlnWFB3X1ZvVDMzSGJoOWI5ZjlUendHMVlvaVV0Tl9GYmRLSWZMUVhNT1k2ZWdjQ19mMFBtWjBxOE5PUkxwUTZ3cG9kdzhQellMYVdZcXNsRWtZY3VjYkF2ZGs2cmZDa1ctUGZmY1ZpUl9YZzlPNHJIZ0JvZDM3WlQwMlhZbmtpRmVKU3p5VHpKOEZzR09DekJOUWRVVEwtWWpNSHZN?oc=5",
-   "title": "Russia says it will ferry passengers to and from Crimea by boat after Ukrainian bridge strike",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-21T11:28:16+00:00",
-   "seen": "2026-12-21T19:00:15+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeEtkTHFDT1lsR00yTTFGRTdzOGdjRlpfNl9sSDhsQ3BETUZJRkhlUkZtLUYybnhqbjNpZl9ES0JBZ3BVTWNZYVdZcExhWTIxaS03QXlvTWpkMzE0aUNpNU1DcmplUldfUVRJcTlaRmhTMUVaSkZES2tWWDUyZ1NpZGRudk1IYjVuaHNN?oc=5",
-   "title": "Perfect pitch: top stories of the year",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-21T10:30:00+00:00",
-   "seen": "2026-12-22T16:49:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/21122026/inside-climate-podcast-2026-recap/",
-   "title": "The Big Stories of 2026",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-21T10:30:00+00:00",
-   "seen": "2026-12-21T19:00:15+00:00",
-   "cats": [
-    "Inside Climate"
-   ],
-   "description": "Inside Climate closes out the year with some reflections on the climate stories that really stood out.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/InsideClimate-preview-1.jpg",
-   "paragraphs": [
-    "MARIANNE LAVELLE: President Trump pulled the United States out of, like, 60 international organizations and agreements and treaties, including the United Nations Climate Framework Convention.",
-    "BOB BERWYN: The extreme heat in Europe was really off the charts this past summer. In a few months, it killed more than 50,000 people.",
-    "NICHOLAS KUSNETZ: An entire mountainside collapsed, along with the glacier on top of it. And then it unleashed this flash flood of water, ice, rock, debris that just roared through this valley, traveling at speeds of more than 100 miles an hour.",
-    "But as El Niño begins to peak and new members of Congress set their sights on Washington, what can we expect in 2027?",
-    "MARIANNE LAVELLE: You’re gonna see lots of congressional hearings on things like the big cutbacks in science.",
-    "JOHNNY STURGEON: One of the longer term ramifications for listeners buying farmed fish, the cost is likely to be higher as a result of this El Niño.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities."
-   ],
-   "lede": "Inside Climate closes out the year with some reflections on the climate stories that really stood out."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN3cxYzhwQmRZaGVQWnNHQk0wUVhudGZhT0M0TFlfNHhzR3VCSlpaeWdEMTVvRzN1dm42ZG9WVkxGLUh0SUJhVFo0aVl0YnVyVGFldWoxRlN5elRqVGRxTndlVnVuTWVMWk9YMUdQQXVFY0lJQTVFdk9Ea1BqTWo0d1ZQV3BtRW02SF9SenJHNjRTUHZYS0VDcWtVd2NqYTdQdmhz?oc=5",
-   "title": "Bank of Japan's rate-hike push faces political test in 2027",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-21T10:02:38+00:00",
-   "seen": "2026-12-22T01:28:07+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/21122026/researchers-assist-coral-reproduction-in-caribbean/",
-   "title": "Corals Are Struggling To Reproduce on Their Own. Scientists Are Stepping in To Help.",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-21T10:00:00+00:00",
-   "seen": "2026-12-21T19:00:15+00:00",
-   "cats": [
-    "Science",
-    "Caribbean",
-    "Coral",
-    "Coral Reefs",
-    "Corals",
-    "Dominican Republic",
-    "marine life",
-    "Ocean"
-   ],
-   "description": "In the Dominican Republic, researchers are using assisted sexual reproduction to create a new generation of climate-resilient coral reefs.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_5076-1024x683.jpg",
-   "paragraphs": [
-    "BAYAHIBE, Dominican Republic—A storm was brewing. And the Navy’s orders were clear. No boats were to venture out from the port of Bayahibe, leaving marine biologist Rita Sellares no choice but to swim from shore to her destination.",
-    "Standing on the edge of a pier jutting out into the Caribbean Sea, she slipped into her long-sleeved wetsuit and pulled on her boots, hood and gloves, careful not to leave any skin exposed other than half of her face, which would soon be covered by her neon yellow snorkel mask. There were jellyfish at this time of year in late August. And she couldn’t afford to get stung. She needed to focus on the task at hand.",
-    "“I look like a power ranger,” she said, snapping on the last part of her underwater armor—a utility belt with deep pockets and tools clipped on, a waterproof writing tablet and an underwater flashlight.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "It was 8 p.m. and the water was as black as the night sky. Pulling on her fins, Sellares got ready to jump in.",
-    "According to her calculations, some of the last healthy colonies of Acropora palmata—a critically endangered coral—were due to spawn soon along an artificial reef composed of dozens of cement dome-like structures located about 100 meters offshore. She was determined to be there when they did.",
-    "As the CEO and executive director of the Dominican Foundation for Marine Studies, an ocean conservation nonprofit commonly known as FUNDEMAR, Sellares has been monitoring coral spawning events off the coast of Bayahibe for more than a decade."
-   ],
-   "lede": "In the Dominican Republic, researchers are using assisted sexual reproduction to create a new generation of climate-resilient coral reefs."
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/21/weekly-climate-and-energy-news-roundup-719/",
-   "title": "Weekly Climate and Energy News Roundup #719",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-21T10:00:00+00:00",
-   "seen": "2026-12-21T19:00:15+00:00",
-   "cats": [
-    "Climate News Roundup",
-    "twtw"
-   ],
-   "note": "Skeptic blog",
-   "description": "\"The important thing is not to stop questioning. Curiosity has its own reason for existing.\" – Albert Einstein",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/twtw-rocky-mountain-np-december-nps.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Quote of the Week: “The important thing is not to stop questioning. Curiosity has its own reason for existing.” – Albert Einstein",
-    "Scope: This TWTW begins by discussing the current US oil and natural gas boom brought about by advances in technology. TWTW discusses a fundamental ignorance in many Western politicians and how they are damaging the electrical grid, one of the greatest machines of modern civilizations. TWTW explores the possibility of a nuclear resurgence and closes with a brief exchange showing the difference in thinking between a politician and an engineer.",
-    "US Oil Boom: Since the 1970s US energy policy was largely based on the claim that the world was running out of oil, and the US was running out of natural gas. The US would have to import both. Up-to-date computer models were used to “prove” these claims. To President Jimmy Carter, who opposed nuclear, the solution was coal. Soon the problems of coal-fired power plants became the fashionable cause of the day.",
-    "Coal enhanced acid rain, though all rain is acidic. In the atmosphere carbon dioxide combines with water to form carbonic acid, a weak acid which has rained on life for hundreds of millions of years. Old coal-fired power plants emitted sulfur dioxide which, when combined with water and oxidized, becomes sulfuric acid, a strong acid. Modern power plants have solved this problem with alkaline scrubbers which form gypsum that can be used in drywall or cement. The major remaining problem is coal ash, which can be recycled in construction materials such as concrete or wallboard or used for road base and embankments.",
-    "For years, the US government had policies restricting the development of US oil and gas resources claiming the world is running out, then claiming that the world will use too much and create dangerous carbon dioxide-caused global warming. Both claims are contradicted by physical evidence. Now we are witnessing the beginning of the unlocking of enormous resources in oil and natural gas due to significant advances in technology.",
-    "In “New US Tech Unlocks Energy Abundance” Canadian commentator Ron Clutz provides a transcript of a video which updates some of the innovations that are delivering plentiful supplies of hydrocarbon fuels. The first part of the video deals with the use of crushed and shaped petroleum residue (pet coke) in addition to sand in hydraulic fracturing of wells (fracking). Pet coke is lighter than sand and goes further into the fractures keeping them open where sand does not reach. Early experiments show gains of 7 to 20 percent. Further, the laterals (bore holes) from horizontal drilling are becoming longer, giving greater output for each well drilled.",
-    "The transcript then brings up the development of the deepwater Gulf of America (Mexico) which Ken Haapala has followed for some time. The transcript states:",
-    "“ The Deepwater Gulf already supplies about 15% of America’s oil, but below the familiar layers sits something older. It’s called the Paleogene. It formed tens of millions of years ago, and it may hold tens of billions of barrels. Finding it was never the hard part, reaching it safely was. In 2006, a chevron test well called Jack 2 went down more than five miles below the ocean surface. It flowed more than 6,000 barrels a day in testing. Headlines called it the biggest American oil find in a generation."
-   ],
-   "lede": "Quote of the Week: “The important thing is not to stop questioning. Curiosity has its own reason for existing.” – Albert Einstein"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT0YxYWFZS3EybFl3WndPc3NMX05HTmpfWFVuYTRWaFV0am9rNTJYM21HMHk3NWdFcm1BeC02d3pMN09BN0VZRFR3MzlONGUwSndaM1R5ajFNUmhJLS1VbWNRMmNUNEZydHNncjcydjFyb240d2ZMbG1LNTF3Y3liRkUyc0NYSmd6T3ZJYQ?oc=5",
-   "title": "10 quiet climate and nature wins in 2026 you might have missed",
-   "source": "BBC",
-   "desk": "reporting",
-   "published": "2026-12-21T10:00:00+00:00",
-   "seen": "2026-12-21T19:00:15+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/21122026/alabama-dam-safety-issues/",
-   "title": "‘Sleep With One Eye Open’: The Hidden Dangers of Alabama Dams",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-21T09:55:00+00:00",
-   "seen": "2026-12-21T19:00:15+00:00",
-   "cats": [
-    "Justice & Health",
-    "Alabama",
-    "Dam",
-    "Dams",
-    "Lake Purdy Dam",
-    "The Dam Next Door"
-   ],
-   "description": "As Alabama becomes the last state to adopt dam safety regulations, newly obtained engineering data shows the scope of risks to Alabamians may be greater than previously understood.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/DJI_20261210134745_0016_D-1024x683.jpg",
-   "paragraphs": [
-    "The Dam Next Door: Fourth in a partnership with WBHM and BirminghamWatch about structural stability and safety issues at the Lake Purdy Dam near Birmingham. Read the first three installments here.",
-    "For decades, he’s been the go-to expert when it comes to dam safety in Alabama, and he’s the first person to say that Alabama has come a long way in a relatively short time.",
-    "But there’s a lot about dams across the Yellowhammer State that Newton doesn’t know. There’s a lot no one knows, and that worries Newton.",
-    "Because Alabama lacks a mandatory dam safety, maintenance or inspection program, even experts on dams like him, an Auburn University-trained civil and environmental engineer with decades of experience, know little about the actual structural state of Alabama’s dams.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "Until 2023, Alabama had no type of dam safety program at all—the last state in the country with that distinction—but thanks to the advocacy of Newton and others, that year the legislature adopted a voluntary program that allows private dam owners to opt into safety inspection and emergency action plans if they choose to do so.",
-    "The law, which has not yet been fully implemented, is a definitive step in the right direction, according to dam safety experts, but as of now, the state of Alabama dams is uncertain at best."
-   ],
-   "lede": "As Alabama becomes the last state to adopt dam safety regulations, newly obtained engineering data shows the scope of risks to Alabamians may be greater than previously understood."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU21adDkxMTZGQ2d3VXYwSWRjZTBWMnRJUk1jODZSeXJfV2IxQVZ4SXZaaWxMdjlqUXRhNGk2T3RGdkd6ZWh3OFBXYTNIeDQ1RWJxakNZazVhNEliWXhCRWxBcGdpbGRoY3JnTXB2emJ3dVZxUDdkcGRWcWxqOVFzMEU4TDZ2Y1N3aVZfT1dEVEhhb3JOY1lzc3RNUW9nb28xYmd5dmtqSnBEZEdvWEcxNzRPaw?oc=5",
-   "title": "South African Business Confidence Recovers on Tourism Arrivals",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-21T09:30:00+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeVJzcWlQeTZlSFdQZVdNVG8wNF94cElfTW9BWndSbW1qSlU0UGJzLVY1ZGF3OUNjaXlaTHlISTJlZUxTYWFKUTExd25fMlFkNVJ2ZFZnUkoxZ0F2M3IzVjI5SFNhcUhqRDhNTzk4ckhuZzBaUXYzbnRiRzh3YXBQbkFuTHA5ME1qVG1JSlRyWGs?oc=5",
-   "title": "What would you do in a world without work?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-21T09:30:00+00:00",
-   "seen": "2026-12-22T01:28:07+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcGt4MXlIMFJleDFyMndzajROd3AwWWYxNE5YaDFLNk4tRU83Ym9QTmsxa3NndzBMTXJSVzBGNks4MkM4dU1Ndm1YUVhDTUEtTktreEJ5bnVfWl9nd0UxbDFPMTVUNXgxY3Y3SFFYYm9KckhITFpxdlRxemRSdUJWNEVJdlRQWVVKYkhkZG4zZ0Vqdw?oc=5",
-   "title": "Poland foils Russian-ordered arson plot in Gdansk",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-21T09:22:35+00:00",
-   "seen": "2026-12-22T01:28:07+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZkxzZFpPejYwTUtrdG5ocHFXeS1VRzgwaDdPN1B6Ry1IbmlnNG9CTEZtQ1hWaldMTXk1dTVDMDZIbDcwWGlMTGpMNXRtWGZLb2R6NnNMYXA4VXY1dmJWZjJ5UFRtcTFMc25YRVJNUzl0WTdRVjcxOGEyUzBJdE9HNllhRFFuSUxXdjRNbHk5cllXVURrSk1DZzFqcFVHczNIOXE0OFgyZjBwWV9DVThXcWJTMlEzUQ?oc=5",
-   "title": "Burnham Says Key Homelessness Goal to Be Met by Christmas",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-21T08:10:24+00:00",
-   "seen": "2026-12-23T22:59:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY1Voel84Zk9Cc0JTVGhRRWo5U0tDNm1pY1pJdWZyUi1YQXE3anprZXVkcjkxdG5zT1MtVGZDX3h5RUN0S1J3MTBIQXZsZE5yZDhSc3YzdWhHbnd0M096YW9KUFZ1SEVKeXZSdzd1d094eG5wUTh5ZTg1a3JBQnlkLS1mZjZnX0dxeENrb25Ga2VnYzFTc0FjQUxrM3VKeWZTZHBUdzFBT052RjVDdUVtZDFvc3F0SFo0M3kyaW9B?oc=5",
-   "title": "A Massive Corruption Scandal Is Still Haunting the Philippines",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-21T07:56:00+00:00",
-   "seen": "2026-12-21T08:58:14+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVBSRkFGcldjRkI3azU1LV9oOGhGUl9UR0RCc0F3elN5eFNnRl96SE1rVWJvaWlxVUpDOFplQmxaUEw0eTJDM0RzMHVtMGFscXZCX3lyeVY4a1AzemFLT1ozeEFIaVhfZFk3V2JRNDVQRi1ZandIelpZTlg0SGg2NDRmTXFzamJOSjYxdkFadndMNzllQ05B?oc=5",
-   "title": "Catch up: America blames Russia for Serbia blast; Eisenkot condemns anti-government protests",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-21T06:58:47+00:00",
-   "seen": "2026-12-21T19:00:15+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-   "title": "Gold holds steady as markets await inflation data for Fed rate clues",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-21T06:17:49+00:00",
-   "seen": "2026-12-21T08:58:14+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/20/cohler-and-soon-reply-to-darren-porter/",
-   "title": "Cohler and Soon Reply to Darren Porter",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-21T06:00:00+00:00",
-   "seen": "2026-12-21T08:58:14+00:00",
-   "cats": [
-    "Climate Science",
-    "CO2",
-    "Carbon cycle",
-    "Demetris Koutsoyiannis",
-    "isotope",
-    "Jonathan Cohler",
-    "Keeling",
-    "Willie Soon"
-   ],
-   "note": "Skeptic blog",
-   "description": "A point-by-point reply to Darren Porter at Watts Up With That (December 17, 2026) on Cohler and Soon (2026), Mathematical Falsification of the Fossil-Dominant Hypothesis for Rising Atmospheric CO₂ Using the Keeling Relation, Science of Climate Change 6(4), 81-99.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://wattsupwiththat.com/wp-content/uploads/2026/12/mauna-loa-observatory-co2-monitoring-instrument-panel-featured.webp",
-   "paragraphs": [
-    "WUWT has always maintained that scientific claims should be open to examination, criticism, and rebuttal. That principle applies equally to authors whose conclusions we agree with and those whose conclusions we dispute.",
-    "Following publication of Darren Porter’s critique of the work of Cohler and Soon, we received a request from Mr. Cohler for an opportunity to respond. We agreed, with the reasonable condition that the response meet our editorial standards for professional and civil scientific discourse.",
-    "Mr. Cohler subsequently submitted a revised response addressing those concerns, which we agreed to publish.",
-    "Unfortunately, despite that agreement, Mr. Cohler took to social media to question the identity of our guest author, make personal accusations, and promote the conclusions of an AI chatbot as though they constituted an authoritative scientific judgment. We have also independently confirmed that Cohler and Soon personally solicited others to amplify those accusations. All of this occurred despite our prior agreement to provide him an opportunity to respond.",
-    "We regard such conduct as inappropriate and counterproductive to serious scientific discussion. Scientific disagreements are settled through evidence, reproducible analysis, and reasoned argument; not personal attacks, cartoons, insinuations, or appeals to LLMs as authorities.",
-    "Nevertheless, we are publishing Mr. Cohler’s response as promised, because our commitment to open scientific debate is more important than the conduct of any individual participant.",
-    "Readers are encouraged to examine both arguments, evaluate the evidence, and draw their own conclusions.",
-    "A point-by-point reply to Darren Porter at Watts Up With That (December 17, 2026) on Cohler and Soon (2026), Mathematical Falsification of the Fossil-Dominant Hypothesis for Rising Atmospheric CO₂ Using the Keeling Relation, Science of Climate Change 6(4), 81-99.",
-    "Darren Porter’s guest post at Watts Up With That (December 17, 2026) claims to show that our paper does not falsify fossil-fuel dominance of the rise in atmospheric CO₂. It shows no such thing. Every point it raises was answered before he wrote it, in our published paper and its companion papers.",
-    "Below we take Porter’s arguments in order. For each one we state what he wrote, show why it is wrong, and give the measurement or the arithmetic that settles it."
-   ],
-   "lede": "A point-by-point reply to Darren Porter at Watts Up With That (December 17, 2026) on Cohler and Soon (2026), Mathematical Falsification of the Fossil-Dominant Hypothesis for Rising Atmospheric CO₂ Using the Keeling…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRTBVN3ZjMkhGQ2gzVWpjMm12VHJMbHRKajZOSEZfY1NvOFVRbHBqZGw5ei0xMHdDM3V5MllzMTl4a3oyaHR5eG1NM1JrRnZqdDBqbnYxNkxIekYwQkN2YXo0RGtnYldoQjZ3bkQ3b042cDN1OXpMM1ZtbGlJb1lMTE1WLURNVnJndkdsR2FWZVFSM0x3ZkNxQ0hDVDM0WHZhTkMzbjlFSjVjTWZFWlpyRXBiSUJ4SklGdmZkQQ?oc=5",
-   "title": "Four Chinese tech firms seek up to $275 million in Hong Kong IPOs",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-21T05:47:04+00:00",
-   "seen": "2026-12-21T08:58:14+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd3NIRFUtckFQVXFrNkNrcHAtUEVWN2xUOUtCLTg0eHN4bW82WGJ0QlRQU1Npcl81S3ZRSGRnZ2NkVHR4VkNJN0dINlozQlBGVWJmdHVWLXRZMU1Sc2dHbHQwVnppTmJNU2JWenJKSnJQNllsN2kyUld4LUpyeXRaS2ZLRFpGV2p1endVR2E0U2hvb25YdTIxblZNSHVOYjdzcFI1Q0FUVjROSmRZSU1wdE42SXREc1B2enJ1eA?oc=5",
-   "title": "Mbappe double helps Real Madrid close out 2026 with win over Deportivo",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-21T05:40:36+00:00",
-   "seen": "2026-12-21T08:58:14+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [

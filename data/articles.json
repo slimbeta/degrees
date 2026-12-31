@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T02:44:59+00:00",
+ "updated": "2026-12-31T11:00:02+00:00",
  "briefing": {
-  "headline": "Fossil fuels, Washington and storms",
-  "period": "Dec 24–30",
-  "made": "2026-12-30T16:09:16+00:00",
+  "headline": "Fossil fuels, Washington and drought",
+  "period": "Dec 25–31",
+  "made": "2026-12-31T11:00:02+00:00",
   "bullets": [
    {
     "text": "The government is determined to break Britain’s reliance on volatile fossil fuel markets “once and for all”, an energy minister has said, ahead of a policy-defining decision on the Rosebank oilfield.",
@@ -18,21 +18,15 @@
     "theme": "Washington"
    },
    {
-    "text": "Stop building in risky places, make significant investments in flood adaptation and hurricane research, and assume that you’re on your own — the government isn't coming to help.",
-    "source": "Yale Climate Connections",
-    "url": "https://yaleclimateconnections.org/2026/12/three-key-actions-needed-in-an-era-of-increasing-hurricane-risks/",
-    "theme": "storms"
-   },
-   {
     "text": "The scarlet monkeyflower, common in California, appears to be undergoing rapid evolution to cope with drought.",
     "source": "Yale Climate Connections",
     "url": "https://yaleclimateconnections.org/2026/12/a-bright-red-flower-shows-signs-of-adaptation-to-climate-change/",
     "theme": "drought"
    },
    {
-    "text": "A visual look at a climate-changed year.",
+    "text": "Stop building in risky places, make significant investments in flood adaptation and hurricane research, and assume that you’re on your own — the government isn't coming to help.",
     "source": "Yale Climate Connections",
-    "url": "https://yaleclimateconnections.org/2026/12/stunning-photos-from-a-hot-flooded-and-fiery-2026/",
+    "url": "https://yaleclimateconnections.org/2026/12/three-key-actions-needed-in-an-era-of-increasing-hurricane-risks/",
     "theme": "flooding"
    },
    {
@@ -40,10 +34,210 @@
     "source": "Inside Climate News",
     "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
     "theme": "China"
+   },
+   {
+    "text": "The New Hampshire town of Derry is expected to save millions of dollars after transforming an old garbage dump into a solar farm.",
+    "source": "Yale Climate Connections",
+    "url": "https://yaleclimateconnections.org/2026/12/retired-landfill-shines-with-solar-panels/",
+    "theme": "clean energy"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QTFZmZjJCVUJ4QS1rZUE3YzFPNXhmVHNwaVNGaGhIdWswWTl2QmNpcHU4WlZUb01MbWtfTnBjVHZlSi1ucFJUM0lMTEItUlV6OTlKSTAwMHVaV19McFZj?oc=5",
+   "title": "Today’s revolutionary",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-31T10:59:29+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/31/nesos-balancing-charges-will-nearly-triple-next-year/",
+   "title": "NESO’s Balancing Charges Will Nearly Triple Next Year",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-31T10:04:00+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "cats": [
+    "Climate Economics",
+    "Energy",
+    "Net-Zero",
+    "The Grid",
+    "NESO",
+    "Ofgem",
+    "United Kingdom"
+   ],
+   "note": "Skeptic blog",
+   "description": "NESO are now predicting Balancing Costs of an astonishing £4736 million in 2027/28, which equates to about £170 per household.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/09/analogicus-electricity-4666566.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "The current BSUoS charge is £12.49/MWh, so we are looking at a 264% increase. It is also 40% higher than NESO’s own preliminary projections just three months ago, which hardly gives any confidence about their predictions going forward.",
+    "Just to put NESO’s increased BSUoS charges into perspective, they are going up from £12.49 to £33.07/MWh in April.",
+    "That’s an increase of 2.05p/kWh, an increase of 7.8% on the current OFGEM price cap for retail electricity.",
+    "With the 26% increase in energy tomorrow and the increase for balancing it is worth remembering that the 26% increase is in fact a 36% increase; 10% has been shunted onto general taxation to make it appear less severe."
+   ],
+   "lede": "NESO are now predicting Balancing Costs of an astonishing £4736 million in 2027/28, which equates to about £170 per household."
+  },
+  {
+   "url": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/",
+   "title": "The Caviar Industry’s Criminal Underbelly",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2026-12-31T10:00:00+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "cats": [
+    "Justice & Health",
+    "Caviar",
+    "Endangered Species",
+    "fish",
+    "Food",
+    "illegal fishing",
+    "Romania",
+    "seafood"
+   ],
+   "description": "Demand for wild, illegally sourced caviar is pushing Europe’s sturgeon population to the brink of extinction.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2250398493-1024x683.jpg",
+   "paragraphs": [
+    "At first, nothing seemed amiss when researchers from Romania’s state environmental protection agency approved permits to catch endangered sturgeons in a bid to aid conservation studies last year.",
+    "But the permits weren’t about pursuing scientific research at all. They were cover for a poaching ring hunting the world’s most exclusive delicacy: wild caviar.",
+    "In May 2026, Romanian authorities placed six state employees under judicial control, accusing them of issuing catch licenses to those with no scientific intent. The wave of raids came just weeks after the Romanian Coast Guard and Border Police swept more than 40 separate properties tied to organized poaching gangs.",
+    "Across the Danube Delta—a vast wetland of hidden channels, small reedbed islands and isolated villages—authorities seized over a dozen boat engines and more than 75 illegal fishing nets. From front yards to fridges, they uncovered thick wads of cash and 51 glass jam jars packed to the brim with elusive “black gold”: sturgeon’s eggs sold to wealthy global elites for hundreds and sometimes thousands of dollars per pound.",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Although the involvement of state employees appeared novel, the criminal poaching operation was not. Across Romania, Bulgaria and Ukraine, where the Danube River winds its way from the imposing Iron Gates Dam down to the Black Sea, authorities recorded over 500 sturgeon poaching crimes between 2016 and 2025, according to a July report by the World Wide Fund for Nature.",
+    "In total, enforcement officers confiscated more than 3,300 poached sturgeons in the last decade, alongside more than 13,000 pounds of illegal meat and nearly 600 pounds of caviar, the small black fish eggs that sturgeons produce."
+   ],
+   "lede": "Demand for wild, illegally sourced caviar is pushing Europe’s sturgeon population to the brink of extinction."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+   "title": "Fed tightening sets gold for worst year since 2013",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T09:22:15+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmpzdy1TeVFsaFY3MjlzQ1kxWVFsYXVWMFJIUERjSWJPN1NBY3JqNUVaaWl0ZlVhbFZRbndrbXJkZ0htanpFYWVNLWpLajhuZ0xkRFZGUnVOM1VWQUNSY0J1d1BnZTQzTmZPSm1aX0dCMTk1Qm55M2RIbXE1T3loOHFfaXJXbjNCMkJTRGZBTnRPMFUwOHh1OFY3LXl0cmc?oc=5",
+   "title": "Survivors of Swiss New Year bar fire struggle to heal one year on",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T07:12:09+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/30/u-s-climate-alliance-looking-at-lots-of-new-governors/",
+   "title": "U.S. Climate Alliance looking at lots of new Governors",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-31T06:02:00+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "cats": [
+    "Climate Politics",
+    "Energy",
+    "United Nations",
+    "CFACT",
+    "David Wojick",
+    "Paris agreement",
+    "US Climate Alliance"
+   ],
+   "note": "Skeptic blog",
+   "description": "The Annual Report says nothing about how the Alliance is funded.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/north-carolina-state-capitol-raleigh-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "The Climate Alliance is a well organized coalition of sitting Democrat Governors that have actively pursued a climate policy agenda for their States. The present members are shown via an interactive map on the Coalition homepage. https://usclimatealliance.org/",
+    "Twenty-three State Governors are members plus the Governor of Guam. The Governor of Vermont is a Republican but I am told his membership was forced by the Legislature, even overriding his veto, so he may not be a willing member. The Coalition’s claim to be bipartisan is overstated as all the other Governors are Democrats.",
+    "The election has brought on a lot of new faces. Old members are being replaced as Governor and new States have elected Democrats. There are 14 new Democrat Governors coming onboard plus 3 elections to be held in 2027.",
+    "The impact on the Alliance could be significant. The first issue to watch is who joins and who does not? The Alliance could either gain or lose membership by a wide margin.",
+    "If there are a lot of new member Governors then the interesting issue becomes how the climate policies might change? The Alliance provides comprehensive coverage of what is going on in Member States.",
+    "In fact it often sounds like the States, not the Governors, are members. For example in November the Alliance produced this massive 224 page tome with 996 footnotes:",
+    "It goes into great detail on many climate programs either collectively or in individual States, but there is next to nothing about the member Governors. It is all about State action, including legislation.",
+    "There is even a “Policy Database” of State policy actions that is searchable in several ways including by State, policy category, action type and date range. They boast over 4,200 entries.",
+    "What role the Alliance plays in policy development is unknown although it has a bunch of “Policy Guides” and reports. It certainly supports the communication of crazy new climate policies among the States. It also funds some programs at the State level which may be why Governors join.",
+    "The Alliance Secretariat is headquartered at the offices of the United Nations Foundation, a private charity that funds programs to help the UN. The stated goal of the Alliance is to further the goals of the Paris Agreement to the UN Framework Convention on Climate Change."
+   ],
+   "lede": "The Annual Report says nothing about how the Alliance is funded.",
+   "cop": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenpra2xLRmZBSVM4YnI0M0k5Zk1sMGdVNUdybDdxamRHOE95cXljeTdDcXQ1YnlzeEpOT1F1a0pFeDNlYmd0TUlIOGVHOUVPbW5oZkhmbmRzVVBBU3MxTW90cmpHRmotMkVXSmYtNktSUVMtc0tCN2t6a0h2d2l4dHhyOEN1UUlRT2QxZ3Bla0FzdWtsZmlIVlNQZVJVeEhsRmVUYldBMWFzWVFMdGItYnd5M25TY2hZbE1JNjNRdEU?oc=5",
+   "title": "Malaysian royals' growing influence tests limits of constitutional power",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T05:54:17+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+   "title": "Trump's Taiwan comments become backdrop to annual speech by China's Xi",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T05:42:44+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdXc5NkF2d2hLUWtQOGV0UXI2ZTdvRlpPSU44eVFRYUtLQ3NwMVAyTndaOTVIUVg0cjdFMEVGLWJaeE1uV1M3NlVSYTQzMFZoRFlNYnd5bHQ0U0tJUGQ2dkZyVUNHa2tlT19pVlFHTzVyeWpTeF9WemgzUktEMm1jYXhUUzZIRVl4dERPWTVIaFBBZjZiY0JjMU1qeFM3dWdzV1lQWEdIQWN4ZFdlS1ZuOWNFemNTVkdHVGlkaA?oc=5",
+   "title": "Middle East diesel exports likely hit multi-year low in 2026, data shows",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T05:19:43+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXpEOU1CdW9XYUpYZkpSRE1JaHVyLXhHNjVCY1R3eFB2ME53elpqY3FTVUZSOFJmQUNOMWRRR21aLUVKTDRUZlUtVUJDX3ZHM0RuUW9Ya2s5d19nSlc2MGMtUnRnWjlZZnJwV2o3OTFZa3UwWVcydC1rTDZDSF92ZzNhMlg1NTlvbURZQy1rTlJBb1RRX09adUtIRjdrSG83eTFPYWVaRjRDRXM3?oc=5",
+   "title": "US embassy says Americans in Cuba should consider departing the island",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T04:32:35+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGJGem1XR3ZpTklIMGFsVmM5LUNzUzNzTXFTQmd5enJWMjJiN2dPRFNLWVBZcmFkM3FuV25KU1dUVWstUXdyNjk1ZVNLNVlYelM2UkpKTGJHeHNhYWxRWnB4ams4Y3poM24zTUo2R0NfckJMYmZJQ0hjZVYtbXNEUE04NDIwNFJqQUdVMHQzWEdLTG5DTVdQdFBKTWdZY085T3U4NHh4MXZKVDJfWkVtYlV5NA?oc=5",
+   "title": "China Says Climate Adaptation May Cost Over $500 Billion a Year",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-31T04:21:00+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://wattsupwiththat.com/2026/12/30/aussie-battery-truck-firm-janus-suspends-operations-after-fourth-battery-fire/",
    "title": "Aussie Battery Truck Firm Janus Suspends Operations After Fourth Battery Fire",
@@ -74,6 +268,28 @@
     "I would be suspicious of anything being said by the Janus company: In ancient Roman religion and myth, Janus is the god of beginnings, gates, transitions, time, duality, doorways, passages, frames, and endings. He is usually depicted as having a two-faced head. Two-faced: Hypocritical or double-dealing; deceitful"
    ],
    "lede": "\"... the latest incident has not stalled the company's US-expansion plans ...\""
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWXRhOTFncDBIWGxLTFBVUC1teUNZVFZyRzl4UHRIQlVyT1ItVjI3UnRCLTZ1Sy1feENnU09jNEVpRjFpTEsta2d1N2ZOZzZsajNGMHhRZHJJUUlBbV9pdlUxMl90SlRDSE5TOHpEN2h3SnZoNzlzMERpRHJzTTc1OVFCSGlmMzFKalplbVBRZzlLcmxDdElkT0N3UmtIS0x0UjRHdU9Wbk94YWNoV1RZ?oc=5",
+   "title": "Becerra Replaces Chopra as Chief California Business Regulator",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-31T01:15:00+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ2h5UzE5ZWdVa3NhaWM5QlIxTWlaby1FMUZrMG9JSXVuZEpqQ3pRendCck9lT3d2UGc3MTk4eGxiQ3VBbk9YRXhiWXdxajJ0SFlGWDI2SDNFaG84WHNwRGZyX0x5ZngtM3hob2Jfc2Naa3FfTFJPTU1oN1RQOHdqR1dDdE0tS24wc0J2d2ZxUTVVenhtR004c3hnVXZMdXdOOGRTaUZMLVAtQ2xvNEJQZmtjMFA?oc=5",
+   "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-31T00:12:00+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
@@ -128,6 +344,29 @@
     "Heatwaves can kill people, but cold kills a lot more, including in hot countries like India. Even if the EPN global warming death prediction was right, which I doubt, the number of lives saved by more affordable heating, getting the bureaucrats out of the way of cheap gas, would far outweigh the number of lives lost to global warming."
    ],
    "lede": "Former EPA officials claim 6000 modelled deaths. But how many would affordable winter heating save?"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQektnSEl1N2llMXo2R05qLVlpajBWcmFOeENzTnB5b2JQdzlRd1JocG1qaUtxcTZSVVNGODNETFl4Rk1GcWJMNkFBalN5N0c4cHJyLUR5bEg3RHc2VXp1b0ltZlRtQUhfbm1wRDROMV8wbHZ0RGpZWElFeDhOY2l5TTBuU09jaFpNXzJyaW5EQmtFTEZsQllV?oc=5",
+   "title": "World in Brief: Trump touts “extremely good talks” with Cuba; Russia pummels Kyiv",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T21:20:51+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckoxYkRDQ1FTLTRvWnBxOXNHNktnTmZYak5nSnA4cUVNWDVUNFVVWlc5QVZTc180RVB2ZVhDV3FpVUtTUTR4U19tT0lHb3M4Ym9Zbjlka1dXTFBnZDl1bGpidEtBRk93dnQzVzFZTlFrU0FHeEZxUnlpcUllalFvc2lzSE1DbnMzZVJ2dy1PdnhET2M0MThDNUJCeU1uZ3M?oc=5",
+   "title": "Domyn leads Italy's bid to host EU AI gigafactory",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-30T20:33:00+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
@@ -292,6 +531,17 @@
    "lede": "Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTlBFamFjSE9DUXRaLUUwVDVhSC1JZF9zSlRkaFp5ZkhBMGxVUlZSYjBnRGpVb295R2IzbUhhUEJnUXNLNGthNnFFSzZrME1vb2t0X2hlcWM5cVZpZEc0N1E4Q1h0VUJQcWlucE92anUyWkVhYzJ6TWEteFhxYVRCSXpfZllLTm13Vm5ZSG9VSi1Ua1gxdUFOZTdVMjJkTjlSWHRfNDA3SndsaV9X?oc=5",
+   "title": "The UN’s inability to pick a leader shows a deeper malaise",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T15:57:04+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOck8tM0dlR1RFUmd1QzF0LXo1SUluTmpyWEZJb0NQN2w4UC0xWFRWRHNaX1NCT0NCSXI0NzlIQm9uTklORnpwcWdrREhtNHlxaDZNM2EyRXh5SmdqMnBYOThSclQ2WWdGX2JkMkJoVjgyWHZBWlBfQ3NiZFVWck1QZFphdGNUMTRvVlFZY19aaU1BcmZQWHVJMzVkS0pqcmpoV20wQWI0UVd3aUpUZnBaelpUcDZ2bEdD?oc=5",
    "title": "The UN’s inability to pick a leader shows a deeper malaise",
    "source": "The Economist",
@@ -322,6 +572,61 @@
    "published": "2026-12-30T15:13:50+00:00",
    "seen": "2026-12-30T16:09:16+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aUmhxd0x3UnJ4Z3hwM2dWdjd5aGF2WDhCR19lcjV3cnFlYlpuODI0bjZYQ3ROd3REU2w3T1FqUjBVMlZvcENTbjc3TmpRcWl6Z3VkMzJoQ18xTFFETXhadnpmUnZJaVhXeFhKVnFld0N3U0pCYkhJ?oc=5",
+   "title": "What to watch this week",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T14:30:28+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV3NYYmRLVkNnM3dqUkJVeWJNOFBvdDRpZ1h4UjNONWJEczNwVGF1S3pSRFJ3dVVQV3E0YnJRTnI1b2t1U2ZBSmw1ekR2U0pFQTRUajVreHdCTmlfTTJ1THZWbEExalBKcFh6eFo2MzZJWDVOcU14ZGl6d19NUWpET3paSEwzYUVjWnVJaEQyX1JJZw?oc=5",
+   "title": "Europe’s new deforestation rules will test Asia",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUVpRmo5aVNUZTR5Qndjd1BaakdsZEhYd2tsNWQyV3NPTXVEYzYzU09Ga2dtNjZvaVNuNXY4VlJHRkJ2Qm1XN01zSjRqY2VkRUVrcm9FOExacDZ4WjFNaFh3OXUtVVIxY3NDTG5PWGFWRGNTa1NtMm8temwtQXdWWWp4ems?oc=5",
+   "title": "Takaichi Sanae dials back on defence",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaGZyb3MtSUlyRXFkeDN1YjJxVy1EUC1sQjN0VlJfSWZaaGRGd1lER2dyQ3RKYUg2REw0aFMxNVpOeE13Q3BaVFdVM1ZWeVBzZzlZWnlGWlVJdGJvUmRKMDQxbUtoRnFKZ3dXTFktWWY2cWJ4eXExVHlFY3FiM0FSTWFrWEkyUDJYZ0pES3hLY2tLN04yMFVPeA?oc=5",
+   "title": "The EU is taking aim at outside car manufacturers",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTzZrS1ZHQ1o5Z3pSNmJsdlplU2JoVF90SEZ6ZkhKWUtrUVJBSEtESDdmTnVwbURnMDdsTTJnQVR4cU50UWdtUGNjWU5zUHh5RXRQNi0xQ0NmdE85alZ1UldVdzE5SHV5M3JMb0hMNVlVcC1mWl9XQlpqeDBTSUxRcVg5QUxheGJmTkpJeDdHck9vT0UzTGdzVVV1b1FoQ1NreFZoTWxSYnFaYVRqajUtOTFUcEJWam9QRUszVw?oc=5",
+   "title": "Washington, DC is becoming a monument to Donald Trump’s phoney populism",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2026-12-31T11:00:02+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7769,329 +8074,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDl0cFJrSVZWbU1Fd3kwLWwxV0ItVXRobGV4YXQzNVR5MUpWN2NfMV9ZRFB4M25vZVFuSFhtaEtlSVhpVG9WTF9wU0hRNWdvTzNjOWlZTm8ya3A1TVhReVdDRTE2SVp4UGl0c2ZQSWdvSWVrOUEwb3R2R1JCSE1OWkpqdWFSNU56dWJYd0d5ODR0TXN5TTVSeHRTVTlJLUVWSEZSSk05VjJLcHVMY29qeFNn?oc=5",
-   "title": "A Record El Niño Is Spurring Plans for Coastal Retreat",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-22T14:22:10+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/22/be-thankful-cop31-collapsed-but-be-wary-of-radical-legislators/",
-   "title": "Be thankful COP31 collapsed",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-22T14:04:00+00:00",
-   "seen": "2026-12-22T16:49:48+00:00",
-   "cats": [
-    "Climate Politics",
-    "COP conferences",
-    "Energy",
-    "CFACT",
-    "COP31",
-    "Paul Driessen"
-   ],
-   "note": "Skeptic blog",
-   "description": "The Democrats/Socialists campaigned on “affordability.” But they champion and demand energy and climate policies that will significantly reduce affordability and availability of electricity, transportation fuels and fertilizers, and raise the price of foods, goods and services that rely on electricity, transportation fuels and fertilizers.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/wind-turbines-400kv-power-lines-east-sussex.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Will we have enough for all the people and technologies that need it? Will it be available when we need it: 24/7/365? Will families, businesses, hospitals and other users be able to afford it?",
-    "We truly have much to be thankful for during this Thanksgiving-Hanukkah-Christmas season – including the collapse of COP31, the thirty-first annual Conference Of Parties on the “climate crisis.”",
-    "This time, delegates didn’t even sign a meaningless document agreeing to do something, sometime, to reduce fossil fuel use. Many countries refused to make any such commitments. Indeed, they will use more coal, oil and natural gas – to generate more electricity, power more vehicles, enjoy more petrochemical products, support more economic development, create more jobs, improve more people’s living standards, and end energy poverty.",
-    "However, savoring their Blue Tsunami a week before the COP, 120 US Democrat/Socialist mayors, governors and legislators flew to Turkey – and vowed to renew their efforts on greenhouse gas (GHG) reductions, zero-carbon energy, wind and solar subsidies, and more, once they take control next year. How incredibly ignorant, ironic and arrogant.",
-    "The Democrats/Socialists campaigned on “affordability.” But they champion and demand energy and climate policies that will significantly reduce affordability and availability of electricity, transportation fuels and fertilizers, and raise the price of foods, goods and services that rely on electricity, transportation fuels and fertilizers. That’s everything we make, eat, drive, fly, buy and do. Focus on electricity:",
-    "Every megawatt of intermittent wind and solar must be backed up, replicated by a megawatt of coal, natural gas or nuclear electricity (or fire-prone grid-scale batteries) that will actually be available when needed. Otherwise, we’ll have to shut down our lighting, heating, air conditioning, cooking, entertainment, schools, factories, hospitals, offices, traffic, airports, computers, data centers, water treatment plants, and civilization … every time wind and sunshine take a hiatus.",
-    "Democrats/Socialists also campaigned on protecting the environment. But wind and solar power require nine to fourteen times more raw materials per megawatt than combined-cycle natural gas power plants. That means mining, processing and manufacturing – using fossil fuels and emitting GHGs and toxic pollutants, in quantities unprecedented in human history. And then we have to bury billions of tons of nonrecyclable wind, solar and battery trash. It is nonrenewable and unsustainable.",
-    "This wrecks millions of acres of agricultural, scenic and wildlife habitat land; kills millions of birds, bats and other wildlife; and adds trillions of dollars in extra costs.",
-    "That’s money we wouldn’t have to spend – and impacts we could avoid – if we simply built coal, gas and nuclear power plants, and didn’t bother with virtue-signaling wind, solar, battery and ultra-long transmission line installations.",
-    "You wonder why your electricity bills keep going up? Why your public service commissions keep approving additional rate hikes, including approvals right after the 2026 elections? Renewable energy mandates, subsidies and realities are the predominant reason. But here’s another kicker."
-   ],
-   "lede": "The Democrats/Socialists campaigned on “affordability.”",
-   "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHRacjd0NE56R0ZuNks5M2lFOGNUam1pbmZiWVdwb0tueWxyUmxZaG1ua0lzNTA4NW55NXZiMnY5cTQ1UkNvS2xEMGxFaFF6N0ZlT2huYkZpb3ozQUdGSnNDY1NUTmhUZWZ5eG1hMjdGVTY3SXVaSkdWM08xVGgzYnJmaHAzMDJkZXBwa2piX1dDQ1AwUFQ5Y3JabjFEVkw3V0NCcXJRWQ?oc=5",
-   "title": "Gunmen kill 24, abduct at least 40 in northern Nigeria attacks",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-22T13:36:17+00:00",
-   "seen": "2026-12-23T02:24:51+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd19pbHllcVlJY1ZPZHBmVlVMaGJfX0RLNS05U2t6UW10Z05VYjZ2TEpaNFBtY2djV1c3eUNVYndwMVAtU2lQYUxGRTZkX0pKX0lzTEF5NmxVeWVQaWY5VDlPMmJnTDFubkpzc0QwVmdITGN3OWlZVFo2LVBIaHhUc0ZHV09zdW16d1BoWmZKWDJyZ1VHdkNDSWxXRzRCTHNoNEh0OVdZWl9iNDJpX3RJcHRLMVZKVkQ5TC1xTzBmck0tN3JVeVU4?oc=5",
-   "title": "California Towns Face an Unthinkable Move Away From the Wave-Battered Coast",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-22T13:30:12+00:00",
-   "seen": "2026-12-22T22:00:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWx5NGdOeUU3TlhIM0NocEZMU0xoTmI5YjZIM0lsQzQ2SXU5QkJ3TkhSdGRDT244NHVSdms5aVRCOWR3djc1QWZlYzYyeExpa01XZHQ0a0FsWGZJd1ktX1dXZ2VJS0pEeFFoMjlzS29ralFSdEpQZnZkX2lHMVFWelJqbFRlVW1XN2ZUNjlXYmF0c2RlLVFld2Z1LXpWMVQ3SWNHZ2RkVjk?oc=5",
-   "title": "The quirky streamers growing twice as fast as Netflix and co",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-22T13:15:45+00:00",
-   "seen": "2026-12-22T22:00:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfY1RxX3doNEJpeHJaMnZraFc0eW96T1F4X0w5SHJqdHRkSFN1SExfWGJmN09fN1RsdTV4cmRZRllPNDNTTmZfVHNwOEc0Wl9VYmhHcGJjNmZ2Y2trNnd6NW1CenptWFRuRUt0R2J5MlhwdmVGWFJ6WUxZajFJMzQ?oc=5",
-   "title": "Can Britain get ready for war?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-22T13:07:44+00:00",
-   "seen": "2026-12-22T22:00:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdzdtMkw3cHFsbXc1cE9HWUh3c3pZeW1ZY3VpODdsMlotSl9TMjd1eDk5QkN3UzRQV2QyVWlQcjFyUjAyZ3RDdnl2WU9kZGZJWFNIQ3JZSmp2Wm1DWHBNMHA0Vk9GZDZkN2stM0p3N2ZxMnk5SjBFN09Zd3VVdFI2bURnRVF4VEh3U2ZrM09LX3NFUUJLTVZCbQ?oc=5",
-   "title": "How expensive will Christmas be this year?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-22T12:47:58+00:00",
-   "seen": "2026-12-22T22:00:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0U1aVNUU2Y5dUpQbWZKdm0zT0g1ZDZFZFpGWVQwc1J3TlJpTWp5RW44c3luWmpUMzhVOUVKNUhSVEJmYXJtYldDV2FSMkx5c0V4dnpIVVZuNWlQZE41d09UX25MMmZkaGotLTAwZnBCd3Y1TXEwLTZzSF93eDVRZFhTanN3WWVlbWxlYzB6WXp6QkFXY0pSclJ4ekF6ZWhNUWt3MW8zcDdqRUc4?oc=5",
-   "title": "Squeeze threatens LME aluminium benchmark status, sources say",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-22T12:44:58+00:00",
-   "seen": "2026-12-22T22:00:00+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXdIZHVNU2NUZF9kMF9WMTYwclJGVGQtaTdhWERCQl93UlVOWVFRYVE1Zm1nSk1tTFlpQXFwQjBIZW5UNi02TENaYkhEaHIwQzhPTzRWa1VybUE0NEZ1cUJlTzNDTUhLSzhFT3JXNlBjS244MFUyblc0WDVFd0V1UzZsODA3OHFUWno1OFhEUXV3TmF3SUhzQldJZG9GZlJPNTdKWmVIeDhYMmJLMzY3Rw?oc=5",
-   "title": "Aluminum’s 50-Day Squeeze Puts LME Under Growing Pressure",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-22T12:22:31+00:00",
-   "seen": "2026-12-29T11:02:36+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVE0yamxHS2o1WURZUmNkRTFBczctMzJseWllb25URWVkWGtPeWZrT3ZmeUpiWmJmMm1mTXFfTlZSbHJidjdOZlRTcV9DX3dHbHk0QkI0M2Q2MXE1c0J4Qm5YLTg1RUx1S1R6QkdZN1c2ZVRiUHduUkphTnAyc3NlcTBMMFBDaU1QU1g5MlVyMmxSNVF2R0ktZl92cDFOYlF6N1E?oc=5",
-   "title": "Senegal needs $6.55 billion in creditor relief through 2029, IMF says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-22T12:13:00+00:00",
-   "seen": "2026-12-22T16:49:48+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX05feVU0ZzlVZ3lUbUZudzFLeTlxU2x6NkM1WHNTVC1EMnZaaVJpODF2endIbURhdU5pbWl0RVFHQjNVY0NKZ3JETm9Na2tFYjM3UW8weTI0SGJtb2RhdjJJZzRXNEowMTJJZFVlWDRNNnRvMlVIUlllTWpjRWFnQThKbE5hN2Y0QURickdYdVpFdTRYaWc4cUs1YkFLdHQzcWp3LVV1YXRkV0Q4Vk9z?oc=5",
-   "title": "Germany’s Debt Binge Puts Its Coveted AAA Rating to the Test",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-22T12:00:01+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/truly-shocking-warming-seas-bring-devastating-blow-to-the-worlds-second-largest-barrier-reef/",
-   "title": "‘Truly shocking’: Warming seas bring devastating blow to the world’s second-largest barrier reef",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-22T12:00:00+00:00",
-   "seen": "2026-12-22T16:49:48+00:00",
-   "cats": [
-    "Feature Article",
-    "Oceans",
-    "Weather Extremes",
-    "Mexico",
-    "Tree Meinch"
-   ],
-   "description": "The Caribbean Sea’s Mesoamerican Barrier Reef lost nearly half its coral coverage in two years.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://yaleclimateconnections.org/wp-content/uploads/2026/12/GettyImages-1043955264-scaled.jpg",
-   "paragraphs": [
-    "The world’s second-longest barrier reef — running along hundreds of miles of Caribbean coastline in Mexico, Belize, Guatemala, and Honduras — has suffered a dramatic loss in coral coverage, according to a report released in December 2026 by the Healthy Reefs Initiative, an international alliance of reef monitors and protectors.",
-    "Coral coverage on the Mesoamerican Barrier Reef decreased by 47% between 2023 and 2025, the report says. This die-off corresponds with the fourth mass coral bleaching event caused by heat stress as ocean temperatures reach historic highs.",
-    "Out of more than 300 reef sites assessed in the region, nearly eight in 10 were ranked in critical or poor condition. Roughly half the sites experienced severe bleaching, which often leads to coral death.",
-    "“We witnessed the most severe, unprecedented and truly shocking event,” said Israel Muñiz-Castillo, marine science officer at the Healthy Reefs Initiative. “This was a heat stress that had never been observed before.”",
-    "Bleaching is a stress response in these complex animal organisms in which they reject tiny algae that live within them and provide food, energy, and protection. The white coral skeleton remains alive for a while but is vulnerable to die-off.",
-    "The bleaching event described in the report officially ended in mid-2025, but the 2026 El Niño weather pattern is now delivering record-setting heat and major bleaching in the Pacific Ocean. The effects are expected to expand to the Caribbean waters in 2027, likely dealing an additional blow to the Mesoamerican and other depleted reefs in the region.",
-    "Every major El Niño in the past three decades has corresponded with a mass coral bleaching event.",
-    "Starting with the world’s first documented mass bleaching event in 1997, four such events have occurred in less than 30 years: the one in 1997-98, another in 2009-2010, then 2014-2017, and 2023-2025.",
-    "The last two events both set records as the worst ever recorded. The 2023-2025 heat-induced bleaching affected about 84% of the world’s total coral reef area. Now the likelihood is growing that the major 2026-2027 El Niño system will cause a fifth mass bleaching.",
-    "The frequency of prolonged ocean heat can be deadly for reefs because they often need at least a decade of healthy conditions to recover from major bleaching and die-off."
-   ],
-   "lede": "The Caribbean Sea’s Mesoamerican Barrier Reef lost nearly half its coral coverage in two years."
-  },
-  {
-   "url": "https://yaleclimateconnections.org/2026/12/climate-change-is-a-factor-in-lake-powells-erratic-water-levels/",
-   "title": "Climate change is a factor in Lake Powell’s erratic water levels",
-   "source": "Yale Climate Connections",
-   "desk": "science",
-   "published": "2026-12-22T11:59:00+00:00",
-   "seen": "2026-12-22T16:49:48+00:00",
-   "cats": [
-    "Audio",
-    "Weather Extremes",
-    "Why we care",
-    "drought",
-    "flood",
-    "United States"
-   ],
-   "description": "The lake dropped to its lowest level ever in September 2026 before torrential rains partially refilled it.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/122226_powell_1600.jpg?fit=1600%2C900&ssl=1",
-   "paragraphs": [
-    "This past September, Lake Powell – along the border of Utah and Arizona – dropped to its lowest level on record.",
-    "He says this vast reservoir along the Colorado River gets most of its water from mountain snowmelt.",
-    "But as the climate warms, that snowpack is shrinking. And the water in Lake Powell is being used faster than it can be replenished.",
-    "In September, the water level fell precariously close to the elevation at which the reservoir’s hydroelectric dam can no longer generate power.",
-    "Then in October, torrential rain caused major flooding in the region. For many communities, it was a disaster.",
-    "Schmidt: “What that really means is that when we get to the end of winter, … we will not be in the acutely dire conditions that we thought we were going to be in.”",
-    "But Schmidt says that the long-term water crisis continues, and the Colorado River system remains perilously close to the edge of the cliff."
-   ],
-   "lede": "The lake dropped to its lowest level ever in September 2026 before torrential rains partially refilled it."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcVd0aFZCZGhOSEFmenRtcjRXVVN6T09IRy04YzVFWUNBUElQeGxRS3g5WjN2UjZtaU96V2JOaXpld0puZGpEYVFzNHNNU0cwMk5ZVG1EVlVtdzRaRFFTSy1yNjhOTGhNNThES1RLbWhtRlJiM3JSWWpKMGVjbFo5X1FuUXd1QXppQ3RoazFrYndaSENPcUJKMjQ4SXRZUjc0V0I4cmVTTQ?oc=5",
-   "title": "CapitaLand’s Singapore Loyalty App Says Services Down",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-22T11:52:42+00:00",
-   "seen": "2026-12-24T18:46:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUWx4UTZ4Y042OGw3aXJoeTZiS2hyb1pJSzA2cGFtbFFQQWd6Y2ZnUG1kcGNiZUhndXI1eWRIeHYzSGNDdG5POUMza0g4WmJUMGVzVkF2ZE9haXltbmk1WjI5RnJ4TjdKM3Y3MWhDRm43ZHJkS2preksxX0NCazBzYUp4VklHa3JJMTVzME14eEJ0eVlVTERrUWF4SmFRSW02N2dyb1dQaWFSUDlhMXdKSl9WVXpCcVBTQlV4MjRvWWF3Nm9x?oc=5",
-   "title": "India's RBI consults banks on rebuilding FX reserves without hurting rupee, sources say",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-22T11:12:49+00:00",
-   "seen": "2026-12-23T17:21:16+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMlRSNDlqdGRSSDlibFdCM21ndEI5M202amt6NHllRmlSQzQtTUk3Tm4tczVHb0tNeWRpTXZCakFTNldYSXNzbENqTVhLR0JYQzlUYmZYZzZEYldwTUpRUHEzemxUMTQzZnQ3TEg5bElsUEZyUEtRTDBXTEE4WXp5YkRtOFJTSVQyNDZMNTZScDlyMk94TmM5R1FuZUxNZHR4R2NIOGRJal9qd2c2dUF6aGVWTU9idw?oc=5",
-   "title": "Chile Local Corporate Bond Issuance Climbs to Highest Since 2019",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-22T11:00:00+00:00",
-   "seen": "2026-12-28T08:10:44+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZHFoRVFvUEMySE41THp3NVVaNVFyUjdzUVByV0hZa013X2FZMTh5dFIwS2VMMVJTOGtaU2pOMVpsamxyX1RidVYzaWlXR0lHT2V4M0dGVF9oRE8weUhScVZBc2FZaVZnelZBSlZDLU1HVTY0TEtuUjM4YjdyOUZCQ0lhQ2NfOGVYTXdpejh5bTBaWDhFNUhFUGdoOTNiUnAxUFAtNmxZcmZXSVh5eWRsTFhPaGw?oc=5",
-   "title": "Cocoa Markets Misread El Niño Hit on Ecuador, Export Group Warns",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-22T11:00:00+00:00",
-   "seen": "2026-12-23T02:24:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEFJN3dScEZRTVQ4eHU1XzNEMGx1Z1A1TTFwOUxuMUhVR3kyNVBIUzQ4Z3FpWVlHQ1pNakVFUWZfc1NVcDRUaEQ4Y1NzTHhxUmN1UWE0SVBtM2FJc01Ba1AzVklxOVB0blNVYVhhNWgtc1l3TlBMUzBhT1dXazR5dmYtSXNtVFExcVpJYmE1WHVCQXNaR0hDMzZ5OGJubEtwTkJiWG9TbGFxak0yR2ZVaGY4cVgwSkgzQXc?oc=5",
-   "title": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-22T10:45:42+00:00",
-   "seen": "2026-12-22T16:49:48+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWnc5ZTBPaFN3YkF0RHRQejRDMkE1WDJUV2dVaWtWelk1ZnJJbkQ1a3VMZWhGZHhXdFlXS0I5YVdobENpODRZWDB6TlM3b21BZVFWMW9Cd3h3RzJBZXNBa0xJaFJKTHd5cFl3aTQ1S2FtTjRyakZXSFFaNE81NzFCZGRNcUN0MVU?oc=5",
-   "title": "Leaf support: books to give us hope",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-22T10:30:00+00:00",
-   "seen": "2026-12-23T02:24:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMlhCd2hNTGNvYklkYm1UTkNkOEhuUTExR3Z5NU9XeERPWFY5ZWl4NmFtaTNEcUR2eGJWN3FVZXhmU2RFVTE4SE42QWxtQXpFOXRTRWdXaHQzVWlod2pwX0JMa1FkdkYxX005TDFKWS1kaHZjZEw5T1RBSzVqUnE0b1R5MjcwRGt1d00ydnBJczJjRm5vbTRsVzdTWTFVaHozUTEzWUpYeWtjbnRPWm04?oc=5",
-   "title": "The Growing Gamble of Booking a Ski Vacation",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-22T10:15:12+00:00",
-   "seen": "2026-12-22T16:49:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/22/normalised-us-hurricane-damage-1900-to-2026/",
-   "title": "Normalised US Hurricane Damage 1900 to 2026",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-22T10:05:00+00:00",
-   "seen": "2026-12-22T16:49:48+00:00",
-   "cats": [
-    "extreme weather",
-    "hurricanes",
-    "Hurricane damage",
-    "Hurricanes",
-    "Paul Homewood",
-    "Roger Pielke Jr."
-   ],
-   "note": "Skeptic blog",
-   "description": "There was only one US landfalling hurricane this year, Isaias, with provisional damage of only $3.8 billion, so the final trends will vary little:",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/normalised-us-hurricane-damage-1900-2026-homewood-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Roger Pielke Jr has published the latest provisional US hurricane damage analysis for this year.",
-    "We find no statistically significant trend in normalized losses from any start year. Researchers looking for an upward trend have the best odds with a start in the quiet 1970s or 1980s, and even with those start years we find no significant trend.",
-    "We also find no significant trend in the number of hurricane landfalls or major hurricane landfalls from any start year.",
-    "It’s worth reading his full Substack post, as it offers great insight into the process of normalisation.",
-    "Possibly because he doesn’t want to be burnt at the stake, again. === I would have thought that number of hurricane landfalls is a better guide to trends than monetary values. Hurricanes are not real estate agents that know the variations in real estate values.",
-    "And isn’t the Poisson distribution a good guide to the likelihood of “n” hurricanes next year? A statistical distribution with a low of zero and an unlimited high occurrence. It worked Ok for predicting the number of deaths due to horse kicks in the Prussian army; and annual air crashes.",
-    "The only hurricane I can remember was the one that hit England in 1987, made all the more memorable by Michael Fish’ weather forecast that evening.",
-    "What has been normalised is an accelerating rate of managed decline. Now that Miliband is FS he has forsaken net zero for pissing the world off, instead.",
-    "Mad Ed has sided with Hamas and placed sanctions on a vital – for terrorism related intel – ally. And now he’s flexing his Fabian marxist principles at the UN…",
-    "…another candidate has also emerged: UAE diplomat Lana Nusseibeh. Not only is she not opposed by the US, Russia or China, she has even managed the rare feat of being praised as a diplomat by both the Palestinian and the Israeli UN delegations. Danny Danon, Israel’s UN ambassador, called her ‘a skilled diplomat’ with the tools to lead the UN, and the Palestinians formally endorsed her in October."
-   ],
-   "lede": "Roger Pielke Jr has published the latest provisional US hurricane damage analysis for this year."
   }
  ],
  "dropped": [

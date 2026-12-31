@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:07:34+00:00",
+ "updated": "2026-12-31T02:44:59+00:00",
  "briefing": {
   "headline": "Fossil fuels, Washington and storms",
   "period": "Dec 24–30",
@@ -45,6 +45,61 @@
  },
  "articles": [
   {
+   "url": "https://wattsupwiththat.com/2026/12/30/aussie-battery-truck-firm-janus-suspends-operations-after-fourth-battery-fire/",
+   "title": "Aussie Battery Truck Firm Janus Suspends Operations After Fourth Battery Fire",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-31T02:00:00+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
+   "cats": [
+    "Electric Vehicles",
+    "Opinion",
+    "Janus"
+   ],
+   "note": "Skeptic blog",
+   "description": "\"... the latest incident has not stalled the company's US-expansion plans ...\"",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/Janus-Lithium-Ion-Truck-Fire.webp?fit=800%2C400&quality=75&ssl=1",
+   "paragraphs": [
+    "Janus Electric, which recently won millions in taxpayer funding, has announced a “thermal event” sparked a fire at a Moorebank charging station in Sydney’s west on Sunday.",
+    "Initial investigations pointed to an old battery as the likely cause of the blaze, it said in a statement to the Australian Stock Exchange.",
+    "“Janus does not expect the incident to affect its Melbourne–Newcastle battery-swap corridor project, which will use new-generation battery technology,” a company spokesperson told the ABC today. …",
+    "This is the fourth time in as many years that Janus Electric has had to address similar issues. …",
+    "“The company plans to continue its staged rollout and testing in the United States, subject to additional safety checks,” the ASX statement said.",
+    "Obviously credit to Janus management for taking prompt action to ensure safety. But I sure hope someone has mentioned these “thermal events” to US based insurers, who will be expected to underwrite the risk of future “thermal events”.",
+    "Apart from the fire risk, medical tort lawyers could have a field day suing for long term health impacts of being exposed to toxic lithium fumes from a truck battery size lump of lithium, which can include short, medium and occasionally long term dementia like symptoms.",
+    "A good many therapists are unwilling to risk using lithium to treat bipolar patients, as the therapeutic and the toxic dose are too close. And the side effects are rather nasty.",
+    "For sure. Thankfully those effects are usually reversible within weeks of correcting the dose, but according to the medical information I reviewed occasionally people suffer long term persistent complications, including long term dementia like symptoms. Scary enough so if you see a lithium fire, run the other direction.",
+    "I would be suspicious of anything being said by the Janus company: In ancient Roman religion and myth, Janus is the god of beginnings, gates, transitions, time, duality, doorways, passages, frames, and endings. He is usually depicted as having a two-faced head. Two-faced: Hypocritical or double-dealing; deceitful"
+   ],
+   "lede": "\"... the latest incident has not stalled the company's US-expansion plans ...\""
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
+   "title": "Yemen's Houthis urge evacuation of Riyadh commercial tower, say it is a target",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-30T23:32:56+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb2dlMGwySUdGZnBrMVFXTDJ6djZwaDBoQXBYSnNFMlp3ZS1qZmRXYkJrLVZMZlZYakxGUGJfN0xEWDFtMWw2cWpoVjVUR1Q1V2RKa3VvaWVyWlJiZHRhOXRCcndlQzItWEVHbHgwUzJtX3B6Q2ZNM19JUHFQQl9mb1FoczJwWWZ5Rng2OHBvakFWT2h3RXNybUNmbmlKU1JIaGwyVnRCaFJQNXZpWEgwZ3ZtU0dZcEZwNXRSTllBaVZCUU1NcHc?oc=5",
+   "title": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva",
+   "source": "Associated Press",
+   "desk": "reporting",
+   "published": "2026-12-30T22:26:00+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/30/fake-climate-deaths-vs-real-cost-of-living-savings/",
    "title": "Fake Climate Deaths vs Real Cost of Living Savings",
    "source": "Watts Up With That",
@@ -73,6 +128,29 @@
     "Heatwaves can kill people, but cold kills a lot more, including in hot countries like India. Even if the EPN global warming death prediction was right, which I doubt, the number of lives saved by more affordable heating, getting the bureaucrats out of the way of cheap gas, would far outweigh the number of lives lost to global warming."
    ],
    "lede": "Former EPA officials claim 6000 modelled deaths. But how many would affordable winter heating save?"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+   "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-30T19:48:36+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc056QmZFU1gtYkFCa1JYcWpzUFNEM3Y1bVBVV084Z3hYRlY3SmlPbElPUG43Wnlyb2dCalo2azhTNTNHRnhZZVJObjVocU5YM24xYzI4dzhVYm9ZVExXWmt0RS1WZTFtVENobU9rVmhkY1AtSHNpV1BpcXBsNXFadnVUTy0?oc=5",
+   "title": "What was the biggest news of 2026?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T19:34:10+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
@@ -134,12 +212,35 @@
    "lede": "Ice cores have already provided evidence that CO2 spikes lag temperature ones. This new study adds to the evidence."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1QxQlg4VVVMSk1MaHNORGtoOE1yYmFMb1RsR1k2YjRjbGV2QTdOUklnakhkRF9ONXNXdW1hbGlqVEJ3aDVSMHlWNm1fUnRpVHhvTDYydkFsN21qNXlhRkp3N01ITnExQ2NpZXdKOVEweW1kMVRSN2QyZEV4ajFpTVpZbzUzWm9RekpPLUVOWm5vN3BXM1NB?oc=5",
+   "title": "World in Brief: Trump touts “extremely good talks” with Cuba; the dollar caps its best year since 2024",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T17:29:12+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHE5Si0xWjM5SnJpNWpMT2YyX1lHVjZRbFhoVkI1X2JpeHAzVThmYWo2R3lRcnAzNU5nak9NMnhwYmZYZTI3UGNIZXIxT01OcVItYVcyOFp4bmZjREtsb2NpZ3B3MHdlSS1jV0ZpWjdlb1dwaUtyX3ExUW0zd0dfbFRhRDVCamk5ODVXcFE0cTJpSWlQWmhmN2NCY1d1S3JkaDBiWC1wa055dXI2dk5Xb3lhR016Y2NBWVBZ?oc=5",
    "title": "Meta drops appeal against €25 million fine for Italy election data collection",
    "source": "Reuters",
    "desk": "reporting",
    "published": "2026-12-30T17:22:54+00:00",
    "seen": "2026-12-30T22:07:34+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGJhdGY1NlZXMFpDb2Y1M2R4aG04TmxmRExPeENMUGVGcGZaSWVrZ1U1aU1CblRNWktfUzBYSEJVS2pMdUphazhybjdNUHg1anZ3NURzUXNxbnh5SjhBMXdMRHdVWXRzQmxVS1dpU2NkTWlxeWRrWVJZR0lqU1RHQ0lnRGN4ZUJJMWY0Z0xqNDZsb1NFaDBQTDVEd3V2SlRsUUlVSGg1ODM3bUpnb3pxQ3hzSVVqTEJUUkRRZnRWMHEzenhzcFFr?oc=5",
+   "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-30T16:45:46+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -202,6 +303,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
+   "title": "What we know about the hack that hit Google's AI models",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-30T15:27:29+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5",
    "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
    "source": "Reuters",
@@ -209,6 +322,50 @@
    "published": "2026-12-30T15:13:50+00:00",
    "seen": "2026-12-30T16:09:16+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGFOSlM5RDZiOHlFV1VNUGk1WWdvcG5hNW5ZTTRiRmNhdTZ1MHBpcG1VcXQxeHhVXzFnci1XOW9aQVN5cGNZUThpQlFBRENvRFloUVkxejFHdEJZdkhWbC02cl9aamRsc1N0WmFOR1lTTFItXzktUFoxYy1uNVNDQlhscF9LOW9YVVgxSw?oc=5",
+   "title": "Should Britain change its voting system?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZDZxUGtSc2hrblRSTUxDSFc4T09yb05Ib0I0N1BXaVRSWW12cmZ3bEpDSm94Wnl5LXg2R2pFUWR2OEJjZ201elpRRmxkT0lwTV93Y3cxSW1JM3pQbWNCTTFPWnhVc3VBZ1RldkVjS2x1Ylljb2dneWdtNjhiNFNETFg3R0d4dw?oc=5",
+   "title": "The fight over MAGA staffers",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaDZPRnBiRkJ5d0pYRGlRdFVzUkMtYTZyV3E1Ty1DZEFjLTdJZUVpZmpBT01mT09TdUJ3cExTSGw4QjlIckViLTlqdlhlbmpMdW9HUU94bjBPbEFUVG5RWVJGajRsOXRmV3BPRE43ZlA3d1R5ZHhvWHQ2S3B0U29vemFXSWIxRlR0M1dVSy1sb01WdUZla2JxdW5sbkljMWVlbTNKZlo4SWhxakpLbVJyMnU2VnE1QQ?oc=5",
+   "title": "Middle powers must stop acting as mere spectators of the AI race",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDU0FvSUlZbFlnUGtsb1d4cHFWMGVYS29saldoNHF1MmR3eTZvNHc2Ny1GRWlueWJhTlNSRjZrdS1mREpGWl9PalhvLTJ3Z2VUVlVOSllLMFJrbml2cUdZTm9QYlpMUnNsWmNTVGVrbXNNaERZRTk0cGZLU0Q?oc=5",
+   "title": "Big tobacco’s last big deal",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -393,6 +550,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObE1uV0pQX3JkWERfUC1FQ3l6RXQwTk9WOGZXM2U3OXNtdEdjMkdoLVZ2cXo0Y1ZCMWxQcUw2LXdPb1BUYVh1XzlYREJWa0xsOWtYckxhV0dWWVBYOVNGam9SNXVnV2w3OEk3U0U1ekJZeDFCOEo2Q1h1YW5jV2ZYbVdyUERNMTRSemNpM2VQY29GNjZZdjFSRWRaOXlkaWUxM0RpMDhiM2lqQVN3OEJKbA?oc=5",
+   "title": "Israel to advance settlement expansion plans in the occupied West Bank",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-30T12:42:09+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanluZFhKcFF1WU5QRXQtNWJWV2lKeXVsRlhLcTZFQXVfUm1lUEhmdkZpZ2NERmFfalMzYTgwWEExTndKWW1mY2RIQ2tTRXVUR2E2cHlyXy1xOFBUWTRwS0czeEZyaElOZVhHWVRpc005algySHV4VkFNdmkwenNRWFcyX1dfTVhaTWhKUDBTYTd4dXVvVkR4YnhB?oc=5",
    "title": "UN experts condemn US military strikes on Cuba",
    "source": "Reuters",
@@ -470,6 +639,17 @@
    "lede": "The New Hampshire town of Derry is expected to save millions of dollars after transforming an old garbage dump into a solar farm."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuV2htejVzWVNxQkhNemczdGo3eVNPOUtZNzRqemRUZlhqYzFLVjNCX0RZRERiWDE4MFVXRU9QMmxMZUNkSERQQnVLeHlYVGRUTGhjdkZfTEFlYy1sVnpBeFIwdEtJbUxOX1Q0UnZnSjF6d0MzSXB3Y2xmbGpDZw?oc=5",
+   "title": "Taxing is hard. Even in China",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T11:56:46+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdE03QU5oa00wNzZtWFpGTkFrZnVjWXB0dV9Ca2s4TS1UMFB5Z0RSbGNLZHE1Z1pxX0owNC01ZkVNeTlNZ1BPRUNtOXVWSmFDejByVko1TzdpTzFfME55QXFHX0FEbmZDN1JUdFNCc0h2SHVTOE1SZFh5SEhMSEtJMGRDR0RXcWtHZFdCcHFoUmttbUxtRUxOOUcwY2pyWmVvVGZKWjJ5VkpLMkhEZmtYUm1n?oc=5",
    "title": "China's diesel exports to surge in January, gasoline to dip, sources say",
    "source": "Reuters",
@@ -532,6 +712,18 @@
    "desk": "reporting",
    "published": "2026-12-30T11:03:44+00:00",
    "seen": "2026-12-30T16:09:16+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
+   "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-30T10:33:23+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -622,6 +814,17 @@
    "desk": "reporting",
    "published": "2026-12-30T10:00:26+00:00",
    "seen": "2026-12-30T16:09:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmI2TUdmcnBnelZQWnBTejlzeDNBNGM3Z091SmozTW1VX0ZfYm1ucjlLR1JlUS0tbVFDSmdwMU5QZ3ZicGNRejdmclJWemdmQ3hIZ2p2LUFnS0o2T29QekhIWEFQVkFWbDE5MUJxZUF0alBBYW5NRXpRZGVkMmhZUWxzMXoyLTFZTWMzV1RTTjVEbkwtbHpNeFlCbw?oc=5",
+   "title": "Will Donald Trump launch more strikes on Cuba?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T09:55:09+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1084,6 +1287,17 @@
     "Missions within this program improve our understanding of fundamental physical processes that exist throughout the universe. Our stellar atmosphere contains rapidly flowing plasma-the solar wind-that creates a cavity in the galaxy called the heliosphere, which extends hundreds of times further than the distance between the Sun and the Earth. Because the Sun's output is highly variable in location, intensity, and time, the near-space environment of the Earth and other planets is profoundly dynamic, and hosts numerous phenomena that can be examined in detail by instruments on spacecraft. We have in essence a laboratory in our own backyard for examining fundamental processes seen at other planets and in other stellar settings. STP missions address unsolved scientific questions about critical physics that determines the mass, momentum, and energy flow within the interconnected Sun-heliosphere-Earth system. The knowledge gained from the focused science approach of the STP missions is critical to advancing Heliophysics science. STP missions currently in operations include the following:"
    ],
    "lede": "Missions within this program improve our understanding of fundamental physical processes that exist throughout the universe."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTWtqQTlkaVVkNDFYOU82dDNyTU1XS1FTR3NiZ0hoYUkxaXNrdTd6OE1HU2RXSDZzSkhlMlJ5ZDlTa3VfVTJnU3hpdzBHNFQtR2QtMFdBaXlNS1hQMzBjemtVbG1QdVlHUFR5UmFCMzZjWUFVbm56dnY0UUZ1V1M2MzA1a2VzMHlGQUZXNnR1empneUlyZldNbGtyMGtrSjNiUnNqYmdiU2tyUmpxZThyZjJOcHdVblVuQjdQQUYyWDV1WnNxUkR2MFVn?oc=5",
+   "title": "Voters in Europe Keep Turning Back to the Right",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-29T16:27:22+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
@@ -2151,6 +2365,17 @@
    "published": "2026-12-28T16:49:00+00:00",
    "seen": "2026-12-28T19:04:54+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFRDVWxBclFnWEFaVkJqbkh5VmhZa2x2WkZQalpqQ2RrU2kwaXFKQ1lzUXJLMUxfUlcyaHdwZERMWUhDaVB6LWxQY1plcUtFa255bEZUbmgxOHFaUkRhSkg2a1ZGZE1sdUJERV9kMXNDSElpMFdwSzZCRDFTVnotOHFJT01qYUZ0N3g3ZVN0c0JIb05IbnBVTTdrZ1lSc1JtQl9XNHBYVExDQzVrSVRj?oc=5",
+   "title": "Wealth Taxes Were a Dud. They’re Also Inevitable",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-28T16:27:35+00:00",
+   "seen": "2026-12-31T02:44:59+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7867,299 +8092,6 @@
     "…another candidate has also emerged: UAE diplomat Lana Nusseibeh. Not only is she not opposed by the US, Russia or China, she has even managed the rare feat of being praised as a diplomat by both the Palestinian and the Israeli UN delegations. Danny Danon, Israel’s UN ambassador, called her ‘a skilled diplomat’ with the tools to lead the UN, and the Palestinians formally endorsed her in October."
    ],
    "lede": "Roger Pielke Jr has published the latest provisional US hurricane damage analysis for this year."
-  },
-  {
-   "url": "https://insideclimatenews.org/news/22122026/exotic-wildlife-trade-from-guyana/",
-   "title": "Caught, Sold, Caged, Shipped: How Exotic Animals End Up in the US",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-22T10:00:00+00:00",
-   "seen": "2026-12-22T16:49:48+00:00",
-   "cats": [
-    "Justice & Health",
-    "Animals",
-    "Birds",
-    "Captive",
-    "global wildlife trade",
-    "Guyana",
-    "illegal wildlife trade",
-    "Macaws"
-   ],
-   "description": "In the small South American country of Guyana, generations of men have made a living in this business. Their industry is facing growing scrutiny and fewer animals.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/10b.jpg",
-   "paragraphs": [
-    "MABARUMA, Guyana—Benedict O’Selmo pulled back the white woven plastic sacking draped over two cages on the floor. Cowering in one of them were four kinkajous, a wide-eyed, rainforest-dwelling mammal resembling a cross between a monkey and a lemur. In the other, a mother kinkajou trembled, shielding her baby.",
-    "O’Selmo, 62, had once made his living keeping the air conditioning running at Baltimore’s international airport. But now in the dripping heat of northwestern Guyana, he was preparing a shipment of animals taken from the surrounding tropical forests to fill overseas demand.",
-    "“I was lucky this year, I’ve had a lot of young night monkeys,” O’Selmo said, using the local name for kinkajous.",
-    "Over the previous 24 hours, trappers had delivered the kinkajous and other animals to O’Selmo’s home, which doubles as a general store in a rural village. On his covered front porch, he displayed caged songbirds, clothing, children’s bicycles, speaker systems and sacks of rice wrapped in the same white woven material covering the animal cages.",
-    "O’Selmo, stocky and wearing an untucked blue shirt and flip-flops, had worked in farming and mining before spending nearly a decade in the United States. These days, he makes more money selling the region’s wildlife to exporters than selling goods to its inhabitants.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "A rectangular plastic storage container sat on the concrete a few feet from the kinkajous. O’Selmo lifted the lid, grasped a rainbow boa just below its head with his bare hand and examined it."
-   ],
-   "lede": "In the small South American country of Guyana, generations of men have made a living in this business. Their industry is facing growing scrutiny and fewer animals."
-  },
-  {
-   "url": "https://insideclimatenews.org/news/22122026/florida-utility-will-continue-burning-coal/",
-   "title": "Florida Utility Will Continue Burning Coal",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-22T09:55:00+00:00",
-   "seen": "2026-12-22T16:49:48+00:00",
-   "cats": [
-    "Clean Energy",
-    "Fossil Fuels",
-    "Politics",
-    "Coal",
-    "coal plant",
-    "coal plants",
-    "coal power plant",
-    "coal power plants"
-   ],
-   "description": "Florida’s second-largest municipal utility will continue burning coal and natural gas and curtail solar energy use under a new plan. The governing board of the Orlando Utilities Commission, which serves more than 288,000 customers in central Florida, approved an Electric Integrated Resource Plan last week. The plan deviates sharply from a 2020 strategy to phase…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1235129071-1024x683.jpg",
-   "paragraphs": [
-    "The governing board of the Orlando Utilities Commission, which serves more than 288,000 customers in central Florida, approved an Electric Integrated Resource Plan last week. The plan deviates sharply from a 2020 strategy to phase out coal use by 2027 and transition to more renewable energy such as solar, with the goal of net zero emissions by 2050.",
-    "Instead, both coal-fired units at the Stanton Energy Center in Orlando will be modified to burn up to 100 percent coal or 100 percent natural gas, and the plan sets no retirement dates for either unit. A new state law approved this year prevents OUC from pursuing its net zero emissions goal, but the utility will maintain interim reduction goals of 50 percent by 2030 and 75 percent by 2040.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "Solar energy use will be cut to a fraction of what was envisioned in 2020. The plan calls for adding 150 megawatts of solar generation by 2030, compared with 1,550 megawatts in the 2020 plan.",
-    "The 2026 plan also relies on carbon capture and storage and small modular nuclear reactors, two technologies that are unproven, according to an analysis of the plan prepared for The CLEO Institute, a Florida-based nonprofit dedicated to climate education and advocacy.",
-    "“It was just a really, really big disappointment for OUC to do such a U-turn and to wipe out all the goodwill, all the hard work that people in this community have done to position the city in a place of leadership on such an important global issue,” said Susannah Randolph, director of the Florida chapter of the Sierra Club."
-   ],
-   "lede": "The governing board of the Orlando Utilities Commission, which serves more than 288,000 customers in central Florida, approved an Electric Integrated Resource Plan last week."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORVdJUl9wQ0dJVkFyRG1lbHgtV3ZXNnl4UmhqVkRtSW4yTUMyYW14bVV3N0dDWnVEN1l2clBNRHFOQ0U2R1QxeXZ2cUxyM04yVXJHSmVQckhPQXdYN045eDhyaEZlYV91WEJYcmktVU82NUtTRndTM3NhRkpiM2Zpa3R6bmxaeXRBd1lHS3BaMk1fOFZXRWI0d0pyUlZINnNlOG5Jd0xaVHAyeFlvaV81OUppcEFkUGtOTjRvZjdpbw?oc=5",
-   "title": "OpenAI Will Give Select Customers Early Access to Unreleased Models",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-22T09:42:02+00:00",
-   "seen": "2026-12-23T22:59:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aU2o2Njk2YkZvNUpudFNuTERyZVUzX19CWFdIbTBkWmhoa1c0ZVFxZ2xseVRIUFUtNHNlRU1Ud2daZFNoYzVUbHNCbTJpVHVpWktjN05GdGF3U0hZamtDQy1aMHlvS3dMRGtFZFQxTlg1S2ViTXVB?oc=5",
-   "title": "A chance to save Haiti",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-22T09:30:00+00:00",
-   "seen": "2026-12-23T02:24:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdExlOHM3YzE4SHZnbUVTT184d1FXNTJ3Y0ppVkRDS281NlRXTGNCVXEyYU52Tm9IZnNmQ1AxNnRKeGNuN2RnalFBTS1VT0ZtMFJ1WU9sYnRPVndKSnZ5c0xELXN6LXpOelhILVlIRFBSaWl3eERBTUMxU1dnZDNtSE11b19EYmI4T0dDcnc3d0hxZF9nUWk4T0NEeFoxSldrdDNGMjNtTXRaS19qbF8wVGtDM2NqWjNF?oc=5",
-   "title": "China warns US to stop disrupting its ties with Latin America after visa revocations",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-22T08:22:16+00:00",
-   "seen": "2026-12-23T10:07:19+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters",
-   "title": "Guardian readers raise more than £400,000 for charity appeal",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-22T08:14:35+00:00",
-   "seen": "2026-12-22T08:57:19+00:00",
-   "cats": [
-    "Climate crisis",
-    "Extreme weather",
-    "Charities",
-    "Environment",
-    "World news"
-   ],
-   "description": "Donations from thousands of people will help emergency responses to climate-related disasters around the world",
-   "image": "https://i.guim.co.uk/img/media/090cebebefef1147fd5907222f7fe5f96d9c2e12/544_0_5412_4333/master/5412.jpg?width=140&quality=85&auto=format&fit=max&s=26508de76343156c2a7ecb96559a7229",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "More than £400,000 has been raised so far by generous readers for this year’s Guardian charity appeal, which is in support of some of the world’s poorest communities devastated by climate breakdown, including severe floods, drought and fires.",
-    "The Guardian has partnered with three charities for the 2026 appeal, which runs into the new year: Care International UK, the Global Greengrants Fund UK and the Gumbi Education Fund.",
-    "Donations will help fund emergency responses to climate-related disasters across the world, from Nepal to the Amazon rainforest, as well as longer-term projects that help communities recover after extreme weather events and build resilience for the future.",
-    "One said: “Our governments and politicians are not acting anywhere near fast enough to tackle the climate breakdown that is threatening millions of lives globally. We need change and we need it fast.”",
-    "Jen Vidal, chair of the Gumbi Education Fund, said: “Zikomo! That is the Malawian local Chichewan language for thank you! A huge thank you to every Guardian reader who has kindly given – your support will help us give some of the poorest subsistence farmers in Africa the knowledge of sustainable farming and support they need to feed themselves better and to stay alive.”",
-    "Helen McEachern, the chief executive of Care International UK, said: “Thank you to every Guardian reader who has given so generously to this year’s appeal. Your support will help communities survive climate shocks, and then adapt, recover and build resilience for the future.”",
-    "The figure includes £21,000 raised over the phones at last Saturday’s annual telethon, during which readers called in with donations to a 40-strong team of Guardian journalists."
-   ],
-   "lede": "More than £400,000 has been raised so far by generous readers for this year’s Guardian charity appeal, which is in support of some of the world’s poorest communities devastated by climate breakdown, including severe…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Wa2FQWEl6Q01iTWhxV2M3c1VoTzFnSDR3VEhRTWU3cU5YOUlEckYyTWVORVFGRi1fOUJCZFVSUVR6cmROcjl0MlZnVWxSQmxReGZSTHJDM05pSnF2eFl4Z2o0TUpMUmlUYTJiNg?oc=5",
-   "title": "How unpopular is Donald Trump?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-22T08:00:00+00:00",
-   "seen": "2026-12-24T18:46:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1piWDJDQWZoaDUzU2VNYVFuTkZqXzV4a2tZUmVvMDBWVWpZQU5wNnNGeVpKTlM3X3Q4cEtxUWpmcWRkV0lXLTRUdUlFUF95MFpOU2NlTTRCMXgwZWxpcnROczd3RXNLdVRkeEhkQ1I0UzFMOVI0dlNRdFd2c183ZFdic0tLUTNhWElTdHdfRGpac2plMjdXam5oanhDODM2N1l1eFFJLVFxYVlQWTI5R0owNWM3eVRTcVB5eGNFUFBDRzg?oc=5",
-   "title": "COMMENTARY: Why AI models threaten to make sheep of us all",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-22T07:59:21+00:00",
-   "seen": "2026-12-22T16:49:48+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5",
-   "title": "ASML to continue expansion plans despite US 'Match Act'",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-22T07:43:22+00:00",
-   "seen": "2026-12-22T08:57:19+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
-   "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-22T07:31:36+00:00",
-   "seen": "2026-12-22T08:57:19+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPXzVOMjlSU0dBcTJzcHBrQ1dxdjU5SHhtUDB5aTJEZ2R1V1FmdmE0dVEzSkEyeUdvdGpyTGFkamlYYVJMRXBYS2RUaEF2bDVQX1c3SlJ2RDh3Sl85V0Q0S3RQZDRjUG1XM2QwdzZhNHNSbDIwRlVDM1N5QkI4RFNGNGRaX0lER3djVWw5NEFIQ2VEcURUelJhTDdMMllGT3BRbnBZaURYUm04aExwR1prNkZzYy1fc2t0?oc=5",
-   "title": "Italy cybersecurity agency warns of heightened risk of attacks over holidays",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-22T07:17:23+00:00",
-   "seen": "2026-12-22T16:49:48+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
-   "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-22T06:49:53+00:00",
-   "seen": "2026-12-22T08:57:19+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/21/wet-snow-apocalypse-and-stunningly-good-model-forecasts-but-major-national-weather-service-failure/",
-   "title": "Wet Snow Apocalypse and Stunningly Good Model Forecasts. But Major National Weather Service Failure",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-22T06:03:00+00:00",
-   "seen": "2026-12-22T08:57:19+00:00",
-   "cats": [
-    "extreme weather",
-    "snowfall",
-    "Weather",
-    "Cliff Mass",
-    "Pacific Northwest",
-    "Seattle",
-    "Weather forecasting"
-   ],
-   "note": "Skeptic blog",
-   "description": "Yesterday was a triumph for high-resolution weather prediction technology, but an unfortunate failure for the National Weather Service Seattle office.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/wet-snow-power-outages-washington-feature-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "At one point, nearly half a million Washington residents were without power. As I write this at 9 AM, about 360,000 Washington State residents were without power (see below).",
-    "Power failed for two reasons. First, a few inches of very wet snow fell at some locations (see snow total map below). There was nearly nothing at sea level near the Sound, but nearby hills got a few inches. Higher hills on the east side got a foot.",
-    "The heavy wet snow caused vegetation to break or lean into power lines, resulting in many outages.",
-    "And then there were the winds, which gusted to 40 mph at some locations (see map of strongest winds on Sunday below, in mph). Several locations near Puget Sound to 30 mph or more.",
-    "But what made these strong winds particularly threatening was that they were from the NORTH, an unusual direction for powerful local winds. Typically they are from the south.",
-    "Here is the wind gust map and direction at 2 PM Saturday. Strong northerly winds near the water",
-    "For example, both UW and National Weather Service models predicted substantial wet snow over the region, something I noted in my blog BEFORE the event. For example, the National Weather Service HRRR model run at 4 PM Saturday was quite good, even predicting heavier snow near SeaTac (predicted snow depth shown).",
-    "The UW WRF snow forecast, run at the same time on Saturday, was very similar and also predicted snowfall over central Puget Sound.",
-    "The City of Seattle supports the UW in running Seattle SnowWatch, probably the most sophisticated snow prediction system in the U.S., including running many forecasts to gauge uncertainty. This is available online for all at https://a.atmos.washington.edu/SNOWWATCH/"
-   ],
-   "lede": "Yesterday was a triumph for high-resolution weather prediction technology, but an unfortunate failure for the National Weather Service Seattle office."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBENTFYYkV5cm1zRDktZ2tZOTB0aFFCWThEcTlBQk10ZWdJYVdyaW1CUWFwRW1HU1JGMjdLUHE4M29USEdYeF9Hbk13T3NldE9nd09nVVFYVnJzWFhMNVZ5cWpNSmxxV3JTSzhaUEVIeUVwQXVGSmVjaFlmSDNPdTg?oc=5",
-   "title": "Morning Bid: Congress turns up the heat on the AI trade",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-22T05:34:49+00:00",
-   "seen": "2026-12-22T08:57:19+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
-   "title": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-22T05:21:02+00:00",
-   "seen": "2026-12-22T08:57:19+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDZSYktmVXBNZjg3N3dzNGpTLTF3THBKR042Tkoxak9BUkdsV09ZZERCb0llSHlNNVA2NzhKWG9zc2xJcjhDNm01WW1sNl9VMkp1djFITnBLWHRrTGZacU1LT3JqdFFla0YzeFNOb3NyNTBTc3BIWUNKTEc5OW5vSWFRSVEwUWc4dTRVUmVhOVVZTGVBU0FTWFp4NEFUeWR3SDJqSzJTUG84VVYzXzE1WmtR?oc=5",
-   "title": "South Korea to Reduce Power Rates to Spur Regional Investment",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-22T03:45:00+00:00",
-   "seen": "2026-12-22T22:00:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM1I3SEFJUklnWVVVT3ZrRFloSWNDODdySXpGcDNpRDN0bDlfelJZVm5EclVQLWFqd1JFY2JFMjlrZmFQY3BWdlFFOExjd0R1Q01tSjRfX2phOXlLa3g5cXNXMWRaaUVhRDlhTlhwX0RSMkxOLUhHVWI2dGZwSmVScU1JeTRRbXNmQjlsQVdoNm1iMEtpcm9mZnJnS2R1OUcweTVLQ1g5ZDJZSjVHSHF6VFBFcXo?oc=5",
-   "title": "Vietnam to Invest $5.6 Billion on Power Infrastructure Next Year",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-22T02:57:00+00:00",
-   "seen": "2026-12-27T01:31:44+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHo2dERSTzBZVWdDV0NNX3ZHRXpkZDVmdklxX3V4c3dvNTNzYWc2ZVFrWmJBU3VwMjJyR2NxSkVVRjViZDhSaFRva1ktS2dLTHFDem1QeWtRUmxla1NlcFBudGRJS2M5d1kwR21fYlhCSlU4aFhVeTZSOW1XN3N1bW5IU1lCOGh6eUMyT3RMcFpvQmtRWXlYdEsxOWN5N01GU01lRElHNnQ3MnFlT0E5Xw?oc=5",
-   "title": "Australia Clears $1.3 Billion Wind Project in Renewables Push",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-22T02:52:00+00:00",
-   "seen": "2026-12-22T16:49:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [

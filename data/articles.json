@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:28:06+00:00",
+ "updated": "2027-01-01T23:42:00+00:00",
  "briefing": {
   "headline": "Clean energy, fossil fuels and Washington",
   "period": "Dec 26–Jan 1",
@@ -44,6 +44,109 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5",
+   "title": "Hungarians hold candlelit vigil for slain Roma girl",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-01T23:10:12+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2027/01/01/mission-accomplished-iss-cooling-system-back-to-normal-after-3-spacewalks/",
+   "title": "Mission Accomplished: ISS Cooling System Back to Normal After 3 Spacewalks",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2027-01-01T21:57:00+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
+   "cats": [
+    "NASA",
+    "Space",
+    "International Space Station (ISS)",
+    "Spacewalks"
+   ],
+   "note": "Skeptic blog",
+   "description": "As the ball drops on New Year’s Eve, it’s good to see that the American space program is ending 2026 with a hard-won repair and a busy launch schedule ahead.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/international-space-station-sts-118-nasa-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "NASA’s year-end repair win comes ahead of a big 2027, with Starship preparing to debut in Florida and Artemis III set to test SpaceX and Blue Origin lunar landers in Earth orbit.",
+    "Just before Christmas, I reported that NASA was sending astronauts outside the International Space Station (ISS) to swap out a failed 780-pound ammonia pump in one of the station’s two main cooling loops.",
+    "It appears that the mission was successful and the astronauts have one more reason to celebrate this Dec. 31.",
+    "Astronaut Anil Menon and Canadian crewmate Joshua Kutryk floated out of the International Space Station’s Quest airlock early Tuesday and successfully completed an urgent repair of the space station’s cooling system, hooking up a replacement ammonia pump to restore normal temperature control.",
+    "The spacewalkers ran into a problem disconnecting a broken 780-pound ammonia coolant pump during their first outing on Christmas Eve and finally managed to install a replacement pump Sunday. During Tuesday’s excursion, they successfully reconnected ammonia coolant lines to the new pump, clearing the way for flight controllers to power up the system.",
+    "While the ground was busy pressurizing and starting the pump in carefully managed stages, Menon and Kutryk moved the old pump, which was temporarily stowed near the worksite on Sunday, to a permanent storage location on an external platform.",
+    "Shortly after that, flight controllers confirmed the replacement pump was up and running normally and while they planned to continue monitoring pump operation, coolant loop pressures and temperatures to make sure all was well, “it looks like this has been successful so far,” mission control told the crew.",
+    "NASA indicated that it may take several days to bring systems and scientific payloads affected by the original failure back online.",
+    "The process will be carried out in coordination with the station’s international partners, NASA said.",
+    "Following the successful repair, the astronauts exchanged congratulations with teams on the ground, recognizing the hundreds of people who worked through the Christmas holiday to plan and execute the repairs."
+   ],
+   "lede": "As the ball drops on New Year’s Eve, it’s good to see that the American space program is ending 2026 with a hard-won repair and a busy launch schedule ahead."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1ZnT1Y0ZkNVT1R5YXZzWTdZN0F5cE5fWUZ6S0JENXN4V0p3Q0w5YllEN2k2THJhVE9MWlFaVzQ0YWJQWEo2ZzFfMjgwcVJteHUwQ2gydFducjBPYVRJc0IwNXZhS01lcXpPNzQxT09CWlFHZnlmaW5GNWFlQmhmZWJiejMyRzJ6SzNaNF9RTksyeTZEaGZCUm1vczJrckwwdVFHVW02dHR2OG15NDY1WF9sSWxKMDltVFE?oc=5",
+   "title": "At least 29 members of Colombian armed group killed in bombing, president says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-01T21:39:43+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5",
+   "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-01T18:34:52+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2027/01/01/tell-the-truth-los-angeles-times-nature-not-climate-change-is-behind-the-drought-in-central-americas-dry-corridor/",
+   "title": "Tell the Truth, Los Angeles Times, Nature, Not Climate Change Is Behind the Drought in Central America’s “Dry Corridor”",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2027-01-01T18:00:00+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
+   "cats": [
+    "Alarmism",
+    "Bad science journalism",
+    "Drought",
+    "climate realism",
+    "El Niño",
+    "H. Sterling Burnett",
+    "Los Angeles Times"
+   ],
+   "note": "Skeptic blog",
+   "description": "Anecdotes don’t trump data, and data does not suggest climate change is making the dry corridor drier. Drought, even severe and extended drought, have been common across the region throughout history.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2019/01/desert-drought-dehydrated-clay-soil-60013.jpg?fit=1100%2C750&quality=83&ssl=1",
+   "paragraphs": [
+    "A Los Angeles Times (LAT) story uses anecdotes in the form of statements from small farmers and local politicians in a specific region of Central America to argue that climate change is contributing to a devastating drought there. This is false. There is no evidence the present drought in the region is unusual, and there is no long-terms trend of increasingly severe or long-lasting droughts that climate change might be a factor in the present crisis.",
+    "In her story, “ Climate change and a super El Niño are bringing deadly drought to Central America ,” Kate Linthicum, an LAT staff writer, interviews members of farm families in the “dry corridor,” region of Central America to build a narrative that the present powerful El Nino is combining with long-term human caused climate change to cause an unusually powerful drought, decimating crops and driving hunger across the region. The dry corridor runs from southern Mexico through parts of Guatemala, El Salvador, and Honduras, to Panama, (largely the arid Western mountains and high desert).",
+    "“One of the most powerful El Niños in decades is wreaking havoc worldwide, bringing floods to California, cyclones to Japan and killing fish off the coast of Peru,” writes Linthicum. “In Central America, El Niño’s effect on atmospheric conditions is exacerbating an ongoing drought — a dangerous development in a region where millions of people rely on what they grow to eat.",
+    "“The situation is already dire in Guatemala, where two crop failures this year have led to widespread hunger and the deaths of dozens of children,” Linthicum says.",
+    "So far, the story is accurate. The present powerful El Nino has shifted weather systems, such as, rainfall patterns, all around the globe, including in the dry corridor, as it and its companion atmospheric weather system La Nina, have done throughout the region’s history.",
+    "Where Linthicum’s story goes off the rails, taking a compelling personal interest story, into a climate change narrative.",
+    "“At the same time, global warming is bringing potentially existential long-term changes to Central America’s Dry Corridor, an arid region that spans from Panama to southern Mexico,” Linthicum writes. “‘The Dry Corridor is expanding and getting even drier,’ said Edwin Castellanos, Guatemala’s vice minister of natural resources and climate change, adding that more public investment in water management will be crucial to survival for millions of subsistence farmers in the region.",
+    "“‘If it’s this bad now,’ said Arandy Mizaim Gonzales Barcenas, an official with the agency that coordinates food policy in Guatemala, ‘it’s going to get much, much worse,’” Linthicum’s spin continues.",
+    "The problem is that existing data and the region’s history simply doesn’t support Linthicum’s connection of the present hard conditions in the region to climate change.",
+    "Mind you the present extended drought across the dry corridor is severe, and the people there, are already impoverished, with the region mostly composed of traditional, family, subsistence, dryland or rainfed farmers. Any drought is hard when one depends solely on rains to grow crops in naturally arid, high and low scrubland, which is what the dry corridor is composed of. Indeed, the name, “dry corridor,” should be a warning sign for the direction Linthicum’s story takes."
+   ],
+   "lede": "Anecdotes don’t trump data, and data does not suggest climate change is making the dry corridor drier. Drought, even severe and extended drought, have been common across the region throughout history."
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
    "title": "US chip curbs on China set to become law, risking renewed trade tensions",
@@ -139,6 +242,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblMwYXI3d1FkRHV0NmhGMnZnMldoVGdxZTYtOHZ6bmF3MkNQM2V2Y2V0ak1FdHNhTTR0akxrdTdQb01mbXllT3BvWmkycXdrUEZXRmZEbWMwOEx1d2YwUnh4N2dQb2VUZ0JkSDV0Umd1YjduRHpnRGlJeW9DRVNqMDRpaXpSY0l3bnA0Y2JfX1Q3b3ExR3c?oc=5",
+   "title": "India cuts windfall tax on diesel exports to zero",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-01T12:07:20+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://yaleclimateconnections.org/2027/01/old-solar-panels-find-new-life-in-school-classrooms/",
    "title": "Old solar panels find new life in school classrooms",
    "source": "Yale Climate Connections",
@@ -175,6 +290,18 @@
    "desk": "reporting",
    "published": "2027-01-01T11:43:52+00:00",
    "seen": "2027-01-01T17:28:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1N3aWYyekZJMlJINEhySzFoc2VwNXBVWjBKOTIzV0RrQlRVRnpVaDZRQkFNdUJtZUtPc2JjUHphQmxhM1VDQzlZQjNnSzF0ZlZUMWtkUTg4VjJxT3I3cUVqdTNobGZpakNKaE12bU93ejY3Szd5UWFxS1ZWd0ZWMTdROVdBV2R0RUwtU3BMLVA4YTV2cUVqMXpPWm1WV1dHR01lOFFrZURuQ1hYNXNWZjFWdG0?oc=5",
+   "title": "Foreign buying of Indian bonds jumps 65% in 2026; index inclusion key for 2027",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-01T11:31:15+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -447,6 +574,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3c2eXE5WXhvMUVrajBaY0xnSVQtMG1BYlpTdktBOEl0MDJHTXZ4elRxUGtocDRuTUZaUWpuTUdzVWF6ZTBqSDdfc3N5RTZtQlJBcFhIZ0FVWDVWRXdyTlhiVVFzelI3Nmlpb0FDQTE4SDhQOE9JTTdHcEtiVHFGR0ZkN19ZamdFWHdJUzBnTlFudlhZanY4?oc=5",
+   "title": "A new way to fill China’s coffers",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2027-01-01T00:00:00+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS2VsRTJvQ1lFUmZ4ektwbXR6Y01Ubk5SSkVuai10cHNhQWlaRGlpcVFHeHlaMFFjcTZfb0hsUTVLam0wcHhybWw4UTdRMlNxWDdrN1pBS2RJdXhmd2R4bEpaZ0RqMWtQSVRjY0c4RmpLSEpMLXpmcnNNTlBCYkowdDFtanc3dE5jdDJFXzFYdXdkYUdjemdKa09nMDhTWUxFUldtRnFGdktsaHJXaW0yR0hUTk03UkhjWUl1UlM5RWxrMndH?oc=5",
    "title": "Rose Parade organizers announce Saturday return after historic delay",
    "source": "Associated Press",
@@ -639,6 +777,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR2ptMEJwX0tFcHJYU294eTZTTW9Ja0tEMENCdHdKVFJRYk93SktubUJkZnFtZTVoMzZDeHNJU1Z4ZElaZGZNWkFJajViek5DR3VmTDVKSXBoY1Bfd2xJWEFwd25lSW5uMnpQNnRONi1KM1pCbm8wVElibDNidGNBcExSd1dhMC1UUkY2RHNrRXBDVUZBTUZ4dHlsQ256SVpaaU9lQ3Fib04tYzZReXFSMWxGcjJqWVMwcTdVRm13c2kwYU9HdkFSQXRDVQ?oc=5",
+   "title": "This Was the Year Trump’s Spell Broke",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-31T17:46:48+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5",
    "title": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks",
    "source": "Reuters",
@@ -762,6 +911,18 @@
    "desk": "reporting",
    "published": "2026-12-31T15:28:03+00:00",
    "seen": "2027-01-01T00:40:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2hNb1ROU1RvNUtjeGxCN3J5LWtNUWpHTi1SOVZBWGhnbFFlM3l0cmN5WFpGVkw0UTJHQldkMUFmZkVwbXZMc2I3ZlFHdlMwZWRmQV9udmlxMHh6WTJBOEdQMU5zQVpfbUVJandkYjQ3eEdQeVVaX0VCS1pyUUhDU1NmWlpqLUZHS2pCZF9SWFBRTXdVRTJmNVc2MXlQOHBKLWpVa2NybnBFV0Q0RVQ4Rm45WTRDZmZuRXJNRElKcVpjVnlxVFVj?oc=5",
+   "title": "Kroger sends workers talking points amid media, government criticism-memo",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T15:20:25+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
+   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1108,6 +1269,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaFRsNUV6enFUZG1Ubm15aUs4enVuR2JaN1NSTFZHNm56U19LNVZTVnRLSC1DbGkteGhuWFJ1cWNWTWJXZjI4M0ZkYVItSXJZeG1SRy0wSUt3MXE1WF9wUW5COFNhYUZ6eXRHZTRWSFB0ZWpFQTBWTWNwdDY4VzRIbWtaMjRVT2F4OXAzRTVoNDR1bFJjQTB3YVNlcW1NVWFoc2NyeFVkbWFvNmVoTGpzalNn?oc=5",
+   "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-31T07:00:00+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/30/u-s-climate-alliance-looking-at-lots-of-new-governors/",
    "title": "U.S. Climate Alliance looking at lots of new Governors",
    "source": "Watts Up With That",
@@ -1175,6 +1347,17 @@
    "published": "2026-12-31T05:19:43+00:00",
    "seen": "2026-12-31T11:00:02+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMnpXY0F2dDNFLWxMejRhZ3RGeXV4RVpJdjdfYlM2ZXZ1dGtXV3VaUTV6cWJMWG9GQWtIYlNrTmRQLUFrd2EtV2hPcjFqeU5LVDJVV09TNGU5T3lBNFBvOFJ3NXNwTGdOOE9BR3lkRXl2YWxJSWtmRzR5Y1NYMmpsaDc2c21QbDlHd3lWLWttWGhOQlNGaWww?oc=5",
+   "title": "World in Brief: Trump touts “extremely good talks” with Cuba; Russia pummels Kyiv",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-31T05:00:18+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1644,6 +1827,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObmczVk92aC1ySUtSMnlYMm9nN1cxZlRPRHQ5VHI3YWhzakV2VnZXNmdZS1BBSXRhWVU1cXBwbzBOZFdhVHN2S0JieDVrOWZ5eVJvaDFKMFhYRG82ZzFiY2VXb1M1dkxFSktfNksydERBdXgwWVkzX0VfWUFxWHdReDExdlhsSGxQdEN4LTBzQTYzT3RqckNOcW9MdlZieEpOM0x3ZHRzSTNRZ0YyU2dHamVDc2xkSTNVbEZ3SW1xZTlxc0RL?oc=5",
+   "title": "Greek government bans ministers from testifying in court over wiretapping scandal",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-30T14:46:09+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGh4MExMVGpCZDJQdUY1QWJUek5JRzFEaHl5elJqbmotSm00V0lBejJTcHpXeXhfa1R3aXg0TWRUQmhoUmlWeC1saHdkelpCaEFvbGF0QWNqOXY1cWJFZ1RIdHlCM2FPMFJZMHQ1UDJyUzRwN19DcTdaYWFnVndtbW95ZzRfaVFmSjVESDdxVWg3TzdnYXVLS0Q3eGFhUQ?oc=5",
    "title": "Rescuers end search after suspected intentional blast kills 8 in German flats",
    "source": "Reuters",
@@ -1674,6 +1869,17 @@
    "desk": "opinion",
    "published": "2026-12-30T14:30:28+00:00",
    "seen": "2026-12-31T11:00:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkFWT2tJTFZXd0ExRXNPZVpXbGFtcFR2aFRCRmZLdkU5ZlZVSXJUM0V4U1AtVEcyNEREeVMwWGFEc0VuTmlxNDFMdWFIMzgwVEtpdm1TWnBRcXVpUmR2MlA5OUUwbFNlMFVUbVVTT2VYblhRcjA4aExsYzM0UkhuUXBRN2ZCX0ZHSFM0ZXdIbGhtR0V5dXFQZjJveFNfR3M2WTZ6Ml9GQWlEbjhZ?oc=5",
+   "title": "Economic data, commodities and markets",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3706,6 +3912,17 @@
    "published": "2026-12-29T00:33:17+00:00",
    "seen": "2026-12-29T11:02:36+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2ltcEYwVlVLSGZvODRJenpaWEFnZ3E5c01VUG9HT2RpQmI4SFIzcExha1k5UGZ1eEdFVEhySFBFLWNaSDFoVDByaW5SYmJQcTYzSGMza0wwdmRmODA3OHI3N3JiY1pTUUN2dFJhVk42WEx5RkRNUThzNW1DQTRmbzAtckh2cEVKRm9IMjlyLWFUNDd5Smw4?oc=5",
+   "title": "Another year of war",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-29T00:00:00+00:00",
+   "seen": "2027-01-01T23:42:00+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7832,247 +8049,6 @@
    "desk": "opinion",
    "published": "2026-12-24T07:17:35+00:00",
    "seen": "2026-12-24T11:31:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/23/new-study-post-1979-trends-in-arctic-sea-ice-melt-dominated-by-shortwave-radiation-not-co2/",
-   "title": "New Study: Post-1979 Trends In Arctic Sea Ice Melt Dominated By Shortwave Radiation, Not CO2",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-24T06:03:00+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "cats": [
-    "Arctic",
-    "Radiation",
-    "Sea ice",
-    "Arctic Sea Ice"
-   ],
-   "note": "Skeptic blog",
-   "description": "From 2000 to 2023, increases in daily net SW radiation (+7.92 W/m²) were much larger than changes in net LW radiation (+0.72 W/m²) and clearly dominated net SEB shifts, sea ice loss, and melt season lengthening.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/sea-ice-barents-sea-modis-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "According to a new study published in a Nature journal, the 1979-2023 Arctic sea ice melt onset date and melt season length have been predominantly determined by variations in shortwave (SW) radiation. The greenhouse effect or longwave (LW) impact is near zero or even negative. Any CO2 contribution – allegedly just 0.2 W/m²/decade in a clear-sky-only atmosphere – is lost in the LW noise.",
-    "After the Arctic sea ice melt onset date increasingly occurred several days earlier and the total melt season lengthened by as many as 25 days from 1979 to the mid-2000s, there has been no clear melt trend since then. The total melt season length even shortened by 2 days since 2009.",
-    "The years with the largest net June–July–August–September (JJAS) Surface Energy Budget (SEB) increases correlate strongly with the largest melt season lengthening (r = 0.89), meaning more or less summer energy into the system directly produces a longer or shorter melt season.",
-    "From 2000 to 2023, increases in daily net SW radiation (+7.92 W/m²) were much larger than changes in net LW radiation (+0.72 W/m²) and clearly dominated net SEB shifts, sea ice loss, and melt season lengthening. During 2000–2009, net SEB rose alongside large net SW gains (+12.6 W/m²) despite declining net LW (−2.2 W/m²).",
-    "Decadal analyses show there was no significant change in melt season length during 1990–1999 and 2010–2023. Over 2010–2023, melt season length shortened overall by roughly 2 days, accompanied by a decrease in daily average net SEB of −1.26 W/m².",
-    "Arctic Sea Ice is thawed by the warm Gulf Stream Currents. That causes or allows evaporation and snowfall on land in and around the Arctic. When enough ice is on land to push ice into the turbulent salt water currents, just like in an ice cream maker, that chills the Gulf Stream Currents to below freezing which promotes the formation of Sea Ice. The thermostat setting is the temperature the sea ice freezes and thaws, the control is the Sea Ice. This causes the alternating warm and cold times. If Greenhouse Gases, or anything has any influence, it does not change the temperature the Sea Ice freezes and thaws, it will never get to warm because it will snow too much, it will never get to cold because it will snow too little. It snows to much when the sea ice is gone, it snows too little when the sea ice is present, there is no stable static equilibrium state, this is a stable dynamic alternating warmer and colder natural climate cycle. There is not enough watts per meter squared in the Arctic to matter, the warming comes from the gulf stream and the cooling comes from ice pushed into the turbulent salt water Gulf Stream. The Arctic is warmed by the Gulf Stream and cooled by ice that flows into the Gulf Stream, it snows more when more land ice is needed and it snows less when the land ice is more than enough.",
-    "The GHE reduction of LWout causes an increase of SWin. This, in simple terms because in order for Earth to cool it has to warm so that the SB relation can do its thing and allow the Earth to shed its excess retained absorbed solar energy. This process being ongoing until a balance of Ein=Eout is achieved."
-   ],
-   "lede": "From 2000 to 2023, increases in daily net SW radiation (+7.92 W/m²) were much larger than changes in net LW radiation (+0.72 W/m²) and clearly dominated net SEB shifts, sea ice loss, and melt season lengthening."
-  },
-  {
-   "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-   "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-24T06:00:54+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "cats": [
-    "Denmark",
-    "Environment",
-    "Climate crisis",
-    "Business",
-    "World news",
-    "Europe",
-    "Economics",
-    "Economic policy"
-   ],
-   "description": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt",
-   "image": "https://i.guim.co.uk/img/media/ee58b598373919dbba11e8941d12aee749cd0ebf/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=b16a278030ad0e311b678d2e1985731e",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister.",
-    "Lars Aagaard, the former climate minister who helped devise a world-first levy on livestock emissions, said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters.",
-    "Denmark announced one of the world’s highest industrial carbon taxes in 2022 and expects to meet its trailblazing target of cutting planet-heating pollution by 70% from 1990 levels by 2030 – slightly more ambitious than the 68% cut planned by the UK. This year, the small Nordic country enjoyed near-record employment, growth well above the European average and low public debt.",
-    "The green transition carries a cost but “it’s a discussion not on if we get poor or rich, but how much richer do we want to get?” said Aagaard, acting minister for tax and growth while his colleague is on paternity leave. “On the margin, you can calculate that Denmark would have been a bit more rich if we hadn’t pursued the climate target. But the price is not mayhem for society.”",
-    "Economists expect a rapid shift to a clean economy to pay for itself many times over worldwide through less violent weather and better public health resulting from clean air, rich nature, active travel and plant-centric diets. At the national level, countries that import oil and gas have reduced exposure to volatile fossil fuel prices through green investments.",
-    "Government data shared exclusively with the Guardian puts Denmark on track to achieve the expected carbon savings from its green tax reform, with projected emissions for 2030 in industrial sectors facing the highest taxes having fallen to 4.3m tonnes. Before the changes, they were expected to hit 6.1m tonnes.",
-    "“In that period, we had the normal choir saying [the tax] would mean unemployment, that industry would leave Denmark, that the regional balance would tip,” said Aagard, from the centrist Moderates party. “There was this enormous list of bad things that would happen to us. It didn’t turn out that way.”",
-    "“We have introduced, I think it’s fair to say, the most aggressive or ambitious national climate target,” he said.",
-    "The data comes as governments across Europe water down green rules in the name of competitiveness, and ascendant far-right parties blame climate action for economic strife. Aagaard, who negotiated the EU’s 2040 climate target when Denmark held the rotating presidency of the Council of the European Union, said it was “absolutely” frustrating to see the rollbacks of climate policy that have taken place in Europe over the last few years."
-   ],
-   "lede": "The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGlnMjhra2hDR0xUN1E5d3lySmNuUC04OXg1Yl9tYmNvQ254V0c5M05uWEh4clhDaEhBY2d6MmMwVUg2RU5QQTZfTG04bDRjbjhTUEMxSTBaRVdQcUhjYjBBUjlUckxXUzBVVXFjNC1OZmpPc2xxdlhzNTA0ZHFhbXMwazh3TkRCaGFDRmhDYkVqVE82VFJGUFUxUnBvNmYxbEFJVDlDVENlMmdwZjU1emd5Zy1EZXc?oc=5",
-   "title": "Abu Dhabi's XRG deepens Australian gas investments with Woodside Browse stake deal",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T05:45:32+00:00",
-   "seen": "2026-12-24T18:46:49+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNF9OdXA5SHhNeFVYNnZoTjhfM0VYN0VJRldiUmwtWk5DUVd4U3Z0LXEzdGR2VFdIaWJtZnppUVRTVXFaN3JXX21tN2tMN2J3eDZNRG9Xc1FTdDVUUFBfYi1SZ2VWeUcwdTBZU25ON2hybGh3Z1VNem1zRFVVcFNhZV9OLXZUTTB2U1pHVGNZUWhzbFdrd1hlTjhFMWhqMGNnZExVYjEwdGFjTGVBbzdnbzlTczEwdDhtRXlFeEwwTERkdw?oc=5",
-   "title": "Honda has approached Nissan on ties, including capital tie-up, NHK reports",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T05:29:18+00:00",
-   "seen": "2026-12-25T19:51:35+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
-   "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T05:08:11+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVJnSjNGMjhQOUw4MmZKZTAxN19UR2VoQWIxbk5nVXdCM2JILXBUWmJkRTRHZHluRjBVTkdOVUdJWlRBNWVkM2N4bmNpeHp1YUdZXzBHRlJGTF9EVWRFN1g1VGNIV1JDR3BIRE4xU1d6UnUzcF9CZ2g0clRKLXgtZmdvRmYyRENhaG41eGFzV0pheTNteXBISHZjWFYzbnlDbENtMHhmTDdibndyUmVwS21FeXJqZw?oc=5",
-   "title": "Brazil's Rio issues highest-level heat alert as temperatures soar",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T04:36:00+00:00",
-   "seen": "2026-12-24T23:28:23+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXZHMlNiQXZISTlpMlhJMW5raUtROFM1cFM3LVFweHBoN3hhT3NXdGgtSU1KSjdJWXRnS1Itd3d2QXREQnR5Tk4wM005a2xEQktEUjhKUkFoRG9lbmIyUG5sLUJaV2hiX05Va19ENkNmY0h4RFpNWnNaYVZGVUFQREI5OGVmZkMtSG5Za3FSbDFkVlVSUGVnaDNkNnVlVEFmZ2JfOEhxRQ?oc=5",
-   "title": "Japan moving to new phase in digital finance, BOJ executive says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T03:35:03+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1lVX0owRU91U1dwZDVOZ0RnTXg5anZDdnZGVjdrVTQxTXNiUExOaE5GNTQwZzhpUmZMbDhqMi00dmxnZU92dFg1OXJOMms5N2N2VXk1ZGRFaGFOVW1fQVhGS0RpSm1iWmZNN1V3VEc4NjZVZDJMWjJBSGZlTVBRRjlaYUhiNDI0OXBseENPSm1ISjd4Sld4aXRaRE41LU5fR09FR3FiYnhNZENheVNmdDFuSQ?oc=5",
-   "title": "Ukraine premieres Christmas Eve ballet at theater hit by Russian drone",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T03:12:29+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTlpCYm52RVJpb3hrOXNic3BJLUxPOVRvWFVNa2h1M2VZOGgxQnF4QV8zS2hEVF9mUmNEbkJoNzRhTERYYjNhZjR4eWFtWUg0SC1nRE1mS3JJa3ZVeGg3YlprdHFfX28wZ2pmWkNSMHJULXJNVFpJY2pNYjVBcmlOdXc2a283dFBTcEo1T25vcExlNGhlcFViU04tYXBKdngwOVFNalE4eW5qbVFBU2FpQnNjZW9yeUtVYmczV1VJbGF6SjBrQkE?oc=5",
-   "title": "Fortescue ends China talks, flags stockpile build as H1 sales trail shipments",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T02:53:32+00:00",
-   "seen": "2026-12-24T18:46:49+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-   "title": "No precious metals market report on Friday, Dec 25",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T02:40:00+00:00",
-   "seen": "2026-12-25T06:05:06+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV19TUjNkWVhWT1d6UnVaY25aZTJoZjI3N2RWeVJjbVRoeWFuTFduSmJuVk9xbndLdzhlTHFOVVRHUU5pWS1OV2RNeGFJM091OXM1M0t4bnF6bkRzU0Q1eVh2bHBsWkZWWDdYQ0NXX1NyZEwtV3VTNHZYakVtRVUxMG9JWWVuajdCb3N5RFNrUmp0RG9BTXRWNERYOWlCRjVab2hmZlRNSXg?oc=5",
-   "title": "Toyota and Nissan in talks on engine cooperation, source says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T02:39:34+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/23/oil-lawsuit-defendant-seeks-to-disqualify-judge-from-51b-oregon-climate-case/",
-   "title": "Oil lawsuit defendant seeks to disqualify judge from $51B Oregon climate case",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-24T02:00:00+00:00",
-   "seen": "2026-12-24T03:18:04+00:00",
-   "cats": [
-    "Climate Lawsuits",
-    "Climate Politics",
-    "Climate Judiciary Project",
-    "Climate Lawfare",
-    "Koch Industries",
-    "Oregon"
-   ],
-   "note": "Skeptic blog",
-   "description": "A defendant in an Oregon climate change lawsuit is asking a state Supreme Court justice to recuse herself or be disqualified from the $51 billion case due to her “extensive” ties to the Climate Judiciary Project.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/cr-oregon-judge-gavel-featured-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Editor’s note: In this Oregon climate case, an oil company is being sued for the effect of a heat dome, and the Supreme Court justice overseeing the case is directly involved with the Climate Judiciary Project. It is absurd to sue particular oil companies for bad weather, and as Climate Realism has previously pointed out ( here, here, and here) there is a growing problem with judges having conflicts of interest in these cases, as they are coached by plaintiff-connected organizations. Climate lawfare is in danger of corrupting the judiciary, as discussed multiple times in recent months at Climate Change Weekly, here, here, and here, for example.",
-    "“Fairness to the parties, the importance of protecting public confidence in the outcome, and guarantees of due process require Justice Duncan to recuse herself or otherwise be disqualified from participating in and deciding this matter,” the motion filed Multnomah County by defendant Koch Industries said.",
-    "Both Koch Industries and Oregon Justice Rebecca Duncan declined to comment when reached individually by The Center Square.",
-    "Koch made its request claiming Duncan’s connections to the Climate Judiciary Project (CJP) disqualify her.",
-    "The CJP is a part of the Environmental Law Institute and aims to provide judges with education about “climate science, the impacts of climate change, climate solutions, and the ways they are arising in the law,” according to CJP’s website.",
-    "Duncan’s “extensive involvement” with the climate-biased CJP is detailed in the motion, with recusal or disqualification justified “under three provisions of the Oregon Code of Judicial Conduct, each of which is independently sufficient,” the motion said.",
-    "“In her role as a ‘Judicial Leader in Climate Science’ and ambassador for CJP, on July 12, 2023, Justice Duncan began coordinating with CJP on a climate presentation to the Oregon Judicial Conference,” the motion said.",
-    "Multnomah County, Oregon, filed its lawsuit against a number of top oil companies, Koch industries and other groups on June 22, 2023. It is similar to other climate-related lawsuits filed by dozens of state and local jurisdictions across the U.S., including one, Suncor v. Boulder, Colo., that was argued before the U.S. Supreme Court in October.",
-    "About 250 Oregon judges were to attend the annual Oregon Judicial Conference, the motion said.",
-    "The presentation Duncan was involved in for the conference “was so pro plaintiff that one attendee stated that the Conference presentation was ‘told from what would effectively be the plaintiff’s side,’ and was ‘opening ourselves up to criticism as an entity,’” according to the motion."
-   ],
-   "lede": "A defendant in an Oregon climate change lawsuit is asking a state Supreme Court justice to recuse herself or be disqualified from the $51 billion case due to her “extensive” ties to the Climate Judiciary Project."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdENIZ3pjdVBTMmM1N2J5VUdkcXNxZWxTYlFvX3VWV3JuX1FSbTd1TndtWFNGRFVXcHEyaXRLZlRfS3pOMTlDYllxWkpaRlhKbTZCeXNheXowa3ppT1E3UTduSTZaS01Vd2EyYnNaa2dtVjB1WS1SZEJIQko0RTlMNnowS21QTDRZS3FveEFsRnhPUnFPSDBlVjcwWnozNzEwTmZfdjFHTkNpWkFSbVFfajlUdkg3d3V2amppcjJ3U25EdDQ?oc=5",
-   "title": "South America battles deadly floods as El Niño threatens more heavy rain",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-23T23:47:56+00:00",
-   "seen": "2026-12-24T18:46:49+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw?oc=5",
-   "title": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-23T23:43:20+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS0dVUkE2aFNFX0xRemdYTkY1Z0F6aVhvdXV4Vl9zaXZmcjlMcTBLa0pXNk83NkVDN0FwdnNQbnA1a3RVemUxWlVqc2pKOVZycGd4V3loeHhZazhPRGpBSG9MZi1vMDZ0OFpmOUJLOTRhcHdqU2JDSnNubWszVnkwUENiMFlKNWJWcFZCdDFqLUwyQXBfT2Y5d21Tbi03V09KTmNLbmdMb3l4bFRHVGhsV3o5RXB4RkIyN1ltVm1lMlEzdEd1ZFVnTlBWYjVqNEU?oc=5",
-   "title": "New Zealand's Christopher Luxon says coalition talks will resume after Christmas",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-23T23:33:44+00:00",
-   "seen": "2026-12-24T18:46:49+00:00",
-   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true

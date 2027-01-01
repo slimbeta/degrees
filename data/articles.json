@@ -1,14 +1,20 @@
 {
- "updated": "2027-01-01T08:24:25+00:00",
+ "updated": "2027-01-01T17:28:06+00:00",
  "briefing": {
-  "headline": "Fossil fuels, Washington and drought",
-  "period": "Dec 25–31",
-  "made": "2026-12-31T11:00:02+00:00",
+  "headline": "Clean energy, fossil fuels and Washington",
+  "period": "Dec 26–Jan 1",
+  "made": "2027-01-01T17:28:06+00:00",
   "bullets": [
    {
-    "text": "The government is determined to break Britain’s reliance on volatile fossil fuel markets “once and for all”, an energy minister has said, ahead of a policy-defining decision on the Rosebank oilfield.",
+    "text": "In Pennsylvania, people are turning retired solar panels into kits that help students learn about electricity and renewable energy.",
+    "source": "Yale Climate Connections",
+    "url": "https://yaleclimateconnections.org/2027/01/old-solar-panels-find-new-life-in-school-classrooms/",
+    "theme": "clean energy"
+   },
+   {
+    "text": "T he Cop31 climate talks in Antalya collapsed in November after an impasse over the mention of fossil fuels.",
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+    "url": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
     "theme": "fossil fuels"
    },
    {
@@ -30,20 +36,239 @@
     "theme": "flooding"
    },
    {
-    "text": "The country’s push to produce more sulfur hexafluoride could have far-reaching climate consequences.",
-    "source": "Inside Climate News",
-    "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
-    "theme": "China"
-   },
-   {
-    "text": "The New Hampshire town of Derry is expected to save millions of dollars after transforming an old garbage dump into a solar farm.",
-    "source": "Yale Climate Connections",
-    "url": "https://yaleclimateconnections.org/2026/12/retired-landfill-shines-with-solar-panels/",
-    "theme": "clean energy"
+    "text": "NASA’s ADAPT (Antarctic Demonstrator for the Advanced Particle-astrophysics Telescope) scientific balloon payload passed its readiness review ahead of an anticipated multiday flight from the South Pole.",
+    "source": "NASA",
+    "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/",
+    "theme": "melting ice"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-01T15:01:02+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://science.nasa.gov/pace-phytopia-know/",
+   "title": "Get to Know Phytos",
+   "source": "NASA",
+   "desk": "science",
+   "published": "2027-01-01T14:30:34+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "cats": [
+    "PACE (Plankton, Aerosol, Cloud, Ocean Ecosystem)",
+    "Goddard Space Flight Center"
+   ],
+   "description": "",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/pace/microapps/phytopia/assets/nitzschia_species_bl.jpg?w=1024&h=768&fit=clip"
+  },
+  {
+   "url": "https://wattsupwiththat.com/2027/01/01/new-study-flat-to-slightly-increasing-trend-in-arctic-sea-ice-thickness-since-2012/",
+   "title": "New Study: Flat To Slightly Increasing Trend In Arctic Sea Ice Thickness Since 2012",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2027-01-01T14:09:26+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "cats": [
+    "Arctic",
+    "Sea ice",
+    "Arctic Sea Ice"
+   ],
+   "note": "Skeptic blog",
+   "description": "Overall, the data indicate that Arctic sea ice thickness has not undergone a dramatic net change over the last 30 years (1995–2025), showing only a minimal long-term decline of 0.01 m/yr.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/sea-ice-barents-sea-modis-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "In new research, scientists have analyzed a 30-year dataset of Arctic sea ice thickness (SIT) generated from multi-source satellite radar altimetry.",
+    "Overall, the data indicate that Arctic sea ice thickness has not undergone a dramatic net change over the last 30 years (1995–2025), showing only a minimal long-term decline of 0.01 m/yr.",
+    "1995–2012 (Slight Decreasing Trend): During the first half of the record, annual average SIT experienced a slight overall decline. Following a relatively stable period from 1997/1998 to 2006/2007 (decreasing by just 0.005 m/yr) and a brief increase of 0.03 m/yr through 2009/2010, thickness dropped by 0.08 m/yr over the next three years—reaching a historical satellite-era minimum of 1.35 m in 2012/2013.",
+    "2012–2025 (Flat to Slightly Increasing Trend): After the 2012/2013 low, SIT saw a sharp rebound of 0.23 m in 2013/2014. From that point through 2024/2025, thickness levels stabilized into a largely flat trajectory—showing a slight net recovery relative to the 2012/2013 minimum, with only minor year-to-year fluctuations and virtually unchanged first-year ice thickness (-0.004 m/yr across the full 30-year span).",
+    "Oh No’s, A new Ice Age is upon us. Unless we give government the authority to control all automobile, truck, and aircraft usage, the world will end in a frozen snowball. We must start immediately.",
+    "I am increasingly drawn to the idea that clouds are the elephant in the room and that establishment climate science does its level best to ignore them, especially the notion of extraterrestrial influences such as cosmic rays.",
+    "They know they haven’t a hope of modelling them even to a [standard] wildly inaccurate degree. CO2 remains their magic control knob despite the five century lag between temperature increase and subsequent CO2 increase…",
+    "We’ve found a lot of new stuff out even though they declared the science to be settled beyond debate and doubt. That never gets a mention in the non-questioning narrative validating media.",
+    "Alarmists are rapidly approaching the density of unobtainium, the densest material known, and possibly a big part of dark matter and black holes! Speaking of black holes, Strat, just how deep is that hole that the UK gov’t keeps throwing Nut Zero money into? Happy New Year from the wilds of the Mogollon Datil Volcanic Field!",
+    "Like god and the universe, that hole is infinite. Sadly, our economy is becoming more and more ephemeral by the day."
+   ],
+   "lede": "Overall, the data indicate that Arctic sea ice thickness has not undergone a dramatic net change over the last 30 years (1995–2025), showing only a minimal long-term decline of 0.01 m/yr."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZXZydlVWZU9oUDFkRzgtNmM1eU85eHkwbmNHdEE4aGtXTFVvQ05XMjVUN1F1d1JUZ1UwR3BqZnhiaTFleGR2Zk1JZE1CaENHenFuZU5qLXhPalRTSTR3eU1XU29XUk1rT2EzZWxsN180?oc=5",
+   "title": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-01T13:54:27+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU3JhTnFIRDJFbXVaSVZhbWFhWERtQlEyMnJyQ1VfNjJVbGM0NDFnU3pJcmh4WXB6eDRlSXgzZzM5WEJHc1o0d3dRWFFKNjl3WE1VS0NRckt2YThhQVZVNWlYcWtmM3hQdUhFbE1yZWRFNFg4MmhuYk9HS2pJeXFPRTlXc1dfTTBOTWVrc2dDVC1Ob21DanhzeER5MV9wSUxRUkt1T1BrMm5OTWlwWjVsM21rdFNvN0ZxNGtQYVhSdmVZeWg2LXJoaUhYNzMzYXc?oc=5",
+   "title": "Cover Story newsletter: Change in Cuba requires patience. Donald Trump has none",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2027-01-01T12:49:54+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
+   "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-01T12:38:32+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://yaleclimateconnections.org/2027/01/old-solar-panels-find-new-life-in-school-classrooms/",
+   "title": "Old solar panels find new life in school classrooms",
+   "source": "Yale Climate Connections",
+   "desk": "science",
+   "published": "2027-01-01T11:59:00+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "cats": [
+    "Audio",
+    "Education",
+    "Energy",
+    "Solutions",
+    "Pennsylvania",
+    "United States"
+   ],
+   "description": "In Pennsylvania, people are turning retired solar panels into kits that help students learn about electricity and renewable energy.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2027/01/010126_panel_1600.jpg?fit=1600%2C900&ssl=1",
+   "paragraphs": [
+    "It all started when solar consultant Ron Celentano replaced a customer’s old but still working panels and didn’t want to see them go to waste.",
+    "Celentano: “I had about 72 of these I had to discard … but I didn’t want to bring them to a landfill. … It seemed like a perfect opportunity that they could be used for schools or for kids or for whatever.”",
+    "So he reached out to the Philadelphia Solar Energy Association, where he serves as technical director.",
+    "And together, the nonprofit and students turned the panels into kits that middle and high schools can use to teach kids about electricity and solar energy.",
+    "The association’s executive director Liz Robinson says lesson plans guide students through projects like setting up a solar-powered fan or water pump.",
+    "Robinson: “So you can run a fan, you can run the pump, you can see if you can run them both. … You’re applying your information, your knowledge, until it sinks in and then you actually understand it.”",
+    "And anyone can download the lesson plans and use old solar panels to make their own classroom solar kits."
+   ],
+   "lede": "In Pennsylvania, people are turning retired solar panels into kits that help students learn about electricity and renewable energy."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+   "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-01T11:43:52+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSUM3cXBxQTF0TGhUYTdFUXpxQml4cHZZZ3plRGd6T3FlOXFvdWk2SVBKN2hFdjducVJhb3I2aG5iclZNZDhQR2pEWFRKeHlNdlhoYU5ENDdtRmFkNGt2WWRoZTJnTWU5a0ZxdkhkeEpCM2xGWVZ4cTRnWmdHMnpHRnpZYW1jMjdKNDRMR1pR?oc=5",
+   "title": "Future-grazing: our predictions for 2027",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2027-01-01T10:30:00+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNFp1djZ4cENyenNSZlhvU2tLUFlLbkw3RUFHUG5GbEM4bGJYNERmQzZIWV9mUTVqd2I2VjFQcndzMFpKWGRaQTdZc0tsNDhPOVFZcERqZ290cmxhUUxvc2JYRUhMclVQNE4zN1h3em9acUFUb0pMcGtFTW9HOXZ3UEZVYWhZY1BnT2FnVVpTRXFaUQ?oc=5",
+   "title": "Dating with autism: a parents’ guide",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2027-01-01T10:28:52+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://insideclimatenews.org/news/01012027/house-democrats-2027-bipartisan-climate-agenda/",
+   "title": "House Democrats Map Out Bipartisan Climate Agenda for 2027",
+   "source": "Inside Climate News",
+   "desk": "reporting",
+   "published": "2027-01-01T10:00:00+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "cats": [
+    "Politics",
+    "BAAJA",
+    "Capitol Hill",
+    "Deborah Ross",
+    "Kathy Castor",
+    "permitting bill"
+   ],
+   "description": "By focusing first on measures that would cut costs and aid communities at risk, lawmakers hope to build broader consensus for a clean energy transition.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2304901122.jpg",
+   "paragraphs": [
+    "Although Democrats will take control of Congress in January with commanding majorities—in the House, their largest in 30 years—climate action leaders in the Capitol are largely setting their sights on environmental legislation that can gain Republican support.",
+    "The reason is partly pragmatic: President Donald Trump will maintain veto power, and Democrats won’t have the two-third majorities needed to override his decisions without help from the GOP.",
+    "But the hope for bipartisanship also reflects a philosophical shift that has taken hold in much of the party following the unraveling of President Joe Biden’s signature moves on climate change. Most of the historic clean energy investments in the Inflation Reduction Act, passed in 2022 with only Democratic backing, were quickly erased by Trump and the Republican-led Congress after he returned to the White House in 2025.",
+    "“It was passed in a partisan manner, and it was attacked in a partisan manner,” said Max Frankel, executive director of the SEEC Institute, a nonprofit organization founded two years ago to support the work of the Sustainable Energy and Environment Coalition, an 18-year-old caucus of about 110 House Democrats.",
+    "“I think that is really a strong lesson,” said Frankel, a former staffer for the House Appropriations Committee. “Durability relies on bipartisan support.”",
+    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
+    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
+    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
+    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
+    "Just before the midterm elections, the SEEC Institute released a menu of more than 800 policy ideas that might fit that bill. The recommendations in the group’s Thriving Economy Project reflect a heavier emphasis on cutting energy costs than on slashing greenhouse gas emissions, and on addressing the immediate climate threats facing American communities—like flooding, drought and wildfire—rather than the long-term risks to the planet. Proponents of the approach argue that these goals are not at odds. The idea, they say, is to move the country toward climate progress while responding to the affordability crisis that was the No. 1 issue on voters’ minds in November."
+   ],
+   "lede": "By focusing first on measures that would cut costs and aid communities at risk, lawmakers hope to build broader consensus for a clean energy transition."
+  },
+  {
+   "url": "https://wattsupwiththat.com/2027/01/01/winter-energy-blackouts-could-be-andy-burnhams-black-wednesday-moment-union-bosses-warn/",
+   "title": "Winter Energy Blackouts “Could be Andy Burnham’s Black Wednesday Moment”, Union Bosses Warn",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2027-01-01T10:00:00+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "cats": [
+    "Energy",
+    "Net-Zero",
+    "Andy Burnham",
+    "Blackouts",
+    "Net Zero",
+    "United Kingdom"
+   ],
+   "note": "Skeptic blog",
+   "description": "She warned that frequent power cuts would irreparably damage Labour’s chances of a General Election win in 2029.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/07/Official_portrait_of_Andy_Burnham_MP_crop_1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Energy blackouts this winter due to Net Zero could be Andy Burnham’s “Black Wednesday” moment and would mean the PM kissing “goodbye to any 10-year plan”, Labour’s union allies have warned. The Mail has the story.",
+    "Andy Burnham has been warned he can “kiss goodbye” to his political legacy if the UK suffers a major energy blackout this winter as union leaders became the latest to warn of power cuts.",
+    "The leaders of two of the largest Labour-linked bodies united today to warn that the PM’s 10-year “plan for Britain” will be kiboshed if the lights go out this winter.",
+    "Sharon Graham, the General Secretary of Unite, said members of her trade union were “out in all weathers trying to keep the lights on while tight grid margins and the risk of freak conditions are leaving Britain exposed to potential blackouts that could have disastrous consequences”.",
+    "She warned that frequent power cuts would irreparably damage Labour’s chances of a General Election win in 2029.",
+    "Gary Smith, the GMB General Secretary, said the energy network was a “cable strike or pipeline down away” from a serious problem.",
+    "He said “power cuts would be Labour’s ERM moment”, referring to Black Wednesday in 1992 when the UK withdrew from the European Exchange Mechanism (ERM).",
+    "Sir John Major’s Conservatives, in power at the time, lost against a Labour landslide at the following General Election in 1997, and his party remained in opposition until 2010.",
+    "Paul Golby, Chairman of independent energy system operator Neso, has previously said “high impact, low probability” shocks could lead to homes being cut off.",
+    "He said while the probability of that happening “is low”, he could not rule out these events."
+   ],
+   "lede": "She warned that frequent power cuts would irreparably damage Labour’s chances of a General Election win in 2029."
+  },
   {
    "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
    "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
@@ -234,6 +459,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
+   "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T22:27:29+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2VyMkp2OVpJVTVOLWV0TU1oZG5vOVN4NUVPaUxSVW1xaFVkVk5idGxtLXdaTXdRWTJ1SzRZd3FpTzRiZmh2REZFUVp4U2JmTzZwQVJlczMwVU1td0cxS2oyaUVQM2dfRnY0bmYyMWFvaXJ5Unh4LTBJWlVuY3k2ZnJoMTd3RU5LYXZnek9iWG9UeXV4VnJCRXpqcTdXT2FhcVFjRlp0NUZNQjBYeW1UZlJtTVFyTkl5?oc=5",
    "title": "Rwanda deepens role in Congo conflict despite peace push, UN report says",
    "source": "Reuters",
@@ -335,6 +572,17 @@
    "lede": "The NASA Science Activation Program’s Antarctic Resilience and Knowledge (ARK) project is a collaborative network focused on scientific discovery and education related to Antarctica’s iconic species and their changing habitats."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOWhhNEV6d0NvblpOQUxleTdkWTdabDAyQ3FIOG9xRDRHMWhXZ1VacUlEUDBaeTVXV3ZfWlBHYlFRRUM3OGd1VmJ6TzJJanZmYkhrNTZRUzJ0em9zTVVoRUJROF9FT01oSWV1N2NiMy12VGtocXRmQ05Sd190TDVuVkdmdVJKUnpHZktUclpSbFBIUnNJSU9jbVpKd256MndGaUN3WjRZY0tOMGIzOFhjeFZ3dkE?oc=5",
+   "title": "Lula Replaces Environmental Icon as Economic Goals Shape Agenda",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-31T18:07:10+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://wattsupwiththat.com/2026/12/31/heatstroke-at-the-ft-climate-alarmism-finds-new-way-to-deny-reality/",
    "title": "Heatstroke at the FT: Climate Alarmism Finds New Way to Deny Reality",
    "source": "Watts Up With That",
@@ -375,6 +623,17 @@
    "desk": "opinion",
    "published": "2026-12-31T17:48:46+00:00",
    "seen": "2027-01-01T00:40:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2RSeS1UU2pfajlWM2NodTQ2dHdkdW5SMmozUFNRLWJ6RkdDTWJ4T3c5WnRkY0dOdmVidjNhT1U0TWUwVlp2aWRSZFppbkQ3dXBlLWUtemN1R1NVaTF0NHJocHQ2UjFkSGJVLUVDckFNZXBMLURzY04ycEpvOGFFal9HdGVOTC1VSWxaSGJfOHEtc1k4UTM0?oc=5",
+   "title": "Seven self-help books that are actually helpful",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-31T17:47:39+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -443,6 +702,18 @@
    "desk": "reporting",
    "published": "2026-12-31T16:58:15+00:00",
    "seen": "2026-12-31T18:48:13+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMk5yelM1cUxHMUc1cG5qSi14RDhNOG04Wm9yOUNKdWVBbWlKTFNPbkVRSlE4MHBJblNkUVFyd3lYZ2pLQ1U5Q01YLWp2bHppZ3JSVGI4MmVqbTNZMlJDT0gzOHhhRFo1Slgta0pwX194RnVGTnVYdlBva3pZY1BfZFNFOG5hMzVxak5ranJZY1hKRVNYbGdITnNGeUctaGsydGk3NGlLMGRWeDQ?oc=5",
+   "title": "Hunter Biden resolves lawsuit over millions in legal fees",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T16:57:46+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
    "cop": true,
    "via_google": true,
    "ftries": 1,
@@ -1385,12 +1656,57 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVlFFMS0yNkFSdTZBMWk2VFh6d2NvbDd4Wk5zXzdxRzh3SVFUTkJkdm96TGJFUzZsN1d1YjN4eUxBbnplQXFoZlNRa0FkaWtnVjNNNS1RRHJIbTZzXzFyN2NKNE40VlROT1gyWHBXbXdiLWdTRm1xTjkzRDdWYkpHNUlPMzVjLU4yb0pRTnVsQUlEZzlXVjRyNlNvZUk3SHFEbEdORlI1QQ?oc=5",
+   "title": "Banksy, anonymous no more, carries on with his cheeky street art",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-30T14:31:00+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aUmhxd0x3UnJ4Z3hwM2dWdjd5aGF2WDhCR19lcjV3cnFlYlpuODI0bjZYQ3ROd3REU2w3T1FqUjBVMlZvcENTbjc3TmpRcWl6Z3VkMzJoQ18xTFFETXhadnpmUnZJaVhXeFhKVnFld0N3U0pCYkhJ?oc=5",
    "title": "What to watch this week",
    "source": "The Economist",
    "desk": "opinion",
    "published": "2026-12-30T14:30:28+00:00",
    "seen": "2026-12-31T11:00:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVVlWcTh2Q3NfNjdvRnZGY2Q1RFRTTXBwcXZibk01NVF3aFNhZkJjUHpwLTdpVFBTTGJFeWc1bEhnajl6UjA3dVNYM1hVMzVtZ3kzd2Z4QkQ3WFlPdEZFZVY1TUVlZjdEd3lEOG53Nnh0d3U1elgtVi1DYW56SWFBNEY3NXZXVC13OXFmbjBHNTlmQnNmN0ZLc0N4OFd3V243RUdaM2l3?oc=5",
+   "title": "Uganda’s army chief is acting like a mobster",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRm5UTk54UEhEamZvbzNBNjJFVnFYVlF3Z2VQN01xNElRcUZ4aTdIWXBPYnBrNUhIMUI4MlNGX3BXVzNmY0VMNGhyeE9rTlNELTlYbjhHOE9jVW5ieHdrd0l3QnpBcEd6R09WcjR2TWdKV3lLOHo3SjZvSG1uejJPYnJEazVGUExkcFdJLQ?oc=5",
+   "title": "Britain’s smoking age is going up and up",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZXRJVEdHOWN0QW1CdHk1YlJheko4T2ZYZTJfV0hZck1ySlV2ZGNYU1F3bFVrZXlzWXdOUzdZTXhwcXZpelM5ZXhwN3RRN2pSd3pBLUU2ejFwOVFvY29DYUFTbGljcnR4TG92UVRMeUU1SElEY2NfYkZGOGthTGozeDhFaVZyQUc0UVRqbTRxU09VSzNObnVJUUNEWQ?oc=5",
+   "title": "Battle of the theatrelands: Broadway v the West End",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2027-01-01T17:28:06+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7757,299 +8073,6 @@
    "published": "2026-12-23T23:33:44+00:00",
    "seen": "2026-12-24T18:46:49+00:00",
    "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhNX1JNMk1XZkVHdDNCd0tGZ0lBRk9objc5eWVhTXp5a0UtWktrelJpZEV5NWpyaVFtQk84TTU5Zmt1a2w5MnZUenhHQlJYTUxnTkNBb1BvVVUtenRFOElKMFpORnY0c0ZVWnp0aDNNNkhUR0pmdkUyeTZEQ1A3dFZOel9PLUpubnp5a2NvSXJqMkd2RS1zcXdJUzUyQ0t5c2k2cHpJVGE1dWY0Rm1CLVQyUzV1ZmJFRDBvN3pNRllaX0NZ?oc=5",
-   "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-23T22:10:33+00:00",
-   "seen": "2026-12-23T22:59:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/23/where-should-you-build-your-next-factory-or-data-center/",
-   "title": "Where Should You Build Your Next Factory or Data Center?",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-23T22:00:00+00:00",
-   "seen": "2026-12-23T22:59:30+00:00",
-   "cats": [
-    "Climate Economics",
-    "Energy Fail",
-    "Opinion",
-    "Andy Burnham",
-    "Hope for Britain"
-   ],
-   "note": "Skeptic blog",
-   "description": "Prime Minister Andy Burnham recently published \"Hope for Britain\", a Plan to restore industry and prosperity.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/Cheapest-Industrial-Energy.webp?fit=1600%2C800&quality=75&ssl=1",
-   "paragraphs": [
-    "Prime Minister Andy Burnham recently published “Hope for Britain”, a Plan to restore industry and prosperity.",
-    "From the 1980s onwards, power started to drain out of large parts of Britain. As communities were deindustrialised, economic power was privatised and political power centralised.",
-    "If you travel across Britain you can see the effects of this reflected on our high streets. So many places are not what they once were. Too many people are struggling. Too much of the country has been left at the mercy of the market without the resilience to weather the storms of an increasingly turbulent world.",
-    "To be fair, the public have been telling us this at the ballot box for some time, particularly in 2016. But until now, my generation of politicians has chosen not to listen. We have tried to carry on with politics-as-usual when something different was needed.",
-    "If we don’t break out of this cycle, the country will stay stuck in a rut and fall into ever greater peril. We cannot let that happen.",
-    "Hope for Britain is the circuit-breaker we need. It lays out a 10-year journey to a better Britain based on a complete rethink of how we run it.",
-    "It is the product of my experiences on a 25-year journey through British politics. I spent 16 years in Westminster between 2001 and 2017. I decided to leave because I came to a clear conclusion: it was unable to deliver for my home area in its current form.",
-    "I asked Claude to summarise the document. I love AI, it has saved me from having to wade through so much bureaucratic flimflam.",
-    "Is it a plan to reindustrialise Britain? Partly. Reindustrialisation is one of its stated central aims, but the document is broader than that and thin on how it would happen. It is closer to a devolution and public-ownership programme with a reindustrialisation goal inside it. I read about the first 300,000 of its 339,000 characters through an extraction tool, so I haven’t checked the closing pages.",
-    "The problem: UK industrial electricity went from roughly 11% above the European median in 2008 to over twice the median in 2025. The plan blames privatisation, North Sea proceeds that weren’t reinvested, fragmented responsibility and exposure to international gas prices. That diagnosis is disputed: the Conservatives and Reform UK blame environmental policies. assets.publishing.service.gov.uk no2nuclearpower"
-   ],
-   "lede": "Prime Minister Andy Burnham recently published \"Hope for Britain\", a Plan to restore industry and prosperity."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw?oc=5",
-   "title": "Afghan forces carry out strikes in Pakistan, ministry says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-23T21:46:53+00:00",
-   "seen": "2026-12-24T23:28:23+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGo5eENwS1VOZjBYRlp6am10b2V6Q2dWT0hIMzU3M01keHBoVm9YMExBSG96WDM4ZUJuX1hfd2xQaklzMkt5c2pQY25yaE1LR0pGNDY0VzVMZHp5b2Q0WFQtTXBVNWs4d0wzRmxUYndadHhHMTdDd3MwdFgwOWFrRW1xcVJtX2VzUGp0QzZBUEszaWdIUjB1clF0VTAwTzA0cHc?oc=5",
-   "title": "Story on Faizon Brandon transfer portal is withdrawn",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-23T21:07:00+00:00",
-   "seen": "2026-12-26T13:09:39+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWWtYY204bU9yVkRld0tNRi1RMk9hM0JHMHJrNk40YmFIWUNzRmpJMDRkYUd0NzE4SDFpVUNMSmtzTGh2Y1MxZkQ2NDJSYm9BdjZjUkZESi1UaU5zQk9zOUZwM3I0YXQ1RUxJSUZTdUFPb0ppMk9IRFZiZnJCNzBlOUpMU3FrU2tGSEJTZmZYeE5jem0wOFl0eVZxMnJZYy1LdWI1V1FialNQNDRVZ0xUOERn?oc=5",
-   "title": "Peru Faces Deadly Landslides, Power Strains as El Niño Worsens",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-23T20:27:17+00:00",
-   "seen": "2026-12-26T00:01:54+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGJyWkJkU0N6dm96a3YyWWtrdV9YbnJPMzBpMFhiTjlJWW9IMzNLT2FRQkhXUUV4U0dRdGtGZXlBSFBINHBWSzN0YmMwTTVQZE5GQ0Z5RmlHWDI4NUlheHVNZ0k1RVZEYlByeTRUSUFIOEFQQjBxQkxfNEItcFFWVUFIYkFuQ1lQZ3VWbTNyTzA3VWpNM0REWXkzaHJ3dTNXT244TVRPN0FvSjNFQ2hHN2lPTGdDLVkxQ0RGR0tJMA?oc=5",
-   "title": "How Iraq’s new strongman is gaining from America’s war with Iran",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-23T20:08:02+00:00",
-   "seen": "2026-12-23T22:59:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3pPbk5zaUhiaDVOU3VGTWFJOHB3c0JOY1hjU1pNNXZvWkVJT0VWbDVUOGhSQmRDWmcwRVdrZmdqT05PR0duZVRlM1ZpcGJQUUJyRzN1MlZBNENsT0owRFVjNlZremdZLUE5cEJ4Y0FrX3lRa0R3T2R3Z2pWOEFlX1cxaW1kbWdxdnp2dHl0WnpaSHUwRkhvMDRYa2NIaEVSTGtUVlVxODFKanJ0QmZMR0FiVGs?oc=5",
-   "title": "Winter Storm Snarls US Holiday Travel as East Braces for Floods",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-23T19:45:48+00:00",
-   "seen": "2026-12-28T08:10:44+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support/",
-   "title": "A Mining Company Wanted a Law Passed. Its Private Foundation Helped Drum Up Support.",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-23T19:00:00+00:00",
-   "seen": "2026-12-23T22:59:30+00:00",
-   "cats": [
-    "Fossil Fuels",
-    "Politics",
-    "Bull Mountains Mine",
-    "Climate Change",
-    "Coal",
-    "coal mining",
-    "Crow Revenue Act",
-    "Montana"
-   ],
-   "description": "This story is a partnership between Inside Climate News and the Billings Gazette. A mining firm’s private foundation in Montana pushed tirelessly this year to generate local support for the Crow Revenue Act, a federal land-swap bill designed to benefit the company. Board members of the Signal Peak Community Foundation, the philanthropic arm of Bull…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/072625_Bolster_Roundup_142-1024x683.jpg",
-   "paragraphs": [
-    "Board members of the Signal Peak Community Foundation, the philanthropic arm of Bull Mountains mine owner Signal Peak Energy, publicly supported the legislation in school board meetings and the pages of the local paper, as well as in meetings between the board and grantees. One board member recruited a staunch supporter of the bill to run—successfully—for commissioner in Musselshell County, where the mine is located.",
-    "While foundation board members can support legislation or political candidates as private individuals, federal tax law precludes private foundations from political lobbying, legal experts say.",
-    "“The prohibition is absolute. There are no exceptions,” said Lloyd Mayer, a law professor at the University of Notre Dame Law School. Philip Hackney, a former Internal Revenue Service lawyer who is now a law professor at the University of Pittsburgh, echoed that point.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "In March, the board signed an op-ed expressing support for the Crow Revenue Act and urging residents of Musselshell County to contact their state’s delegation and push for the bill’s passage. Then, at a board meeting this spring, one board member asked grantees to write letters of support for the legislation.",
-    "That puts the Signal Peak Community Foundation—almost entirely funded by Signal Peak Energy—in perilous legal territory, Mayer and Hackney said."
-   ],
-   "lede": "Board members of the Signal Peak Community Foundation, the philanthropic arm of Bull Mountains mine owner Signal Peak Energy, publicly supported the legislation in school board meetings and the pages of the local paper…"
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/23/keeling-plots-over-decades-and-centuries-van-wijngaarden-hannon-and-happer-on-the-isotope-signature-of-atmospheric-co%e2%82%82/",
-   "title": "Keeling Plots Over Decades and Centuries. van Wijngaarden, Hannon and Happer on the Isotope Signature of Atmospheric CO₂",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-23T18:03:00+00:00",
-   "seen": "2026-12-23T22:59:30+00:00",
-   "cats": [
-    "Climate Science",
-    "CO2",
-    "Carbon cycle",
-    "isotope",
-    "Jonathan Cohler",
-    "Keeling",
-    "Roy Spencer",
-    "Will Happer"
-   ],
-   "note": "Skeptic blog",
-   "description": "“Within two decades, exchanges of carbon isotopes with land and ocean reservoirs increased the added carbon delta value to δċv ≈ −13‰. … But without fossil fuel emissions, there would have been no changes of C and δ13C, as shown by Fig. 1.”",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://wattsupwiththat.com/wp-content/uploads/2026/12/mauna-loa-observatory-aerial-north-flank-featured.webp",
-   "paragraphs": [
-    "The model in that paper is a simple two-parameter counterexample. It shows that the isotope record is compatible with fossil-fuel emissions as the driver, and it undermines the claim that a long-term Keeling intercept rules that explanation out. The broader carbon-budget evidence is what supports the conclusion that fossil fuel emissions caused the rise. Where the carbon came from is a separate question from how much warming the added CO 2 produces.",
-    "This dispute has become an embarrassing episode for climate skeptics in general. Mr. Cohler has repeatedly directed personal attacks and ridicule toward me, Charles Rotter, and others over a scientific disagreement that should have been settled with evidence and mathematics. Regrettably, Dr. Soon has also participated by privately encouraging others to repost these attacks, something we have independently documented. After Darren Porter’s critique of the Cohler and Soon paper, we agreed to publish their response. Despite the subsequent attacks, we honored that commitment and published their rebuttal. Claims by Cohler that we deliberately concealed information about Porter’s background are false. Dr. Roy Spencer addressed the underlying science in his post here yesterday.",
-    "We have to be honest. We can’t put our heads in the sand and say that carbon dioxide has contributed nothing to the climate change of the last 100 years. It would be convenient if that were so, but the evidence does not allow it.",
-    "Recognizing that fossil fuel emissions drive the rise in atmospheric CO 2 does not mean we have accepted the rest of the climate narrative. There is still plenty to be skeptical about, as we have pointed out repeatedly: the siting and quality of surface temperature stations, the urban heat island effect, climate models, negative feedbacks, the saturation of CO 2’s infrared absorption, and the uncertainties that run through all of it.",
-    "The paper names its target in the introduction. It calls Cohler and Soon’s “Mathematical Falsification of the Fossil-Dominant Hypothesis for Rising Atmospheric CO 2 Using the Keeling Relation” an example of misunderstandings of Keeling’s 1958 paper that “continue to lead to unfounded conclusions,” and refers to it throughout as CS.",
-    "Keeling’s method is simple. In 1958 he measured CO 2 concentration and its 13 C content at rural sites five to nine times a day. In forests the concentration swung from about 308 ppm in the daytime to as high as 404 ppm at night, as plants took up CO 2 and then released it. Plotting the isotope value δ 13 C against the inverse of the concentration, 1/C, gave a straight line. The intercept of that line is the isotope signature of the CO 2 being added, and Keeling found intercepts of −21‰ to −25‰, which matched the carbon of land plants.",
-    "The paper shows that this works when the isotope signature of the added carbon and the background conditions stay nearly steady over the measurement interval. Keeling’s measurements spanned a day or less, and over that time the ocean and land exchange of carbon barely changes the atmosphere’s isotope balance, so the added CO 2 keeps its own signature. The authors use the two-parameter model from van Wijngaarden and Happer’s earlier work, in which the excess CO 2 in the atmosphere relaxes back toward its preindustrial level with a time constant of 60 years, while the isotope imbalance relaxes with a time constant of 8 years. Over one day both are essentially unchanged. Those two timescales are effective parameters of a simplified model, chosen so that it fits the observations. They are not universal, independently established constants."
-   ],
-   "lede": "“Within two decades, exchanges of carbon isotopes with land and ocean reservoirs increased the added carbon delta value to δċv ≈ −13‰. … But without fossil fuel emissions, there would have been no changes of C and…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEExd2NueUdhTzNjMnNVdkJKOGF0UUNPTmc1blZDVkdSTDV2RTlJQ1cyVFlEOGoyMDFaLVVnbEFGb2ZmUXh5eFNTN0JsOGg4X3NGZk1DQkdFUzVOalJnNjN5c2JpeG80QXQyRGdDR0hHd0xfV2o2cFVtb3FWQnZlM1ZHREFSSDQ4d19ObkJxU1RXMkF3VUo0ZkNmUnc1OWNXVEFiSndMdXBrWlpOX19hOXNZUjZmUEs5YkNrSw?oc=5",
-   "title": "Nigerian appeals court upholds annulment of Atiku's presidential nomination",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-23T17:41:06+00:00",
-   "seen": "2026-12-23T22:59:30+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1BaUndKd2RaUE5ZSDl4OW1xMXJuMmVqdXFqN1c4X2ZFVFI3aDhtakl4UWFMNVRTOGxKUjVCZ0M4OGIxcGROTzVCcWV4VjdMc0lETThZNDFCMmpTbWZoNnNjeWV2b2U4YldiajJsb0JvTTdHR2doTFAzR1lyZTltcWc3Ykc?oc=5",
-   "title": "The six best Clint Eastwood films",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-23T17:10:02+00:00",
-   "seen": "2026-12-23T22:59:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnRvZ0g5TUt1bHpPUFRsLW5uMEFWby1nV2liZ1FPOGhSN2JZdVVTeW4tR3I5ZEpReC1QUUR3QTY3SU9nWHJ5dlFVcTVERDNLWElYalc1YmRBTU12QUVfRXIzVFJYR19uMmhHblFjcHZ4Q01PMklBREtjMjI2NnhsMGpCYkc5Q2V0V3FyX1A3YWdSd1JNb0RCMGh4OEdTeWtmMks0eWxONVFmUE51bkkwNTVEaVU5eGxqaVNGbWl3?oc=5",
-   "title": "Canada says Russian drone strike damaged diplomatic accommodation in Kyiv",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-23T17:08:31+00:00",
-   "seen": "2026-12-23T22:59:30+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
-   "title": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-23T16:49:30+00:00",
-   "seen": "2026-12-23T17:21:16+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUR1cGx6eG5SUEFRZi1wQk51Q1ljUDdnRURTWm9CX0szRVNfUWZjNExmS0NFUDdjNEUzTk03MWs3dTg4NU5XQ0RjRkYwZEFNMFZhblpnbzJtM0VTeU5hMnFzMjhQMG1zekdyV1pjdnRQa1RzNUxJaXp4cFU2VWg1ODlkejJXUmVGVlVleUpqUGxjbEZGWGNka0lLX0pabXRsOHNNYQ?oc=5",
-   "title": "You, Too, Can Make Your Own AI Agent",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-23T16:45:01+00:00",
-   "seen": "2026-12-25T13:52:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3k3ampaRmFQX1gxN1N2M0Q2cjNNRldGNVpFaXlpTDUtQVNfWFZLQ1NoY1NqbFZ6WlJpQkJWQUZ2NU9nVjAxbjhjSU1HNVJBVmRidUVPTmlUbklJQjhnVmNHUXJMeDRnY1I0ejczYVJad0owU255V1k2eGZHR2lxbF9lZnVrNnhwWG1EbjZFbFd6T2JoLS04N2Y2R25wbVN1RExqQmJiSHBsT3FvdTZuekVaeXpISWRMOXlnVlJMU1dWdw?oc=5",
-   "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-23T16:43:51+00:00",
-   "seen": "2026-12-27T08:51:51+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT0d2cmJSX3hKd09xWDJ6S1VtdExDQmkyQWVydVpETHZ2Zkpsa1doSFNOT3JnczRtNHRoZFlpSlhqd2pjMTJxajdKbWpOWmRtcFF4QnVSX2c0MlNYM0Q2QkFtSUEySi1LaXRjUWNIc3dvVHhSNzVBVEo5Mlp6a1hfRU5fSUxQa3lod2p1Zy1KaXFWUW1tOGZHVFQwZ1FERkR3M3lKMXh6T1d5dTZZeE4yRGZXZjFubXhfX20ycVp6SHR1Zm9QVWc?oc=5",
-   "title": "Claude Evaluates the On Books Picks, 20 Years of Adam Tooze’s WWII Tome",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-23T16:30:01+00:00",
-   "seen": "2026-12-24T23:28:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbG83Rm5MVHZlVWpyUVoyWVlDV1lKSXFCTGFZeW9XaERpbzYtR3lRNU1TOVRaekY4U0pLVVc3bGVtaVhuN3BCVGMtVlFkeG1FazdDQWdFYVJQTW52TWszTnQtaGhuLVR2OGxISS1yLUFISGtTZGVIYzc0cFAwaXhQZTk0bmpvM1FoSkpvX2JrSV9wZXN2?oc=5",
-   "title": "Think like a chess pro: a highlight from 2026",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-23T16:30:00+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RQ3RUeDBNUmQ1ai1nNmZZMndLLUZwZXJtekJnNFVpbkg4TkUyMENPQUppSHh2NFMyNk5icGhSblVsTUpQV282SHJqVnRoZjR2VmZKU0owTUVxWE1DMTBEQW9vT1NoNzVkbFlGRVFWdXpvbFRTQkF6LVN4WnlLeDA?oc=5",
-   "title": "Who was the best CEO of 2026?",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-23T15:32:48+00:00",
-   "seen": "2026-12-23T22:59:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeHBZcDhFdTZRMmp2OHozUlowU3laLTdEN0tWMDhPMHJrX2tERmlpNlJxeDNmWHdtdjVyWkVOcGFzYUZhUGRJUmtlanlsVTA0bWZWY1NkWm0wYzJHVWlxRlhHckpPY29PWGpoTFl1bzZCdUlkSDhVc05GOUh3Q0ZldEROeEV2Q0E2ckZsMUNJbmNDN1RnSGhn?oc=5",
-   "title": "The World in Brief: EU to “reset” ties with Israel; More Hizbullah protests in Lebanon",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-23T15:05:47+00:00",
-   "seen": "2026-12-25T06:05:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWl4dUF0UkNIQ0ZydDRjbHFadTdpdW9xUmszZUtmQ1JPVzFyaWx2NmxlVjdTeHRZUzFLSmQzNkUwVUtGZi1kN2F1b21yaVA0VTRQQ29TejB6TWRoSTJFdjVzUHhZNzNjdzRWZ2JrVm9lR0FpZ3pVeXpWa1NtSE5Za2VoWWRmQ3pTY1pQanhNVy01bGlQZ1A1TTJISDhDNXVMYktBZmJ2RFYxNTljZ3Y2dEdnS29UZ3FIbGFYOUtjbXJaT2c?oc=5",
-   "title": "Climate Books That Take You From Submerged Florida to Icy Mountain Peaks",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-23T14:53:33+00:00",
-   "seen": "2026-12-25T06:05:06+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true

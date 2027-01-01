@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:48:13+00:00",
+ "updated": "2027-01-01T00:40:22+00:00",
  "briefing": {
   "headline": "Fossil fuels, Washington and drought",
   "period": "Dec 25–31",
@@ -44,6 +44,83 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2VyMkp2OVpJVTVOLWV0TU1oZG5vOVN4NUVPaUxSVW1xaFVkVk5idGxtLXdaTXdRWTJ1SzRZd3FpTzRiZmh2REZFUVp4U2JmTzZwQVJlczMwVU1td0cxS2oyaUVQM2dfRnY0bmYyMWFvaXJ5Unh4LTBJWlVuY3k2ZnJoMTd3RU5LYXZnek9iWG9UeXV4VnJCRXpqcTdXT2FhcVFjRlp0NUZNQjBYeW1UZlJtTVFyTkl5?oc=5",
+   "title": "Rwanda deepens role in Congo conflict despite peace push, UN report says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T22:24:58+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2026/12/31/2026-the-year-nobody-died-in-a-weather-disaster-bigger-than-200-and-the-scientists-who-didnt-notice/",
+   "title": "2026: The Year Nobody Died in a Weather Disaster Bigger Than 200 (and the Scientists Who Didn’t Notice)",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2026-12-31T22:05:00+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
+   "cats": [
+    "Artificial Intelligence",
+    "Bad science",
+    "extreme weather",
+    "Peer review"
+   ],
+   "note": "Skeptic blog",
+   "description": "No weather disaster killed more than 200 people in 2026, a first in EM-DAT records back to 1960. World Weather Attribution's year-end report still called it clearly a bad year.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/2026-12-31-year-end-zero-disasters-feature.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "On December 31, Roger Pielke Jr. posted a chart of weather disasters that killed more than 200 people, year by year since 1960, drawn from the EM-DAT international disaster database. Every year on the chart has at least one such disaster, and most years have several. The bar for 2026 is missing, because the count is zero.",
+    "2026 is the first year (ever?) in which there was not a weather disaster that claimed more then 200 lives",
+    "To be clear about what the chart says, since the title above could be misread: people did die in weather disasters in 2026. What didn’t happen is a single storm, flood, drought, wildfire or wet landslide that killed more than 200 people. The chart leaves out heat and cold deaths, and Roger notes that the August 2026 disaster in Nepal is counted as geophysical rather than weather. EM-DAT also keeps revising recent events as reports come in, so a late upward revision could still add a 2026 disaster above 200. And EM-DAT’s own staff label the records before 2000 as historic and incomplete, which means the earlier years are probably undercounted, and that only makes 2026 look better by comparison.",
+    "All of this happened in a year the media spent screaming about record heat. Copernicus said 2026 was “virtually certain” to finish more than 1.5°C above pre-industrial levels, the second calendar year past the Paris line, with an “exceptionally strong El Niño” piled on top. As the year closed, The Guardian reported that global temperatures had “returned to more than 2C above preindustrial levels” while El Niño “wreaks havoc,” and NBC News called it “yet another year of extremes,” on track to be the second-hottest year globally and the hottest ever for the United States. Depending on whose dataset you pick, it was the hottest or second-hottest year on the books, and every threshold we’ve been warned about for a decade, 1.5°C, 2°C and the El Niño of the century, got its headline. After all of that screaming, not one weather disaster anywhere on the planet killed more than 200 people.",
+    "Two days earlier, on December 29, World Weather Attribution put out its annual report, “Living on a shifting baseline: Extremes, El Niño and the humanitarian cost of severe weather in 2026.” The report opens this way:",
+    "Every year, the WWA team asks the same question: was this a bad year for extreme weather? Once again, the answer is clearly yes as the influence of climate change on our weather grows ever more visible.",
+    "“Once again” is doing a lot of work in that sentence. WWA studied 24 events on six continents in 2026 and found a climate change signal in 19 of them. According to Spain’s Science Media Centre, those 24 were picked from 142 events that met WWA’s criteria, and Garowe Online reports that the results were inconclusive for two of the 24 and showed no change in three others. WWA also says heat “defined the year,” and since Roger’s chart leaves heat out, that is where a defender of the report would push back. But a report about the “humanitarian cost of severe weather in 2026” whose summary never mentions that no weather disaster this year killed more than 200 people is telling only part of the story."
+   ],
+   "lede": "No weather disaster killed more than 200 people in 2026, a first in EM-DAT records back to 1960. World Weather Attribution's year-end report still called it clearly a bad year."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTBlUW9UUEh5a0RqYkxXejloTnFGQTIxSmc4dHJFUkZ3enBiX282RTVHU3o0dHhZUVp0TC1qTjNocm5qb1N0RkRPdUllX25VRWpjS0RDRmRCcmIwd1JjeVNhNkJGQ0tpb0c4WVVETEdTaHA2aFJLTDZjdUtuclM3anY5TUZ3UnNDVjI3a0pzM2dXRTl5SHRQRWJCN0dQV0lUSmprMXJxdFpac3hmLWJ5RkVPenI5THp5bVpBag?oc=5",
+   "title": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T21:41:46+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDRlbHB5cDhoTVdtMTBQU3lYbXpCdWNnekFoMWRLYzBRV3pmbXVSRFNKbm1KRGV5aUZZSkp4QTVjS0QyRHVESGtMX2xyMHZjVExMRWJTV0ZxZzZhUzkxeDkxazdTc1ZTbTVMY2V0bzJ2cjBETWk2YjFOZzAtRUxuNWZsR3ZhaWpKTWNCcDlab3p6ejFGWVUyMS16bFIwajhPYm1xZmx4SFhURi1xMVVR?oc=5",
+   "title": "Congo and rebel groups agree to one-month ceasefire for delivery of humanitarian aid",
+   "source": "Associated Press",
+   "desk": "reporting",
+   "published": "2026-12-31T20:29:00+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
+   "title": "Dollar posts best year in a decade",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T19:52:41+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://science.nasa.gov/sciact-team/antarctic-resilience-and-knowledge/",
    "title": "Antarctic Resilience and Knowledge",
@@ -101,6 +178,17 @@
     "The FT’s 2,700-word feature is subtitled “With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body.” The UK Met Office judges it to be “ very likely” and attributes it to what it describes as the strongest El Niño in the observational record. El Niño is a recurring, irregular natural phenomenon, and it does not appear anywhere in the FT’s account."
    ],
    "lede": "The WHO and the FT would have nations adopt a great global programme to curtail the fuels that make most of these things affordable. Mencken would have recognised the hobgoblin at once, even in its doctor’s gown."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMjE2RnlZRFZwa295VWIxMDVheHg5cThVM2w5U3k2dVRla1FoSDFPeEJTdmR1WGZka09kQUlxYUNKZEJ1bGc3Zl9hdGgzZUlnMTM5bDZIQjhid29SSk9tQkZFQ3k5aEdKRUtuaEY4V2pnb0RuV1dBNFROdDJHaHBISlBFeGJwNWZJd2R4VDMzTjJxSkk0OXBLQUdZR1IxeDhCOG10MkdRLWNLUQ?oc=5",
+   "title": "A joke on Vladimir Putin’s Russia is the funniest New Year meme",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-31T17:48:46+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5",
@@ -167,6 +255,29 @@
    "published": "2026-12-31T16:32:27+00:00",
    "seen": "2026-12-31T18:48:13+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
+   "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T15:52:36+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaEZWcEhCcElkZUtMczdsUHlLcjdLbTR5VVgyN0pKX3dGcUIydWxJLXktY0cyeEY2ekpLQWpUS1JQNVhLNFVKeFVkckJVcnVLWW8xRTg5R2tUWml3bmIwaC0yakdvY3NoQTFsQ2F2eHpuV051QzlUX3h4MHY4dWpTRTRaaXFKUDd3TXRqcDJSSzZzRkMyR2o3RFdWTnV0a3NCZ1EyODVUUXl1QWR1ZDlaZVp3?oc=5",
+   "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2026-12-31T15:28:03+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -441,6 +552,18 @@
     "In total, enforcement officers confiscated more than 3,300 poached sturgeons in the last decade, alongside more than 13,000 pounds of illegal meat and nearly 600 pounds of caviar, the small black fish eggs that sturgeons produce."
    ],
    "lede": "Demand for wild, illegally sourced caviar is pushing Europe’s sturgeon population to the brink of extinction."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
+   "title": "Reaction to US imposing import tariffs on refined copper",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T09:42:48+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
@@ -911,6 +1034,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVRObGhqaUJGMVRLbEJCT2prbkZKZl9Db3RTNWgxSkZXaWgzTURjaEVOZWI1dXI5VDIxTkk1cmktQmdkYUJSa0ZrTHp2Z1pqLWVDUkN1SHdjcW93U3FsRExLa2Z5ZXFjRXJGVkV1VlREVHBKOW12R2RlcEhnNWYwMUpIcjdEejdOSXRXanQ2S19NdjFsZHl2YzRza0Fka0tHTnJkRU1GbW84cG8?oc=5",
+   "title": "Italy reports surge in cyberattacks on banks, energy and IT firms",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-30T15:39:43+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
    "title": "What we know about the hack that hit Google's AI models",
    "source": "Reuters",
@@ -953,6 +1088,61 @@
    "desk": "opinion",
    "published": "2026-12-30T14:30:28+00:00",
    "seen": "2026-12-31T11:00:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObW1XSUZXeXZFeUNYYmdFRnlnVDVyUnZpdEVFbzg3TUxfOFFXWlZvU3NaSGNDWXEzZGVseFZqTDVCcUNaSFlMbHF3bWhHcE1TT1RzUFVqdms3dXZBUDhhd3RFYTUzVVRZc3VKU1pnQXM4WGRfSWw1c2RGd1NsNUh1aF9oazBOZEJEZktIbjVyMGpYemRGYTlYQURR?oc=5",
+   "title": "To be taken seriously, Europe needs a spirit animal",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzZKRXJoWURES3p1WlBsWXpla1lPajlpaDR1aHYzbS1ySzhnRHYzWG5vdTF2WGJEWER6N0FiVGRQbGF3S3d3eS01d3VHZXNlVE9jMHZxbXpnWEZXcDlMLTRFejhFRGwxYy1icFZOQVRXQktDVHd1N0JWbHEzZmZnT1BB?oc=5",
+   "title": "The world this week",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGk4T3J5SjRaZG1hd0xvSE80eW5kQnpHeXN6cmlLamU2V19FaU02eEhJVEZ2elk5RmlHdTBVUGlXSDl5U0hwZUdpVlYySG83UTJBYTdMY1J1R184ZHMtTG9CSDQ0SzlDUzhuSy12OGFzUktEZFZnMGlrLU9MUzM2MkVnNWpLaFYwY2tHanBsVDJJalda?oc=5",
+   "title": "Cartoon: A looming threat for 2027",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMGZtNDBzMlJ6RzRNdXA4MXgtclhpWkhLa1puNDhSUGNDMlhIVUd3OVhuV2lmWVQxeVc1ZlhjaVNQWFZUeHg5Wi15RUVHN0JhSTdtQ19uQlBFWF9hZVY3N1pNS092eEZvM2RmTEhPNzF1b1ZwWFYwUnMxajM3SFpBZkdCT01TYm80QVNtZ3pRLVp5SzVzUFhkbkczV3lqc2Rs?oc=5",
+   "title": "Israel’s new government will struggle to win back Europe",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EeGl2ZTJteEJuaGF0V09FcVo3R1llTVF3cFBnSmhlZXFodThwOGVsYWszOVRkSUozMXpSRHMzbS1Va282T21jSlJwMkFLTWxNUGVKT2t5WUpzUzctaTZmRjZHaHJvdXdxa043b2NpWGw?oc=5",
+   "title": "What is Burnhamism?",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T13:58:07+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1265,6 +1455,17 @@
    "published": "2026-12-30T12:42:09+00:00",
    "seen": "2026-12-31T02:44:59+00:00",
    "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR1dSMnB0S1hzQmt4VDFWZElDOTRpRk83NURUdzN5VUxhbFdvSnlaUE1HS1NGV1VvaG0xdTBEaEdldmsycGZUbUowZjkzYWtWZlBGbFVEWFByS29BTXEzdDlZbVBkb3pjanFRWC1sOTQzNkd5SU5qbFljRzZRVklwb3Z6azc3WGNBcERQWEhxNHdOVllpQ1lKUmswYU9JamRfbFZqWlVEeG9zWjJuS0YtM0lUMVZSMjhXSlBvYkJ1WnlrMEVCSFZMM3RXRGk?oc=5",
+   "title": "Testing the next generation of space tech while plummeting towards Earth",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T12:22:42+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1599,6 +1800,17 @@
    "desk": "opinion",
    "published": "2026-12-30T09:15:10+00:00",
    "seen": "2026-12-30T16:09:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVHNlOGFHejJZYnRrOEw1TDBuZEVfUUdQZWs5NmhnLWNhVXEtU1dCTzFCVmlOSnlxS0ZVcTJJYThaZGpEb1hENm1zMGtWU3JWV0pnWi1DN2ZyOEZlYk9MNDZ0dHh4M25PbGItRHd3dzl2Rnc4bkJCbFE1V0F0THhzOFFsRldHSXZrLXVpU1ZnQWZiTFRtdE9QYTFFVTh5c3o0?oc=5",
+   "title": "Change in Cuba requires patience. Donald Trump has none",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T09:06:20+00:00",
+   "seen": "2027-01-01T00:40:22+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7869,274 +8081,6 @@
    "desk": "reporting",
    "published": "2026-12-23T08:24:27+00:00",
    "seen": "2026-12-27T16:13:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
-   "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-23T08:01:14+00:00",
-   "seen": "2026-12-23T10:07:19+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUw3WkVvVVVHSURrYTE1UHVmeVUxODBfWmw3TjJPeHVWOXlkVTIyeFZnVGtIeHRMR0Z4eUFqcF9FdjFkQk5FZjV4cDZMenFtRVBXMERpSGlFYVVzbmROcXo3Sk9mbGpNY01La282Z1NuMkwzWmRkbmxXM0I3UTgyTEFucnM0bFVULW9GOThKUjJwaDJ3ME1pZGpDQ3pDSHFYa1pKMlFBdUVoYnAtNHBodlhsS1d5YXJRMkxN?oc=5",
-   "title": "The Icelandic Town That Won’t Let the Volcano Win",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-23T08:00:29+00:00",
-   "seen": "2026-12-24T23:28:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
-   "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-23T08:00:28+00:00",
-   "seen": "2026-12-23T10:07:19+00:00",
-   "cats": [
-    "Birds",
-    "Scotland",
-    "Wildlife",
-    "Environment",
-    "Climate crisis",
-    "UK news"
-   ],
-   "description": "Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trend",
-   "image": "https://i.guim.co.uk/img/media/6e44f8998787da0f2600cc4299b258c7085cb035/1068_305_2905_2325/master/2905.jpg?width=140&quality=85&auto=format&fit=max&s=892c5adf1148b36f31c88ad6b8b15953",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Chiffchaff populations have increased by more than 1,400% in Scotland over the past 30 years, in a boom that experts say is changing the sound of the country’s spring.",
-    "The chiffchaff is a small, migratory, olive-brown bird, named for its distinctive onomatopoetic “chiff chaff, chiff chaff” song.",
-    "Data released by Scotland’s environmental regulator shows populations have increased by 1,442.9% since 1994. This increase comes from a relatively low baseline, with a warming climate pushing the species further north.",
-    "Due to the climate crisis caused by the burning of fossil fuels, Scotland is warmer than ever before, with extreme heat now a regular occurrence.",
-    "Chiffchaffs normally spend the winter in Spain, Portugal or north-west Africa, but with increasingly mild winters becoming the norm, the birds have been found wintering in the UK.",
-    "“These tiny little birds are amazingly robust. They seem to be adapting to how the environment is changing. They’re obviously feisty little things,” said Prof Richard Gregory, head of monitoring and conservation science at the RSPB.",
-    "“A few decades back, the chiffchaff would have been an incredibly rare bird within the soundscape of Scotland’s spring,” he added.",
-    "Alongside a warming climate, chiffchaffs have benefited from the expansion of Scotland’s woodlands, which have increased from about 5% in 1926 to about 19% today.",
-    "Scotland’s warming climate has also benefited populations of goldfinch and jackdaw, which have increased by 71% and 80% respectively over the past 10 years."
-   ],
-   "lede": "Chiffchaff populations have increased by more than 1,400% in Scotland over the past 30 years, in a boom that experts say is changing the sound of the country’s spring."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmI5ZXYyTkVqUW1qeUdnNHI1REUxakhXdk1la3h2SFlaQThtd09XanphWGJTMWVkLUI0cUV6ekNMYUpwd3Y0Q1ZpaXJyazNPbTUzNkY4dFhpeVBwbkZ2a2JhaTZZd0Q2M0g4M2Mtd2tJX1BTc1NkYjVsUHZnVnBuMUc3M0V4WkpXYno4dkdpMEVMLWEwVTdyOUItY2FpTHA2aEpHWVFCZjV4T0pUc0g5MGJtS2lvTXFuMUtBVUNJMXRxeVU?oc=5",
-   "title": "Miami’s Ultra-Rich Keep Building Waterfront Mansions in Defiance of Rising Sea Levels",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-23T08:00:00+00:00",
-   "seen": "2026-12-24T23:28:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3JGNGQ3ZUo2cXhNbEsxNXc3Wjc5VC1uWnpLeTFjR1V6Z0VseXRmNVpiQWtKV0JhWnRyczZIcVpHMGFvbTg4bFlINlpOVi1sX2x3eG93S2RfZVdFTi1PZG42M3RpSEJ1SDN3bXN4WGQ0T0RxNkZKS3oxeGp4LUdJaHhYZDFXbnEyRFNUS1RGZDB6aW9QQVZ4XzJvUXhVYzQ2THhBd2VKTE5RWWtSV1E?oc=5",
-   "title": "World Bank Approves $400 Million Budget Support for Senegal",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-23T07:45:00+00:00",
-   "seen": "2026-12-26T05:56:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1NsTnFMRWR3OV9sYkUxNF9IZ1JwbktSaUZ3WG9saHF0M2p3MHBwVExoRXE4bDVJOFNBOVB4NDZfSURJQmNrMzVOZVN0d2l3NV9yN1p6dE13TDU4eHY0cVYtc0NOU2dMYmdDYTZKZGdET0ljbTdtZnlycTRMZDlSbmJROTBKS2JQQTdGOElINWE4QmxkaGRMeFVnVTdaZTMwbU1IVkY3eGtRQlNScGZIdjZSTQ?oc=5",
-   "title": "Singapore Puts Banks on Heightened Alert as Cyber Hacks Rise",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-23T07:08:00+00:00",
-   "seen": "2026-12-23T10:07:19+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY21sS0o2RTY5ck5zY3hwcGp1eWZ0Q3F5WHBuX2tfbnhtRHVXa2YwOFlURDAwTHpOMzdhTFZ0bXh0TlRNNXV2OUZXNGpMZEFoZk1ZNnI3X1JzbXRlYmUyaldLeUJvYmc4X0xJbUd2S05oVEE2cTJiZmpQdDhrQ3Bqd1JGV0haeWtYdHVwbUVnUmViZkp5SjRSakdtWkkyN0dRWnRlUmVpM1dLV2JCc1F5ckg4UQ?oc=5",
-   "title": "Burnham Leaves UK AI Skeptics Waiting for a Political Champion",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-23T06:00:00+00:00",
-   "seen": "2026-12-23T17:21:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/22/energy-security-trumps-climate-fears-again/",
-   "title": "Energy Security Trumps Climate Fears, Again",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-23T06:00:00+00:00",
-   "seen": "2026-12-23T10:07:19+00:00",
-   "cats": [
-    "Climate Politics",
-    "Energy",
-    "Oil and Gas",
-    "Energy Security",
-    "G20",
-    "Strait of Hormuz",
-    "Tilak Doshi"
-   ],
-   "note": "Skeptic blog",
-   "description": "The climate establishment will say that Hormuz proves the case for renewables. The people who had to keep the lights on reached for coal, oil and whatever gas they could find. Their actions are what counts.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/g20-miami-2026-leaders-group-photo-featured-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "Oh, the shock and the horror. For the first time in its history (since the first leaders’ meeting in 2008), a G20 summit declaration omitted any reference to climate change. It also made no explicit reference to Russia’s war in Ukraine and Zelensky was pointedly not invited. These are the two causes that have enjoyed pride of place in virtually every policy statement out of Brussels, London, Ottawa and Canberra in recent years. At the Trump National Doral – the President’s golf resort in Florida – neither made the final text.",
-    "The marginalisation of EU and Britain was also made apparent for the world to see. In the summit’s ‘family photo’, Britain’s Prime Minister Andy Burnham stood at the back row, next to European Commission President Ursula von der Leyen, while China’s Xi Jinping stood front and centre besides President Trump. It is hard to think of a more revealing picture of where the West’s climate champions and war hawks now stand.",
-    "What the leaders did agree is that each member has a sovereign right to select the energy mix that best serves its citizens. Secure and affordable supply is in. Fossil fuel phase-outs are out. To anyone who has watched energy policy reactions at large since the Strait of Hormuz closed, the declaration is consistent with the centrality of fossil fuels to energy security for the world’s nation states.",
-    "The bereaved were quick to speak. Anne Jellema, Executive Director of 350.org, pronounced the United States a “ fading petrostate” and complained that letting nations make their own energy choices tries to erase the Paris goals. Kaysie Brown of the think tank E3G warned that the word “climate” may have gone but the risk has not. Brazil’s President Lula refused to sign the summit declaration, in part because of the omission. South Africa was not invited. The other members, China, India, Russia and the European Union – despite being relegated to the back ranks – endorsed the text.",
-    "Jellema’s complaint is revealing. If a country’s freedom to choose its own fuels erases the Paris goals, then those goals depended on that freedom being curtailed. As for the “fading petrostate”, it is the one whose liquefied natural gas (LNG) cargoes buyers have been queuing for since the blockade of the Hormuz strait.",
-    "Nor did every leader fall into line in the conference room. Canada’s Mark Carney, Norway’s Jonas Gahr Støre and others made the case for wind and solar, with Carney arguing that their marginal cost is “next to nothing”. But what matters to a household and businesses is the cost of the whole system, including the backup, storage and transmission needed when the “sun don’t shine and the wind don’t blow”.",
-    "Australia’s premier Anthony Albanese told the summit that his country had reached about 50% renewables. US Energy Secretary Chris Wright pointed out, on the floor, that Albanese meant electricity, not energy, and that Australia still gets some 90% of its primary energy from oil, gas and coal. Electricity is only around a fifth of the world’s final energy use. The extensive social media commentary on Albanese getting caught out with his sleight of hand typical of renewables’ advocates was not flattering."
-   ],
-   "lede": "The climate establishment will say that Hormuz proves the case for renewables. The people who had to keep the lights on reached for coal, oil and whatever gas they could find."
-  },
-  {
-   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
-   "title": "2026 in review – did it suck massively? Yes. Were there good bits? Yes!",
-   "source": "The Guardian",
-   "desk": "reporting",
-   "published": "2026-12-23T05:44:35+00:00",
-   "seen": "2026-12-23T10:07:19+00:00",
-   "cats": [
-    "Cost of living crisis",
-    "Climate crisis",
-    "AI (artificial intelligence)",
-    "Animals"
-   ],
-   "description": "The year is done! Thank goodness! So what were the most guano-adjacent bits?",
-   "image": "https://i.guim.co.uk/img/media/2a7216fe49f1c3cd72bfc73050186165ec471390/0_97_632_506/master/632.jpg?width=140&quality=85&auto=format&fit=max&s=0dd8a8ec379daf8075bf00c9d08bbfb6",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints"
-   ],
-   "lede": "So what were the most guano-adjacent bits?"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDYydFNIdlVWNkxiSEp5YjRQdE81R3BTOWlQVDVwVWRGWlM5NjNaSUJiMzg2UFk3WFlreXU1MlJTbHhMRlNJMWl3NnktWWdIZUdDb2F5MUdWSkRlcE9Qck1tZkMwSUdfYkNnUWN1Y2htdkZWYVRZMHVHLUdnbnd0cnlmaGRyWEgwVFVpQUN0VnppTF9YSG1wNjJsSHVxRjZyODU5TDIybDQ3cFFBdmxzaXFwMA?oc=5",
-   "title": "Ten Climate Books to Enlighten and Entertain Over the Holidays",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-23T05:01:00+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://wattsupwiththat.com/2026/12/22/countering-the-affordable-clean-energy-sound-bite/",
-   "title": "Countering the “affordable clean energy” sound bite",
-   "source": "Watts Up With That",
-   "desk": "opinion",
-   "published": "2026-12-23T02:00:00+00:00",
-   "seen": "2026-12-23T02:24:51+00:00",
-   "cats": [
-    "Energy",
-    "Intermittent Wind and Solar",
-    "Renewable energy",
-    "CFACT",
-    "David Wojick",
-    "renewables"
-   ],
-   "note": "Skeptic blog",
-   "description": "The point is that in addition to fact filled op-eds, studies and reports we need sharp sound bites and one liners to counter the simple-minded renewables rhetoric.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/11/solar-farm-dane-street-farm-kent-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
-   "paragraphs": [
-    "The suddenly widely used term “affordable clean energy” is an oxymoron. An oxymoron is a self contradiction. “Round square” is a standard example then there is the great physics joke — “First assume a spherical chicken”.",
-    "Driven by immediate public concerns over huge power bills the climate alarmism movement has adopted the oxymoronish term “affordable clean energy.” As part of climate hushing this term is replacing the nonsensical “Save the planet” in alarmist propaganda. It is everywhere.",
-    "““The legal victory removes barriers to affordable clean energy at a time when rising electricity demand makes expanding homegrown power and keeping costs down more important than ever,” the US-based Environmental Defense Fund wrote in a release .”",
-    "When the evergreen EDF is concerned about “keeping costs down” you know the times they are a changing. Bad climate policy has morphed into bad energy policy. The blue wave is hawking renewables as affordable.",
-    "I need not dwell on the fact that renewables (so-called “clean energy”) do not keep costs down because they drive them up. This has been well documented.",
-    "My focus here is on countering this “affordable clean energy” sound bite with more realistic terms. I invite others to join this language game.",
-    "Dealer’s choice. Note that no one is against honestly affordable clean energy, but that is not what they are selling, which is unaffordable wind, solar and batteries.",
-    "These folks are experts on punchy bogus language that gives them ever increasing control. Consider the scary “acid rain”, “ozone hole” and “climate change”. But this time they are pushing a prayer not a scare, which is new to them.",
-    "All they have going for them is the supposedly low levelized cost of renewable energy in stand alone mode. This LCOE is worthless data when it comes to adding power to the grid where renewables require lots of expensive reliable backup that sits idle when the renewables happen to run.",
-    "In addition to sound bites we need one liners, which is whole sentences or so. Here are a few examples to start things off."
-   ],
-   "lede": "The point is that in addition to fact filled op-eds, studies and reports we need sharp sound bites and one liners to counter the simple-minded renewables rhetoric."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZm5FVXRPeG8xaWNwMmRrQlZ2MEtKOE9RVTBHNS1FWndEdTNVZmNaNlJwNDQ2UUxIaG13a2dhSDF1TjFHa1ZxWE1yMWc5VkNxQmluWkNUZWY1OEFzTC1SWnRJSTJMOGZCNFVVcGNkUndsOW5qY3puY0k4Mmg1Nlp5MzN4OEVMVzIxcVBDdFlYUk02a2xDWFA1TjlYM3hwSnlNZHUyZk80Uk1fX3FPTHRfNENZSEtFbENaV29Vdw?oc=5",
-   "title": "She Has a Husband. Her Soulmate Is an AI Chatbot",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-23T01:00:00+00:00",
-   "seen": "2026-12-30T00:41:26+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5",
-   "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-23T00:48:21+00:00",
-   "seen": "2026-12-23T02:24:51+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTlBjMnR5WWJmWmtvUlFJemVhLUgxbEFUemVPdThHOEFZLVBJSmN0eGh6Z18tbTRMTjZfUzk2dmJfUlJTbllmTGlPa2w5Z3c2VWZqa3RyVTZPbTlOWGdidHY5MXdHX1duWlhuRjNUbFRCaXJGbW9SMEtlUWNUanc0Vi1pdHY5VURkWkg3Uy1pT3hIU0V3ZXpVaHZvSDBtcmVpOVVzMFNVeG1tY0RoaXFoNzd3?oc=5",
-   "title": "US Homeland Security gives Somali refugees two months to leave",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-23T00:04:28+00:00",
-   "seen": "2026-12-23T02:24:51+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjF6S3lBNVpnVG0zcUJ2cUdKdGlRcFdHSEljRms3cjlBZWdIYnNQaE5seUEzNHVPVk5rVWw1SXJzQmVrZlZaM3dvYkxpRFRwaWNWWmU1Zy11TzcyTnVKSGhyQ3pMUjV4Nng3MDBrdGh6U0tKQUhITXFnODQydF92UmM5cFFXaWFJRlZqY0R2VDNQUndCUzE0elBoc2Z4ZGtTNHd4MHZB?oc=5",
-   "title": "UK business confidence strengthens ahead of 2027, survey shows",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-23T00:03:57+00:00",
-   "seen": "2026-12-23T17:21:16+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcnlLZnhvWngxb3A2ZWhTLTNyRzFFdVVxMmFEWGF2ekJJenFHT0VVekdGUXpnbU5FTXhxU2RvUUlDSEtZOUNKbzZfTTltanQ0QTFfXzVJMTVBNUx5SWtLTGZNRFVyR2c5YW9keFNBTTd0MXkxOVBCM0VNVlQtRG9WOXlJNXFRZUtwRXVtNjN0T1JqVjJNanVZ?oc=5",
-   "title": "Peter Magyar meets the moment in Hungary",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-23T00:00:00+00:00",
-   "seen": "2026-12-24T23:28:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPangybVRjM2FxcnZHazVxT2VMN3M5ZlZma2hEY0lqZzBSTW15TFV4bWlnYmtvQUZjaTJXdEZRN0FrcE5tZFF0bXd3eUo5RFQ1eF9UTVMxOWV6cTQ1empsdWhTeUI4QTZsMXNQaXd4TmtJYm54amtYWlhNOXFESmoweFJiYWdtbGNCWE9qQzR1UmR1Q2JlTlNSUw?oc=5",
-   "title": "EXCLUSIVE: GTCR nears deal to acquire Applied Systems, sources say",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-22T23:45:45+00:00",
-   "seen": "2026-12-23T10:07:19+00:00",
-   "cop": true,
    "via_google": true,
    "ftries": 1,
    "fetched": true

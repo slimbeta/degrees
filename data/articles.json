@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:42:00+00:00",
+ "updated": "2027-01-02T06:24:38+00:00",
  "briefing": {
   "headline": "Clean energy, fossil fuels and Washington",
   "period": "Dec 26–Jan 1",
@@ -44,6 +44,125 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://wattsupwiththat.com/2027/01/01/the-eu-has-allocated-e68m-to-cuba-for-ecological-transition-with-a-gender-perspective-what-if-it-was-spent-on-food-instead/",
+   "title": "The EU Has Allocated €68m to Cuba for “Ecological Transition with a Gender Perspective”. What if it Was Spent on Food Instead?",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2027-01-02T06:00:00+00:00",
+   "seen": "2027-01-02T06:24:38+00:00",
+   "cats": [
+    "Agriculture",
+    "Climate cash",
+    "Government idiocy",
+    "Net-Zero",
+    "Cuba",
+    "European Union",
+    "Foreign Aid",
+    "Net Zero"
+   ],
+   "note": "Skeptic blog",
+   "description": "Development assistance should begin with the needs of its intended beneficiaries, not the ideological aspirations of its donors.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/old-havana-capitolio-eric-marshall-1024x512-1.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "The EU has allocated €68 million to Cuba for \"ecological transition with a gender perspective\". Dr Dale Wen calculates that if that money was instead spent on fertiliser, Cuba's food poverty could be largely eliminated.",
+    "On December 28th 2026, the Spanish newspaper La Gaceta reported that the European Commission had allocated €68 million to Cuba for ecological transition with a gender perspective.",
+    "The figures are confirmed by the European Commission’s own documents: its 2021-2027 cooperation programme allocated €43 million for ecological transition and sustainable municipalities in 2021-2024, followed by another €25 million in its 2024 addendum for 2025-2027. Gender mainstreaming is an explicit requirement across the programme’s priority areas.",
+    "Meanwhile, according to the European Commission itself, Cuba imports 70% of its food products, while domestic agricultural production fell by 35% between 2019 and 2023. The World Food Programme’s 2026-2030 country strategy acknowledges that the average Cuban household’s diet is often inadequate in both calories and nutritional diversity.",
+    "Having experienced food rationing in China during my childhood, and having spent two decades working on food and energy security (including time inside the NGO and climate-policy world), I find the disconnect between Brussels’s priorities and people’s urgent material needs particularly disturbing.",
+    "Assuming an agronomic response of 15 kg of additional maize per kilogram of nitrogen – a moderate assumption compared with published tropical field experiments – this could potentially generate nearly one million tonnes of additional grain.",
+    "Using Cuba’s population of 9.43 million, the caloric content of maize, and allowing for 20% in losses and non-food uses, this translates into 114 additional daily calories for every Cuban for seven years – the whole funding period of the EU grants.",
+    "A USDA study published in October 2024 estimated that 1.4 million Cubans were food insecure in 2023, with an average daily shortfall of 225 calories. Given uncertainties surrounding Cuba’s GDP and inflation statistics, the researchers also modelled a scenario assuming 26% lower GDP per capita. Under this scenario, 4.2 million Cubans (nearly 38% of the population) were food insecure, with an average daily shortfall of 306 calories.",
+    "An extra 114 calories would cover 51% of the baseline per-person shortfall and 37% of the adjusted estimate if shared equally across the population. The hypothetical fertiliser programme would yield about 1.08 billion additional calories per day (114 × 9.43 million). That compares with a combined daily shortfall of 315 million calories in the baseline scenario (225 × 1.4 million) and 1.29 billion calories in the adjusted GDP scenario (306 × 4.2 million). In purely caloric terms, this is 3.4 times the baseline shortfall and 84% of the more pessimistic estimate. In plain language, €68 million worth of fertilisers would have largely eliminated food insecurity in Cuba.",
+    "This is a back-of-the-envelope comparison using the USDA study’s food-insecurity estimates for 2023 and Cuba’s end-2025 population, not an agricultural forecast. It assumes the extra food would reach those who need it and that the estimated shortfalls remain comparable over time. Fertiliser alone cannot solve Cuba’s food crisis. Other agricultural inputs, infrastructure and sound economic policies are also essential. But it would have been a far more honest starting point than gender-sensitive ecological transition."
+   ],
+   "lede": "Development assistance should begin with the needs of its intended beneficiaries, not the ideological aspirations of its donors."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5",
+   "title": "Israel says Iran assault will take time",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-02T04:11:11+00:00",
+   "seen": "2027-01-02T06:24:38+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFgySm9XSlRwVnNHVDB2UFpETGlrcUpJVHBlR0dSdUFzc0tNZ3JPRlJ4T1pCSWxPS2F0NWJkNW84RHhZZnlYSmZha2JBc0pkcVB1MXRKdjYxeVV0VkhDMldRTVBBMVNPNWF0akVxelc1S2JqRUpyUEkxcjJBUkxtR24tMWdOOVQzUkhtV1NIb1ZRQ2Q5MkZqTFowYmcxZjgzNjBLLTNRRHJRZ1JhRFp6Sw?oc=5",
+   "title": "Rose Bowl Game Postponed as El Niño Storms Hammer California",
+   "source": "Bloomberg Green",
+   "desk": "reporting",
+   "published": "2027-01-02T02:08:00+00:00",
+   "seen": "2027-01-02T06:24:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5",
+   "title": "Taiwan vice president made rare visit to Austria, official says",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-02T02:06:02+00:00",
+   "seen": "2027-01-02T06:24:38+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://wattsupwiththat.com/2027/01/01/washington-treats-oil-and-gas-as-an-asset-not-a-liability/",
+   "title": "Washington Treats Oil and Gas as an Asset, Not a Liability",
+   "source": "Watts Up With That",
+   "desk": "opinion",
+   "published": "2027-01-02T02:04:00+00:00",
+   "seen": "2027-01-02T06:24:38+00:00",
+   "cats": [
+    "Climate Politics",
+    "Energy",
+    "Oil and Gas",
+    "Co2 coalition",
+    "DOE",
+    "EPA",
+    "Louisiana",
+    "Methane"
+   ],
+   "note": "Skeptic blog",
+   "description": "If federal lending is acceptable for wind installations and battery plants, it is acceptable for oil platforms. Consistency demands nothing less.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/12019-washington-dc-85531-pixabay.webp?fit=1024%2C512&quality=75&ssl=1",
+   "paragraphs": [
+    "Two federal agencies have done something the climate lobby considers unthinkable. They treated American oil and gas as an asset rather than a liability.",
+    "Low-output wells producing 15 barrels of oil equivalent a day or less make up about 80% of existing U.S. sites but supplied only about 7% of national production in 2024. Many belong to small operators across Oklahoma and Texas who pump a handful of barrels a day on thin margins.",
+    "The 2024 rule hit these operators with a monitoring regime built for high-volume producers. What happens when a well producing a few barrels a day faces federal leak surveys, paperwork, and equipment mandates written for corporations with full compliance departments? The well is plugged, the oil stays underground, and the royalty owner, county school district, and businesses servicing the operation all lose income.",
+    "EPA has proposed regulating marginal sites as their own category. That is not a loophole. It is proportionality, the basic principle that a rule’s burden should match the scale of what it regulates.",
+    "The agency also wants to scrap the third-party “super emitter” program, which empowered outside monitors to flag leaks and force operators to respond. Private groups with ideological stakes should not hold enforcement power over a lawful industry.",
+    "EPA would also bring back flaring that burns off methane emissions where no pipeline exists to carry the gas to market. A rule that requires every molecule to reach a sales line looks tidy in a Washington conference room. In remote locations with no gathering lines, it means the oil never gets produced.",
+    "Here is where honesty matters. EPA Region 6 Administrator Scott Mason told reporters that relief would reach ordinary Americans “within a matter of months.” However, that claim is not supported by EPA’s own modeling, which projects the change would cut 2027 crude prices by just 11 cents a barrel, about 0.14%.",
+    "Eleven cents will not affect prices at the gas pump. Supporters should stop pretending it will. The real case for this rule has nothing to do with cheaper gasoline. Washington should not wipe out marginal production, rural jobs and local tax revenue to chase methane cuts from wells that supply a sliver of national output. That case rests on fairness and on keeping small producers alive. It needs no inflated promises.",
+    "The loan finances proven operations already producing about 30,000 barrels a day. DOE expects the project to deliver 125 million barrels of oil and 250 billion cubic feet of natural gas over its life, along with 2,400 construction jobs and 400 operating jobs. That output supplies Gulf Coast refineries and adds to the supply that America’s allies depend on when global markets tighten.",
+    "If federal lending is acceptable for wind installations and battery plants, it is acceptable for oil platforms. Consistency demands nothing less."
+   ],
+   "lede": "If federal lending is acceptable for wind installations and battery plants, it is acceptable for oil platforms. Consistency demands nothing less."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZUJzWjZtM1Z3WTRRTC16aFNvcnlrLXpzWG9POXJfVnpLRld2VGU5VVFFTElZWVQzbTN3bFRRdnhCaVdXUXJpWU50OHRPQmtzTVREOElVdENPMmNpOWh4V25xcFRsTEJnaVhJSzBETzRkRFFzZFJQUHVVOEZ0NzhqdWpqanlSb3pmcTc0SmljZ0V4czNGUUx4cmlWbHhoT0tGTGd0YzZKOExzSXJhMkE1RkVZWjAtdXZQX3c?oc=5",
+   "title": "Britain advises against travel to Middle Eastern countries",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-02T00:33:58+00:00",
+   "seen": "2027-01-02T06:24:38+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5",
    "title": "Hungarians hold candlelit vigil for slain Roma girl",
@@ -101,6 +220,18 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
+   "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-01T21:07:08+00:00",
+   "seen": "2027-01-02T06:24:38+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5",
    "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
    "source": "Reuters",
@@ -146,6 +277,30 @@
     "Mind you the present extended drought across the dry corridor is severe, and the people there, are already impoverished, with the region mostly composed of traditional, family, subsistence, dryland or rainfed farmers. Any drought is hard when one depends solely on rains to grow crops in naturally arid, high and low scrubland, which is what the dry corridor is composed of. Indeed, the name, “dry corridor,” should be a warning sign for the direction Linthicum’s story takes."
    ],
    "lede": "Anecdotes don’t trump data, and data does not suggest climate change is making the dry corridor drier. Drought, even severe and extended drought, have been common across the region throughout history."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5",
+   "title": "Storm Eric cuts power to hundreds of thousands in France, disrupts transport",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-01T17:10:47+00:00",
+   "seen": "2027-01-02T06:24:38+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDlvZnFxR09FbWplMjFmTnRlQ3daV1Z4Wml5c0xZTkRHNXJZWnJmZEh5NnZhSWxHRnJQTmFXc0JNTTBjSWZBS3ZTR2NvRXpXblpZSjdFRWNBVTk0TmxSYzRHT011YnM0cW1aLS1Cb2U0YlBESnltZHAxcnVjMzJTS2p2Q1NSc2YxUEljUzhMT2UtallJbk9tZW9xTTFiS1BaTTc2b0Z4X2RaNkZvdFpUT2lDdGxqVWZwOExZZTJxV1h1djdLOG5hRzhOeXFULURDbHRBSWJ6Sk8?oc=5",
+   "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2027-01-01T16:38:55+00:00",
+   "seen": "2027-01-02T06:24:38+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
@@ -574,6 +729,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUG4ySU9fSm5SZHRVRFBrVVQ2dEFSVGhjYnpBWGd6dkU0eG9LOWYtZjB1RjF0S28wNGtSd3FtbHJvT2NOcmdiVzV0M3Y3cVI2RmN6RnZPLTJrSk1RcVlQYmlzWTFKd0RCM1p5cTVjN1RkVE9faTVwb1FZX0xUY2FNNVQyOF80eG9aZnZjY0NadGxQbFFCUW5J?oc=5",
+   "title": "A new way to fill China’s coffers",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2027-01-01T00:00:00+00:00",
+   "seen": "2027-01-02T06:24:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3c2eXE5WXhvMUVrajBaY0xnSVQtMG1BYlpTdktBOEl0MDJHTXZ4elRxUGtocDRuTUZaUWpuTUdzVWF6ZTBqSDdfc3N5RTZtQlJBcFhIZ0FVWDVWRXdyTlhiVVFzelI3Nmlpb0FDQTE4SDhQOE9JTTdHcEtiVHFGR0ZkN19ZamdFWHdJUzBnTlFudlhZanY4?oc=5",
    "title": "A new way to fill China’s coffers",
    "source": "The Economist",
@@ -648,6 +814,18 @@
     "“Once again” is doing a lot of work in that sentence. WWA studied 24 events on six continents in 2026 and found a climate change signal in 19 of them. According to Spain’s Science Media Centre, those 24 were picked from 142 events that met WWA’s criteria, and Garowe Online reports that the results were inconclusive for two of the 24 and showed no change in three others. WWA also says heat “defined the year,” and since Roger’s chart leaves heat out, that is where a defender of the report would push back. But a report about the “humanitarian cost of severe weather in 2026” whose summary never mentions that no weather disaster this year killed more than 200 people is telling only part of the story."
    ],
    "lede": "No weather disaster killed more than 200 people in 2026, a first in EM-DAT records back to 1960. World Weather Attribution's year-end report still called it clearly a bad year."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+   "title": "US raises tariff on Canadian autos, intensifying trade war",
+   "source": "Reuters",
+   "desk": "reporting",
+   "published": "2026-12-31T21:47:00+00:00",
+   "seen": "2027-01-02T06:24:38+00:00",
+   "cop": true,
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTBlUW9UUEh5a0RqYkxXejloTnFGQTIxSmc4dHJFUkZ3enBiX282RTVHU3o0dHhZUVp0TC1qTjNocm5qb1N0RkRPdUllX25VRWpjS0RDRmRCcmIwd1JjeVNhNkJGQ0tpb0c4WVVETEdTaHA2aFJLTDZjdUtuclM3anY5TUZ3UnNDVjI3a0pzM2dXRTl5SHRQRWJCN0dQV0lUSmprMXJxdFpac3hmLWJ5RkVPenI5THp5bVpBag?oc=5",
@@ -1786,6 +1964,17 @@
    "desk": "opinion",
    "published": "2026-12-30T15:57:04+00:00",
    "seen": "2026-12-30T22:07:34+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcnl5dEFoSWxpNm5fdW9Db3ZEY1p0U1o3OFY4NWdUWEhzVHhYOEpQaUJiSFBIaGRMTXlWUWl5R2YxT1pERUphOWloM0pDbDZ6aUdEVXpyZkwtMlNKZ01nUGZZc2ZVcVhOMFJNSXVlRlFxVUxFV2k2alo3LUpCUG0xT1BRTENJRUNmXzEzNi1FRGlGVkFCRDFN?oc=5",
+   "title": "World in Brief: Trump says America in “extremely good talks” with Cuba; Dollar caps best year since 2024",
+   "source": "The Economist",
+   "desk": "opinion",
+   "published": "2026-12-30T15:52:15+00:00",
+   "seen": "2027-01-02T06:24:38+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7891,167 +8080,6 @@
    ],
    "lede": "The inertia of sunk costs in politics still constrains, but the Left-liberal ruling order in the EU and UK can be overturned by regime change.",
    "cop": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0pWZnNhSDFwVWY0d0stbWFyaElkUGVWRUtlWTFJaXZ2SV8wVGpWalMteGxtTDVFOTF5Y2RIR3RtbTB4MjlPVnluZUlWTXNvY1ROZmZ3d2NkaWdKanZHMlJwUW5rNDRDZVpPb3BWWEJaemRSYndiczd3NDJwSngzNExTeXFHWFZPLXphcFRnLUFPWkZaeXI5UWRrTWhoeUFwMW1fSXNBT0I?oc=5",
-   "title": "Why China loves “Turandot”, an opera that paints it as barbaric",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-24T09:56:49+00:00",
-   "seen": "2026-12-24T23:28:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://insideclimatenews.org/news/24122026/north-carolina-smithfield-agreement-settlement/",
-   "title": "In North Carolina, Millions in Future Environmental Grants Could Be Redirected to Public Schools",
-   "source": "Inside Climate News",
-   "desk": "reporting",
-   "published": "2026-12-24T09:55:00+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "cats": [
-    "Justice & Health",
-    "Agriculture",
-    "CAFOs",
-    "concentrated animal feeding operations",
-    "grants",
-    "hog farms",
-    "North Carolina",
-    "Smithfield"
-   ],
-   "description": "A legal settlement resolved a three-year fight over who was entitled to funds from an agreement with the hog producer Smithfield.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-688007740-1024x683.jpg",
-   "paragraphs": [
-    "Originally negotiated in 2000, the Smithfield Agreement is a binding pact between the state and the industrial hog producer, meant to reduce pollution caused by the company’s waste system. It also established a fund, paid for by Smithfield, for environmental enhancement grants.",
-    "For the first 20 years of the Smithfield Agreement, dozens of nonprofit environmental groups, local governments and universities received grant funding. Those groups will no longer be eligible for future money if the state Supreme Court approves a Dec. 7 settlement between the North Carolina attorney general’s office and Jonathan Burris, a Randolph County resident who sued over the disbursement of the funds.",
-    "Instead the money will go to public elementary, middle and high schools, including charters, for environmental enhancement projects.",
-    "Dan Gearino’s habit-forming weekly take on how to understand the energy transformation reshaping our world.",
-    "A once-a-week digest of the most pressing climate-related news, written by Kate Waxman and released every Tuesday.",
-    "Don’t miss a beat. Get a daily email of our original, groundbreaking stories written by our national network of award-winning reporters.",
-    "A digest of stories on the inequalities that worsen the impacts of climate change on vulnerable communities.",
-    "A spokesperson for the attorney general’s office said it will work with previous grantees whose projects had been on hold during the three-year litigation and “will resume an application process for future grants.”",
-    "“The attorneys are very satisfied, because as far as the substance of what happens, we got virtually everything we asked for,” said Paul Stam, who represented Burris in the case.",
-    "More than 26 years ago, then-Attorney General Mike Easley negotiated the Smithfield Agreement, which was intended to permanently replace the pork industry’s use of the lagoon and sprayfield system."
-   ],
-   "lede": "A legal settlement resolved a three-year fight over who was entitled to funds from an agreement with the hog producer Smithfield."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFBSbENPQ0pwYlpoM1JlbWhoZzZ5VTlSNHQ2SFBoczNMQmp3WTBYVlZobktRRm9lcjZfdklMNlE1T01XMmpnV3haLWhaT1hueGlNaUlvQUZPRjk0U1VaMm1QZHlPLUo2UGhEdXhJMDZnazdfNjFqOHBQZkVnUkV4empjNjlwcERheTk1aHpRMA?oc=5",
-   "title": "Harry Potter and the economist's nightmare",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-24T09:44:34+00:00",
-   "seen": "2026-12-24T18:46:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON3RlM3UtOXIxbEFUUlFtTzkzVVZ0YWZ3Sms0T1l4M09HUmdfR19NTy1PVDBXaWhXN0FrLUVwWTZhZUpsNkVlY1NuVHJvb2FfbVhaSUFTY29pX19GcmtNQk12MTVpVWIzUVZhdlIxU3c5WTdtNXdoSjZtb1VGWmNkaGNRZlZDX1h6VGthTDJIcFQ0bWNFa3V4MUtIZHFLOTlaQUUzUjJJSEp6U1VqdXREZlVnUXlnNGE4ZEFVX2pn?oc=5",
-   "title": "Malaysia's UMNO rejects king's call to keep ministers in office",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T09:39:56+00:00",
-   "seen": "2026-12-24T18:46:49+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTGpRaTRQS0twM1pIQklycFFPOWdZQzM2UDBzWHl5eHhMampaRy11OGxxLUtBLUVCRnNuNlFIV1pRUUNMWlEyVGhVQ0QyZEtWc2VCN1pLRnM4WWVraUVPdE1wRE51UmtXZWVOekd0OXNLNEg4Vk9iNUJGVExMMFN1NFRVQTk0S0tp?oc=5",
-   "title": "Why Britons pull Christmas crackers",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-24T09:30:00+00:00",
-   "seen": "2026-12-24T23:28:23+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONFRVLTBXMUk1azRtd0xJdXZMZFhZb1lIaFFwUGxkb3M1UmM5YU9XVlFiZnlwUnFPMTlMVzRBcWZMNVlFOWlKMnhYY3MwMUx6cjlWdjVsVEZadU9mQzhDSmpUbmV4SE1aSld0T0FndHZSMGNnWVB6ekJzSWJtbUp2Tm5KTzhrVTVnVnNoX0lxY3V1NHZ3OGdWb0dEOW1HSHUtWFU3cDc1cFp1ZW9fd29sS1UxZTRYZw?oc=5",
-   "title": "EXCLUSIVE: How China's Dreame went from $2 billion in state pledges to bailout",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T09:20:21+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdG9vTlpJNHFFVGRFQnRHQUg1R3dVMTJJYXRZb2t6Q19SNzdZcmJPTUMwLVlXMWV4c0drcWRBcEFZR3NHbHlac2M3VVFUY1BFM1VZQWtwRDY3cGdFQ1Z2QTN6R1RRVmRIQUh1SjhOVlhvZ2tyWll5cktlZHJkZ3JCb0hZaHNWQVBIUXlpbU9aNm96VFd0elhEMnE5akRDQ1VVbkpGaml0REVxT1JIU1U0?oc=5",
-   "title": "Japan plans $235 billion five-year spending blitz to power growth",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T09:13:02+00:00",
-   "seen": "2026-12-24T18:46:49+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5",
-   "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T08:45:36+00:00",
-   "seen": "2026-12-25T06:05:06+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYTlrNmxULWpIQlBvdEIwZ09lbFpQNm91YmtNYVFFN0MtZGFKeEFTSnUwcTJoY2s2TFZiQ3BvTTFfOW9MMzlrSzBYOTliV3F6bTNNaDVqV0NDSkNPb2RJM2NqS2NkYlc0cmh0SWlIRWVVU0szNjZuZ0hLMUF0c0NPclQzQ3E4eTYxZERJbnFyR1VBRkQ5U1U3Ry1jSEF4UEdKei1nYTl5ZDQ?oc=5",
-   "title": "‘Digger’ Failed at the Box Office But Not Creatively",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-24T08:00:00+00:00",
-   "seen": "2026-12-26T05:56:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzF2VDRPX2lMZUN2TV9vSHhsNG4tYUZkdmhFV3pZXzdsaWY5cXVMV0syTENCUF9nbV9ybjdqT3dHeEo4Wm5GbHNUNnpCRjBURENvRk9yX2tSbU5zRDJKdHZvNGtBTnhwUU5QSUtZRGR0NnV2YVNBWUxEQ2t0ZFI2cGZHaXFfOEYtVnpkaEJyZG1fMTNkNTJ4U1BJMGcyZm5DeVpwdG5OcmlWWWdX?oc=5",
-   "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
-   "source": "Reuters",
-   "desk": "reporting",
-   "published": "2026-12-24T07:58:18+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "cop": true,
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZU01Q2U5aEQ0MUhkaTNTbXNISWkzVmZnT0VQSGpLOF9YSC1EN2pZMk44QllYZFVCU1NISDdaZk9pQ2xvYmZRRmdObTNyeEM2SUVwQS1pM29na1k4Um5obUhXazVFLTdRZHVjWDNHSTdNanF3R19ydWxjMEgxOG03ajVwVkhXRlAyTko2LUliOE9aU3dpRWVqY2N4bEJrSzRLX0FYYUwtalN2OTF1U1hYbVY5eXRNVG1pV1VlZE9oSHJ6RC15ei15a2xFb08?oc=5",
-   "title": "What an Extraordinary 2026 Revealed About India and the World",
-   "source": "Bloomberg Green",
-   "desk": "reporting",
-   "published": "2026-12-24T07:22:00+00:00",
-   "seen": "2026-12-29T02:25:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeWs1amxvTEV3bE9TbTBoSzdrSHN0ZVI5QUVfSl9wT1J4N1J5OFBwajJraDRQbklBTUNvdkZMYWpQbWhNS21WaTRuTW1JNF9kbUY2ck5ySE1pSXJBR0xYTDk1YU5EM25iM3VWVFFsaU9Zc0NoV19ISWk2WFRsYjBySTdIT3RFT25WYWxXVDZ6eV9DRmtCRmRB?oc=5",
-   "title": "The World in Brief: America and China extend trade truce; Russia and Ukraine start Christmas ceasefire",
-   "source": "The Economist",
-   "desk": "opinion",
-   "published": "2026-12-24T07:17:35+00:00",
-   "seen": "2026-12-24T11:31:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [
